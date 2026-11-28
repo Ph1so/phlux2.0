@@ -111906,14 +111906,16 @@
         "date": "N/A",
         "id": "ibm:140605",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=140605",
-        "location": "Albany"
+        "location": "Albany",
+        "closed": "2026-11-28"
       },
       {
         "title": "Quantum Demonstration Experimentalist",
         "date": "N/A",
         "id": "ibm:136009",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=136009",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-11-28"
       },
       {
         "title": "Entry Level Hardware Developer 2027 -Poughkeepsie",
@@ -112322,7 +112324,8 @@
         "date": "2026-11-27",
         "id": "ibm:138795",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=138795",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-11-28"
       },
       {
         "title": "Risk Management & Controls Professional 2027 \u2013 Americas",
@@ -132292,8 +132295,7 @@
         "date": "N/A",
         "id": "greenhouse:4468960",
         "url": "https://www.bluerivertechnology.com/job/?gh_jid=4468960",
-        "location": "Remote-US",
-        "closed": "2026-11-16"
+        "location": "Remote-US"
       },
       {
         "title": "Field Test Operator- Excavator",
@@ -140736,17 +140738,13 @@
       "since": "2026-11-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Samsung": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "Razer": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Johnson & Johnson": {
+    "Snap": {
       "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     }
   },
   "closures_untracked": {
