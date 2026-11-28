@@ -13986,7 +13986,8 @@
         "date": "2026-11-04",
         "id": "workday:JR-202619939",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-11-28"
       },
       {
         "title": "Entry Level Manufacturing Group Leader - Production - Springhill Engine",
@@ -41362,7 +41363,8 @@
         "date": "N/A",
         "id": "ashby:2f004062-06c3-4056-9440-4bfd9c72a48c",
         "url": "https://jobs.ashbyhq.com/shield/2f004062-06c3-4056-9440-4bfd9c72a48c",
-        "location": "Los Angeles, CA, US"
+        "location": "Los Angeles, CA, US",
+        "closed": "2026-11-28"
       },
       {
         "title": "Senior Staff Deep Learning Engineer (R5675)",
@@ -49958,7 +49960,8 @@
         "date": "2026-10-12",
         "id": "google:91961567221818054",
         "url": "https://www.google.com/about/careers/applications/jobs/results/91961567221818054",
-        "location": "London, UK +2"
+        "location": "London, UK +2",
+        "closed": "2026-11-28"
       },
       {
         "title": "Materials Laboratory Scientist, Science, DeepMind",
@@ -50349,7 +50352,8 @@
         "date": "N/A",
         "id": "google:108734498991940294",
         "url": "https://www.google.com/about/careers/applications/jobs/results/108734498991940294",
-        "location": "Mountain View, CA +1"
+        "location": "Mountain View, CA +1",
+        "closed": "2026-11-28"
       },
       {
         "title": "Research Engineering Manager, Responsible Frontier AI Research, DeepMind",
@@ -55030,7 +55034,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8795413002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8795413002",
-        "location": "Blacksburg, VA"
+        "location": "Blacksburg, VA",
+        "closed": "2026-11-28"
       },
       {
         "title": "FinOps Engineer",
@@ -140509,7 +140514,7 @@
     "FieldAI": "2026-11-28",
     "Humanoid": "2026-11-28",
     "World Labs": "2026-11-28",
-    "General Motors": "2026-11-27",
+    "General Motors": "2026-11-28",
     "Niantic Spatial": "2026-11-28",
     "Wing": "2026-11-28",
     "Physical Intelligence": "2026-11-28",
@@ -140734,10 +140739,6 @@
       "since": "2026-11-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "General Motors": {
-      "since": "2026-11-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
     "Razer": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
@@ -140746,14 +140747,6 @@
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Nvidia": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
@@ -140761,6 +140754,14 @@
     "Samsung": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "PROCEPT BioRobotics": {
+      "since": "2026-11-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-11-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
