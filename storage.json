@@ -15466,7 +15466,8 @@
         "date": "2026-10-29",
         "id": "teamio:2001501889",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001501889",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-11-28"
       },
       {
         "title": "Koordin\u00e1tor/ Koordin\u00e1torka logistiky",
@@ -49960,8 +49961,7 @@
         "date": "2026-10-12",
         "id": "google:91961567221818054",
         "url": "https://www.google.com/about/careers/applications/jobs/results/91961567221818054",
-        "location": "London, UK +2",
-        "closed": "2026-11-28"
+        "location": "London, UK +2"
       },
       {
         "title": "Materials Laboratory Scientist, Science, DeepMind",
@@ -50352,8 +50352,7 @@
         "date": "N/A",
         "id": "google:108734498991940294",
         "url": "https://www.google.com/about/careers/applications/jobs/results/108734498991940294",
-        "location": "Mountain View, CA +1",
-        "closed": "2026-11-28"
+        "location": "Mountain View, CA +1"
       },
       {
         "title": "Research Engineering Manager, Responsible Frontier AI Research, DeepMind",
@@ -140743,25 +140742,17 @@
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Snap": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Samsung": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "PROCEPT BioRobotics": {
+    "Northrop Grumman": {
       "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     },
-    "Slate Auto": {
+    "General Motors": {
       "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
