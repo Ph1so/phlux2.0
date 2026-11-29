@@ -993,7 +993,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-11-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -1332,7 +1333,8 @@
         "date": "2026-11-06",
         "id": "eightfold:1970393557056017",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-        "location": "United States, NY +1"
+        "location": "United States, NY +1",
+        "closed": "2026-11-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Next-Generation AI Agents",
@@ -1361,7 +1363,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-11-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -140383,6 +140386,43 @@
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8949108002",
         "location": "Parauapebas, Brazil"
       }
+    ],
+    "Ixian Robotics": [
+      {
+        "title": "Robotics Software Engineer",
+        "date": "2026-11-28",
+        "id": "ashby:26a1f57e-688c-42e4-952c-1d487aae186d",
+        "url": "https://jobs.ashbyhq.com/ixianrobotics/26a1f57e-688c-42e4-952c-1d487aae186d",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Hardware Engineer",
+        "date": "2026-11-28",
+        "id": "ashby:a4a0db3e-3dae-4669-9c7d-5723763891ba",
+        "url": "https://jobs.ashbyhq.com/ixianrobotics/a4a0db3e-3dae-4669-9c7d-5723763891ba",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Machine Learning Engineer",
+        "date": "2026-11-28",
+        "id": "ashby:bb6c15db-3a8a-4666-a8b4-60b43b31bc58",
+        "url": "https://jobs.ashbyhq.com/ixianrobotics/bb6c15db-3a8a-4666-a8b4-60b43b31bc58",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Operations Generalist",
+        "date": "2026-11-28",
+        "id": "ashby:32796591-7910-441d-94c3-f81f5d651744",
+        "url": "https://jobs.ashbyhq.com/ixianrobotics/32796591-7910-441d-94c3-f81f5d651744",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Electrical Engineer",
+        "date": "2026-11-28",
+        "id": "ashby:29381d90-83a7-40d0-86d5-70244500269b",
+        "url": "https://jobs.ashbyhq.com/ixianrobotics/29381d90-83a7-40d0-86d5-70244500269b",
+        "location": "San Francisco"
+      }
     ]
   },
   "email_threads": {
@@ -140723,7 +140763,8 @@
     "XDOF": "2026-11-28",
     "Atoms": "2026-11-28",
     "Embo": "2026-11-28",
-    "Pronto": "2026-11-28"
+    "Pronto": "2026-11-28",
+    "Ixian Robotics": "2026-11-28"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -140746,13 +140787,21 @@
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Northrop Grumman": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "General Motors": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-11-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-11-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Unity": {
+      "since": "2026-11-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     }
   },
   "closures_untracked": {
