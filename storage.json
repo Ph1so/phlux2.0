@@ -5809,28 +5809,32 @@
         "date": "N/A",
         "id": "lever:33243fb5-6907-40c7-930c-968b25d825d0",
         "url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-29"
       },
       {
         "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
         "date": "N/A",
         "id": "lever:5a28f3a5-8655-47f2-ab19-a79b8a319da8",
         "url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8",
-        "location": "Washington, D.C."
+        "location": "Washington, D.C.",
+        "closed": "2026-11-29"
       },
       {
         "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
         "date": "N/A",
         "id": "lever:701a9307-0619-45d3-b077-cabe9897cd12",
         "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
-        "location": "Honolulu, HI"
+        "location": "Honolulu, HI",
+        "closed": "2026-11-29"
       },
       {
         "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
         "date": "N/A",
         "id": "lever:91117724-9389-48dc-912f-98e48d4d45d8",
         "url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-11-29"
       },
       {
         "title": "Forward Deployed Software Engineer, New Grad - Commercial",
@@ -52303,6 +52307,13 @@
         "date": "2026-11-19",
         "id": "ashby:477872e8-44ba-430f-8efc-ad239e7acd69",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/477872e8-44ba-430f-8efc-ad239e7acd69",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Electrical Engineer",
+        "date": "2026-11-29",
+        "id": "ashby:fbd13195-81fe-460e-8269-661ba6cf5f35",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/fbd13195-81fe-460e-8269-661ba6cf5f35",
         "location": "Redwood City, CA"
       }
     ],
@@ -112507,7 +112518,8 @@
         "date": "N/A",
         "id": "morganstanley:22262",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22262",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Summer Analyst Programme - Real Assets (London)",
@@ -112954,7 +112966,8 @@
         "date": "N/A",
         "id": "morganstanley:21828",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21828",
-        "location": "Frankfurt, Germany"
+        "location": "Frankfurt, Germany",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Sustainability and Client Engagement (London)",
@@ -113039,7 +113052,8 @@
         "date": "N/A",
         "id": "morganstanley:21477",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21477",
-        "location": "Glasgow, United Kingdom"
+        "location": "Glasgow, United Kingdom",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Operations Summer Analyst Programme (Glasgow)",
@@ -140858,17 +140872,9 @@
       "since": "2026-11-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Razer": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Samsung": {
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
     },
     "Snap": {
       "since": "2026-11-29",
@@ -140878,10 +140884,6 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Draper": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -140889,6 +140891,22 @@
     "Slate Auto": {
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+    },
+    "Salesforce": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    "Intel": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Workday": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
     }
   },
   "closures_untracked": {
