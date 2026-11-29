@@ -4425,6 +4425,13 @@
         "id": "meta:1165674205921515",
         "url": "https://www.metacareers.com/profile/job_details/1165674205921515/",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, PyTorch On-Device (PhD)",
+        "date": "2026-11-29",
+        "id": "meta:1446699654285629",
+        "url": "https://www.metacareers.com/profile/job_details/1446699654285629/",
+        "location": "Menlo Park, CA"
       }
     ],
     "Apple": [
@@ -10889,7 +10896,8 @@
         "date": "2026-10-13",
         "id": "tesla:282774",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-it-apps-winter-spring-2027-282774",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f Internship, Process Engineering, Cell Engineering (Winter/Spring 2027)",
@@ -15382,7 +15390,8 @@
         "date": "2026-10-13",
         "id": "teamio:2001215229",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001215229",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-11-29"
       },
       {
         "title": "Po\u010f s nami sklada\u0165 roboty! - Mont\u00e1\u017enik (m/\u017e) mobiln\u00fdch robotov | n\u00e1stupn\u00fd bonus",
@@ -41940,6 +41949,13 @@
         "id": "ashby:d5931c9e-b020-46f1-9344-9ea17768fad8",
         "url": "https://jobs.ashbyhq.com/shield/d5931c9e-b020-46f1-9344-9ea17768fad8",
         "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Territory Manager - Taiwan",
+        "date": "2026-11-29",
+        "id": "ashby:f182b836-d251-4936-b148-37bfcd98397c",
+        "url": "https://jobs.ashbyhq.com/shield/f182b836-d251-4936-b148-37bfcd98397c",
+        "location": "Taipei, Taiwan"
       }
     ],
     "Swarm Aero": [
@@ -140520,12 +140536,12 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-11-27",
-      "message_id": "<179581003691.2598.9556425142592110631@phlux>"
+      "date": "2026-11-29",
+      "message_id": "<179599548207.2315.10274571533494899039@phlux>"
     },
     "internship_all": {
-      "date": "2026-11-27",
-      "message_id": "<179579279404.2452.15946351208318259865@phlux>"
+      "date": "2026-11-29",
+      "message_id": "<179599548317.2315.12845983898292635477@phlux>"
     }
   },
   "pending_closures": {
@@ -140888,25 +140904,17 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Slate Auto": {
+    "Rockwell Automation": {
       "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
-    "Salesforce": {
+    "Razer": {
       "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Intel": {
+    "Johnson & Johnson": {
       "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Workday": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
