@@ -63956,7 +63956,8 @@
         "date": "N/A",
         "id": "workday:R-101429",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/Intern--Pharm-Process-Modeling_R-101429",
-        "location": "Shanghai, China"
+        "location": "Shanghai, China",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f R&D Intern",
@@ -132263,28 +132264,32 @@
         "date": "N/A",
         "id": "jpmc:210784061",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210784061",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Markets Quantitative Trading & Research Analyst Program \u2013 Off-Cycle Internship - Hong Kong",
         "date": "N/A",
         "id": "jpmc:210784371",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210784371",
-        "location": "Hong Kong"
+        "location": "Hong Kong",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Markets Quantitative Trading & Research Associate Program \u2013 Off-Cycle Internship - Hong Kong",
         "date": "N/A",
         "id": "jpmc:210784369",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210784369",
-        "location": "Hong Kong"
+        "location": "Hong Kong",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Markets Quantitative Trading & Research Analyst Program \u2013 Off-Cycle Internship - Singapore",
         "date": "N/A",
         "id": "jpmc:210784366",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210784366",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-29"
       },
       {
         "title": "2027 Quantitative Research - Risk - Off-Cycle \u2013 Analyst \u2013 Paris",
@@ -140827,9 +140832,33 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Johnson & Johnson": {
+    "Nvidia": {
       "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
