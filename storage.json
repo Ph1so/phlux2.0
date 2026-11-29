@@ -92697,7 +92697,8 @@
         "date": "2026-10-22",
         "id": "lever:2da0a061-36d1-4c97-b45e-17aee11fb49b",
         "url": "https://jobs.eu.lever.co/mobileye/2da0a061-36d1-4c97-b45e-17aee11fb49b",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-11-29"
       },
       {
         "title": "Experienced Software Developer \u2013 REM Validation",
@@ -93320,7 +93321,8 @@
         "date": "2026-11-05",
         "id": "lever:86638ec0-b5f8-4cd5-b3f9-19b1b8932368",
         "url": "https://jobs.eu.lever.co/mobileye/86638ec0-b5f8-4cd5-b3f9-19b1b8932368",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-11-29"
       },
       {
         "title": "PMO -Cloud & Services",
@@ -140712,7 +140714,7 @@
     "Duolingo": "2026-11-29",
     "Leidos": "2026-11-29",
     "Radix Trading": "2026-11-29",
-    "Razer": "2026-11-28",
+    "Razer": "2026-11-29",
     "Docusign": "2026-11-29",
     "Sentry": "2026-11-29",
     "Tencent": "2026-11-29",
@@ -140809,13 +140811,41 @@
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Razer": {
-      "since": "2026-11-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Samsung": {
       "since": "2026-11-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Salesforce": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Snap": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
