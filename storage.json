@@ -1223,7 +1223,8 @@
         "date": "2026-10-28",
         "id": "eightfold:1970393557049981",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Systems Research Group - Redmond",
@@ -1390,7 +1391,8 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6"
+        "location": "United States, Washington, Redmond +6",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
@@ -34825,7 +34827,8 @@
         "date": "N/A",
         "id": "greenhouse:5241467007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5241467007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-11-29"
       },
       {
         "title": "Video Editor",
@@ -112544,7 +112547,8 @@
         "date": "N/A",
         "id": "morganstanley:22304",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22304",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Non-Financial Risk Summer Analyst Programme (Glasgow)",
@@ -112869,21 +112873,24 @@
         "date": "N/A",
         "id": "morganstanley:21585",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21585",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Sales & Trading Off-Cycle Internship Business Control Unit (Paris)",
         "date": "N/A",
         "id": "morganstanley:21584",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21584",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Real Estate Investing (Madrid)",
         "date": "N/A",
         "id": "morganstanley:22231",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22231",
-        "location": "Madrid, Spain"
+        "location": "Madrid, Spain",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off Cycle Internship - Private Equity Solutions (London)",
@@ -112927,7 +112934,8 @@
         "date": "N/A",
         "id": "morganstanley:21598",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21598",
-        "location": "Frankfurt, Germany"
+        "location": "Frankfurt, Germany",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Risk Management Off Cycle Internship (Frankfurt)",
@@ -112970,7 +112978,8 @@
         "date": "N/A",
         "id": "morganstanley:22261",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22261",
-        "location": "Milan, Italy"
+        "location": "Milan, Italy",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship Emerging Markets Debt (London)",
@@ -112992,7 +113001,8 @@
         "date": "N/A",
         "id": "morganstanley:22413",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22413",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f 2027 Sales & Trading Industrial Placement Internship (London)",
@@ -113063,7 +113073,8 @@
         "date": "N/A",
         "id": "morganstanley:22272",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22272",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-11-29"
       },
       {
         "title": "2027 Operations Off-Cycle Analyst Programme (Glasgow)",
@@ -113129,7 +113140,8 @@
         "date": "2026-11-24",
         "id": "morganstanley:21601",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21601",
-        "location": "Zurich, Switzerland"
+        "location": "Zurich, Switzerland",
+        "closed": "2026-11-29"
       }
     ],
     "Cisco": [
@@ -140889,34 +140901,6 @@
     "ABB": {
       "since": "2026-11-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Samsung": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Razer": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "RedHat": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Slate Auto": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
