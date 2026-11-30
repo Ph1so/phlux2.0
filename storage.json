@@ -4019,7 +4019,8 @@
         "date": "2026-11-02",
         "id": "meta:1406585275871250",
         "url": "https://www.metacareers.com/profile/job_details/1406585275871250/",
-        "location": "Montreal, Canada"
+        "location": "Montreal, Canada",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Interactive Physics Simulation for Robotics (PhD)",
@@ -4433,6 +4434,13 @@
         "id": "meta:1446699654285629",
         "url": "https://www.metacareers.com/profile/job_details/1446699654285629/",
         "location": "Menlo Park, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, Optical Metrology (PhD)",
+        "date": "2026-11-30",
+        "id": "meta:1454731929468335",
+        "url": "https://www.metacareers.com/profile/job_details/1454731929468335/",
+        "location": "Redmond, WA"
       }
     ],
     "Apple": [
@@ -6757,7 +6765,8 @@
         "date": "2026-10-13",
         "id": "jibe:34040",
         "url": "https://careers.rivian.com/careers-home/jobs/34040",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern - Product Development Systems (Spring 2027 Co-Op)",
@@ -8273,7 +8282,8 @@
         "date": "N/A",
         "id": "greenhouse:7861323003",
         "url": "https://www.zipline.com/open-roles/7861323003?gh_jid=7861323003",
-        "location": "Lake Macquarie, New South Wales, Australia"
+        "location": "Lake Macquarie, New South Wales, Australia",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manufacturing Engineer, Early Career",
@@ -9256,7 +9266,8 @@
         "date": "2026-11-23",
         "id": "greenhouse:4518079009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4518079009",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-11-30"
       }
     ],
     "XPENG": [
@@ -12110,6 +12121,13 @@
         "date": "2026-11-24",
         "id": "talentbrew:103749454928",
         "url": "https://careers.irobot.com/job/bedford/mgr-software-engineering-iot-connectivity/42682/103749454928",
+        "location": "Bedford, MA"
+      },
+      {
+        "title": "Principal Workday HCM Analyst (Temp-To-Perm)",
+        "date": "2026-11-30",
+        "id": "talentbrew:103998739584",
+        "url": "https://careers.irobot.com/job/bedford/principal-workday-hcm-analyst-temp-to-perm/42682/103998739584",
         "location": "Bedford, MA"
       }
     ],
@@ -15238,7 +15256,8 @@
         "date": "N/A",
         "id": "ashby:851bcf72-71da-4901-91d5-6462245c18e9",
         "url": "https://jobs.ashbyhq.com/cobot/851bcf72-71da-4901-91d5-6462245c18e9",
-        "location": "Santa Clara"
+        "location": "Santa Clara",
+        "closed": "2026-11-30"
       },
       {
         "title": "Wire Harness Mechanical Engineer",
@@ -16570,7 +16589,8 @@
         "date": "N/A",
         "id": "greenhouse:7990268003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990268003",
-        "location": "Long Beach, CA"
+        "location": "Long Beach, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Web Services Intern",
@@ -25109,7 +25129,8 @@
         "date": "N/A",
         "id": "lever:5981f7a6-8df4-424a-a611-692def60c34a",
         "url": "https://jobs.lever.co/zoox/5981f7a6-8df4-424a-a611-692def60c34a",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Staff Software Engineer, HPC",
@@ -30310,7 +30331,8 @@
         "date": "2026-10-27",
         "id": "smartrecruiters:744000158060297",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158060297",
-        "location": "Farmington Hills, MI"
+        "location": "Farmington Hills, MI",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Motorsport Engineering Internship - 2027",
@@ -30447,6 +30469,13 @@
         "id": "smartrecruiters:744000164302829",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164302829",
         "location": "Bethlehem, PA"
+      },
+      {
+        "title": "\u2b50\ufe0f Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
+        "date": "2026-11-30",
+        "id": "smartrecruiters:744000164350259",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
+        "location": "Atlanta, GA"
       }
     ],
     "Intrinsic": [
@@ -32798,6 +32827,13 @@
         "date": "2026-11-23",
         "id": "lever:eed4ba70-2055-43f9-a57d-3fb5f6a2a897",
         "url": "https://jobs.lever.co/picklerobot/eed4ba70-2055-43f9-a57d-3fb5f6a2a897",
+        "location": "Charlestown, MA"
+      },
+      {
+        "title": "Manufacturing Technician \u2014 Electrical",
+        "date": "2026-11-30",
+        "id": "lever:21d232b5-cc72-4259-a8c0-cf604fbbf9d7",
+        "url": "https://jobs.lever.co/picklerobot/21d232b5-cc72-4259-a8c0-cf604fbbf9d7",
         "location": "Charlestown, MA"
       }
     ],
@@ -42020,6 +42056,13 @@
         "id": "ashby:29ed9ace-4af7-43bb-8eb9-db657395706d",
         "url": "https://jobs.ashbyhq.com/shield/29ed9ace-4af7-43bb-8eb9-db657395706d",
         "location": "San Mateo, CA, US"
+      },
+      {
+        "title": "Engineer II, Mission Systems (R6659)",
+        "date": "2026-11-30",
+        "id": "ashby:92f0a77b-663e-4934-a9f0-6069b10e2f2e",
+        "url": "https://jobs.ashbyhq.com/shield/92f0a77b-663e-4934-a9f0-6069b10e2f2e",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -49902,7 +49945,8 @@
         "date": "N/A",
         "id": "google:101314227876045510",
         "url": "https://www.google.com/about/careers/applications/jobs/results/101314227876045510",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Staff Research Scientist, Gemini Research, DeepMind",
@@ -50444,7 +50488,8 @@
         "date": "N/A",
         "id": "google:131207062817252038",
         "url": "https://www.google.com/about/careers/applications/jobs/results/131207062817252038",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-11-30"
       },
       {
         "title": "Head of Research, Professional Intelligence, DeepMind",
@@ -60790,7 +60835,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:4356355009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4356355009",
-        "location": "Alameda, California, United States"
+        "location": "Alameda, California, United States",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Mechanical Engineering",
@@ -61923,6 +61969,13 @@
         "id": "rippling:47932bc7-dc2b-4105-b7f1-653a43a7401d",
         "url": "https://ats.rippling.com/overland-ai/jobs/47932bc7-dc2b-4105-b7f1-653a43a7401d",
         "location": "Washington, DC"
+      },
+      {
+        "title": "Director of Supply Chain",
+        "date": "2026-11-30",
+        "id": "rippling:97350efb-7433-499f-8684-c952914929b2",
+        "url": "https://ats.rippling.com/overland-ai/jobs/97350efb-7433-499f-8684-c952914929b2",
+        "location": "Seattle, WA"
       }
     ],
     "Berkshire Grey": [
@@ -63439,6 +63492,13 @@
         "date": "2026-11-25",
         "id": "ashby:1e208d0e-c24a-49e5-87b4-957658dd1099",
         "url": "https://jobs.ashbyhq.com/persona.ai/1e208d0e-c24a-49e5-87b4-957658dd1099",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, Welding Applications",
+        "date": "2026-11-30",
+        "id": "ashby:c90ced37-6823-406b-9dc3-f255075d1661",
+        "url": "https://jobs.ashbyhq.com/persona.ai/c90ced37-6823-406b-9dc3-f255075d1661",
         "location": "Houston, TX"
       }
     ],
@@ -75550,8 +75610,7 @@
         "date": "N/A",
         "id": "adp:559899",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=559899&lang=en_US",
-        "location": "Houston, TX",
-        "closed": "2026-11-30"
+        "location": "Houston, TX"
       },
       {
         "title": "\u2b50\ufe0f Marketing & Communications Operations Intern",
@@ -75770,6 +75829,20 @@
         "id": "adp:576154",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=576154&lang=en_US",
         "location": "Colorado"
+      },
+      {
+        "title": "Mechanical Engineer - Fluid Systems & Test Engineering",
+        "date": "2026-11-30",
+        "id": "adp:576224",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=576224&lang=en_US",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "GN&C Engineer \u2013 Rendezvous & Proximity Operations (RPO)",
+        "date": "2026-11-30",
+        "id": "adp:576211",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=576211&lang=en_US",
+        "location": "Houston, TX"
       }
     ],
     "Zimmer Biomet": [
@@ -90594,7 +90667,8 @@
         "date": "2026-11-10",
         "id": "ashby:97493ce9-9491-4384-9be9-8069625cd766",
         "url": "https://jobs.ashbyhq.com/openai/97493ce9-9491-4384-9be9-8069625cd766",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-11-30"
       },
       {
         "title": "Subject Matter Expert, Legal",
@@ -91491,7 +91565,8 @@
         "date": "2026-11-20",
         "id": "ashby:f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc",
         "url": "https://jobs.ashbyhq.com/openai/f26bd8f0-5440-46bd-b6c0-8b7465f8e6dc",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-11-30"
       },
       {
         "title": "Researcher, Cyber Safety Training",
@@ -95847,6 +95922,13 @@
         "id": "eightfold:996477506388",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477506388",
         "location": "Lufkin, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Manufacturing Intern",
+        "date": "2026-11-30",
+        "id": "eightfold:996477911092",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477911092",
+        "location": "Titusville, FL"
       }
     ],
     "Vecna Robotics": [
@@ -114290,7 +114372,8 @@
         "date": "N/A",
         "id": "ashby:334b2a07-0c6a-4764-b4a8-c8bf68513cde",
         "url": "https://jobs.ashbyhq.com/cohere/334b2a07-0c6a-4764-b4a8-c8bf68513cde",
-        "location": "Toronto +2"
+        "location": "Toronto +2",
+        "closed": "2026-11-30"
       },
       {
         "title": "Global Public Policy Manager, Compute, Infrastructure & Sovereign AI",
@@ -125046,7 +125129,8 @@
         "date": "N/A",
         "id": "directemployers:72D4837225DD4D3B9627FE3D2D089446",
         "url": "https://jobs.sw.siemens.com/st-louis-mo/strategic-student-program-search-marketing-intern-cmmk-spring-2027/72D4837225DD4D3B9627FE3D2D089446/job/",
-        "location": "St. Louis, MO"
+        "location": "St. Louis, MO",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Social Acquisition Marketing Intern (CMMK, Spring 2027)",
@@ -125069,14 +125153,16 @@
         "date": "N/A",
         "id": "directemployers:ECA57FBC839F4F229BD21416C3F5B085",
         "url": "https://jobs.sw.siemens.com/wilsonville-or/strategic-student-program-cross-domain-manufacturing-systems-engineering-intern-ti-spring-2027/ECA57FBC839F4F229BD21416C3F5B085/job/",
-        "location": "Wilsonville, OR"
+        "location": "Wilsonville, OR",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Cross-Domain Manufacturing Systems Engineering Intern (T&I, Spring 2027)",
         "date": "N/A",
         "id": "directemployers:C8103A0263DC4781AF24084047D82F1E",
         "url": "https://jobs.sw.siemens.com/detroit-mi/strategic-student-program-cross-domain-manufacturing-systems-engineering-intern-ti-spring-2027/C8103A0263DC4781AF24084047D82F1E/job/",
-        "location": "Detroit, MI"
+        "location": "Detroit, MI",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
@@ -127846,7 +127932,8 @@
         "date": "2026-11-23",
         "id": "talentbrew:101275223024",
         "url": "https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024",
-        "location": "Glendale, CA"
+        "location": "Glendale, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Media Engineering Intern",
@@ -131912,7 +131999,8 @@
         "date": "N/A",
         "id": "workday:R29366",
         "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Electrical-Engineering-Co-op---FPGA-and-Audio-Research-Platforms_R29366",
-        "location": "US, MA - Framingham"
+        "location": "US, MA - Framingham",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Acoustic Systems Engineering Co-op",
@@ -132043,7 +132131,8 @@
         "date": "N/A",
         "id": "workday:P751642-1",
         "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1",
-        "location": "Seattle-WA-2nd Ave"
+        "location": "Seattle-WA-2nd Ave",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Product Design Intern",
@@ -132058,7 +132147,8 @@
         "date": "N/A",
         "id": "workday:P751677-1",
         "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1",
-        "location": "Seattle-WA-2nd Ave"
+        "location": "Seattle-WA-2nd Ave",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f HR Undergraduate Intern - People Org",
@@ -138913,6 +139003,13 @@
         "id": "ashby:8ee56ea4-c4f2-4a75-8900-75d2b7227dcf",
         "url": "https://jobs.ashbyhq.com/microagi/8ee56ea4-c4f2-4a75-8900-75d2b7227dcf",
         "location": "Istanbul"
+      },
+      {
+        "title": "Hardware Security Lead",
+        "date": "2026-11-30",
+        "id": "ashby:8bf9fe0b-9a15-48d1-8919-864c31d43622",
+        "url": "https://jobs.ashbyhq.com/microagi/8bf9fe0b-9a15-48d1-8919-864c31d43622",
+        "location": "Munich +1"
       }
     ],
     "SE3": [
@@ -140404,7 +140501,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8880695002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8880695002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Technical Lead - Autonomy Evaluation",
@@ -141244,10 +141342,6 @@
     "Tesla": {
       "since": "2026-11-30",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Razer": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
     "General Motors": {
       "since": "2026-11-30",
