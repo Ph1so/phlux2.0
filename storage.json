@@ -8213,7 +8213,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:7857023003",
         "url": "https://www.zipline.com/open-roles/7857023003?gh_jid=7857023003",
-        "location": "South San Francisco, California, USA"
+        "location": "South San Francisco, California, USA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Strategic Engagements & Events Intern (Summer 2027)",
@@ -13720,8 +13721,7 @@
         "date": "2026-10-12",
         "id": "workday:JR-202621733",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733",
-        "location": "Warren, Michigan, United States of America",
-        "closed": "2026-11-12"
+        "location": "Warren, Michigan, United States of America"
       },
       {
         "title": "Entry-Level \u2013 Magnetic Materials Researcher",
@@ -18734,7 +18734,8 @@
         "date": "N/A",
         "id": "greenhouse:5365131008",
         "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5365131008",
-        "location": "San Mateo"
+        "location": "San Mateo",
+        "closed": "2026-11-30"
       },
       {
         "title": "Hardware Engineer - Bengaluru",
@@ -32015,6 +32016,13 @@
         "id": "greenhouse:5312278007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
         "location": "Costa Mesa, California, United States"
+      },
+      {
+        "title": "2027 New Grad Optical Engineer",
+        "date": "2026-11-30",
+        "id": "greenhouse:5289997007",
+        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007",
+        "location": "Waltham, Massachusetts, United States"
       }
     ],
     "Matic Robots": [
@@ -35240,6 +35248,20 @@
         "id": "greenhouse:5188929007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5188929007",
         "location": "Torrance, California, United States"
+      },
+      {
+        "title": "Senior Embedded Software Engineer, RF Software",
+        "date": "2026-11-30",
+        "id": "greenhouse:5312290007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5312290007",
+        "location": "Torrance, California, United States"
+      },
+      {
+        "title": "Software Engineer, Backend",
+        "date": "2026-11-30",
+        "id": "greenhouse:5309700007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5309700007",
+        "location": "Torrance, California, United States"
       }
     ],
     "Lyft": [
@@ -37531,7 +37553,8 @@
         "date": "2026-11-10",
         "id": "ashby:c05a988a-6445-47c4-8e20-7c100d032161",
         "url": "https://jobs.ashbyhq.com/shield/c05a988a-6445-47c4-8e20-7c100d032161",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-11-30"
       },
       {
         "title": "Engineer II, Software - Autonomy Capabilities - New Grad - 6131",
@@ -55339,7 +55362,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8554970002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8554970002",
-        "location": "Ann Arbor, MI, Remote - US"
+        "location": "Ann Arbor, MI, Remote - US",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior, ML Engineer - VLM",
@@ -61810,7 +61834,8 @@
         "date": "2026-10-14",
         "id": "rippling:1fe1d415-b9e3-4cfe-9ce5-48b4092065a8",
         "url": "https://ats.rippling.com/overland-ai/jobs/1fe1d415-b9e3-4cfe-9ce5-48b4092065a8",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Content Strategist",
@@ -74850,6 +74875,13 @@
         "id": "successfactors:1454555000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Hardware-Engineer-Optical-Instrumentation-%28Teradyne%2C-North-Reading%29-MA/1454555000/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "Factory Applications Engineer (CTD; North Reading, MA)",
+        "date": "2026-11-30",
+        "id": "successfactors:1454603300",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28CTD-North-Reading%2C-MA%29-MA/1454603300/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -76383,7 +76415,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:4330021009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4330021009",
-        "location": "Pittsburgh, PA; remote"
+        "location": "Pittsburgh, PA; remote",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Proposal Writer / Proposal Architect \u2013 Aerospace",
@@ -84058,6 +84091,13 @@
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Enterprise-Productivity-Solutions-Intern---Falls-Church-VA_R10262125",
         "location": "United States-Virginia-Falls Church",
         "closed": "2026-11-30"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Manufacturing Engineer Intern- Goleta CA",
+        "date": "2026-11-30",
+        "id": "workday:R10262414",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414",
+        "location": "United States-California-Goleta"
       }
     ],
     "OpenAI": [
@@ -84762,7 +84802,8 @@
         "date": "2026-10-22",
         "id": "ashby:3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
         "url": "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Model Deployment- ChatGPT Engineering",
@@ -87347,7 +87388,8 @@
         "date": "2026-10-22",
         "id": "ashby:2475c6c9-97c1-461b-8c73-0b9ce993860a",
         "url": "https://jobs.ashbyhq.com/openai/2475c6c9-97c1-461b-8c73-0b9ce993860a",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "B2B Ecosystem Lead, Business Development",
@@ -90922,7 +90964,8 @@
         "date": "2026-11-09",
         "id": "ashby:6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
         "url": "https://jobs.ashbyhq.com/openai/6384df1b-c2e0-4265-ad9b-d4a7bca706d6",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Counsel, Litigation (Safety)",
@@ -95315,8 +95358,7 @@
         "date": "N/A",
         "id": "eightfold:996477865985",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477865985",
-        "location": "Liverpool, NY",
-        "closed": "2026-11-25"
+        "location": "Liverpool, NY"
       },
       {
         "title": "\u2b50\ufe0f DevSecOps Engineering Intern - Summer 2027",
@@ -96426,6 +96468,13 @@
         "id": "eightfold:996478246927",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478246927",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f College Student Tech",
+        "date": "2026-11-30",
+        "id": "eightfold:996477380828",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477380828",
+        "location": "Owego, NY"
       }
     ],
     "Vecna Robotics": [
@@ -107367,6 +107416,13 @@
         "id": "greenhouse:5491569008",
         "url": "https://job-boards.greenhouse.io/botauto/jobs/5491569008",
         "location": "Houston, TX"
+      },
+      {
+        "title": "Director of AV Safety",
+        "date": "2026-11-30",
+        "id": "greenhouse:5497159008",
+        "url": "https://job-boards.greenhouse.io/botauto/jobs/5497159008",
+        "location": "Houston, TX"
       }
     ],
     "Slate Auto": [
@@ -110976,7 +111032,8 @@
         "date": "N/A",
         "id": "workday:JR367659-1",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Intern - Finance Operations Associate",
@@ -115364,7 +115421,8 @@
         "date": "2026-11-12",
         "id": "ashby:58c1bb1d-2a19-42af-84e2-e6d276591ef6",
         "url": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6",
-        "location": "United States +4"
+        "location": "United States +4",
+        "closed": "2026-11-30"
       },
       {
         "title": "Content Editor",
@@ -118334,7 +118392,8 @@
         "date": "N/A",
         "id": "bytedance:7669824148794575109",
         "url": "https://lifeattiktok.com/search/7669824148794575109",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Machine Learning Engineer Graduate (E-Commerce Recommendation Video) - 2027 Start",
@@ -118812,7 +118871,8 @@
         "date": "N/A",
         "id": "bytedance:7664978367107713333",
         "url": "https://lifeattiktok.com/search/7664978367107713333",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Self-Built Engineer Graduate (CDN Platform) - 2027 Start",
@@ -124644,6 +124704,13 @@
         "id": "jibe:12047",
         "url": "https://careers.sig.com/jobs/12047",
         "location": "Bala Cynwyd (Greater Philadelphia), PA"
+      },
+      {
+        "title": "Food Services Manager, APAC",
+        "date": "2026-11-30",
+        "id": "jibe:14654",
+        "url": "https://careers.sig.com/jobs/14654",
+        "location": "Sydney, Australia"
       }
     ],
     "Adobe": [
@@ -126094,7 +126161,8 @@
         "date": "2026-11-30",
         "id": "eightfold:563602813783098",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813783098",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2026-11-30"
       }
     ],
     "Cloudflare": [
@@ -127881,7 +127949,8 @@
         "date": "N/A",
         "id": "greenhouse:6219626004",
         "url": "https://epicgames.com/careers/jobs/6219626004?gh_jid=6219626004",
-        "location": "Cary,North Carolina,United States"
+        "location": "Cary,North Carolina,United States",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Tech Art Intern",
@@ -131778,6 +131847,10 @@
       {
         "title": "\u2b50\ufe0f Intern \u2013 HLS Visualization",
         "date": "2026-11-30"
+      },
+      {
+        "title": "\u2b50\ufe0f Blast and Debris Spring Intern",
+        "date": "2026-11-30"
       }
     ],
     "Mercedes Benz": [],
@@ -134765,7 +134838,8 @@
       },
       {
         "title": "Senior Optical Navigation, Terrain-Relative Navigation (Lunar)",
-        "date": "N/A"
+        "date": "N/A",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Optical Navigation Engineer (Lunar)",
@@ -135506,6 +135580,13 @@
         "id": "pinpoint:569190",
         "url": "https://impulsespace.pinpointhq.com/en/postings/5d2a522e-a476-4245-b22a-23064642000e",
         "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Senior Terrain-Relative Navigation Responsible Engineer (Lunar)",
+        "date": "2026-11-30",
+        "id": "pinpoint:616337",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/883c990a-e7d0-40ab-8b4b-47769871af72",
+        "location": "Boulder, CO"
       }
     ],
     "Shure": [
@@ -137647,7 +137728,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1451694800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-%28Advanced-Electro-Optical-Systems-Group%29-MA-02420/1451694800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Associate Staff 3/4 (Advanced Electro-Optical Systems Group)",
@@ -141985,10 +142067,6 @@
       "since": "2026-11-30",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "General Motors": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
     "Samsung": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -141997,25 +142075,13 @@
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Unity": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Razer": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "T-Mobile": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
     "Target": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Slate Auto": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
