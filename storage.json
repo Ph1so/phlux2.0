@@ -16802,7 +16802,8 @@
         "date": "N/A",
         "id": "greenhouse:8034180003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8034180003",
-        "location": "Auckland, NZ"
+        "location": "Auckland, NZ",
+        "closed": "2026-11-29"
       },
       {
         "title": "Junior Manufacturing Engineer",
@@ -52454,14 +52455,16 @@
         "date": "2026-10-14",
         "id": "lever:8f29ecd9-f9cc-458d-afb8-6c1a2e5781dd",
         "url": "https://jobs.lever.co/dexterity/8f29ecd9-f9cc-458d-afb8-6c1a2e5781dd",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-11-29"
       },
       {
         "title": "Principal Product Manager, Physical AI Applications (Retail & 3PL)",
         "date": "2026-10-14",
         "id": "lever:9c4bd592-9047-4bea-81d5-1e760af2d4b6",
         "url": "https://jobs.lever.co/dexterity/9c4bd592-9047-4bea-81d5-1e760af2d4b6",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-11-29"
       },
       {
         "title": "Robotics Systems Engineer, Japan",
@@ -52475,7 +52478,8 @@
         "date": "2026-10-14",
         "id": "lever:33d4eaf5-f4d1-4bba-b801-2b1069102647",
         "url": "https://jobs.lever.co/dexterity/33d4eaf5-f4d1-4bba-b801-2b1069102647",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-11-29"
       },
       {
         "title": "Lead Functional Safety Engineer",
@@ -127056,7 +127060,8 @@
         "date": "N/A",
         "id": "ashby:2b587e66-deac-421a-a824-9415ba78b5a7",
         "url": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7",
-        "location": "San Francisco, California +1"
+        "location": "San Francisco, California +1",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern, Frontend (Summer 2027)",
@@ -140909,10 +140914,6 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Autodesk": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Snap": {
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -140925,9 +140926,37 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Blue Origin": {
+    "Intel": {
       "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Samsung": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
