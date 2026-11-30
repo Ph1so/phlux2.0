@@ -63969,7 +63969,8 @@
         "date": "N/A",
         "id": "workday:R-108226",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/High-Wycombe-Buckinghamshire-United-Kingdom/Oncology-Global-Regulatory-Affairs-Intern--EMEA-_R-108226",
-        "location": "High Wycombe, Buckinghamshire, United Kingdom"
+        "location": "High Wycombe, Buckinghamshire, United Kingdom",
+        "closed": "2026-11-29"
       },
       {
         "title": "\u2b50\ufe0f J&J IM North America Operations Intern",
@@ -64275,7 +64276,8 @@
         "date": "2026-11-12",
         "id": "workday:R-107564",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Schaffhausen-Switzerland/Trainee-Qualittssicherung--QA----Parenterale-Produkte_R-107564",
-        "location": "Schaffhausen, Switzerland"
+        "location": "Schaffhausen, Switzerland",
+        "closed": "2026-11-29"
       },
       {
         "title": "Epidemiology Trainee",
@@ -140892,14 +140894,6 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Snap": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "General Motors": {
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -140912,9 +140906,17 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Johnson & Johnson": {
+    "Blue Origin": {
       "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "RedHat": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-11-29",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
