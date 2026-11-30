@@ -1089,7 +1089,8 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1209,7 +1210,8 @@
         "date": "2026-10-23",
         "id": "eightfold:1970393557045963",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045963",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN (CO+I Exec)",
@@ -64093,7 +64095,8 @@
         "date": "N/A",
         "id": "workday:R-106390",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Kibbutz-Shefayim-Center-District-Israel/Clinical-Trial-Assistant_R-106390",
-        "location": "Kibbutz Shefayim, Center District, Israel"
+        "location": "Kibbutz Shefayim, Center District, Israel",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Internship Finance Analyst",
@@ -64207,7 +64210,8 @@
         "date": "N/A",
         "id": "workday:R-093965",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/XMLNAME-2027-Summer-Intern---MBA-Finance-Leadership-Development-Program_R-093965",
-        "location": "5 Locations"
+        "location": "5 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Innovative Medicine Commercial Leadership Development Program (CLDP)- Summer Internship",
@@ -64221,21 +64225,24 @@
         "date": "N/A",
         "id": "workday:R-095741",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741",
-        "location": "Cincinnati, Ohio, United States of America"
+        "location": "Cincinnati, Ohio, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Co-Op, Spring 2027",
         "date": "N/A",
         "id": "workday:R-095700",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Electrical-Engineer-Co-Op--Spring-2027_R-095700",
-        "location": "Cincinnati, Ohio, United States of America"
+        "location": "Cincinnati, Ohio, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Design and Development, Co-Op Spring 2027",
         "date": "N/A",
         "id": "workday:R-095696",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Design-and-Development-Co-Op-Spring-2027_R-095696",
-        "location": "Cincinnati, Ohio, United States of America"
+        "location": "Cincinnati, Ohio, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Electrophysiology Clinical Specialty Internship Program \u2013 Lima, Peru (eic)",
@@ -74371,24 +74378,21 @@
         "date": "2026-10-14",
         "id": "successfactors:1364795555",
         "url": "https://jobs.kuka.com/job/Shelby-Township-Field-Service-Engineer-MI/1364795555/",
-        "location": "Shelby Township, MI",
-        "closed": "2026-11-30"
+        "location": "Shelby Township, MI"
       },
       {
         "title": "Project Procurement Manager",
         "date": "2026-10-14",
         "id": "successfactors:1368222855",
         "url": "https://jobs.kuka.com/job/Atlanta-Project-Procurement-Manager-GA-30301/1368222855/",
-        "location": "Atlanta",
-        "closed": "2026-11-30"
+        "location": "Atlanta"
       },
       {
         "title": "Systems Engineer, Pharmacy Automation",
         "date": "2026-10-14",
         "id": "successfactors:1352922655",
         "url": "https://jobs.kuka.com/job/Denver-Systems-Engineer%2C-Pharmacy-Automation-NY-12421/1352922655/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Senior Software Quality Assurance Engineer",
@@ -74400,8 +74404,7 @@
         "date": "2026-10-14",
         "id": "successfactors:1371350455",
         "url": "https://jobs.kuka.com/job/Newport-News-Resident-Service-Engineer-%28New-Albany%2C-OH%29-VA-23601/1371350455/",
-        "location": "Newport News, VA",
-        "closed": "2026-11-30"
+        "location": "Newport News, VA"
       },
       {
         "title": "Software Engineer - Sustaining Engineering",
@@ -74428,58 +74431,50 @@
         "date": "2026-10-14",
         "id": "successfactors:1364584855",
         "url": "https://jobs.kuka.com/job/Atlanta-Revenue-Operations-Analyst-GA-30301/1364584855/",
-        "location": "Atlanta",
-        "closed": "2026-11-30"
+        "location": "Atlanta"
       },
       {
         "title": "Sales Director",
         "date": "2026-10-14",
         "id": "successfactors:1368093655",
         "url": "https://jobs.kuka.com/job/Atlanta-Sales-Director-GA-30301/1368093655/",
-        "location": "Atlanta",
-        "closed": "2026-11-30"
+        "location": "Atlanta"
       },
       {
         "title": "Operational Excellence Engineer - Quality & Systems",
         "date": "2026-10-14",
         "id": "successfactors:1371189155",
         "url": "https://jobs.kuka.com/job/Denver-Operational-Excellence-Engineer-Quality-&-Systems-NY-12421/1371189155/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Pharmacy Postdoctoral Fellowship",
         "date": "2026-10-14",
         "id": "successfactors:1371188855",
         "url": "https://jobs.kuka.com/job/Denver-Pharmacy-Postdoctoral-Fellowship-NY-12421/1371188855/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Field Service Engineer",
-        "date": "2026-10-14",
-        "closed": "2026-11-30"
+        "date": "2026-10-14"
       },
       {
         "title": "Field Service Engineer",
-        "date": "2026-10-14",
-        "closed": "2026-11-30"
+        "date": "2026-10-14"
       },
       {
         "title": "Implementation Specialist, Customer Training, Pharmacy Automation",
         "date": "2026-10-14",
         "id": "successfactors:1346186355",
         "url": "https://jobs.kuka.com/job/Denver-Implementation-Specialist%2C-Customer-Training%2C-Pharmacy-Automation-NY-12421/1346186355/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Senior Solution Designer",
         "date": "2026-10-14",
         "id": "successfactors:1346152755",
         "url": "https://jobs.kuka.com/job/Redditch-Senior-Solution-Designer/1346152755/",
-        "location": "Redditch, United Kingdom",
-        "closed": "2026-11-30"
+        "location": "Redditch, United Kingdom"
       },
       {
         "title": "Program Manager, Customer Service",
@@ -74491,8 +74486,7 @@
         "date": "2026-10-14",
         "id": "successfactors:1367791155",
         "url": "https://jobs.kuka.com/job/Denver-Digital-Marketing-Program-Manager-NY-12421/1367791155/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Site Supervisor (m/f/d) - UK",
@@ -74511,8 +74505,7 @@
         "date": "2026-10-14",
         "id": "successfactors:1370517955",
         "url": "https://jobs.kuka.com/job/Atlanta-Senior-Solution-Consultant-GA-30301/1370517955/",
-        "location": "Atlanta",
-        "closed": "2026-11-30"
+        "location": "Atlanta"
       },
       {
         "title": "Solution Manager Cube Storage",
@@ -74612,56 +74605,49 @@
         "date": "N/A",
         "id": "successfactors:1376636255",
         "url": "https://jobs.kuka.com/job/Atlanta-Maintenance-Planner-%28Lockbourne%2C-OH%29-GA-30301/1376636255/",
-        "location": "Atlanta",
-        "closed": "2026-11-30"
+        "location": "Atlanta"
       },
       {
         "title": "Sr. Key Account Manager - Auto OEM",
         "date": "N/A",
         "id": "successfactors:1376310755",
         "url": "https://jobs.kuka.com/job/Shelby-Township-Sr_-Key-Account-Manager-Auto-OEM-MI/1376310755/",
-        "location": "Shelby Township, MI",
-        "closed": "2026-11-30"
+        "location": "Shelby Township, MI"
       },
       {
         "title": "Field Service Engineer Morocco (Dakhla)",
         "date": "N/A",
         "id": "successfactors:1376289455",
         "url": "https://jobs.kuka.com/job/Dubai-Field-Service-Engineer-Morocco-%28Dakhla%29/1376289455/",
-        "location": "Dubai, United Arab Emirates",
-        "closed": "2026-11-30"
+        "location": "Dubai, United Arab Emirates"
       },
       {
         "title": "Field Service Engineer - Rover (High Travel) - Denver / Dallas / Chicago / Philadelphia",
         "date": "N/A",
         "id": "successfactors:1376371555",
         "url": "https://jobs.kuka.com/job/Denver-Field-Service-Engineer-Rover-%28High-Travel%29-Denver-Dallas-Chicago-Philadelphia-NY-12421/1376371555/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Technical Support Specialist - Transport Automation",
         "date": "N/A",
         "id": "successfactors:1376332455",
         "url": "https://jobs.kuka.com/job/Denver-Technical-Support-Specialist-Transport-Automation-NY-12421/1376332455/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Senior Site Manager",
         "date": "N/A",
         "id": "successfactors:1349438155",
         "url": "https://jobs.kuka.com/job/Redditch-Senior-Site-Manager/1349438155/",
-        "location": "Redditch, United Kingdom",
-        "closed": "2026-11-30"
+        "location": "Redditch, United Kingdom"
       },
       {
         "title": "Field Service Engineer - Memphis, Tennessee - Pharmacy Automation",
         "date": "N/A",
         "id": "successfactors:1375592955",
         "url": "https://jobs.kuka.com/job/Denver-Field-Service-Engineer-Memphis%2C-Tennessee-Pharmacy-Automation-NY-12421/1375592955/",
-        "location": "Denver",
-        "closed": "2026-11-30"
+        "location": "Denver"
       },
       {
         "title": "Customer Service & Order Entry Specialist - Pharmacy Automation",
@@ -74758,24 +74744,21 @@
         "date": "2026-11-13",
         "id": "successfactors:1376952755",
         "url": "https://jobs.kuka.com/job/Shelby-Township-Marketing-&-Communications-Specialist-MI/1376952755/",
-        "location": "Shelby Township, MI",
-        "closed": "2026-11-30"
+        "location": "Shelby Township, MI"
       },
       {
         "title": "Inside Sales Specialist",
         "date": "2026-11-13",
         "id": "successfactors:1376937855",
         "url": "https://jobs.kuka.com/job/Shelby-Township-Inside-Sales-Specialist-MI/1376937855/",
-        "location": "Shelby Township, MI",
-        "closed": "2026-11-30"
+        "location": "Shelby Township, MI"
       },
       {
         "title": "Applications Engineer",
         "date": "2026-11-13",
         "id": "successfactors:1376938655",
         "url": "https://jobs.kuka.com/job/Shelby-Township-Applications-Engineer-MI/1376938655/",
-        "location": "Shelby Township, MI",
-        "closed": "2026-11-30"
+        "location": "Shelby Township, MI"
       },
       {
         "title": "Talent Acquisition Specialist",
@@ -82715,6 +82698,13 @@
         "id": "greenhouse:5049102101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5049102101&gh_jid=5049102101",
         "location": "Hatfield, United Kingdom"
+      },
+      {
+        "title": "Payroll Specialist",
+        "date": "2026-11-30",
+        "id": "greenhouse:4846506101",
+        "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=4846506101&gh_jid=4846506101",
+        "location": "Sofia, Bulgaria"
       }
     ],
     "Northrop Grumman": [
@@ -98631,7 +98621,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5428030008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428030008",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-11-30"
       },
       {
         "title": "Enterprise Account Executive, Public Sector, DACH",
@@ -102309,7 +102300,8 @@
         "date": "2026-11-02",
         "id": "greenhouse:5469530008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5469530008",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-11-30"
       },
       {
         "title": "Research Engineer / Scientist, Pre-training",
@@ -127712,7 +127704,8 @@
         "date": "2026-11-17",
         "id": "talentbrew:103426473072",
         "url": "https://www.disneycareers.com/en/job/santa-monica/tech-data-analytics-intern/391/103426473072",
-        "location": "Santa Monica, CA"
+        "location": "Santa Monica, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Product Design (Accessories) Intern, Spring 2027",
@@ -140976,7 +140969,7 @@
     "Duolingo": "2026-11-30",
     "Leidos": "2026-11-29",
     "Radix Trading": "2026-11-30",
-    "Razer": "2026-11-29",
+    "Razer": "2026-11-30",
     "Docusign": "2026-11-30",
     "Sentry": "2026-11-30",
     "Tencent": "2026-11-30",
@@ -141015,7 +141008,7 @@
     "Impulse Space": "2026-11-30",
     "Hadrian": "2026-11-30",
     "Saildrone": "2026-11-30",
-    "Johnson & Johnson": "2026-11-29",
+    "Johnson & Johnson": "2026-11-30",
     "Stryker": "2026-11-30",
     "PROCEPT BioRobotics": "2026-11-30",
     "Berkshire Grey": "2026-11-30",
@@ -141077,17 +141070,9 @@
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Razer": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Target": {
       "since": "2026-11-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
     "Slate Auto": {
       "since": "2026-11-29",
@@ -141112,6 +141097,58 @@
     "Leidos": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Tesla": {
+      "since": "2026-11-30",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "T-Mobile": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Samsung": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "PROCEPT BioRobotics": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
