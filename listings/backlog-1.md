@@ -288,7 +288,7 @@
 | <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | Senior DevOps Developer (Cloud Automation) | N/A |
 | <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | [Product Manager - Fleet](<https://mujin.bamboohr.com/careers/184>) | N/A |
 | <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | [Product Manager - WES/WMS](<https://mujin.bamboohr.com/careers/185>) | N/A |
-| <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | Integration/Deployment Engineer II or III | N/A |
+| <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | [Integration/Deployment Engineer II or III](<https://mujin.bamboohr.com/careers/213>) | N/A |
 | <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | Robotics Software Engineer II/III - Integration | N/A |
 | <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | Senior Technical Manager, FM & WES | N/A |
 | <img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Mujin][c22] | Technical Writer - Senior | N/A |
