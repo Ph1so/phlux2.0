@@ -911,7 +911,8 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -13022,7 +13023,8 @@
         "date": "N/A",
         "id": "workday:JR-202619286",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Sculpting_JR-202619286",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Human Interface Design",
@@ -13050,7 +13052,8 @@
         "date": "N/A",
         "id": "workday:JR-202619287",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "Entry-Level Manufacturing Controls/Electrical Engineer",
@@ -13082,7 +13085,8 @@
         "date": "N/A",
         "id": "workday:JR-202619666",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Field-Sales-Operations-Internship---District-Manager--Parts---Service_JR-202619666",
-        "location": "5 Locations"
+        "location": "5 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - General Motors Economics Intern",
@@ -13192,7 +13196,8 @@
         "date": "N/A",
         "id": "workday:JR-202619464",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Flint-Michigan-United-States-of-America/XMLNAME-2027-Co-op---Manufacturing-Industrial-Engineering_JR-202619464",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern \u2013 Manufacturing Quality Engineer",
@@ -13216,14 +13221,16 @@
         "date": "N/A",
         "id": "workday:JR-202619290",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290",
-        "location": "9 Locations"
+        "location": "9 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Co-Op Student \u2013 Manufacturing Quality Engineer",
         "date": "N/A",
         "id": "workday:JR-202619309",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Bay-City-Michigan-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Environmental Engineer",
@@ -13284,7 +13291,8 @@
         "date": "2026-09-30",
         "id": "workday:JR-202618863",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863",
-        "location": "7 Locations"
+        "location": "7 Locations",
+        "closed": "2026-11-30"
       },
       {
         "title": "Thermal Systems Researcher",
@@ -13429,7 +13437,8 @@
         "date": "2026-10-01",
         "id": "workday:JR-202621454",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Computational-Design-Intern_JR-202621454",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Program Management",
@@ -13556,7 +13565,8 @@
         "date": "2026-10-06",
         "id": "workday:JR-202619201",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Global-Workplace-Safety_JR-202619201",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern \u2013 AV Sensor Design, Release and Integration",
@@ -13670,7 +13680,8 @@
         "date": "2026-10-12",
         "id": "workday:JR-202621817",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Defense-Lab-Modeling-and-Simulation-Researcher_JR-202621817",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "Entry-Level - Compute Platforms & SoC/MCU Semiconductor Systems Researcher",
@@ -13804,7 +13815,8 @@
         "date": "2026-10-12",
         "id": "workday:JR-202622043",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Program-Management--GM-Defense--_JR-202622043",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - AI/ML Engineer - Capacity & Performance Engineering, Autonomous Vehicles",
@@ -13907,14 +13919,16 @@
         "date": "2026-10-20",
         "id": "workday:JR-202621896",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---GM-OneOps-Deploy-Engineer_JR-202621896",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Manufacturing Excellence Industrial Engineering",
         "date": "2026-10-20",
         "id": "workday:JR-202622634",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Excellence-Industrial-Engineering_JR-202622634",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "Entry Level Manufacturing Group Leader - Production - Bedford",
@@ -13949,7 +13963,8 @@
         "date": "2026-10-22",
         "id": "workday:JR-202622372-1",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/GVHE-Hardware-Software-Co-Optimization-Architect_JR-202622372-1",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles",
@@ -14091,7 +14106,8 @@
         "date": "2026-11-23",
         "id": "workday:JR-202624624",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Global-Product-Development_JR-202624624",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-11-30"
       }
     ],
     "Locus Robotics": [
@@ -15970,7 +15986,8 @@
         "date": "2026-10-30",
         "id": "greenhouse:8925116002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8925116002?gh_jid=8925116002",
-        "location": "Columbus, Ohio"
+        "location": "Columbus, Ohio",
+        "closed": "2026-11-30"
       },
       {
         "title": "Production Lead (2nd shift)",
@@ -39402,7 +39419,8 @@
         "date": "N/A",
         "id": "ashby:67fb3f17-d1ed-40e0-862f-2874cecf89ae",
         "url": "https://jobs.ashbyhq.com/shield/67fb3f17-d1ed-40e0-862f-2874cecf89ae",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Staff Engineer, PCB Design (R5752)",
@@ -50317,8 +50335,7 @@
         "date": "N/A",
         "id": "google:88371816375952070",
         "url": "https://www.google.com/about/careers/applications/jobs/results/88371816375952070",
-        "location": "Mountain View, CA +1",
-        "closed": "2026-11-30"
+        "location": "Mountain View, CA +1"
       },
       {
         "title": "Technical Program Manager, Gemini Post-Training, Consumer Agents, DeepMind",
@@ -51546,7 +51563,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8872471002",
         "url": "https://wing.com/careers/8872471002?gh_jid=8872471002",
-        "location": "Palo Alto, California"
+        "location": "Palo Alto, California",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Data Scientist Intern, Summer 2027",
@@ -55597,7 +55615,8 @@
         "date": "2026-10-14",
         "id": "ashby:e4a43d69-8960-4585-a8d9-8da57b298e6d",
         "url": "https://jobs.ashbyhq.com/saronic/e4a43d69-8960-4585-a8d9-8da57b298e6d",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Engineer - Structures",
@@ -62242,6 +62261,13 @@
         "id": "paylocity:4311464",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4311464",
         "location": "Philadelphia, PA"
+      },
+      {
+        "title": "Senior Accountant",
+        "date": "2026-11-30",
+        "id": "paylocity:4214001",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4214001",
+        "location": "Philadelphia, PA"
       }
     ],
     "Stryker": [
@@ -62916,16 +62942,14 @@
         "date": "N/A",
         "id": "workday:R572590-1",
         "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---RA-QA---Regulatory-Affairs---Michigan_R572590-1",
-        "location": "Portage, Michigan",
-        "closed": "2026-11-23"
+        "location": "Portage, Michigan"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Internship - RA/QA - Quality Assurance - California",
         "date": "N/A",
         "id": "workday:R572628",
         "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Fremont-California/Summer-2027-Internship---RA-QA---Quality-Assurance---California_R572628",
-        "location": "2 Locations",
-        "closed": "2026-11-24"
+        "location": "2 Locations"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Internship - Upper Extremities Sales - Philadelphia, PA",
@@ -65121,7 +65145,8 @@
         "date": "2026-10-16",
         "id": "workday:R8285",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Senior-Manager--Systems-Test-and-Software-Quality-Assurance_R8285",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Mechanical Engineer - Robotics Fleet",
@@ -76346,7 +76371,8 @@
         "date": "N/A",
         "id": "greenhouse:4473437009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4473437009",
-        "location": "Folsom, CA"
+        "location": "Folsom, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Director of Environmental, Health & Safety",
@@ -83522,8 +83548,7 @@
         "date": "2026-11-25",
         "id": "workday:R10262127",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262127",
-        "location": "7 Locations",
-        "closed": "2026-11-30"
+        "location": "7 Locations"
       },
       {
         "title": "\u2b50\ufe0f 2027 Enterprise Productivity Solutions Intern - Falls Church VA",
@@ -84306,7 +84331,8 @@
         "date": "2026-10-22",
         "id": "ashby:5ed99d32-eed1-4679-b7b4-037de073e57c",
         "url": "https://jobs.ashbyhq.com/openai/5ed99d32-eed1-4679-b7b4-037de073e57c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Product Velocity",
@@ -107031,7 +107057,8 @@
         "date": "2026-10-27",
         "id": "workday:JR101536-1",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Vehicle-Engineering-Technician--Electrical_JR101536-1",
-        "location": "Troy, Michigan"
+        "location": "Troy, Michigan",
+        "closed": "2026-11-30"
       },
       {
         "title": "Post Production Producer",
@@ -123062,7 +123089,8 @@
         "date": "N/A",
         "id": "jibe:10347",
         "url": "https://careers.sig.com/jobs/10347",
-        "location": "Bala Cynwyd (Philadelphia Area), PA"
+        "location": "Bala Cynwyd (Philadelphia Area), PA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Associate Network Engineer | Network Services | Experienced Hire",
@@ -126205,6 +126233,20 @@
         "id": "talentbrew:100341360880",
         "url": "https://www.capitalonecareers.com/job/new-york/current-master-s-ai-engineering-internship-program-summer-2027/31238/100341360880",
         "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Current PhD - Data Science Internship - Summer 2027",
+        "date": "2026-11-30",
+        "id": "talentbrew:98043168960",
+        "url": "https://www.capitalonecareers.com/job/mclean/current-phd-data-science-internship-summer-2027/31238/98043168960",
+        "location": "McLean, VA"
+      },
+      {
+        "title": "\u2b50\ufe0f Current Master's - Data Science Internship - Summer 2027",
+        "date": "2026-11-30",
+        "id": "talentbrew:98043168880",
+        "url": "https://www.capitalonecareers.com/job/mclean/current-master-s-data-science-internship-summer-2027/31238/98043168880",
+        "location": "McLean, VA"
       }
     ],
     "Twitch": [
@@ -128794,7 +128836,8 @@
         "date": "2026-11-23",
         "id": "workday:R-00197526",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526",
-        "location": "Arlington, VA"
+        "location": "Arlington, VA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Design Intern",
@@ -130622,7 +130665,8 @@
         "date": "N/A",
         "id": "workday:R0000450138",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1800-State-Hwy-5S-AmsterdamNY-12010-8174/Operations-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center--Amsterdam--NY_R0000450138",
-        "location": "1800 State Hwy 5S, Amsterdam,NY 12010-8174"
+        "location": "1800 State Hwy 5S, Amsterdam,NY 12010-8174",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Operations Manager Intern (Starting Summer 2027) Regional Distribution Center, Lugoff, SC",
@@ -130835,7 +130879,8 @@
         "date": "2026-11-18",
         "id": "workday:R0000450139",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1-Walker-Way-West-JeffersonOH-43162-9406/Operations-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center--West-Jefferson--OH_R0000450139",
-        "location": "1 Walker Way, West Jefferson,OH 43162-9406"
+        "location": "1 Walker Way, West Jefferson,OH 43162-9406",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Operation Manager Intern (Starting Summer 2027) Regional Distribution Center - Phoenix, AZ",
@@ -138033,6 +138078,20 @@
         "id": "successfactors:1418618200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Licensing-Officer-MA-02420/1418618200/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Technical Staff Data Architect",
+        "date": "2026-11-30",
+        "id": "successfactors:1454328500",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-Data-Architect-MA-02420/1454328500/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Operational Technology Cybersecurity Engineer",
+        "date": "2026-11-30",
+        "id": "successfactors:1454329400",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Operational-Technology-Cybersecurity-Engineer-MA-02420/1454329400/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -138154,6 +138213,13 @@
         "id": "ashby:11ecaf61-3fd2-43a6-bf9d-57f2e0c7ed7c",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/11ecaf61-3fd2-43a6-bf9d-57f2e0c7ed7c",
         "location": "New York City"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern \u2013 Long-Context Policies and World Models",
+        "date": "2026-11-30",
+        "id": "ashby:c26ea771-15e1-46bb-89a3-e83e9f090eec",
+        "url": "https://jobs.ashbyhq.com/generalintuition-medal/c26ea771-15e1-46bb-89a3-e83e9f090eec",
+        "location": "Paris, France"
       }
     ],
     "AMI Labs": [
@@ -140894,7 +140960,7 @@
     "FieldAI": "2026-11-30",
     "Humanoid": "2026-11-30",
     "World Labs": "2026-11-30",
-    "General Motors": "2026-11-29",
+    "General Motors": "2026-11-30",
     "Niantic Spatial": "2026-11-30",
     "Wing": "2026-11-30",
     "Physical Intelligence": "2026-11-30",
@@ -140974,7 +141040,7 @@
     "Morgan Stanley": "2026-11-30",
     "Cisco": "2026-11-30",
     "TwoSigma": "2026-11-30",
-    "Snap": "2026-11-29",
+    "Snap": "2026-11-30",
     "Workday": "2026-11-30",
     "Stripe": "2026-11-30",
     "Cohere": "2026-11-30",
@@ -141120,97 +141186,9 @@
       "since": "2026-11-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Snap": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "General Motors": {
-      "since": "2026-11-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Tesla": {
-      "since": "2026-11-30",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Samsung": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Razer": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Intel": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "Workday": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Verizon": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
