@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-40.8k-475467?style=flat-square" alt="40,770 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-40.8k-475467?style=flat-square" alt="40,774 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 617 most recent of 40,770 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 618 most recent of 40,774 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -39,6 +39,13 @@ Showing the 617 most recent of 40,770 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lucidmotors"><img src="https://cdn.brandfetch.io/lucidmotors.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lucid Motors" height="20" style="vertical-align:middle; margin-right:6px;"> Lucid Motors</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007">⭐️ Integrated Content & Communications Intern</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lucidmotors"><img src="https://cdn.brandfetch.io/lucidmotors.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lucid Motors" height="20" style="vertical-align:middle; margin-right:6px;"> Lucid Motors</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007">⭐️ Business Operations Intern</a></div></td>
   <td>2026-11-30</td>
 </tr>
   <tr>
@@ -71,6 +78,13 @@ Showing the 617 most recent of 40,770 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/brightmachines"><img src="https://cdn.brandfetch.io/brightmachines.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Bright Machines" height="20" style="vertical-align:middle; margin-right:6px;"> Bright Machines</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/brightmachines/4d1206f7-77f6-492d-a0e9-16a3ae0be780">Regional HR Manager (Temporary Contract)</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://recruiting.paylocity.com/recruiting/jobs/All/3cda40d5-c81c-47e7-943a-37b673cc4d1b/Ghost-Robotics-Corporation"><img src="https://cdn.brandfetch.io/ghostrobotics.io/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Ghost Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Ghost Robotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4214001">Senior Accountant</a></div></td>
@@ -99,6 +113,20 @@ Showing the 617 most recent of 40,770 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/7d169d76-5f29-422c-824f-892ffbab15b9">Value Engineer</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/6febb1f2-99dc-4721-9905-2070bad33c09">Regional Sales Manager, Scaled Ads Solutions</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.eu.lever.co/mobileye"><img src="https://cdn.brandfetch.io/mobileye.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Mobileye" height="20" style="vertical-align:middle; margin-right:6px;"> Mobileye</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.eu.lever.co/mobileye/cc9a6ced-6cfb-4e88-9d1c-44a491fe4aa2">Experienced Python Developer- Temporary Position</a></div></td>
@@ -109,6 +137,13 @@ Showing the 617 most recent of 40,770 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.eu.lever.co/mobileye"><img src="https://cdn.brandfetch.io/mobileye.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Mobileye" height="20" style="vertical-align:middle; margin-right:6px;"> Mobileye</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.eu.lever.co/mobileye/e7b3913f-8b67-4e41-b8ee-fb898208f5c1">Field Engineer in Detroit - Relocation</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5481221008">GTM Strategy and Operations, EMEA</a></div></td>
   <td>2026-11-30</td>
 </tr>
   <tr>
@@ -4323,34 +4358,6 @@ Showing the 617 most recent of 40,770 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8538728002">Senior Software Engineer - Data Infrastructure</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8738274002">Senior Software Engineer - Infrastructure Security Platform</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8373608002">Senior Software Engineer - Machine Learning Infrastructure</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8717656002">Senior Software Engineer - Onboard</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8803049002">Senior Software Engineer - Simulation</a></div></td>
   <td>2026-11-27</td>
 </tr>
 

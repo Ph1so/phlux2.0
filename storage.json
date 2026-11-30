@@ -911,8 +911,7 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-11-30"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -9014,7 +9013,8 @@
         "date": "N/A",
         "id": "greenhouse:4415255009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4415255009",
-        "location": "Lancaster, TX"
+        "location": "Lancaster, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Fleet Technician",
@@ -19821,6 +19821,13 @@
         "date": "2026-11-30",
         "id": "greenhouse:5306595007",
         "url": "https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007",
+        "location": "Amsterdam, NH"
+      },
+      {
+        "title": "\u2b50\ufe0f Business Operations Intern",
+        "date": "2026-11-30",
+        "id": "greenhouse:5306691007",
+        "url": "https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007",
         "location": "Amsterdam, NH"
       }
     ],
@@ -35847,7 +35854,8 @@
         "date": "N/A",
         "id": "greenhouse:8780012002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8780012002?gh_jid=8780012002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Software Engineer, AI Entries",
@@ -36576,7 +36584,8 @@
         "date": "N/A",
         "id": "greenhouse:8921760002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8921760002?gh_jid=8921760002",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Engineering Manager, Rider Memberships",
@@ -53437,7 +53446,8 @@
         "title": "Mechanical Engineer",
         "date": "2026-10-14",
         "id": "lever:ea78a57b-590c-4332-a9fa-8625ca19881e",
-        "closed": "N/A"
+        "url": "https://jobs.lever.co/brightmachines/ea78a57b-590c-4332-a9fa-8625ca19881e",
+        "location": "Guadalajara Area, Mexico"
       },
       {
         "title": "Office and Human Resources Coordinator - Night Shift",
@@ -53575,6 +53585,13 @@
         "date": "2026-11-23",
         "id": "lever:e0bfa4e8-2a21-47c7-865d-0e0fa67f6937",
         "url": "https://jobs.lever.co/brightmachines/e0bfa4e8-2a21-47c7-865d-0e0fa67f6937",
+        "location": "Guadalajara Area, Mexico"
+      },
+      {
+        "title": "Regional HR Manager (Temporary Contract)",
+        "date": "2026-11-30",
+        "id": "lever:4d1206f7-77f6-492d-a0e9-16a3ae0be780",
+        "url": "https://jobs.lever.co/brightmachines/4d1206f7-77f6-492d-a0e9-16a3ae0be780",
         "location": "Guadalajara Area, Mexico"
       }
     ],
@@ -72628,7 +72645,8 @@
         "date": "2026-10-21",
         "id": "successfactors:1442389200",
         "url": "https://jobs.teradyne.com/Teradyne/job/Plano-Field-Applications-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Plano-TX%29-TX/1442389200/",
-        "location": "Plano, TX"
+        "location": "Plano, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Mechanical Engineer (Memory Test, Agoura Hills, CA)",
@@ -73245,7 +73263,8 @@
         "date": "N/A",
         "id": "successfactors:1436974400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Quality-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1436974400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Field Application Engineer- RF, Silicon Photonics (SEG; San Jose, CA)",
@@ -75253,7 +75272,8 @@
         "date": "N/A",
         "id": "adp:571848",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=571848&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Comm Software Lead Engineer",
@@ -75530,7 +75550,8 @@
         "date": "N/A",
         "id": "adp:559899",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=559899&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Marketing & Communications Operations Intern",
@@ -83921,7 +83942,8 @@
         "date": "2026-10-22",
         "id": "ashby:1ae64ddb-505f-4ad2-a731-3a857e94edee",
         "url": "https://jobs.ashbyhq.com/openai/1ae64ddb-505f-4ad2-a731-3a857e94edee",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-11-30"
       },
       {
         "title": "iOS Engineer, Applied Foundations",
@@ -89808,7 +89830,8 @@
         "date": "2026-10-30",
         "id": "ashby:65dd3a22-32f8-4559-875a-bbb923664c87",
         "url": "https://jobs.ashbyhq.com/openai/65dd3a22-32f8-4559-875a-bbb923664c87",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Counsel, AI Product",
@@ -91812,6 +91835,20 @@
         "id": "ashby:10a7b54a-4309-4e01-a20b-e35a03b5462f",
         "url": "https://jobs.ashbyhq.com/openai/10a7b54a-4309-4e01-a20b-e35a03b5462f",
         "location": "Tokyo, Japan"
+      },
+      {
+        "title": "Value Engineer",
+        "date": "2026-11-30",
+        "id": "ashby:7d169d76-5f29-422c-824f-892ffbab15b9",
+        "url": "https://jobs.ashbyhq.com/openai/7d169d76-5f29-422c-824f-892ffbab15b9",
+        "location": "London, UK"
+      },
+      {
+        "title": "Regional Sales Manager, Scaled Ads Solutions",
+        "date": "2026-11-30",
+        "id": "ashby:6febb1f2-99dc-4721-9905-2070bad33c09",
+        "url": "https://jobs.ashbyhq.com/openai/6febb1f2-99dc-4721-9905-2070bad33c09",
+        "location": "Dublin, Ireland"
       }
     ],
     "John Deere": [
@@ -93422,8 +93459,7 @@
         "date": "2026-11-02",
         "id": "lever:72b82d00-3d08-499b-84ca-c90b12db479d",
         "url": "https://jobs.eu.lever.co/mobileye/72b82d00-3d08-499b-84ca-c90b12db479d",
-        "location": "Petah Tikva, Israel",
-        "closed": "2026-11-17"
+        "location": "Petah Tikva, Israel"
       },
       {
         "title": "\u2b50\ufe0f SOC Analyst (Student position)",
@@ -98317,8 +98353,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5076754008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076754008",
-        "location": "San Francisco, CA | Seattle, WA",
-        "closed": "2026-11-25"
+        "location": "San Francisco, CA | Seattle, WA"
       },
       {
         "title": "Director, SOX Infrastructure",
@@ -103268,6 +103303,13 @@
         "id": "greenhouse:5491501008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491501008",
         "location": "New York City, NY"
+      },
+      {
+        "title": "GTM Strategy and Operations, EMEA",
+        "date": "2026-11-30",
+        "id": "greenhouse:5481221008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481221008",
+        "location": "London, UK"
       }
     ],
     "xAI": [
@@ -125606,7 +125648,8 @@
         "date": "N/A",
         "id": "jibe:137923",
         "url": "https://careers.se.com/global/jobs/137923",
-        "location": "Nashville, TN"
+        "location": "Nashville, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Titan Transformation Marketing and Communications Intern",
@@ -125767,14 +125810,16 @@
         "date": "N/A",
         "id": "jibe:137581",
         "url": "https://careers.se.com/global/jobs/137581",
-        "location": "Nashville, TN +2"
+        "location": "Nashville, TN +2",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Process Control Spring Co-Op",
         "date": "N/A",
         "id": "jibe:135271",
         "url": "https://careers.se.com/global/jobs/135271",
-        "location": "Cleveland, OH"
+        "location": "Cleveland, OH",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Control Systems Engineer Spring Co-op",
@@ -125855,7 +125900,8 @@
         "date": "N/A",
         "id": "jibe:134457",
         "url": "https://careers.se.com/global/jobs/134457",
-        "location": "Cedar Rapids, IA"
+        "location": "Cedar Rapids, IA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Mechanical Engineer Co-Op",
@@ -127128,7 +127174,8 @@
         "date": "N/A",
         "id": "greenhouse:6152496004",
         "url": "https://epicgames.com/careers/jobs/6152496004?gh_jid=6152496004",
-        "location": "Cary,North Carolina,United States"
+        "location": "Cary,North Carolina,United States",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Data Science Intern",
@@ -127176,7 +127223,8 @@
         "date": "N/A",
         "id": "greenhouse:6161289004",
         "url": "https://epicgames.com/careers/jobs/6161289004?gh_jid=6161289004",
-        "location": "Cary,North Carolina,United States"
+        "location": "Cary,North Carolina,United States",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f SDET Intern",
@@ -135737,7 +135785,8 @@
         "date": "2026-11-11",
         "id": "ashby:b48105d9-ac53-40bb-bc25-32b820ebb5ec",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/b48105d9-ac53-40bb-bc25-32b820ebb5ec",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Head of Company Operations",
@@ -136197,7 +136246,8 @@
         "date": "2026-11-13",
         "id": "ashby:968ee17e-5b4b-4b64-bbb8-057d93e8b237",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/968ee17e-5b4b-4b64-bbb8-057d93e8b237",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Production Program Manager \u2013 Robotics Assembly",
@@ -140129,7 +140179,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8909034002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8909034002",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Robotics Test Engineer",
@@ -141189,6 +141240,22 @@
     "Samsung": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Tesla": {
+      "since": "2026-11-30",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Razer": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
