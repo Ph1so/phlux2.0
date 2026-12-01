@@ -415,10 +415,10 @@
 | <img src="https://cdn.brandfetch.io/siemens.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Siemens][c6] | [⭐️ Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)](<https://jobs.sw.siemens.com/santa-clara-ca/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/FCEB0583CE384C588A8EF85EE092B6FA/job/>) | N/A |
 | <img src="https://cdn.brandfetch.io/siemens.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Siemens][c6] | [⭐️ Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)](<https://jobs.sw.siemens.com/detroit-mi/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/BCD501A620104CCEB7C9023C5ACE976C/job/>) | N/A |
 | <img src="https://cdn.brandfetch.io/siemens.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Siemens][c6] | [⭐️ Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)](<https://jobs.sw.siemens.com/chicago-il/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/AB07F3F4AD7548DBAC579BD5394EC76C/job/>) | N/A |
-| <img src="https://cdn.brandfetch.io/x.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [X][c7] | [⭐️ Spring 2027 Business Operations Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5255113007>) | N/A |
-| <img src="https://cdn.brandfetch.io/x.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [X][c7] | [⭐️ Spring 2027 Software Engineering Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5252108007>) | N/A |
-| <img src="https://cdn.brandfetch.io/x.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [X][c7] | [⭐️ Summer 2027 Business Operations Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5255116007>) | N/A |
-| <img src="https://cdn.brandfetch.io/x.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [X][c7] | [⭐️ Summer 2027 Software Engineering Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5255111007>) | N/A |
+| X | [⭐️ Spring 2027 Business Operations Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5255113007>) | N/A |
+| X | [⭐️ Spring 2027 Software Engineering Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5252108007>) | N/A |
+| X | [⭐️ Summer 2027 Business Operations Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5255116007>) | N/A |
+| X | [⭐️ Summer 2027 Software Engineering Internship/Co-op](<https://job-boards.greenhouse.io/xai/jobs/5255111007>) | N/A |
 | <img src="https://cdn.brandfetch.io/tsmc.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [TSMC][c8] | ⭐️ TSMC Arizona - TSMC AZ Internship Opportunities - Engineering Roles | N/A |
 | <img src="https://cdn.brandfetch.io/bostonscientific.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Boston Scientific][c9] | [⭐️ Engineering Co-op (Jan- Aug) 27](<https://bostonscientific.eightfold.ai/careers/job/563602813777558>) | N/A |
 | <img src="https://cdn.brandfetch.io/bostonscientific.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Boston Scientific][c9] | [⭐️ URO R&D Co-op (MAY- DEC) 2027](<https://bostonscientific.eightfold.ai/careers/job/563602813751491>) | N/A |
@@ -1202,7 +1202,6 @@
 [c4]: https://job-boards.greenhouse.io/databricks?departments%5B%5D=4001023002
 [c5]: https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers
 [c6]: https://jobs.sw.siemens.com/locations/usa/jobs/?q=intern
-[c7]: https://job-boards.greenhouse.io/xai
 [c8]: https://careers.tsmc.com/en_US/careers/SearchJobs/?542=13100&542_format=486&listFilterMode=1&jobRecordsPerPage=100&
 [c9]: https://bostonscientific.eightfold.ai/careers?start=0&location=United+States&pid=563602797912246&sort_by=distance&filter_include_remote=1&filter_seniority=Intern
 [c10]: https://job-boards.greenhouse.io/embed/job_board?for=cloudflare&departments[]=70480

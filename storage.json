@@ -3825,8 +3825,7 @@
         "date": "2026-10-26",
         "id": "meta:1649069223327170",
         "url": "https://www.metacareers.com/profile/job_details/1649069223327170/",
-        "location": "Sunnyvale, CA +1",
-        "closed": "2026-11-23"
+        "location": "Sunnyvale, CA +1"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Generative Recommendation Systems (PhD)",
@@ -10722,7 +10721,8 @@
         "date": "2026-10-13",
         "id": "tesla:281219",
         "url": "https://www.tesla.com/careers/search/job/internship-cell-engineer-cell-engineering-winter-spring-2027-281219",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Internship, Cell Materials Engineer, Cell Engineering (Winter/Spring 2027)",
@@ -10766,21 +10766,24 @@
         "date": "2026-10-13",
         "id": "tesla:279752",
         "url": "https://www.tesla.com/careers/search/job/internship-electronic-design-engineer-radio-frequency-winter-spring-2027-279752",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Internship, Systems Architecture & Integration Engineer, LV Architecture (Winter/Spring 2027)",
         "date": "2026-10-13",
         "id": "tesla:279766",
         "url": "https://www.tesla.com/careers/search/job/internship-systems-architecture-integration-engineer-lv-architecture-winter-spring-2027-279766",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Internship, Engineering Automation Software Engineer, Vehicle Engineering (Winter/Spring 2027)",
         "date": "2026-10-13",
         "id": "tesla:279763",
         "url": "https://www.tesla.com/careers/search/job/internship-engineering-automation-software-engineer-vehicle-engineering-winter-spring-2027-279763",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Internship, Electronic Design Engineer, Electronic Systems (Winter/Spring 2027)",
@@ -11212,6 +11215,13 @@
         "date": "2026-11-25",
         "id": "tesla:291227",
         "url": "https://www.tesla.com/careers/search/job/internship-robotics-audio-dsp-engineer-optimus-summer-2027-291227",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Design & Materials Engineering, Cell Engineering (Winter/Spring 2027)",
+        "date": "2026-11-30",
+        "id": "tesla:291292",
+        "url": "https://www.tesla.com/careers/search/job/internship-design-materials-engineering-cell-engineering-winter-spring-2027-291292",
         "location": "Palo Alto, CA"
       }
     ],
@@ -35259,7 +35269,8 @@
         "date": "2026-11-21",
         "id": "greenhouse:4648209007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/4648209007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Firmware/Embedded Software Engineer Intern - Summer 2027",
@@ -125590,6 +125601,13 @@
         "id": "phenom:R173321",
         "url": "https://careers.adobe.com/us/en/job/R173321/2027-Intern-Digital-Strategy-Analyst",
         "location": "London, United Kingdom"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern \u2013 Experience Design",
+        "date": "2026-11-30",
+        "id": "phenom:R173804",
+        "url": "https://careers.adobe.com/us/en/job/R173804/2027-Intern-Experience-Design",
+        "location": "San Francisco, CA +1"
       }
     ],
     "Databricks": [
@@ -142650,10 +142668,6 @@
       "since": "2026-11-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Tesla": {
-      "since": "2026-11-30",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Samsung": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -142662,9 +142676,25 @@
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Rockwell Automation": {
+    "Snap": {
       "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "General Motors": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
