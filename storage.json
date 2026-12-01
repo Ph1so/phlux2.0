@@ -736,7 +736,8 @@
         "date": "N/A",
         "id": "google:83535564552184518",
         "url": "https://www.google.com/about/careers/applications/jobs/results/83535564552184518",
-        "location": "Mountain View, CA +18"
+        "location": "Mountain View, CA +18",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Technical Program Manager Intern, BS/MS, Summer 2027",
@@ -874,7 +875,8 @@
         "date": "2026-10-12",
         "id": "google:132362676918461126",
         "url": "https://www.google.com/about/careers/applications/jobs/results/132362676918461126",
-        "location": "Mountain View, CA +18"
+        "location": "Mountain View, CA +18",
+        "closed": "2026-12-01"
       },
       {
         "title": "Software Engineer II, Early Career",
@@ -1163,7 +1165,8 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -18117,7 +18120,8 @@
         "date": "N/A",
         "id": "greenhouse:5979028004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/5979028004?gh_jid=5979028004",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-01"
       },
       {
         "title": "Staff Mechanical Engineer \u2013 Upper Body Tech Lead",
@@ -26152,6 +26156,13 @@
         "id": "lever:1e4756a9-74a7-4406-b5d5-6c708db9d92d",
         "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
         "location": "Foster City, CA +1"
+      },
+      {
+        "title": "Senior Vehicle Test Technician",
+        "date": "2026-12-01",
+        "id": "lever:1eb508c2-2ffb-4b75-8d22-6232f1f02d2b",
+        "url": "https://jobs.lever.co/zoox/1eb508c2-2ffb-4b75-8d22-6232f1f02d2b",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -28227,6 +28238,13 @@
         "date": "2026-11-30",
         "id": "greenhouse:8430558",
         "url": "https://nuro.ai/careersitem?gh_jid=8430558",
+        "location": "Mountain View, California (HQ)"
+      },
+      {
+        "title": "Senior Hardware Technical Program Manager, Sensors",
+        "date": "2026-12-01",
+        "id": "greenhouse:8431849",
+        "url": "https://nuro.ai/careersitem?gh_jid=8431849",
         "location": "Mountain View, California (HQ)"
       }
     ],
@@ -39163,7 +39181,8 @@
         "date": "N/A",
         "id": "ashby:6f0b036a-b449-4781-b2e6-ba8132dfa677",
         "url": "https://jobs.ashbyhq.com/shield/6f0b036a-b449-4781-b2e6-ba8132dfa677",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-01"
       },
       {
         "title": "Staff Engineer, Mechanical Test (R5475)",
@@ -43848,6 +43867,20 @@
         "id": "ashby:4647155f-9251-4dd8-90e7-66acf43da25d",
         "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
         "location": "Vancouver, Canada +1"
+      },
+      {
+        "title": "Hardware Architect",
+        "date": "2026-12-01",
+        "id": "ashby:048d2c93-cd89-4790-b810-ff2c3f7ba514",
+        "url": "https://jobs.ashbyhq.com/wayve/048d2c93-cd89-4790-b810-ff2c3f7ba514",
+        "location": "Sunnyvale, California USA"
+      },
+      {
+        "title": "Director of Security",
+        "date": "2026-12-01",
+        "id": "ashby:54f088ee-89db-4f92-8bfe-bdf39bb14c2a",
+        "url": "https://jobs.ashbyhq.com/wayve/54f088ee-89db-4f92-8bfe-bdf39bb14c2a",
+        "location": "Sunnyvale, California USA"
       }
     ],
     "Bedrock Robotics": [
@@ -45316,8 +45349,7 @@
         "date": "N/A",
         "id": "ashby:a6756597-b30b-497b-ae1c-da66dc2912ae",
         "url": "https://jobs.ashbyhq.com/applied/a6756597-b30b-497b-ae1c-da66dc2912ae",
-        "location": "Washington, D.C. +1",
-        "closed": "2026-11-09"
+        "location": "Washington, D.C. +1"
       },
       {
         "title": "Technical Program Manager - Maritime Defense",
@@ -53966,7 +53998,8 @@
         "date": "2026-11-19",
         "id": "ashby:199c16cb-1454-4739-82be-f30bfd6075d0",
         "url": "https://jobs.ashbyhq.com/StandardBots/199c16cb-1454-4739-82be-f30bfd6075d0",
-        "location": "Glen Cove, NY"
+        "location": "Glen Cove, NY",
+        "closed": "2026-12-01"
       },
       {
         "title": "Accounts Payable/Receivable Associate",
@@ -58624,6 +58657,13 @@
         "id": "ashby:eba4b603-9b08-425c-999d-bae4611c73da",
         "url": "https://jobs.ashbyhq.com/saronic/eba4b603-9b08-425c-999d-bae4611c73da",
         "location": "Austin, TX +1"
+      },
+      {
+        "title": "Security Operations Associate",
+        "date": "2026-12-01",
+        "id": "ashby:4c324c31-3e65-49ee-a7e2-b919e3e63211",
+        "url": "https://jobs.ashbyhq.com/saronic/4c324c31-3e65-49ee-a7e2-b919e3e63211",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -62779,7 +62819,8 @@
         "date": "2026-11-24",
         "id": "bamboohr:799",
         "url": "https://berkshiregrey.bamboohr.com/careers/799",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-01"
       }
     ],
     "Plus One Robotics": [
@@ -69304,7 +69345,8 @@
         "date": "N/A",
         "id": "workday:JR00052650-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-AR-Jonesboro/XMLNAME-1st-Shift-Setup-Operator_JR00052650-1",
-        "location": "USA, AR, Jonesboro"
+        "location": "USA, AR, Jonesboro",
+        "closed": "2026-12-01"
       },
       {
         "title": "1st Shift Material Handler",
@@ -72809,7 +72851,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1424199000",
         "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Field-Application-Engineer-%28SEG%2C-Austin%29-TX-73301/1424199000/",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Materials Planner (Teradyne, North Reading, MA)",
@@ -72884,7 +72927,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1439513600",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mechanical-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1439513600/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA)",
@@ -74208,7 +74252,8 @@
         "date": "N/A",
         "id": "successfactors:1447301800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Technical-Writer-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1447301800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Microwave R&D Engineer (Teradyne Innovation Lab, North Reading, MA) Test Division)",
@@ -74322,7 +74367,8 @@
         "date": "N/A",
         "id": "successfactors:1436489300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-PLM-Business-Analyst-%28BPIT%2C-North-Reading%2C-MA%29-MA/1436489300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Software Engineer (Compute Test, Agoura Hills, CA)",
@@ -74336,70 +74382,80 @@
         "date": "N/A",
         "id": "successfactors:1426523300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1426523300/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Software Engineering Manager (Compute Test, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1436409500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Manager-%28Compute-Test%2C-North-Reading%2C-MA%29-MA/1436409500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Software Engineer (Compute Test, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1436423900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer-%28Compute-Test%2C-North-Reading%2C-MA%29-MA/1436423900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Software Engineer (Teradyne, Oregon)",
         "date": "N/A",
         "id": "successfactors:1436365100",
         "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Software-Engineer-%28Teradyne%2C-Oregon%29-OR/1436365100/",
-        "location": "Tualatin, OR"
+        "location": "Tualatin, OR",
+        "closed": "2026-12-01"
       },
       {
         "title": "Hardware Verification Engineer (Defense & Aerospace, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1416412400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer-%28Defense-&-Aerospace%2C-North-Reading%2C-MA%29-MA/1416412400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Program Management Specialist (Defense & Aerospace, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1426357000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Program-Management-Specialist-%28Defense-&-Aerospace%2C-North-Reading%2C-MA%29-MA/1426357000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Hardware Interface Project Lead (Teradyne, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1397721700",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Hardware-Interface-Project-Lead-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1397721700/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Manager, DRAM Final Test Applications Engineering (Memory Test; San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1436074300",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Manager%2C-DRAM-Final-Test-Applications-Engineering-%28Memory-Test-San-Jose%2C-CA%29-CA-95101/1436074300/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Hardware & ASIC Development Project Manager (CTD, Agoura Hills, CA)",
         "date": "N/A",
         "id": "successfactors:1435907900",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-&-ASIC-Development-Project-Manager-%28CTD%2C-Agoura-Hills%2C-CA%29-CA-91301/1435907900/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Marketing Analyst (Memory Test, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1435847100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Marketing-Analyst-%28Memory-Test%2C-San-Jose%2C-CA%29-CA-95101/1435847100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Director, Software Engineering (Power Test, Deer Park)",
@@ -74414,7 +74470,8 @@
         "date": "N/A",
         "id": "successfactors:1435995400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Sr_-Director%2C-Hardware-Products-Engineering-%28Compute-Test%2C-North-Reading%29-MA/1435995400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Sr. AI Software Engineer (Compute Test, North Reading)",
@@ -74436,35 +74493,40 @@
         "date": "N/A",
         "id": "successfactors:1379581000",
         "url": "https://jobs.teradyne.com/Teradyne/job/Boise-Strategic-Account-Manager-Sales-Engineer-%28Teradyne%2C-Boise%2C-ID%29-ID-83701/1379581000/",
-        "location": "Boise, ID"
+        "location": "Boise, ID",
+        "closed": "2026-12-01"
       },
       {
         "title": "Software Engineer Embedded Firmware (LitePoint, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1446583300",
         "url": "https://jobs.teradyne.com/LitePoint/job/San-Jose-Software-Engineer-Embedded-Firmware-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1446583300/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Embedded Software Engineering Manager (System Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1446291400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Embedded-Software-Engineering-Manager-%28System-Test%2C-North-Reading%29-MA/1446291400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Test Cell Applications Engineer (North Reading, MA or Agoura Hills, CA)",
         "date": "N/A",
         "id": "successfactors:1435163900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Cell-Applications-Engineer-%28North-Reading%2C-MA-or-Agoura-Hills%2C-CA%29-MA/1435163900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "PCB CAD Applications Engineer (Semi Test Engineering; North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1435573400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-PCB-CAD-Applications-Engineer-%28Semi-Test-Engineering-North-Reading%2C-MA%29-MA/1435573400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Embedded Firmware (Linux) Engineer (Compute Test, North Reading, MA)",
@@ -74479,21 +74541,24 @@
         "date": "N/A",
         "id": "successfactors:1435430400",
         "url": "https://jobs.teradyne.com/Teradyne/job/Arden-Hills-Embedded-Firmware-%28Linux%29-Engineer-%28Compute-Test%2C-Arden-Hills%2C-MN%29-MN-55112/1435430400/",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2026-12-01"
       },
       {
         "title": "HW Test Technician (Teradyne / Nextest, San Jose CA)",
         "date": "N/A",
         "id": "successfactors:1355487900",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-HW-Test-Technician-%28Teradyne-Nextest%2C-San-Jose-CA%29-CA-95101/1355487900/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Embedded Firmware Engineer (Compute Test, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1435431000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Embedded-Firmware-Engineer-%28Compute-Test%2C-North-Reading%2C-MA%29-MA/1435431000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Mergers & Acquisition, Lead Transaction Principal",
@@ -74515,7 +74580,8 @@
         "date": "N/A",
         "id": "successfactors:1435586800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-ASICFPGA-Design-Verification-Engineer-%28Teradyne%2C-N_-Reading%2C-MA%29-MA/1435586800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Embedded Software Engineer (Integrated System Test, North Reading)",
@@ -74538,7 +74604,8 @@
         "date": "N/A",
         "id": "successfactors:1445030400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Enablement-Forward-Deployed-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1445030400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Optical Engineer (Teradyne, North Reading, MA)",
@@ -74552,14 +74619,16 @@
         "date": "N/A",
         "id": "successfactors:1434675200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Sr_-Software-Engineer-%28Compute-Test%2C-North-Reading%29-MA/1434675200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Field Application Engineer (SEG; North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1435139800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Application-Engineer-%28SEG-North-Reading%2C-MA%29-MA/1435139800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Head of Corporate Communications (Teradyne, North Reading, MA)",
@@ -74574,56 +74643,64 @@
         "date": "N/A",
         "id": "successfactors:1444748000",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Senior-Robotics-Software-Engineer-%28Integrated-System-Test%2C-Sunnyvale%29-CA-94085/1444748000/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Technical Writer, New College Graduate, (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1444529800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Technical-Writer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1444529800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Robotics Software Engineer (Integrated System Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1444769700",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Robotics-Software-Engineer-%28Integrated-System-Test%2C-North-Reading%29-MA/1444769700/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Mechanical Engineer (Teradyne, Agoura Hills, CA)",
         "date": "N/A",
         "id": "successfactors:1434477800",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Senior-Mechanical-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1434477800/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Engineering Program Lead - Silicon Photonics (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1434460600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Program-Lead-Silicon-Photonics-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1434460600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Product Manager, Test Cell (Teradyne, MA, CA, OR)",
         "date": "N/A",
         "id": "successfactors:1434533400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Product-Manager%2C-Test-Cell-%28Teradyne%2C-MA%2C-CA%2C-OR%29-MA/1434533400/",
-        "location": "North Reading, MA +4"
+        "location": "North Reading, MA +4",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senor Mixed-Signal System Design Engineer (Compute Test Division: N. Reading, MA))",
         "date": "N/A",
         "id": "successfactors:1380319000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senor-Mixed-Signal-System-Design-Engineer-%28Compute-Test-Division-N_-Reading%2C-MA%29%29-MA/1380319000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Hardware Engineer (Teradyne, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1397000400",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Senior-Hardware-Engineer-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1397000400/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Sr. Staff Hardware Engineer (Teradyne, San Jose, CA)",
@@ -74638,14 +74715,16 @@
         "date": "N/A",
         "id": "successfactors:1396995700",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Principal-Hardware-Engineer-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1396995700/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Memory Test Business Development Manager (MTD, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1397030500",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Memory-Test-Business-Development-Manager-%28MTD%2C-San-Jose%2C-CA%29-CA-95101/1397030500/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Hardware Circuit Design Engineer (Memory Test, Teradyne, Tualatin, OR)",
@@ -74659,91 +74738,104 @@
         "date": "N/A",
         "id": "successfactors:1444041900",
         "url": "https://jobs.teradyne.com/Teradyne/job/Plano-Product-Support-Team-Leader-%28GCS-Plano%2C-TX%29-TX/1444041900/",
-        "location": "Plano, TX"
+        "location": "Plano, TX",
+        "closed": "2026-12-01"
       },
       {
         "title": "Applications Engineer - Rotational Development Program, New College Graduate, (North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1444242500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Applications-Engineer-Rotational-Development-Program%2C-New-College-Graduate%2C-%28North-Reading%2C-MA%29-MA/1444242500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Thermal Mechanical Engineer (Teradyne, Agoura Hills, CA)",
         "date": "N/A",
         "id": "successfactors:1414530000",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Thermal-Mechanical-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1414530000/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Factory Applications Engineer (NEXTEST; San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1396215100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Factory-Applications-Engineer-%28NEXTEST-San-Jose%2C-CA%29-CA-95101/1396215100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Quality Applications Engineering Co-Op, Spring 2026, (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1443702500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Quality-Applications-Engineering-Co-Op%2C-Spring-2026%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443702500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Engineering Manager - High-Speed Digital & Optical Solutions (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1443907300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Manager-High-Speed-Digital-&-Optical-Solutions-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443907300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Hardware Engineer (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1443853200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Hardware-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443853200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Principal Hardware Engineer (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1443869600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Principal-Hardware-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443869600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Customer Production Support Manager (Global Customer Service) - Austin, TX",
         "date": "N/A",
         "id": "successfactors:1443884300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Customer-Production-Support-Manager-%28Global-Customer-Service%29-Austin%2C-TX-TX-73301/1443884300/",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Director, Strategic Planning & Corporate Development (Teradyne)",
         "date": "N/A",
         "id": "successfactors:1434153900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Director%2C-Strategic-Planning-&-Corporate-Development-%28Teradyne%29-MA/1434153900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Facilities Electrical Engineer (Teradyne, N. Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1354734600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Facilities-Electrical-Engineer-%28Teradyne%2C-N_-Reading%2C-MA%29-MA/1354734600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Applications Engineering Manager- Optical (LitePoint; San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1413996300",
         "url": "https://jobs.teradyne.com/LitePoint/job/San-Jose-Applications-Engineering-Manager-Optical-%28LitePoint-San-Jose%2C-CA%29-CA-95101/1413996300/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Reliability Design Engineer (Teradyne, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1414279800",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Senior-Reliability-Design-Engineer-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1414279800/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Technical Writer Manager (Teradyne, N. Reading, MA)",
@@ -74758,28 +74850,32 @@
         "date": "N/A",
         "id": "successfactors:1414105000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Project-Manager-%28IST%2C-North-Reading%2C-MA%29-MA/1414105000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "ASIC and Logic Design Engineering Manager (Compute Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1424251900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-ASIC-and-Logic-Design-Engineering-Manager-%28Compute-Test%2C-North-Reading%29-MA/1424251900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior DC Systems Engineer (Compute Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1424255500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-DC-Systems-Engineer-%28Compute-Test%2C-North-Reading%29-MA/1424255500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Field Application Engineer (Defense & Aerospace; Arizona- Remote)",
         "date": "N/A",
         "id": "successfactors:1424371300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Paradise-Valley-Field-Application-Engineer-%28Defense-&-Aerospace-Arizona-Remote%29-AZ/1424371300/",
-        "location": "Paradise Valley, AZ +1"
+        "location": "Paradise Valley, AZ +1",
+        "closed": "2026-12-01"
       },
       {
         "title": "Hardware Engineer / PCB (Teradyne, North Reading, MA)",
@@ -74794,14 +74890,16 @@
         "date": "N/A",
         "id": "successfactors:1433994500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-%28SW-Dev_%2C-System-Design-&-Integration-North-Reading%2C-MA%29%29-MA/1433994500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Embedded Software Engineer (Integrated System Test, Sunnyvale)",
         "date": "N/A",
         "id": "successfactors:1423859500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Embedded-Software-Engineer-%28Integrated-System-Test%2C-Sunnyvale%29-CA-94085/1423859500/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Field Application Engineer (SEG; Austin, TX)",
@@ -74822,7 +74920,8 @@
         "date": "N/A",
         "id": "successfactors:1404444200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Service-Engineer-%28Defense-&-Aero-Remote-MA%2C-GA%2C-AZ%29-MA/1404444200/",
-        "location": "North Reading, MA +2"
+        "location": "North Reading, MA +2",
+        "closed": "2026-12-01"
       },
       {
         "title": "Manufacturing Engineer (Teradyne, North Reading, MA)",
@@ -75069,7 +75168,8 @@
         "date": "2026-11-13",
         "id": "successfactors:1428942300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Wixom-Warehouse-Operations-Specialist-%28Teradyne-Robotics%2C-Wixom%2C-MI%29-MI/1428942300/",
-        "location": "Wixom, MI"
+        "location": "Wixom, MI",
+        "closed": "2026-12-01"
       },
       {
         "title": "NPI Manufacturing Engineer (TERADYNE, Deer Park, IL)",
@@ -75112,7 +75212,8 @@
         "date": "2026-11-16",
         "id": "successfactors:1444826600",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Customer-Solutions-Engineering-Site-Lead-%28IST%2C-Bay-Area%2C-CA%29-CA-94085/1444826600/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Engineering Project Manager (Defense & Aerospace, North Reading, MA)",
@@ -75238,49 +75339,56 @@
         "date": "2026-11-23",
         "id": "successfactors:1452913400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-IT-GRC-&-Resiliency-Analyst-II-MA/1452913400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Data Analytics Lead Engineer (Integrated System Test, North Reading)",
         "date": "2026-11-23",
         "id": "successfactors:1452913300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Data-Analytics-Lead-Engineer-%28Integrated-System-Test%2C-North-Reading%29-MA/1452913300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Field Application Engineer (Defense & Aerospace; TX, NC, SC, GA, FL, MA, NJ)",
         "date": "2026-11-23",
         "id": "successfactors:1453019100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Application-Engineer-%28Defense-&-Aerospace-TX%2C-NC%2C-SC%2C-GA%2C-FL%2C-MA%2C-NJ%29-MA/1453019100/",
-        "location": "North Reading, MA +5"
+        "location": "North Reading, MA +5",
+        "closed": "2026-12-01"
       },
       {
         "title": "Strategic Account Manager (Semi Sales, San Jose, CA)",
         "date": "2026-11-24",
         "id": "successfactors:1453430500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Strategic-Account-Manager-%28Semi-Sales%2C-San-Jose%2C-CA%29-CA-94085/1453430500/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Digital Verification Engineer (MTD, San Jose, Ca)",
         "date": "2026-11-24",
         "id": "successfactors:1453442100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Digital-Verification-Engineer-%28MTD%2C-San-Jose%2C-Ca%29-CA-95101/1453442100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Sr. Manager / Director Materials (Teradyne, San Jose, CA)",
         "date": "2026-11-24",
         "id": "successfactors:1453496700",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Sr_-Manager-Director-Materials-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1453496700/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Operations Project Manager (Teradyne, San Jose, CA)",
         "date": "2026-11-24",
         "id": "successfactors:1453499100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Operations-Project-Manager-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1453499100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Global Account Manager (IST, San Jose, CA)",
@@ -75295,21 +75403,24 @@
         "date": "2026-11-24",
         "id": "successfactors:1453536800",
         "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Quality-Engineer-%28Teradyne%2C-Deer-Park%2C-IL%29-IL/1453536800/",
-        "location": "Deer Park, IL"
+        "location": "Deer Park, IL",
+        "closed": "2026-12-01"
       },
       {
         "title": "Equipment Engineer (IST; North Reading, MA)",
         "date": "2026-11-25",
         "id": "successfactors:1453772200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Equipment-Engineer-%28IST-North-Reading%2C-MA%29-MA/1453772200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Engineering Project Manager (Memory Test Division, San Jose, CA)",
         "date": "2026-11-25",
         "id": "successfactors:1453960300",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Engineering-Project-Manager-%28Memory-Test-Division%2C-San-Jose%2C-CA%29-CA-95101/1453960300/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Thermal Design Engineer (Teradyne, North Reading, MA)",
@@ -75330,7 +75441,8 @@
         "date": "2026-11-30",
         "id": "successfactors:1454537200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-R&D-Applications-and-NPI-Engineer-BERT-Systems-%28Teradyne%2C-North-Reading%29-MA/1454537200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Firmware and DSP Engineer (Teradyne, North Reading)",
@@ -75400,6 +75512,13 @@
         "date": "2026-12-01",
         "id": "successfactors:1454774400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Director-Software-&-Hardware-%28Teradyne%2C-North-Reading%29-MA/1454774400/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "Project Manager, Commercial Programs (Semi Test Engineering, North Reading, MA)",
+        "date": "2026-12-01",
+        "id": "successfactors:1454816800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Project-Manager%2C-Commercial-Programs-%28Semi-Test-Engineering%2C-North-Reading%2C-MA%29-MA/1454816800/",
         "location": "North Reading, MA"
       }
     ],
@@ -82776,6 +82895,13 @@
         "id": "ashby:1e19779d-b2c5-411c-91a7-2d5810eb8f46",
         "url": "https://jobs.ashbyhq.com/genesis/1e19779d-b2c5-411c-91a7-2d5810eb8f46",
         "location": "San Carlos, CA"
+      },
+      {
+        "title": "Software Engineer, Core Infrastructure and Operations Platform",
+        "date": "2026-12-01",
+        "id": "ashby:d0bb483d-e0ed-4fee-8b54-b1694e4391c4",
+        "url": "https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4",
+        "location": "San Carlos, CA"
       }
     ],
     "Mind Robotics": [
@@ -83103,6 +83229,13 @@
         "date": "2026-11-30",
         "id": "ashby:22b1d975-a43e-4e82-b64d-a8f274ebaa50",
         "url": "https://jobs.ashbyhq.com/mindrobotics/22b1d975-a43e-4e82-b64d-a8f274ebaa50",
+        "location": "Palo Alto"
+      },
+      {
+        "title": "Hardware Lab Technician, Additive Manufacturing",
+        "date": "2026-12-01",
+        "id": "ashby:9c9bcfac-3ee9-4b5a-b34c-4ae75989b0d6",
+        "url": "https://jobs.ashbyhq.com/mindrobotics/9c9bcfac-3ee9-4b5a-b34c-4ae75989b0d6",
         "location": "Palo Alto"
       }
     ],
@@ -84689,6 +84822,13 @@
         "id": "workday:R10262414",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Goleta/XMLNAME-2027-Manufacturing-Engineer-Intern--Goleta-CA_R10262414",
         "location": "United States-California-Goleta"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Environmental Health and Safety Engineer Intern - Charlottesville VA",
+        "date": "2026-12-01",
+        "id": "workday:R10262497",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Charlottesville-VA_R10262497",
+        "location": "United States-Virginia-Charlottesville"
       }
     ],
     "OpenAI": [
@@ -93061,6 +93201,27 @@
         "date": "2026-11-30",
         "id": "ashby:3c8466fa-116d-4b1b-b088-38e6b12aa80e",
         "url": "https://jobs.ashbyhq.com/openai/3c8466fa-116d-4b1b-b088-38e6b12aa80e",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Account Director, Mid Market",
+        "date": "2026-12-01",
+        "id": "ashby:1ca0d397-e17c-4cf5-83f0-89b51b942892",
+        "url": "https://jobs.ashbyhq.com/openai/1ca0d397-e17c-4cf5-83f0-89b51b942892",
+        "location": "Munich, Germany +1"
+      },
+      {
+        "title": "Head of Enablement Leads, Mega Accounts",
+        "date": "2026-12-01",
+        "id": "ashby:336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+        "url": "https://jobs.ashbyhq.com/openai/336b5a18-1360-49f0-bcb9-b7d2d9331feb",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Head of Enablement Leads, AMER",
+        "date": "2026-12-01",
+        "id": "ashby:4341f6dd-925a-43da-8c19-5195ef8b990c",
+        "url": "https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c",
         "location": "San Francisco"
       }
     ],
@@ -102052,8 +102213,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5445989008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445989008",
-        "location": "San Francisco, CA",
-        "closed": "2026-11-04"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Senior Business Systems Analyst, Finance Systems",
@@ -104624,6 +104784,27 @@
         "id": "greenhouse:5497045008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Customer Marketing Manager, Enterprise Tech",
+        "date": "2026-12-01",
+        "id": "greenhouse:5497271008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497271008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Partnership Strategy & Operations, Reseller Partnerships",
+        "date": "2026-12-01",
+        "id": "greenhouse:5497274008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497274008",
+        "location": "New York City, NY"
+      },
+      {
+        "title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
+        "date": "2026-12-01",
+        "id": "greenhouse:5497273008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497273008",
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
       }
     ],
     "xAI": [
@@ -110826,7 +111007,8 @@
         "date": "2026-11-02",
         "id": "workday:R49598",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Robotic-Programming-Welding-Intern--Summer-2027-_R49598",
-        "location": "McConnellsburg, Pennsylvania, United States"
+        "location": "McConnellsburg, Pennsylvania, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f R&D Engineering Intern",
@@ -115100,8 +115282,7 @@
         "date": "N/A",
         "id": "phenom:2028393",
         "url": "https://careers.cisco.com/global/en/job/2028393/Amplify-Marketing-Specialist-I-Intern-United-States",
-        "location": "San Jose, CA +3",
-        "closed": "2026-11-21"
+        "location": "San Jose, CA +3"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Full-Stack / Backend I (Intern) \u2013 United States",
@@ -116606,6 +116787,13 @@
         "id": "ashby:5e266221-fe38-47c8-a239-ba173774143a",
         "url": "https://jobs.ashbyhq.com/cohere/5e266221-fe38-47c8-a239-ba173774143a",
         "location": "Toronto"
+      },
+      {
+        "title": "Talent Partner, G&A",
+        "date": "2026-12-01",
+        "id": "ashby:93897f8b-af7f-4814-ad72-1e3fb6751e14",
+        "url": "https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14",
+        "location": "United States +1"
       }
     ],
     "Ramp": [
@@ -127343,8 +127531,7 @@
         "date": "2026-11-17",
         "id": "eightfold:563602813563399",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813563399",
-        "location": "United States",
-        "closed": "2026-12-01"
+        "location": "United States"
       },
       {
         "title": "\u2b50\ufe0f R&D Research Data Science Intern",
@@ -127382,8 +127569,7 @@
         "date": "2026-11-20",
         "id": "eightfold:563602813942394",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813942394",
-        "location": "Marlboro, MA",
-        "closed": "2026-11-30"
+        "location": "Marlboro, MA"
       },
       {
         "title": "\u2b50\ufe0f Software Test Engineer Co-op (Jan- Aug)",
@@ -130941,7 +131127,8 @@
         "date": "2026-11-23",
         "id": "workday:R-00197572",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Mechanical-Design-Intern_R-00197572",
-        "location": "Huntsville, AL"
+        "location": "Huntsville, AL",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Analysis Intern",
@@ -133004,6 +133191,13 @@
         "id": "workday:R0000450437",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/2700-Winter-St-NE-MinneapolisMN-55413-2945/Operation-Manager-Intern--Starting-Summer-2027--Last-Mile-Distribution-Center---Minneapolis--MN_R0000450437",
         "location": "2700 Winter St NE, Minneapolis,MN 55413-2945"
+      },
+      {
+        "title": "\u2b50\ufe0f Operation Manager Intern (Starting Summer 2027) Regional Distribution Center - Midlothian, TX",
+        "date": "2026-12-01",
+        "id": "workday:R0000450423-1",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1",
+        "location": "4333 Power Way, Midlothian,TX 76065-8800"
       }
     ],
     "DRW": [
@@ -140305,6 +140499,13 @@
         "id": "successfactors:1454579300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Laser-and-Electro-Optic-Systems-Engineer-MA-02420/1454579300/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Cable Interconnect Engineer",
+        "date": "2026-12-01",
+        "id": "successfactors:1365418900",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Cable-Interconnect-Engineer-MA-02420/1365418900/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -140998,7 +141199,8 @@
         "date": "2026-11-27",
         "id": "ashby:4376bc7a-0ad3-4c88-a2b4-eac6c7818673",
         "url": "https://jobs.ashbyhq.com/microagi/4376bc7a-0ad3-4c88-a2b4-eac6c7818673",
-        "location": "Z\u00fcrich +1"
+        "location": "Z\u00fcrich +1",
+        "closed": "2026-12-01"
       },
       {
         "title": "Cloud Infrastructure Engineer",
