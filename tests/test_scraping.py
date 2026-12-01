@@ -838,3 +838,29 @@ class TestTrackFailures:
         assert scrape.call_count == 1
         sleep.assert_not_called()
         assert list(data["failing"]) == ["Acme"]
+
+    def test_retries_stop_once_the_site_keeps_refusing(self, tmp_path):
+        import json
+        from concurrent.futures import ThreadPoolExecutor
+
+        from phlux.scraping import ScrapeManager
+
+        path = tmp_path / "storage.json"
+        path.write_text(json.dumps({"companies": {}}))
+        names = ["A", "B", "C", "D"]
+        calls = []
+
+        def scrape(company):
+            calls.append(company.name)
+            raise RuntimeError(f"HTTPError: 429 Client Error: Too Many Requests for url: https://{company.name}")
+
+        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("phlux.config.load_config", return_value={}), \
+             patch("phlux.scraping.time.sleep"), \
+             patch("phlux.scraping.scrape_company", side_effect=scrape):
+            data = ScrapeManager().scrape_companies([Company(n, f"https://{n}", "@workday") for n in names],
+                                                    storage_path=str(path), max_workers=1)["data"]
+        # Each company once in the pool, then two retries before giving up.
+        assert len(calls) == len(names) + 2
+        assert sorted(data["failing"]) == names
+        assert all("429" in data["failing"][n]["error"] for n in names)

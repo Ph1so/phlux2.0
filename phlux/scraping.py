@@ -92,6 +92,10 @@ FAILING_KEY = "failing"
 # as ABB's (~28 pages) failed every run for days while the pool kept 4 workers
 # busy.
 RATE_LIMIT_PAUSE_SECONDS = 90
+# Retries stop after this many in a row are refused again: a refused retry
+# waits out ~2 minutes of backoff, and on 12-01 eight in a row stretched a run
+# to 36 minutes.
+RATE_LIMIT_GIVE_UP_AFTER = 2
 # A drop of at least this many postings, and over this share of a company's open
 # ones, is held until a scrape at least CONFIRM_AFTER later sees the same.
 BIG_DROP_MIN = 5
@@ -772,7 +776,7 @@ class ScrapeManager:
             else:
                 track_closures(data, result, trust_empty=trust_empty)
 
-        rate_limited: List[Company] = []
+        rate_limited: List[Tuple[Company, Exception]] = []
         with ProcessPoolExecutor(max_workers=max_workers) as executor:
             futures = {executor.submit(scrape_company, c): c for c in companies}
             for future in as_completed(futures):
@@ -781,7 +785,7 @@ class ScrapeManager:
                     result = future.result()
                 except Exception as e:
                     if is_rate_limited(e):
-                        rate_limited.append(company)
+                        rate_limited.append((company, e))
                     else:
                         record(company, None, e)
                 else:
@@ -789,14 +793,22 @@ class ScrapeManager:
 
         if rate_limited:
             logger.info("Retrying %d rate-limited companies one at a time in %ds: %s", len(rate_limited),
-                        RATE_LIMIT_PAUSE_SECONDS, ", ".join(c.name for c in rate_limited))
+                        RATE_LIMIT_PAUSE_SECONDS, ", ".join(c.name for c, _ in rate_limited))
             time.sleep(RATE_LIMIT_PAUSE_SECONDS)
-            for company in rate_limited:
+            refused = 0
+            for company, error in rate_limited:
+                # Each refused retry costs ~2 minutes of backoff; once the site
+                # keeps refusing, the rest keep their first error untried.
+                if refused >= RATE_LIMIT_GIVE_UP_AFTER:
+                    record(company, None, error)
+                    continue
                 try:
                     result = scrape_company(company)
                 except Exception as e:
+                    refused = refused + 1 if is_rate_limited(e) else 0
                     record(company, None, e)
                 else:
+                    refused = 0
                     logger.info("Retry of %s succeeded", company.name)
                     record(company, result, None)
 
