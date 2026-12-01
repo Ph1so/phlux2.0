@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-40.9k-475467?style=flat-square" alt="40,903 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-40.9k-475467?style=flat-square" alt="40,905 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 622 most recent of 40,903 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 622 most recent of 40,905 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -368,6 +368,13 @@ Showing the 622 most recent of 40,903 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7">⭐️ June 2027 Co-Op - Component Engineer - 5955</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7">⭐️ 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377</a></div></td>
   <td>2026-11-30</td>
 </tr>
   <tr>
@@ -963,6 +970,13 @@ Showing the 622 most recent of 40,903 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.sig.com/jobs"><img src="https://cdn.brandfetch.io/sig.com/w/320/h/320?c=1id3bKTXJOZMzbEUjOA" alt="Susquehanna" height="20" style="vertical-align:middle; margin-right:6px;"> Susquehanna</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.sig.com/jobs/14654">Food Services Manager, APAC</a></div></td>
+  <td>2026-11-30</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.sig.com/jobs"><img src="https://cdn.brandfetch.io/sig.com/w/320/h/320?c=1id3bKTXJOZMzbEUjOA" alt="Susquehanna" height="20" style="vertical-align:middle; margin-right:6px;"> Susquehanna</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.sig.com/jobs/11529">Office Administrator</a></div></td>
   <td>2026-11-30</td>
 </tr>
   <tr>
@@ -4372,20 +4386,6 @@ Showing the 622 most recent of 40,903 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/xdof"><img src="https://cdn.brandfetch.io/xdof.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="XDOF" height="20" style="vertical-align:middle; margin-right:6px;"> XDOF</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/XDOF/14299b6f-727a-4947-be1a-2b288a32a6b8">Engagement Manager</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/xdof"><img src="https://cdn.brandfetch.io/xdof.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="XDOF" height="20" style="vertical-align:middle; margin-right:6px;"> XDOF</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/XDOF/e3c4b9ed-94ca-40b1-a432-d8eda69949af">Member of Technical Staff, Perception</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/xdof"><img src="https://cdn.brandfetch.io/xdof.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="XDOF" height="20" style="vertical-align:middle; margin-right:6px;"> XDOF</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/XDOF/eb508f6e-26fe-40f4-8fd8-1fc429d6eef1">Member of Technical Staff, Evaluations</a></div></td>
   <td>2026-11-27</td>
 </tr>
 

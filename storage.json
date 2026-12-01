@@ -42365,6 +42365,13 @@
         "id": "ashby:0591cbb2-aa91-4421-8746-6074b0c7e5e7",
         "url": "https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
+        "date": "2026-11-30",
+        "id": "ashby:87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
+        "url": "https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
+        "location": "Seattle, WA, US +1"
       }
     ],
     "Swarm Aero": [
@@ -64547,8 +64554,7 @@
         "date": "N/A",
         "id": "workday:R-101429",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/Intern--Pharm-Process-Modeling_R-101429",
-        "location": "Shanghai, China",
-        "closed": "2026-11-29"
+        "location": "Shanghai, China"
       },
       {
         "title": "\u2b50\ufe0f R&D Intern",
@@ -64851,7 +64857,8 @@
         "date": "2026-11-16",
         "id": "workday:R-110651",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/ICO_R-110651",
-        "location": "Shanghai, China"
+        "location": "Shanghai, China",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Intern Market Access",
@@ -66583,7 +66590,8 @@
         "date": "2026-11-20",
         "id": "workday:R8543",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmer-TX/Inventory-Specialist_R8543",
-        "location": "USA Wilmer, TX"
+        "location": "USA Wilmer, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Principal, Engineering Strategy & Operations",
@@ -77777,8 +77785,7 @@
         "date": "N/A",
         "id": "greenhouse:4369131009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4369131009",
-        "location": "Folsom, CA, United States; Reno, NV, United States",
-        "closed": "2026-11-30"
+        "location": "Folsom, CA, United States; Reno, NV, United States"
       },
       {
         "title": "Technical Business Requirements Analyst",
@@ -90168,7 +90175,8 @@
         "date": "2026-10-27",
         "id": "ashby:7b70517d-8c96-4c4a-8e4a-37859cf68747",
         "url": "https://jobs.ashbyhq.com/openai/7b70517d-8c96-4c4a-8e4a-37859cf68747",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-11-30"
       },
       {
         "title": "Marketing Technology & Operations Lead, APAC",
@@ -92024,7 +92032,8 @@
         "date": "2026-11-19",
         "id": "ashby:2b5587bf-9df9-4606-920b-a988e392a2d2",
         "url": "https://jobs.ashbyhq.com/openai/2b5587bf-9df9-4606-920b-a988e392a2d2",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Delivery Leads - NYC",
@@ -92129,7 +92138,8 @@
         "date": "2026-11-20",
         "id": "ashby:5ebe5049-19e5-469e-a7bd-d8e34524220c",
         "url": "https://jobs.ashbyhq.com/openai/5ebe5049-19e5-469e-a7bd-d8e34524220c",
-        "location": "US - Remote"
+        "location": "US - Remote",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Data Engineering, Trust & Safety",
@@ -114000,7 +114010,8 @@
         "date": "N/A",
         "id": "morganstanley:22354",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22354",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship Fixed Income (London)",
@@ -124955,6 +124966,13 @@
         "id": "jibe:14654",
         "url": "https://careers.sig.com/jobs/14654",
         "location": "Sydney, Australia"
+      },
+      {
+        "title": "Office Administrator",
+        "date": "2026-11-30",
+        "id": "jibe:11529",
+        "url": "https://careers.sig.com/jobs/11529",
+        "location": "Shanghai, China"
       }
     ],
     "Adobe": [
@@ -142342,10 +142360,6 @@
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "General Motors": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
     "xAI": {
       "since": "2026-11-30",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true"
@@ -142353,6 +142367,10 @@
     "X": {
       "since": "2026-11-30",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true"
+    },
+    "Rockwell Automation": {
+      "since": "2026-11-30",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     }
   },
   "closures_untracked": {
