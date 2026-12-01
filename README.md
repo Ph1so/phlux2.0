@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-41k-475467?style=flat-square" alt="41,031 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-41k-475467?style=flat-square" alt="41,041 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 619 most recent of 41,041 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -120,6 +120,13 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/motional"><img src="https://cdn.brandfetch.io/motional.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Motional" height="20" style="vertical-align:middle; margin-right:6px;"> Motional</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://motional.com/open-positions/?gh_jid=8221413003#/8221413003">Senior Software Engineer Remote Vehicle Assistance</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/zoox"><img src="https://cdn.brandfetch.io/zoox.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zoox" height="20" style="vertical-align:middle; margin-right:6px;"> Zoox</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/zoox/1eb508c2-2ffb-4b75-8d22-6232f1f02d2b">Senior Vehicle Test Technician</a></div></td>
@@ -172,6 +179,27 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/aba05135-41e8-48e5-a3d0-9640db6f9440">Senior Autonomy Specialist, Hivemind</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/d302f4fb-478a-4570-a5bb-aa89b7446b9c">Supplier Development Engineer (6637)</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/c4dd2ba5-24f2-4f60-b023-b6eddc9d1791">Manager, Supplier Development Engineering - Electronics (6651)</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/d677958d-ddd8-4279-8409-929a9a7cddc8">Senior Manager, IT Service Management (ITSM)</a></div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -235,6 +263,13 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/persona.ai"><img src="https://cdn.brandfetch.io/personainc.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Persona AI" height="20" style="vertical-align:middle; margin-right:6px;"> Persona AI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/persona.ai/09d4f103-8c83-4465-8ae4-fe245a88c141">Senior Field Operations Specialist, Robotics</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://symbotic.wd504.myworkdayjobs.com/Symbotic"><img src="https://cdn.brandfetch.io/symbotic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Symbotic" height="20" style="vertical-align:middle; margin-right:6px;"> Symbotic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Senior-System-Test-Engineer_R8640">Senior System Test Engineer</a></div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -442,6 +477,13 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc"><img src="https://cdn.brandfetch.io/voyagertechnologies.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Voyager Technologies" height="20" style="vertical-align:middle; margin-right:6px;"> Voyager Technologies</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4521941009">IT Project Manager</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/woven-by-toyota"><img src="https://cdn.brandfetch.io/woven-city.global/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Woven by Toyota" height="20" style="vertical-align:middle; margin-right:6px;"> Woven by Toyota</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1">⭐️ Applied Machine Learning Engineer (Internship)</a></div></td>
@@ -522,6 +564,20 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/4341f6dd-925a-43da-8c19-5195ef8b990c">Head of Enablement Leads, AMER</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/ae41b4e9-17cf-4dc2-a285-4b734dbb99af">Partner Programs: Technology Program Lead</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/34d31401-4bf5-4c2b-9759-4e6dc51c9fd8">Partner Programs: Services Lead</a></div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -778,6 +834,13 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/verkada"><img src="https://cdn.brandfetch.io/verkada.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Verkada" height="20" style="vertical-align:middle; margin-right:6px;"> Verkada</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/verkada/jobs/5298961007">Embedded Software Engineer - University Graduate 2027</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://visa.wd5.myworkdayjobs.com/Visa?jobFamily=2745bc1368021016a99151158b7a3a64"><img src="https://cdn.brandfetch.io/visa.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Visa" height="20" style="vertical-align:middle; margin-right:6px;"> Visa</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/AML---Transaction-Monitoring--MBA-Intern---Summer-2027_REF091147W-1">⭐️ AML & Transaction Monitoring, MBA Intern - Summer 2027</a></div></td>
@@ -865,6 +928,20 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=US&query=%22Intern%22"><img src="https://cdn.brandfetch.io/amentum.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amentum" height="20" style="vertical-align:middle; margin-right:6px;"> Amentum</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ DOD SkillBridge Intern - Software Engineering</div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://impulsespace.pinpointhq.com/"><img src="https://cdn.brandfetch.io/impulsespace.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Impulse Space" height="20" style="vertical-align:middle; margin-right:6px;"> Impulse Space</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://impulsespace.pinpointhq.com/en/postings/3de2be5e-c5ba-4594-ace0-eb74bcf81ae1">⭐️ Supply Chain Intern (Summer 2027)</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://impulsespace.pinpointhq.com/"><img src="https://cdn.brandfetch.io/impulsespace.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Impulse Space" height="20" style="vertical-align:middle; margin-right:6px;"> Impulse Space</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://impulsespace.pinpointhq.com/en/postings/b3a92249-99aa-42d8-8454-5c4a1382ef0f">Opto-Mechanical Engineer</a></div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -4288,69 +4365,6 @@ Showing the 617 most recent of 41,031 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/generalintuition-medal"><img src="https://cdn.brandfetch.io/generalintuition.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="General Intuition" height="20" style="vertical-align:middle; margin-right:6px;"> General Intuition</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/generalintuition-medal/c55e2b49-62a0-4144-8e8d-f4013df9d34f">Senior/Staff Software Engineer – Site Reliability & Infrastructure</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/generalintuition-medal"><img src="https://cdn.brandfetch.io/generalintuition.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="General Intuition" height="20" style="vertical-align:middle; margin-right:6px;"> General Intuition</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/generalintuition-medal/cdaff12a-47cf-46e9-9fa3-2b1f483578c7">Member of Technical Staff – Simulation</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/generalintuition-medal"><img src="https://cdn.brandfetch.io/generalintuition.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="General Intuition" height="20" style="vertical-align:middle; margin-right:6px;"> General Intuition</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/generalintuition-medal/f23aeed1-b633-4643-ac3e-3defb5a26875">Senior iOS Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/generalintuition-medal"><img src="https://cdn.brandfetch.io/generalintuition.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="General Intuition" height="20" style="vertical-align:middle; margin-right:6px;"> General Intuition</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/generalintuition-medal/11ecaf61-3fd2-43a6-bf9d-57f2e0c7ed7c">Operations Manager</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ami"><img src="https://cdn.brandfetch.io/amilabs.xyz/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="AMI Labs" height="20" style="vertical-align:middle; margin-right:6px;"> AMI Labs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ami/34d3053f-381f-4350-9c9b-172e5d6a6b70">General Application</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ami"><img src="https://cdn.brandfetch.io/amilabs.xyz/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="AMI Labs" height="20" style="vertical-align:middle; margin-right:6px;"> AMI Labs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ami/da976389-9875-4eb6-b866-8097baed3178">AMI Scientist</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ami"><img src="https://cdn.brandfetch.io/amilabs.xyz/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="AMI Labs" height="20" style="vertical-align:middle; margin-right:6px;"> AMI Labs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ami/df8b17c5-97e6-49e7-abb9-c21a39e4162a">AMI Research Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ami"><img src="https://cdn.brandfetch.io/amilabs.xyz/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="AMI Labs" height="20" style="vertical-align:middle; margin-right:6px;"> AMI Labs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ami/0d7332d8-b8e7-40d3-89b6-dfc02b40bfa2">AMI Scientist - Geometry and 3D Vision</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ami"><img src="https://cdn.brandfetch.io/amilabs.xyz/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="AMI Labs" height="20" style="vertical-align:middle; margin-right:6px;"> AMI Labs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ami/9f59ac61-f20b-4d33-9343-9603f693523f">AMI Software Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ami"><img src="https://cdn.brandfetch.io/amilabs.xyz/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="AMI Labs" height="20" style="vertical-align:middle; margin-right:6px;"> AMI Labs</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ami/6f9b8424-f48d-4515-8ddc-3d99c0d2ddd1">Office Manager/ Executive Assistant - Montreal</a></div></td>
   <td>2026-11-27</td>
 </tr>
 
