@@ -300,6 +300,8 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
 .health.warn::before { background: var(--amber); }
 .health.bad::before { background: var(--red); }
 .board-link:hover { text-decoration: underline; }
+.see-all { align-self: flex-start; background: none; border: 0; padding: 2px 0 0; font: inherit; font-size: 13px; font-weight: 600; color: var(--blue); cursor: pointer; }
+.see-all:hover { text-decoration: underline; text-underline-offset: 3px; }
 .table-foot { display: flex; justify-content: center; padding: 14px 18px; border-top: 1px solid var(--line); }
 .btn { font: inherit; font-size: 13.5px; font-weight: 600; color: var(--blue); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 16px; cursor: pointer; }
 .btn:hover { border-color: var(--blue); background: var(--blue-soft); }
@@ -810,6 +812,8 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   var DAY = 86400000;
   var TODAY = parseDay(DATA.today);
   var PAGE = 50;
+  // All jobs shows each company's newest this many roles until it is picked.
+  var PER_COMPANY = 10;
   var FRESH_DAYS = 14;
 
   var SEGMENTS = {
@@ -1427,10 +1431,12 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     return scoped.length;
   }
   // A board of roles under the stats. *s* holds its filters, *list* its
-  // postings, *pickers* the filter menus to mark when set, *since(r)* the day
-  // an undated role was open by; *pick* filters by a company and *redraw*
-  // repaints the board. *kinds* marks internships and new grad roles.
-  function paintBoard(prefix, s, list, pickers, since, pick, redraw, kinds) {
+  // postings. *o*: pickers, the filter menus to mark when set; since(r), the
+  // day an undated role was open by; pick(c), filter by a company; redraw(),
+  // repaint the board; kinds, mark internships and new grad roles; and
+  // perCompany, how many of a company's newest roles show until it is picked.
+  function paintBoard(prefix, s, list, o) {
+    var redraw = o.redraw;
     var box = $(prefix + "-active");
     box.textContent = "";
     box.hidden = !s.company;
@@ -1441,28 +1447,52 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
       chip.addEventListener("click", function () { s.company = null; s.shown = PAGE; redraw(); });
       box.appendChild(chip);
     }
-    pickers.forEach(function (k) { $(prefix + "-" + k).classList.toggle("set", !!s[k]); });
+    o.pickers.forEach(function (k) { $(prefix + "-" + k).classList.toggle("set", !!s[k]); });
     var matching = list.filter(function (p) { return matches(p, false, s); });
     var hits = groupRoles(matching).sort(orderFor(s));
+    // One company's many roles mustn't bury the rest: past its newest few,
+    // its last shown role links to all of them.
+    var listed = hits, total = {};
+    if (o.perCompany && !s.company) {
+      hits.forEach(function (r) { total[r.company.name] = (total[r.company.name] || 0) + 1; });
+      var seen = {};
+      listed = hits.filter(function (r) {
+        var n = seen[r.company.name] = (seen[r.company.name] || 0) + 1;
+        r.seeAll = n === o.perCompany && total[r.company.name] > n;
+        return n <= o.perCompany;
+      });
+    }
     var body = $(prefix + "-rows");
     body.textContent = "";
-    hits.slice(0, s.shown).forEach(function (r) { body.appendChild(row(r, since(r), pick, kinds)); });
-    $(prefix + "-board").hidden = !hits.length;
-    $(prefix + "-none").hidden = hits.length > 0;
-    $(prefix + "-more-row").hidden = hits.length <= s.shown;
-    $(prefix + "-more").textContent = "Show " + Math.min(PAGE, hits.length - s.shown) + " more";
+    listed.slice(0, s.shown).forEach(function (r) {
+      var tr = row(r, o.since(r), o.pick, o.kinds);
+      if (r.seeAll) {
+        var more = el("button", "see-all", "See all " + plural(total[r.company.name], "role") + " at " + r.company.name + " →");
+        more.type = "button";
+        more.addEventListener("click", function () { o.pick(r.company); });
+        tr.querySelector(".role").appendChild(more);
+      }
+      body.appendChild(tr);
+    });
+    $(prefix + "-board").hidden = !listed.length;
+    $(prefix + "-none").hidden = listed.length > 0;
+    $(prefix + "-more-row").hidden = listed.length <= s.shown;
+    $(prefix + "-more").textContent = "Show " + Math.min(PAGE, listed.length - s.shown) + " more";
     var noun = { open: "open", "new": "new this week", closed: "closed in the last " + DATA.recentDays + " days" }[s.status];
     var count = $(prefix + "-count");
     count.textContent = "";
     count.appendChild(el("b", null, plural(hits.length, "role")));
     count.appendChild(document.createTextNode(" " + noun +
-      (matching.length > hits.length ? " · " + plural(matching.length, "posting") : "")));
+      (matching.length > hits.length ? " · " + plural(matching.length, "posting") : "") +
+      (listed.length < hits.length ? " · newest " + o.perCompany + " per company shown" : "")));
     return count;
   }
   function renderNewGrad() {
     $("ng-companies").textContent = String(paintRoleStats("g", ngPostings));
-    paintBoard("ng", ng, ngPostings, ["segment", "field", "degree"], function () { return NG.since; },
-               pickNgCompany, renderNewGrad);
+    paintBoard("ng", ng, ngPostings, {
+      pickers: ["segment", "field", "degree"], since: function () { return NG.since; },
+      pick: pickNgCompany, redraw: renderNewGrad
+    });
   }
 
   // ── All jobs ──────────────────────────────────────────────────────────
@@ -1507,9 +1537,11 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
       return;
     }
     $("all-companies").textContent = String(paintRoleStats("a", allPostings));
-    var count = paintBoard("all", all, allPostings, ["kind", "segment", "field"], function (r) {
-      return r.first.kind === "intern" ? DATA.seasonStart : NG.since;
-    }, pickAllCompany, renderAllJobs, true);
+    var count = paintBoard("all", all, allPostings, {
+      pickers: ["kind", "segment", "field"],
+      since: function (r) { return r.first.kind === "intern" ? DATA.seasonStart : NG.since; },
+      pick: pickAllCompany, redraw: renderAllJobs, kinds: true, perCompany: PER_COMPANY
+    });
     if (allFailed) count.appendChild(document.createTextNode(" · only internships and new grad roles loaded"));
   }
 
