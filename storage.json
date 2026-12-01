@@ -32230,6 +32230,13 @@
         "id": "greenhouse:5289997007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007",
         "location": "Waltham, Massachusetts, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Optical Engineer Intern",
+        "date": "2026-12-01",
+        "id": "greenhouse:5313298007",
+        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
+        "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States"
       }
     ],
     "Matic Robots": [
@@ -54155,7 +54162,8 @@
         "date": "2026-10-14",
         "id": "lever:0ac7c6fe-60aa-4fd8-bf55-85d28e5ff913",
         "url": "https://jobs.lever.co/brightmachines/0ac7c6fe-60aa-4fd8-bf55-85d28e5ff913",
-        "location": "Florence, Kentucky"
+        "location": "Florence, Kentucky",
+        "closed": "2026-12-01"
       },
       {
         "title": "Quality Inspector - Night Shift",
@@ -54236,8 +54244,7 @@
         "date": "2026-11-04",
         "id": "lever:621851a4-6b78-4e35-8663-a8bb6852bed5",
         "url": "https://jobs.lever.co/brightmachines/621851a4-6b78-4e35-8663-a8bb6852bed5",
-        "location": "Florence, Kentucky",
-        "closed": "2026-11-24"
+        "location": "Florence, Kentucky"
       },
       {
         "title": "Backend Developer",
@@ -109763,7 +109770,8 @@
         "date": "2026-11-03",
         "id": "workday:JR101654",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Engineer--Propulsion-System-Diagnostic-Software-Validation_JR101654",
-        "location": "Troy, Michigan"
+        "location": "Troy, Michigan",
+        "closed": "2026-12-01"
       },
       {
         "title": "Supplier Quality Engineer - Accessories",
@@ -111031,8 +111039,7 @@
         "date": "2026-11-02",
         "id": "workday:R49163",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Sales-Intern_R49163",
-        "location": "McConnellsburg, Pennsylvania, United States",
-        "closed": "2026-11-24"
+        "location": "McConnellsburg, Pennsylvania, United States"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Intern - Data Analytics & AI",
@@ -116796,7 +116803,8 @@
         "date": "2026-11-12",
         "id": "ashby:36135ef8-0064-4445-88aa-6ab31ac03a33",
         "url": "https://jobs.ashbyhq.com/cohere/36135ef8-0064-4445-88aa-6ab31ac03a33",
-        "location": "United States +4"
+        "location": "United States +4",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior/Staff Software Engineer, Developer Experience",
@@ -118734,7 +118742,8 @@
         "date": "N/A",
         "id": "bytedance:7673245417890875701",
         "url": "https://lifeattiktok.com/search/7673245417890875701",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Product Design Intern (Monetization Ads) - 2027 Summer",
@@ -127788,6 +127797,13 @@
         "id": "eightfold:563602813673975",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813673975",
         "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Equipment Engineering AI Vision Engineer Intern",
+        "date": "2026-12-01",
+        "id": "eightfold:563602813584308",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602813584308",
+        "location": "Maple Grove, MN"
       }
     ],
     "Cloudflare": [
@@ -137351,6 +137367,27 @@
         "id": "pinpoint:629328",
         "url": "https://impulsespace.pinpointhq.com/en/postings/b3a92249-99aa-42d8-8454-5c4a1382ef0f",
         "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Senior Enterprise Software Engineer",
+        "date": "2026-12-01",
+        "id": "pinpoint:629297",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/5c6c4c48-f4db-4f00-850c-60bf64969d74",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Senior Mechanical Design Engineer (Optical)",
+        "date": "2026-12-01",
+        "id": "pinpoint:629340",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/bff1c777-8e11-4696-af46-ff83755c1aa1",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Senior Optical Engineer",
+        "date": "2026-12-01",
+        "id": "pinpoint:629342",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/605aa390-d444-46d8-8879-426624d249cb",
+        "location": "Redondo Beach, CA"
       }
     ],
     "Shure": [
@@ -141034,7 +141071,8 @@
         "date": "2026-11-27",
         "id": "ashby:099dfd35-1714-4d8c-9b41-6ee8072c8c5e",
         "url": "https://jobs.ashbyhq.com/odysseyml/099dfd35-1714-4d8c-9b41-6ee8072c8c5e",
-        "location": "Palo Alto"
+        "location": "Palo Alto",
+        "closed": "2026-12-01"
       },
       {
         "title": "Member of Technical Staff, Diffusion World Models & Robotics",
@@ -146205,10 +146243,6 @@
       "since": "2026-12-01",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Unity": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "General Motors": {
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -146217,10 +146251,6 @@
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "AWS": {
       "since": "2026-12-01",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
@@ -146228,26 +146258,6 @@
     "Amazon Robotics": {
       "since": "2026-12-01",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
-    },
-    "Snap": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Slate Auto": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
