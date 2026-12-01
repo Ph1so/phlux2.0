@@ -784,3 +784,57 @@ class TestTrackFailures:
                 storage_path=str(path), max_workers=2)["data"]
         assert list(data["failing"]) == ["Acme"]
         assert data["failing"]["Acme"]["error"] == "HTTPError: 403 Forbidden"
+
+    def test_rate_limited_scrape_is_retried_at_the_end(self, tmp_path):
+        import json
+        from concurrent.futures import ThreadPoolExecutor
+
+        from phlux.scraping import ScrapeManager
+
+        path = tmp_path / "storage.json"
+        path.write_text(json.dumps({"companies": {}}))
+        calls = []
+        too_many = "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/x"
+
+        def scrape(company):
+            calls.append(company.name)
+            if company.name == "Acme" and calls.count("Acme") == 1:
+                raise RuntimeError(too_many)
+            if company.name == "Gamma":
+                raise RuntimeError(too_many)
+            return ScrapeResult(company.name, ["Planner"], company.link, [f"workday:{company.name}"])
+
+        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("phlux.config.load_config", return_value={}), \
+             patch("phlux.scraping.time.sleep") as sleep, \
+             patch("phlux.scraping.scrape_company", side_effect=scrape):
+            result = ScrapeManager().scrape_companies(
+                [Company(n, f"https://{n}", "@workday") for n in ("Acme", "Beta", "Gamma")],
+                storage_path=str(path), max_workers=2)
+        data = result["data"]
+        assert calls.count("Acme") == 2 and calls.count("Beta") == 1 and calls.count("Gamma") == 2
+        sleep.assert_called_once()
+        # Acme's retry worked: stored, alerted, checked, not failing. Gamma's didn't.
+        assert [j["title"] for j in data["companies"]["Acme"]] == ["Planner"]
+        assert set(result["new_jobs"]["companies"]) == {"Acme", "Beta"}
+        assert "Acme" in data["checked"] and "Gamma" not in data["checked"]
+        assert list(data["failing"]) == ["Gamma"]
+        assert data["failing"]["Gamma"]["error"] == too_many
+
+    def test_other_errors_are_not_retried(self, tmp_path):
+        import json
+        from concurrent.futures import ThreadPoolExecutor
+
+        from phlux.scraping import ScrapeManager
+
+        path = tmp_path / "storage.json"
+        path.write_text(json.dumps({"companies": {}}))
+        with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+             patch("phlux.config.load_config", return_value={}), \
+             patch("phlux.scraping.time.sleep") as sleep, \
+             patch("phlux.scraping.scrape_company", side_effect=RuntimeError("HTTPError: 404 Client Error")) as scrape:
+            data = ScrapeManager().scrape_companies([Company("Acme", "https://a", "@greenhouse")],
+                                                    storage_path=str(path), max_workers=1)["data"]
+        assert scrape.call_count == 1
+        sleep.assert_not_called()
+        assert list(data["failing"]) == ["Acme"]

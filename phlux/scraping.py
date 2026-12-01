@@ -86,6 +86,12 @@ UNTRACKED_KEY = "closures_untracked"
 # Top-level storage key kept by track_failures: companies whose scrape is
 # failing, since when and with what error (see phlux.health).
 FAILING_KEY = "failing"
+# A scrape whose site still answers 429 after the adapter's own retries is
+# tried once more at the end of the run, after this pause, one company at a
+# time. Workday rate-limits Actions runners across tenants, and a board as big
+# as ABB's (~28 pages) failed every run for days while the pool kept 4 workers
+# busy.
+RATE_LIMIT_PAUSE_SECONDS = 90
 # A drop of at least this many postings, and over this share of a company's open
 # ones, is held until a scrape at least CONFIRM_AFTER later sees the same.
 BIG_DROP_MIN = 5
@@ -435,6 +441,11 @@ def scrape_company(company: Company) -> ScrapeResult:
         raise RuntimeError(f"{type(cause).__name__}: {cause}") from None
 
 
+def is_rate_limited(error: Exception) -> bool:
+    """Whether a :func:`scrape_company` error is a site answering 429 Too Many Requests."""
+    return "429 Client Error" in str(error)
+
+
 def load_company_data(
     csv_path: Path = Path("companies.csv"),
     names: Iterable[str] | None = None,
@@ -737,34 +748,57 @@ class ScrapeManager:
 
         logger.info("Scraping %d companies with max_workers=%d", len(companies), max_workers)
 
+        def record(company: Company, result: ScrapeResult | None, error: Exception | None) -> None:
+            nonlocal no_jobs_count
+            if error is None:
+                track_failures(data, company.name)
+            else:
+                logger.error("Error scraping %s: %s", company.name, error)
+                result = ScrapeResult(company.name, [], company.link)
+                track_failures(data, company.name, str(error))
+            if not result.jobs:
+                no_jobs_count += 1
+            seed = (seed_empty and not data.get("companies", {}).get(company.name)) or (
+                company.name in unlisted and company.name not in data.get(CHECKED_KEY, {}))
+            process_jobs(data, result, new_jobs, seed=seed)
+            if error is not None:
+                return
+            # A board API reads the whole board (or search) every run, so it
+            # can be trusted with closures; a page scrape outside the list
+            # may show a different slice each run (see mark_checked).
+            trust_empty = bool(board_of(company.selector))
+            if company.name in unlisted and not trust_empty:
+                mark_checked(data, result, trust_empty=trust_empty)
+            else:
+                track_closures(data, result, trust_empty=trust_empty)
+
+        rate_limited: List[Company] = []
         with ProcessPoolExecutor(max_workers=max_workers) as executor:
             futures = {executor.submit(scrape_company, c): c for c in companies}
             for future in as_completed(futures):
                 company = futures[future]
-                failed = False
                 try:
                     result = future.result()
-                    track_failures(data, company.name)
                 except Exception as e:
-                    logger.error("Error scraping %s: %s", company.name, e)
-                    result = ScrapeResult(company.name, [], company.link)
-                    failed = True
-                    track_failures(data, company.name, str(e))
-                if not result.jobs:
-                    no_jobs_count += 1
-                seed = (seed_empty and not data.get("companies", {}).get(company.name)) or (
-                    company.name in unlisted and company.name not in data.get(CHECKED_KEY, {}))
-                process_jobs(data, result, new_jobs, seed=seed)
-                if failed:
-                    continue
-                # A board API reads the whole board (or search) every run, so it
-                # can be trusted with closures; a page scrape outside the list
-                # may show a different slice each run (see mark_checked).
-                trust_empty = bool(board_of(company.selector))
-                if company.name in unlisted and not trust_empty:
-                    mark_checked(data, result, trust_empty=trust_empty)
+                    if is_rate_limited(e):
+                        rate_limited.append(company)
+                    else:
+                        record(company, None, e)
                 else:
-                    track_closures(data, result, trust_empty=trust_empty)
+                    record(company, result, None)
+
+        if rate_limited:
+            logger.info("Retrying %d rate-limited companies one at a time in %ds: %s", len(rate_limited),
+                        RATE_LIMIT_PAUSE_SECONDS, ", ".join(c.name for c in rate_limited))
+            time.sleep(RATE_LIMIT_PAUSE_SECONDS)
+            for company in rate_limited:
+                try:
+                    result = scrape_company(company)
+                except Exception as e:
+                    record(company, None, e)
+                else:
+                    logger.info("Retry of %s succeeded", company.name)
+                    record(company, result, None)
 
         logger.info("Companies with no jobs found: %d", no_jobs_count)
         return {"data": data, "new_jobs": new_jobs}
