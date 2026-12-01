@@ -1271,16 +1271,14 @@
         "date": "2026-10-29",
         "id": "eightfold:1970393557050150",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Applied Science: PhD Internship Opportunities, Turing",
         "date": "2026-10-29",
         "id": "eightfold:1970393557050154",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557050154",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Office of Applied Research",
@@ -6733,7 +6731,8 @@
         "date": "N/A",
         "id": "jibe:31239",
         "url": "https://careers.rivian.com/careers-home/jobs/31239",
-        "location": "Normal, IL"
+        "location": "Normal, IL",
+        "closed": "2026-12-01"
       },
       {
         "title": "Early Career - Mechanical Design Engineer, Interior Trim",
@@ -13828,7 +13827,8 @@
         "date": "2026-10-12",
         "id": "workday:JR-202621753",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753",
-        "location": "Mountain View, California, United States of America"
+        "location": "Mountain View, California, United States of America",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles",
@@ -14002,7 +14002,8 @@
         "date": "2026-10-12",
         "id": "workday:JR-202621811",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Researcher---Power-Electronics---Energy-Conversion-Systems_JR-202621811",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-12-01"
       },
       {
         "title": "Entry Level - Researcher - System Safety",
@@ -18614,8 +18615,7 @@
         "date": "2026-11-15",
         "id": "greenhouse:6262296004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6262296004?gh_jid=6262296004",
-        "location": "Austin, TX",
-        "closed": "2026-11-18"
+        "location": "Austin, TX"
       },
       {
         "title": "Staff Technical Program Manager, Robot Software",
@@ -42496,6 +42496,20 @@
         "id": "ashby:240f2f60-6b5e-48d9-aac5-33871f4127cb",
         "url": "https://jobs.ashbyhq.com/shield/240f2f60-6b5e-48d9-aac5-33871f4127cb",
         "location": "Taipei, Taiwan"
+      },
+      {
+        "title": "Staff DevOps Engineer",
+        "date": "2026-12-01",
+        "id": "ashby:3bba040a-dbda-459c-93b7-c01ee6159d8b",
+        "url": "https://jobs.ashbyhq.com/shield/3bba040a-dbda-459c-93b7-c01ee6159d8b",
+        "location": "San Diego, CA, US"
+      },
+      {
+        "title": "Senior Autonomy Specialist, Hivemind",
+        "date": "2026-12-01",
+        "id": "ashby:aba05135-41e8-48e5-a3d0-9640db6f9440",
+        "url": "https://jobs.ashbyhq.com/shield/aba05135-41e8-48e5-a3d0-9640db6f9440",
+        "location": "Tel Aviv, Israel"
       }
     ],
     "Swarm Aero": [
@@ -59665,6 +59679,14 @@
         "id": "ashby:16c75d81-08af-4d95-8dfe-15fc0516b57a",
         "url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
         "location": "LA"
+      },
+      {
+        "title": "System Software Engineer",
+        "date": "2026-12-01",
+        "id": "ashby:c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
+        "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
+        "location": "Palo Alto +2",
+        "early": "This role is open to new graduates and engineers with 1\u20133 years of experience."
       }
     ],
     "Hadrian": [
@@ -64042,6 +64064,13 @@
         "date": "2026-11-30",
         "id": "ashby:c90ced37-6823-406b-9dc3-f255075d1661",
         "url": "https://jobs.ashbyhq.com/persona.ai/c90ced37-6823-406b-9dc3-f255075d1661",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Senior Field Operations Specialist, Robotics",
+        "date": "2026-12-01",
+        "id": "ashby:09d4f103-8c83-4465-8ae4-fe245a88c141",
+        "url": "https://jobs.ashbyhq.com/persona.ai/09d4f103-8c83-4465-8ae4-fe245a88c141",
         "location": "Houston, TX"
       }
     ],
@@ -70481,8 +70510,7 @@
         "date": "N/A",
         "id": "workday:JR00051483",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-AR-Jonesboro/Quality-and-Process-Technician_JR00051483",
-        "location": "USA, AR, Jonesboro",
-        "closed": "2026-11-25"
+        "location": "USA, AR, Jonesboro"
       },
       {
         "title": "Account Manager",
@@ -70843,8 +70871,7 @@
         "date": "N/A",
         "id": "workday:JR00046257",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OH-Westerville/Operations-Engineering-Supervisor_JR00046257",
-        "location": "USA, OH, Westerville",
-        "closed": "2026-11-24"
+        "location": "USA, OH, Westerville"
       },
       {
         "title": "Manufacturing Maintenance Tech (2nd Shift)",
@@ -72746,6 +72773,13 @@
         "id": "workday:JR00053905",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELSP-Assembler---BABA_JR00053905",
         "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "IMS Program Specialist",
+        "date": "2026-12-01",
+        "id": "workday:JR00054261",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/IMS-Program-Specialist_JR00054261",
+        "location": "New Berlin, Wisconsin, United States of America"
       }
     ],
     "Teradyne": [
@@ -75359,6 +75393,13 @@
         "date": "2026-11-30",
         "id": "successfactors:1454603300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28CTD-North-Reading%2C-MA%29-MA/1454603300/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "Engineering Director - Software & Hardware (Teradyne, North Reading)",
+        "date": "2026-12-01",
+        "id": "successfactors:1454774400",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Director-Software-&-Hardware-%28Teradyne%2C-North-Reading%29-MA/1454774400/",
         "location": "North Reading, MA"
       }
     ],
@@ -85976,7 +86017,8 @@
         "date": "2026-10-22",
         "id": "ashby:c0e1f65b-4731-48b3-ac60-93a269266494",
         "url": "https://jobs.ashbyhq.com/openai/c0e1f65b-4731-48b3-ac60-93a269266494",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-01"
       },
       {
         "title": "Contract Management Lead (Procurement)",
@@ -92094,7 +92136,8 @@
         "date": "2026-11-16",
         "id": "ashby:696bb5ff-f840-4a5e-928f-e338b52b2014",
         "url": "https://jobs.ashbyhq.com/openai/696bb5ff-f840-4a5e-928f-e338b52b2014",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-12-01"
       },
       {
         "title": "Researcher, Frontier Robustness",
@@ -115704,8 +115747,7 @@
         "date": "N/A",
         "id": "ashby:a3a69960-3c85-4b11-b9b7-d4056d406c2e",
         "url": "https://jobs.ashbyhq.com/cohere/a3a69960-3c85-4b11-b9b7-d4056d406c2e",
-        "location": "New York +2",
-        "closed": "2026-11-27"
+        "location": "New York +2"
       },
       {
         "title": "Forward Deployed Engineer, Agentic Platform",
@@ -116528,8 +116570,7 @@
         "date": "2026-11-25",
         "id": "ashby:e0c52579-05a3-4a54-b960-258cf67eb81e",
         "url": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e",
-        "location": "United States +1",
-        "closed": "2026-11-30"
+        "location": "United States +1"
       },
       {
         "title": "Account Executive Korea",
@@ -127366,6 +127407,13 @@
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813783098",
         "location": "Arden Hills, MN",
         "closed": "2026-11-30"
+      },
+      {
+        "title": "\u2b50\ufe0f Commercial Sales & Marketing Intern - Endoscopy",
+        "date": "2026-12-01",
+        "id": "eightfold:563602813673975",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602813673975",
+        "location": "United States"
       }
     ],
     "Cloudflare": [
@@ -129510,6 +129558,34 @@
         "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Base-Marketing-Summer-2027-Internship_R-1103456",
         "location": "Basking Ridge, New Jersey",
         "closed": "2026-11-14"
+      },
+      {
+        "title": "\u2b50\ufe0f Verizon Consumer Group: Next Gen Rep Experience Summer 2027 Internship",
+        "date": "2026-12-01",
+        "id": "workday:R-1104283",
+        "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Next-Gen-Rep-Experience-Summer-2027-Internship_R-1104283",
+        "location": "Basking Ridge, New Jersey"
+      },
+      {
+        "title": "\u2b50\ufe0f Verizon Consumer Group: Marketing Technology Engineering Summer 2027 Internship",
+        "date": "2026-12-01",
+        "id": "workday:R-1104284",
+        "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284",
+        "location": "Basking Ridge, New Jersey"
+      },
+      {
+        "title": "\u2b50\ufe0f Verizon Business Group: Public Sector - Business Development & Sales Ops Summer 2027 Internship",
+        "date": "2026-12-01",
+        "id": "workday:R-1104289",
+        "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Business-Group--Public-Sector---Business-Development---Sales-Ops-Summer-2027-Internship_R-1104289",
+        "location": "Basking Ridge, New Jersey"
+      },
+      {
+        "title": "\u2b50\ufe0f Verizon Consumer Group: AI Transformation - Retail Ops & Customer Care Summer 2027 Internship",
+        "date": "2026-12-01",
+        "id": "workday:R-1104280",
+        "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-Transformation---Retail-Ops---Customer-Care-Summer-2027-Internship_R-1104280",
+        "location": "Basking Ridge, New Jersey"
       }
     ],
     "Unity": [
@@ -133121,6 +133197,10 @@
       },
       {
         "title": "\u2b50\ufe0f Spring 2027 Intern - Thermal Protection Systems (TPS)",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "\u2b50\ufe0f DOD SkillBridge Intern - Software Engineering",
         "date": "2026-12-01"
       }
     ],
@@ -140062,7 +140142,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1437450000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Lead-Planner-Fabrication-Engineering-Group-%28Specialist-II%29-MA-02420/1437450000/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Secure Resilient Systems and Technology (Group 05-53)",
@@ -140260,7 +140341,8 @@
         "date": "2026-11-27",
         "id": "ashby:a8369dcd-28c7-4937-8666-acd172c4e286",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/a8369dcd-28c7-4937-8666-acd172c4e286",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-01"
       },
       {
         "title": "Member of Technical Staff \u2013 Research",
@@ -141856,14 +141938,16 @@
         "date": "2026-11-27",
         "id": "greenhouse:8891480002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8891480002",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-01"
       },
       {
         "title": "Head of People Technology",
         "date": "2026-11-27",
         "id": "greenhouse:8891489002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8891489002",
-        "location": "Seattle, Washington"
+        "location": "Seattle, Washington",
+        "closed": "2026-12-01"
       },
       {
         "title": "Head of Quality",

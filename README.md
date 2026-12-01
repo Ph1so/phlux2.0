@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-41k-475467?style=flat-square" alt="40,984 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-41k-475467?style=flat-square" alt="40,996 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 616 most recent of 40,996 roles tracked across 310 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -134,6 +134,20 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/3bba040a-dbda-459c-93b7-c01ee6159d8b">Staff DevOps Engineer</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/aba05135-41e8-48e5-a3d0-9640db6f9440">Senior Autonomy Specialist, Hivemind</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/wayve?locationId=a937431a-b165-4153-8c67-a6808a6eb679"><img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Wayve" height="20" style="vertical-align:middle; margin-right:6px;"> Wayve</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb">⭐️ Intern, MEGA</a></div></td>
@@ -151,6 +165,20 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/123871067281203910">Product Manager, New Verticals, DeepMind</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cocodelivery"><img src="https://cdn.brandfetch.io/cocodelivery.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Coco Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Coco Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64">System Software Engineer</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/persona.ai"><img src="https://cdn.brandfetch.io/personainc.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Persona AI" height="20" style="vertical-align:middle; margin-right:6px;"> Persona AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/persona.ai/09d4f103-8c83-4465-8ae4-fe245a88c141">Senior Field Operations Specialist, Robotics</a></div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -326,6 +354,20 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page?locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/abb.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="ABB" height="20" style="vertical-align:middle; margin-right:6px;"> ABB</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELSP-Assembler---BABA_JR00053905">ELSP Assembler - BABA</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page?locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/abb.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="ABB" height="20" style="vertical-align:middle; margin-right:6px;"> ABB</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/IMS-Program-Specialist_JR00054261">IMS Program Specialist</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.teradyne.com/teradyne/search/?q=&locationsearch=United+States&sortColumn=referencedate&sortDirection=desc"><img src="https://cdn.brandfetch.io/teradyne.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Teradyne" height="20" style="vertical-align:middle; margin-right:6px;"> Teradyne</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Director-Software-&amp;-Hardware-%28Teradyne%2C-North-Reading%29-MA/1454774400/">Engineering Director - Software & Hardware (Teradyne, North Reading)</a></div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -512,6 +554,13 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://bostonscientific.eightfold.ai/careers?start=0&location=United+States&pid=563602797912246&sort_by=distance&filter_include_remote=1&filter_seniority=Intern"><img src="https://cdn.brandfetch.io/bostonscientific.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Boston Scientific" height="20" style="vertical-align:middle; margin-right:6px;"> Boston Scientific</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://bostonscientific.eightfold.ai/careers/job/563602813673975">⭐️ Commercial Sales & Marketing Intern - Endoscopy</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://visa.wd5.myworkdayjobs.com/Visa?jobFamily=2745bc1368021016a99151158b7a3a64"><img src="https://cdn.brandfetch.io/visa.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Visa" height="20" style="vertical-align:middle; margin-right:6px;"> Visa</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/AML---Transaction-Monitoring--MBA-Intern---Summer-2027_REF091147W-1">⭐️ AML & Transaction Monitoring, MBA Intern - Summer 2027</a></div></td>
@@ -547,6 +596,34 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers?jobFamilyGroup=4466d54cbeba1000ae7ce480184d0000"><img src="https://cdn.brandfetch.io/verizon.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Verizon" height="20" style="vertical-align:middle; margin-right:6px;"> Verizon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Next-Gen-Rep-Experience-Summer-2027-Internship_R-1104283">⭐️ Verizon Consumer Group: Next Gen Rep Experience Summer 2027 Internship</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers?jobFamilyGroup=4466d54cbeba1000ae7ce480184d0000"><img src="https://cdn.brandfetch.io/verizon.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Verizon" height="20" style="vertical-align:middle; margin-right:6px;"> Verizon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284">⭐️ Verizon Consumer Group: Marketing Technology Engineering Summer 2027 Internship</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers?jobFamilyGroup=4466d54cbeba1000ae7ce480184d0000"><img src="https://cdn.brandfetch.io/verizon.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Verizon" height="20" style="vertical-align:middle; margin-right:6px;"> Verizon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Business-Group--Public-Sector---Business-Development---Sales-Ops-Summer-2027-Internship_R-1104289">⭐️ Verizon Business Group: Public Sector - Business Development & Sales Ops Summer 2027 Internship</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers?jobFamilyGroup=4466d54cbeba1000ae7ce480184d0000"><img src="https://cdn.brandfetch.io/verizon.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Verizon" height="20" style="vertical-align:middle; margin-right:6px;"> Verizon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-Transformation---Retail-Ops---Customer-Care-Summer-2027-Internship_R-1104280">⭐️ Verizon Consumer Group: AI Transformation - Retail Ops & Customer Care Summer 2027 Internship</a></div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://leidos.wd5.myworkdayjobs.com/External?jobFamilyGroup=628672aa96cf106cf05cd4c3de06246b&locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/leidos.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Leidos" height="20" style="vertical-align:middle; margin-right:6px;"> Leidos</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220">⭐️ Software Engineering & AI Intern</a></div></td>
@@ -557,6 +634,13 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=US&query=%22Intern%22"><img src="https://cdn.brandfetch.io/amentum.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amentum" height="20" style="vertical-align:middle; margin-right:6px;"> Amentum</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Spring 2027 Intern - Thermal Protection Systems (TPS)</div></td>
+  <td>2026-12-01</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=US&query=%22Intern%22"><img src="https://cdn.brandfetch.io/amentum.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amentum" height="20" style="vertical-align:middle; margin-right:6px;"> Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ DOD SkillBridge Intern - Software Engineering</div></td>
   <td>2026-12-01</td>
 </tr>
   <tr>
@@ -4260,111 +4344,6 @@ Showing the 619 most recent of 40,984 roles tracked across 310 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/3bbacefc-ba4a-4ef9-84c8-de3a25c11e41">Technical Artist: Pipeline Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/3fad9d78-747c-43b2-b351-4c7a62b50245">Validation Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/b2e15b58-4c5d-49d7-a012-19f47581ba69">Build Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/98e1dc8e-5f66-427d-b65b-ff2b012750b3">Physics Simulation Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/521ec77c-4d8f-490f-9866-12ef8b706ec6">Software Engineering Generalist</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/afc514f1-21a7-41e4-ade9-fc962e16881f">Head of Robotics</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/eb0e3ea0-a79c-40a7-968d-f2b9e83c3404">Robotics Research Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/e4c983d5-ed36-4b53-9d19-edf0b0bdf2bf">Technical Enablement Lead</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/15f92ad8-22c8-485a-baa3-cb21549c0241">ML Infra Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/9b2b96f5-7b1b-4c2a-8368-32ff9aac31f1">ML Applications Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/a6bb2622-da9a-4ec5-a00f-3fbabda7f3e2">Lab Technician</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/613df732-601c-4231-b7c4-be091b91e911">Systems Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/zeromatter"><img src="https://cdn.brandfetch.io/zeromatter.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zeromatter" height="20" style="vertical-align:middle; margin-right:6px;"> Zeromatter</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/zeromatter/481f3620-aad5-443f-9d97-05e23c618a52">Agentic Engineer</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/veeda-ai"><img src="https://www.google.com/s2/favicons?domain=veeda.ai&sz=128" alt="Veeda" height="20" style="vertical-align:middle; margin-right:6px;"> Veeda</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/veeda-ai/399ecbcf-dbe1-4245-b36e-c4c5a6583dea">Member of Technical Staff - ML Operations</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/veeda-ai"><img src="https://www.google.com/s2/favicons?domain=veeda.ai&sz=128" alt="Veeda" height="20" style="vertical-align:middle; margin-right:6px;"> Veeda</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/veeda-ai/31d097db-83ac-4a6d-9520-8dc29a8dbe08">⭐️ Internship</a></div></td>
-  <td>2026-11-27</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/veeda-ai"><img src="https://www.google.com/s2/favicons?domain=veeda.ai&sz=128" alt="Veeda" height="20" style="vertical-align:middle; margin-right:6px;"> Veeda</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/veeda-ai/cff4c53f-b4b6-43c8-9437-40d66cefa263">Member of Technical Staff - ML Data</a></div></td>
   <td>2026-11-27</td>
 </tr>
 
