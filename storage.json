@@ -3079,7 +3079,8 @@
         "date": "2026-11-27",
         "id": "amazon:10608779",
         "url": "https://www.amazon.jobs/en/jobs/10608779/software-development-engineer-aurora-control-plane",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Business Developer (Sales) - Early Career - 2027, Amazon Shipping",
@@ -41809,7 +41810,8 @@
         "date": "N/A",
         "id": "ashby:23c2785d-16b1-4f4b-99fe-62be93f817f9",
         "url": "https://jobs.ashbyhq.com/shield/23c2785d-16b1-4f4b-99fe-62be93f817f9",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Accountant (R6506)",
@@ -49483,7 +49485,8 @@
         "date": "N/A",
         "id": "ashby:ad93cc97-6286-4358-9513-11d651541f43",
         "url": "https://jobs.ashbyhq.com/humanoid/ad93cc97-6286-4358-9513-11d651541f43",
-        "location": "US, Boston, MA"
+        "location": "US, Boston, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Buyer (FTC)",
@@ -50956,8 +50959,7 @@
         "date": "N/A",
         "id": "google:107267097645458118",
         "url": "https://www.google.com/about/careers/applications/jobs/results/107267097645458118",
-        "location": "Mountain View, CA",
-        "closed": "2026-11-30"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Research Engineer, Robotics, DeepMind",
@@ -72699,6 +72701,13 @@
         "id": "workday:JR00053945",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-United-States-of-America/Advisory-Inspection-Sales-Manager_JR00053945",
         "location": "5 Locations"
+      },
+      {
+        "title": "Inserter-Inserter Team (2nd Shift)",
+        "date": "2026-12-01",
+        "id": "workday:JR00047414",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Inserter-Inserter-Team--2nd-Shift-_JR00047414",
+        "location": "Fort Smith, Arkansas, United States of America"
       }
     ],
     "Teradyne": [
@@ -75394,7 +75403,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1371188855",
         "url": "https://jobs.kuka.com/job/Denver-Pharmacy-Postdoctoral-Fellowship-NY-12421/1371188855/",
-        "location": "Denver"
+        "location": "Denver",
+        "closed": "2026-12-01"
       },
       {
         "title": "Field Service Engineer",
@@ -94449,7 +94459,8 @@
         "date": "2026-10-28",
         "id": "lever:48bc6d00-8668-41e4-803d-22fe7c74fcf8",
         "url": "https://jobs.eu.lever.co/mobileye/48bc6d00-8668-41e4-803d-22fe7c74fcf8",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-01"
       },
       {
         "title": "Product Team Manager",
@@ -124503,7 +124514,8 @@
         "date": "N/A",
         "id": "jibe:10900",
         "url": "https://careers.sig.com/jobs/10900",
-        "location": "Bala Cynwyd (Philadelphia Area), PA"
+        "location": "Bala Cynwyd (Philadelphia Area), PA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Equity Capital Markets Investment Manager",
@@ -130250,21 +130262,24 @@
         "date": "N/A",
         "id": "oraclehcm:180830",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/180830",
-        "location": "West Palm Beach, FL"
+        "location": "West Palm Beach, FL",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | San Francisco | Asset Management, Private Investing | Summer Associate",
         "date": "N/A",
         "id": "oraclehcm:180831",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/180831",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | New York City | Asset Management, Private Investing | Summer Associate",
         "date": "N/A",
         "id": "oraclehcm:180832",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/180832",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | West Palm Beach | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst",
@@ -133045,6 +133060,10 @@
       {
         "title": "\u2b50\ufe0f Blast and Debris Spring Intern",
         "date": "2026-11-30"
+      },
+      {
+        "title": "\u2b50\ufe0f Spring 2027 Intern - Thermal Protection Systems (TPS)",
+        "date": "2026-12-01"
       }
     ],
     "Mercedes Benz": [],
@@ -133526,14 +133545,16 @@
         "date": "N/A",
         "id": "workday:REQ380917",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380917",
-        "location": "Bellevue, Washington"
+        "location": "Bellevue, Washington",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380768",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380768",
-        "location": "Bellevue, Washington"
+        "location": "Bellevue, Washington",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Data Engineering Internship",
@@ -133548,28 +133569,32 @@
         "date": "N/A",
         "id": "workday:REQ380757",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380757",
-        "location": "Bellevue, Washington"
+        "location": "Bellevue, Washington",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380739",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380739",
-        "location": "Overland Park, Kansas"
+        "location": "Overland Park, Kansas",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380734",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380734",
-        "location": "Overland Park, Kansas"
+        "location": "Overland Park, Kansas",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380650",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650",
-        "location": "Atlanta, Georgia"
+        "location": "Atlanta, Georgia",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Digital Marketing Internship",
@@ -138574,7 +138599,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1413787000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Financial-Manager-FPS-MA-02420/1413787000/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Lab Manager",
@@ -142950,17 +142976,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "T-Mobile": {
-      "since": "2026-12-01T07:00-05:00",
-      "keys": [
-        "workday:REQ380650",
-        "workday:REQ380734",
-        "workday:REQ380739",
-        "workday:REQ380757",
-        "workday:REQ380768",
-        "workday:REQ380917"
-      ]
     }
   },
   "checked": {
