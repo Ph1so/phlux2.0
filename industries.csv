@@ -21,7 +21,6 @@ Blue Origin,robotics,adjacent,space_hardware
 Liberty Mutual,quant_finance,none,
 Optiver,quant_finance,none,
 PayPal,fintech,none,
-Wayfair,consumer_internet,none,
 Citadel,quant_finance,none,
 Airbnb,consumer_internet,none,
 Cisco,big_tech,none,
@@ -68,7 +67,6 @@ Boston Scientific,robotics,adjacent,industrial_automation
 Siemens,robotics,adjacent,industrial_automation
 Rockwell Automation,robotics,adjacent,industrial_automation
 Scheider Electric,robotics,adjacent,industrial_automation
-X,big_tech,none,
 Verkada,robotics,adjacent,sensors_silicon
 Neuralink,robotics,core,medical_robotics
 Zipline,robotics,core,defense_autonomy
@@ -158,7 +156,6 @@ Titan Robotics,robotics,core,industrial_field
 Near Earth Autonomy,robotics,core,defense_autonomy
 Skild AI,robotics,adjacent,research_labs
 Aurora Innovation,robotics,core,autonomous_vehicles
-RichTech Robotics,robotics,core,consumer_service
 Tensor Auto,robotics,core,autonomous_vehicles
 Avride,robotics,core,autonomous_vehicles
 May Mobility,robotics,core,autonomous_vehicles
@@ -194,7 +191,6 @@ Phantom AI,robotics,core,autonomous_vehicles
 Neros Technologies,robotics,core,defense_autonomy
 Swarm Aero,robotics,core,defense_autonomy
 Glydways,robotics,core,autonomous_vehicles
-Navier,robotics,core,autonomous_vehicles
 Blue River Technology,robotics,core,industrial_field
 Lodestar,robotics,core,defense_autonomy
 Morsecorp,robotics,core,defense_autonomy
@@ -274,7 +270,6 @@ Dusty Robotics,robotics,core,industrial_field
 Vecna Robotics,robotics,core,warehouse_logistics
 Realtime Robotics,robotics,adjacent,robotics_software
 Anthropic,robotics,adjacent,research_labs
-xAI,robotics,adjacent,research_labs
 Thinking Machines Lab,robotics,adjacent,research_labs
 Bot Auto,robotics,core,autonomous_vehicles
 Slate Auto,robotics,adjacent,ev_automotive

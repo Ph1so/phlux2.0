@@ -104165,14 +104165,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5270906007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270906007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Applied Math",
         "date": "2026-10-27",
         "id": "greenhouse:4925878007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4925878007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Croatian",
@@ -104187,14 +104189,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5227940007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5227940007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Estonian",
         "date": "2026-10-27",
         "id": "greenhouse:5270902007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270902007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Finnish",
@@ -104217,56 +104221,64 @@
         "date": "2026-10-27",
         "id": "greenhouse:5227951007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5227951007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Icelandic",
         "date": "2026-10-27",
         "id": "greenhouse:5270904007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270904007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Latvian",
         "date": "2026-10-27",
         "id": "greenhouse:5270903007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270903007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Legal & Compliance",
         "date": "2026-10-27",
         "id": "greenhouse:4931315007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4931315007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Materials Science",
         "date": "2026-10-27",
         "id": "greenhouse:4925823007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4925823007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Math",
         "date": "2026-10-27",
         "id": "greenhouse:4925859007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4925859007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Oromo",
         "date": "2026-10-27",
         "id": "greenhouse:5270907007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270907007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Physics",
         "date": "2026-10-27",
         "id": "greenhouse:4925832007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4925832007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Portuguese",
@@ -104313,7 +104325,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5017529007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5017529007",
-        "location": "Remote International"
+        "location": "Remote International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor - Yoruba",
@@ -104328,56 +104341,64 @@
         "date": "2026-10-27",
         "id": "greenhouse:5210564007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5210564007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Application Security Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:4559147007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4559147007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Application Security Engineer (X Money)",
         "date": "2026-10-27",
         "id": "greenhouse:5253534007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5253534007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Architect (Data Centers & Workplace) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5260545007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5260545007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Asset Manager (Energy Storage) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5246247007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5246247007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Backend Engineer - API",
         "date": "2026-10-27",
         "id": "greenhouse:5120536007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5120536007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Backend Engineer - Enterprise",
         "date": "2026-10-27",
         "id": "greenhouse:5006477007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5006477007",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-11-30"
       },
       {
         "title": "Barista",
         "date": "2026-10-27",
         "id": "greenhouse:4744227007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4744227007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Carpenter (Construction) - Memphis",
@@ -104392,7 +104413,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5267635007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5267635007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Chiller Technician - Memphis",
@@ -104407,70 +104429,80 @@
         "date": "2026-10-27",
         "id": "greenhouse:5142936007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5142936007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Civil Engineer, SpaceXAI Battery Storage - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5215355007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5215355007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Account Manager",
         "date": "2026-10-27",
         "id": "greenhouse:4940377007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4940377007",
-        "location": "Austin, TX; Los Angeles, CA; New York, NY"
+        "location": "Austin, TX; Los Angeles, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Account Manager, Digital Native & E-commerce",
         "date": "2026-10-27",
         "id": "greenhouse:5243479007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243479007",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Account Manager- SMB",
         "date": "2026-10-27",
         "id": "greenhouse:5221126007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5221126007",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Partner",
         "date": "2026-10-27",
         "id": "greenhouse:5205848007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5205848007",
-        "location": "Los Angeles, CA; New York, NY"
+        "location": "Los Angeles, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Partner, Digital Native & E-commerce",
         "date": "2026-10-27",
         "id": "greenhouse:5246832007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5246832007",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Partner (Dubai)",
         "date": "2026-10-27",
         "id": "greenhouse:5270908007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270908007",
-        "location": "Dubai, UAE"
+        "location": "Dubai, UAE",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Partner - Gaming",
         "date": "2026-10-27",
         "id": "greenhouse:5272020007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5272020007",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-30"
       },
       {
         "title": "Client Partner \u2013 X Ads (SEA)",
         "date": "2026-10-27",
         "id": "greenhouse:5239616007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5239616007",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-30"
       },
       {
         "title": "Combo Welder - Memphis",
@@ -104485,7 +104517,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5256001007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5256001007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Manager, Electrical - Memphis",
@@ -104516,7 +104549,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5261595007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5261595007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Manager, Structural - Memphis",
@@ -104539,7 +104573,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5242789007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5242789007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Superintendent, Electrical - Memphis",
@@ -104578,7 +104613,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5261602007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5261602007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Superintendent, Structural - Memphis",
@@ -104601,14 +104637,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5243286007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243286007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Controls Engineer, Supercomputer Infrastructure - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5229550007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5229550007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Controls Technician - Memphis",
@@ -104623,7 +104661,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5229552007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5229552007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Cook - Memphis",
@@ -104631,7 +104670,8 @@
         "id": "greenhouse:5212987007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5212987007",
         "location": "Memphis, TN",
-        "early": "COOK This is an entry-level line cook position for individuals who are familiar with basic cooking principles and techniques, have a firm understanding of all basic food safety principles, and can identify and use stan\u2026"
+        "early": "COOK This is an entry-level line cook position for individuals who are familiar with basic cooking principles and techniques, have a firm understanding of all basic food safety principles, and can identify and use stan\u2026",
+        "closed": "2026-11-30"
       },
       {
         "title": "Cook (Sushi)",
@@ -104654,21 +104694,24 @@
         "date": "2026-10-27",
         "id": "greenhouse:5170639007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5170639007",
-        "location": "Palo Alto, CA; Austin, TX; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Counsel, Telecommunications (Starlink)",
         "date": "2026-10-27",
         "id": "greenhouse:5254365007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5254365007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Critical Facilities Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5257430007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5257430007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Critical Facilities Engineer - Memphis",
@@ -104689,7 +104732,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5257297007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5257297007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Data Center Manager",
@@ -104708,147 +104752,168 @@
         "date": "2026-10-27",
         "id": "greenhouse:5266499007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5266499007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Data Center Operations Technician",
         "date": "2026-10-27",
         "id": "greenhouse:5085890007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5085890007",
-        "location": "Hillsboro, OR"
+        "location": "Hillsboro, OR",
+        "closed": "2026-11-30"
       },
       {
         "title": "Data Visualization Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5265194007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5265194007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Design Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214350007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214350007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Director, Memphis Power Plant Operations",
         "date": "2026-10-27",
         "id": "greenhouse:5216112007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5216112007",
-        "location": "Southaven, MS"
+        "location": "Southaven, MS",
+        "closed": "2026-11-30"
       },
       {
         "title": "Director of Global Growth Marketing and Sales Enablement",
         "date": "2026-10-27",
         "id": "greenhouse:5239924007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5239924007",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Director, Site Operations",
         "date": "2026-10-27",
         "id": "greenhouse:5238779007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5238779007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Documentation Control Specialist - Infrastructure (Datacenters & Power Plants)",
         "date": "2026-10-27",
         "id": "greenhouse:5150787007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5150787007",
-        "location": "Southaven, MS; Austin, TX; Memphis, TN"
+        "location": "Southaven, MS; Austin, TX; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Driver (CDL) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5243301007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243301007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Driver (CDL) - Memphis (Night Shift)",
         "date": "2026-10-27",
         "id": "greenhouse:5259060007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5259060007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrical Commissioning Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5134220007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5134220007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrical Engineer, Data Center Infrastructure - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5182357007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5182357007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrical Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5136043007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5136043007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrical Engineer (Power Generation) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5244069007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5244069007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrical Reliability Engineer, Data Center Infrastructure - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5189148007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5189148007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrical Technician (Power Generation) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5246016007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5246016007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrician (Construction)",
         "date": "2026-10-27",
         "id": "greenhouse:5215038007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5215038007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrician (Construction) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5142979007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5142979007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Electrician, Operations - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214372007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214372007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Enterprise Commercial Counsel",
         "date": "2026-10-27",
         "id": "greenhouse:5237965007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5237965007",
-        "location": "Palo Alto, CA; Austin, TX; Los Angeles, CA; New York, NY"
+        "location": "Palo Alto, CA; Austin, TX; Los Angeles, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Evaluation Infrastructure",
         "date": "2026-10-27",
         "id": "greenhouse:5252714007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5252714007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Events Lead",
@@ -104887,28 +104952,32 @@
         "date": "2026-10-27",
         "id": "greenhouse:5227980007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5227980007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Engineer, Mechanical (HVAC) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5227977007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5227977007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5227905007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5227905007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Infrastructure Engineer, Data Center Infrastructure - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5182374007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5182374007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Maintenance Assistant - Memphis",
@@ -104916,21 +104985,24 @@
         "id": "greenhouse:4939298007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4939298007",
         "location": "Memphis, TN",
-        "early": "This entry-level role emphasizes hands-on learning, teamwork, and attention to detail in a fast-paced setting."
+        "early": "This entry-level role emphasizes hands-on learning, teamwork, and attention to detail in a fast-paced setting.",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Maintenance Technician - 3rd Shift - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5248831007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5248831007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Maintenance Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5201130007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5201130007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Operations Technician",
@@ -104945,49 +105017,56 @@
         "date": "2026-10-27",
         "id": "greenhouse:5264627007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5264627007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Specialist - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5212253007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5212253007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Facilities Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5212286007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5212286007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Fiber Technician III - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5169674007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5169674007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Fiber Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5148882007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5148882007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Fire Protection Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5201304007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5201304007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Fluids Engineer (Power Generation) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5243284007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243284007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Food Services Specialist (All Shifts) - Memphis",
@@ -104995,70 +105074,80 @@
         "id": "greenhouse:5220531007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5220531007",
         "location": "Memphis, TN",
-        "early": "ALL SHIFTS This is an entry-level opportunity for someone who enjoys a fast-paced environment and a dynamic workload within a large team."
+        "early": "ALL SHIFTS This is an entry-level opportunity for someone who enjoys a fast-paced environment and a dynamic workload within a large team.",
+        "closed": "2026-11-30"
       },
       {
         "title": "Fraud Analyst (Sat-Weds)",
         "date": "2026-10-27",
         "id": "greenhouse:5231579007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5231579007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Head of Financial Crime",
         "date": "2026-10-27",
         "id": "greenhouse:5207615007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5207615007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "High Voltage Electrician (Construction) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5219540007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5219540007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "HR Coordinator",
         "date": "2026-10-27",
         "id": "greenhouse:5259885007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5259885007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Human Data - Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5204819007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5204819007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Human Data Manager",
         "date": "2026-10-27",
         "id": "greenhouse:5210802007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5210802007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "HVAC Supervisor (Chilled Water Systems) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5228819007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5228819007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "HVAC Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5241407007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5241407007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "IAM Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5180827007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5180827007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Industrial Pipefitter - Memphis",
@@ -105081,28 +105170,32 @@
         "date": "2026-10-27",
         "id": "greenhouse:5262880007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5262880007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Seattle, WA"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Infrastructure Security Engineer - London",
         "date": "2026-10-27",
         "id": "greenhouse:5241280007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5241280007",
-        "location": "Dublin, Ireland; London, England, United Kingdom"
+        "location": "Dublin, Ireland; London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Inventory Analyst, Supercomputer Operations - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5216822007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5216822007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Inventory Specialist, Supercomputer Operations - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5215043007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5215043007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Iron Worker (Construction) - Memphis",
@@ -105123,84 +105216,96 @@
         "date": "2026-10-27",
         "id": "greenhouse:5205148007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5205148007",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "IT Systems Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:4871633007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4871633007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Critical Facilities Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5257435007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5257435007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Data Center Technician",
         "date": "2026-10-27",
         "id": "greenhouse:5266497007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5266497007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Electrical Engineer, Facilities Engineering",
         "date": "2026-10-27",
         "id": "greenhouse:5226686007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5226686007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Electrical Reliability Engineer, Data Center Infrastructure",
         "date": "2026-10-27",
         "id": "greenhouse:5226701007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5226701007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Engineer, Battery Storage - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214959007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214959007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Engineer, Data Center - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214918007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214918007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Engineer (Power Generation) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5243282007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243282007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Engineer, Transmission & Distribution - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214945007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214945007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Fiber Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5175158007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5175158007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead, Inventory Specialist - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214262007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214262007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead, Receiving Specialist - Memphis",
@@ -105215,28 +105320,32 @@
         "date": "2026-10-27",
         "id": "greenhouse:5250443007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5250443007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Linux Data Center Operations Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5266491007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5266491007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Machine Learning Engineer, Ads",
         "date": "2026-10-27",
         "id": "greenhouse:4996796007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4996796007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Machine Learning Engineer, Recommendation Systems",
         "date": "2026-10-27",
         "id": "greenhouse:4703144007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4703144007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Critical Facilities Operations - Memphis",
@@ -105251,21 +105360,24 @@
         "date": "2026-10-27",
         "id": "greenhouse:5212039007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5212039007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Data Center Operations",
         "date": "2026-10-27",
         "id": "greenhouse:5206598007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5206598007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Engineering (Power Generation & Utilities) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5243280007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243280007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Facilities Operations - Memphis",
@@ -105280,14 +105392,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5169683007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5169683007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Materials Management - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5239300007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5239300007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Operation & Maintenance (Power Plant) - Memphis",
@@ -105302,63 +105416,72 @@
         "date": "2026-10-27",
         "id": "greenhouse:5266813007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5266813007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Material Handler - Southaven, MS",
         "date": "2026-10-27",
         "id": "greenhouse:5174576007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5174576007",
-        "location": "Southaven, MS"
+        "location": "Southaven, MS",
+        "closed": "2026-11-30"
       },
       {
         "title": "Material Handler - Southaven, MS (2nd Shift)",
         "date": "2026-10-27",
         "id": "greenhouse:5246700007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5246700007",
-        "location": "Southaven, MS"
+        "location": "Southaven, MS",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mechanical Commissioning Lead - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5129306007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5129306007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mechanical Commissioning Technician",
         "date": "2026-10-27",
         "id": "greenhouse:5219754007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5219754007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mechanical Commissioning Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5127519007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5127519007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mechanical Engineer (Data Center Infrastructure)",
         "date": "2026-10-27",
         "id": "greenhouse:5182046007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5182046007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mechanical Engineer (Macrohard/Colossus) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5206940007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5206940007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Medium Voltage Electrician (Construction) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5219541007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5219541007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Medium Voltage Electrician (Service & Repair)",
@@ -105373,7 +105496,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5272706007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5272706007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Member of Technical Staff - Grok Product",
@@ -105444,42 +105568,48 @@
         "date": "2026-10-27",
         "id": "greenhouse:4965893007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4965893007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "ML Infrastructure Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5193037007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5193037007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mobile Android Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:4892323007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4892323007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mobile Android Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5057008007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5057008007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Mobile iOS Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5057013007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5057013007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Network Connectivity Engineer (Fiber Optic Layout)",
         "date": "2026-10-27",
         "id": "greenhouse:5224551007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5224551007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Network Engineer",
@@ -105502,14 +105632,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5214366007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214366007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Network Engineer - ML Infrastructure (High-Speed Interconnects)",
         "date": "2026-10-27",
         "id": "greenhouse:5043570007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5043570007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Network Operations Technician (SpaceXAI / Starlink)",
@@ -105524,56 +105656,64 @@
         "date": "2026-10-27",
         "id": "greenhouse:4800712007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4800712007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Operations Analyst (Power Generation) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5243278007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243278007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Operations Engineer (Construction & Site Efficiency)",
         "date": "2026-10-27",
         "id": "greenhouse:5159251007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5159251007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Operations Engineer (Facilities & Physical Infrastructure)",
         "date": "2026-10-27",
         "id": "greenhouse:5205550007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5205550007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Ops/Build Engineer (Transmission & Distribution) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214352007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214352007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Optical Engineer, Data Center Engineering",
         "date": "2026-10-27",
         "id": "greenhouse:5255811007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255811007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "OSP Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5215570007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5215570007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "OT Network Engineer (Physical Infrastructure)",
         "date": "2026-10-27",
         "id": "greenhouse:5229355007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5229355007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "OT Systems Engineer (Physical Infrastructure)",
@@ -105588,14 +105728,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5243290007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5243290007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Plumber - Memphis (Service and Repair)",
         "date": "2026-10-27",
         "id": "greenhouse:5241381007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5241381007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Plumbing Technician - Memphis",
@@ -105618,21 +105760,24 @@
         "date": "2026-10-27",
         "id": "greenhouse:5213025007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5213025007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Post-Training and RL",
         "date": "2026-10-27",
         "id": "greenhouse:5114737007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5114737007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Power Generation Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:4869805007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4869805007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Power Generation Technician",
@@ -105647,28 +105792,32 @@
         "date": "2026-10-27",
         "id": "greenhouse:5214363007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214363007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Power Systems Engineer, Data Center Infrastructure - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5189147007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5189147007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Process Technician (Fluids) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5244205007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5244205007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Product Counsel",
         "date": "2026-10-27",
         "id": "greenhouse:5149101007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5149101007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Production Coordinator (Logistics)",
@@ -105683,7 +105832,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5178416007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5178416007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Program Manager, Harmful Activity",
@@ -105698,56 +105848,64 @@
         "date": "2026-10-27",
         "id": "greenhouse:5210378007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5210378007",
-        "location": "Palo Alto, CA; Austin, TX; Bastrop, TX; New York, NY"
+        "location": "Palo Alto, CA; Austin, TX; Bastrop, TX; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Project Manager, Construction - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5159174007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5159174007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Project Manager, Facilities Operations - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5249882007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5249882007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Protection & Controls Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5214280007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214280007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Rack Design Engineer (Data Center)",
         "date": "2026-10-27",
         "id": "greenhouse:5255858007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255858007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Receiving Specialist, Supercomputer Operations - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5215034007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5215034007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Recruiting Coordinator",
         "date": "2026-10-27",
         "id": "greenhouse:5077471007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5077471007",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-11-30"
       },
       {
         "title": "Recruiting Coordinator",
         "date": "2026-10-27",
         "id": "greenhouse:5251253007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5251253007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Recruiting Coordinator - Memphis",
@@ -105760,21 +105918,24 @@
         "date": "2026-10-27",
         "id": "greenhouse:5274048007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5274048007",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-11-30"
       },
       {
         "title": "Regulatory Legal Counsel",
         "date": "2026-10-27",
         "id": "greenhouse:5273897007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5273897007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Reliability Engineer (Data Center Infrastructure)",
         "date": "2026-10-27",
         "id": "greenhouse:5184586007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5184586007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Research Analyst",
@@ -105787,28 +105948,32 @@
         "date": "2026-10-27",
         "id": "greenhouse:5271634007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5271634007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Security Engineer - GRC Frameworks & AI Governance",
         "date": "2026-10-27",
         "id": "greenhouse:5007261007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5007261007",
-        "location": "Palo Alto, CA; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Security Engineer - GRC Sales",
         "date": "2026-10-27",
         "id": "greenhouse:5205879007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5205879007",
-        "location": "Palo Alto, CA; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Security Engineer, Kubernetes",
         "date": "2026-10-27",
         "id": "greenhouse:5270340007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5270340007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Agency Development Manager \u2013 Global Brands APAC",
@@ -105823,7 +105988,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5097904007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5097904007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Analyst, Safety Operations (Child Safety)",
@@ -105838,49 +106004,56 @@
         "date": "2026-10-27",
         "id": "greenhouse:5249680007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5249680007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Critical Facilities Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5257417007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5257417007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Data Center Operations Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5051763007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5051763007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Facilities Operations Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5264616007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5264616007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Linux Data Center Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5266461007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5266461007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Medium-Voltage Electrician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5245777007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5245777007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Senior Product Manager, Commerce Platform",
         "date": "2026-10-27",
         "id": "greenhouse:5277343007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5277343007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Shipping Specialist, Supercomputer Operations - Memphis",
@@ -105895,140 +106068,160 @@
         "date": "2026-10-27",
         "id": "greenhouse:5266379007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5266379007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Ads Product",
         "date": "2026-10-27",
         "id": "greenhouse:5152408007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Consumer Subscriptions",
         "date": "2026-10-27",
         "id": "greenhouse:5109691007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5109691007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Data Center - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5209858007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5209858007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Data Platform",
         "date": "2026-10-27",
         "id": "greenhouse:4803862007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4803862007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Evals",
         "date": "2026-10-27",
         "id": "greenhouse:5188230007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5188230007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, iOS",
         "date": "2026-10-27",
         "id": "greenhouse:4985386007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4985386007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Kernels/CUDA (C++)",
         "date": "2026-10-27",
         "id": "greenhouse:5052040007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5052040007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Linux Kernel (C++, C)",
         "date": "2026-10-27",
         "id": "greenhouse:5202187007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5202187007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Media",
         "date": "2026-10-27",
         "id": "greenhouse:4805874007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4805874007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Network (C++)",
         "date": "2026-10-27",
         "id": "greenhouse:5179367007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5179367007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Networking Software and Services",
         "date": "2026-10-27",
         "id": "greenhouse:4946696007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4946696007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Network Software and Services",
         "date": "2026-10-27",
         "id": "greenhouse:5187964007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5187964007",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Observability",
         "date": "2026-10-27",
         "id": "greenhouse:4803905007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4803905007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Observability (Supercompute)",
         "date": "2026-10-27",
         "id": "greenhouse:5271372007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5271372007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Platform Infrastructure (Rust, C++)",
         "date": "2026-10-27",
         "id": "greenhouse:5191142007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5191142007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Platform Security",
         "date": "2026-10-27",
         "id": "greenhouse:4835611007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4835611007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Real-Time Storage",
         "date": "2026-10-27",
         "id": "greenhouse:4805886007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4805886007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, RL Inference",
         "date": "2026-10-27",
         "id": "greenhouse:5180223007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5180223007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, RL Training Framework",
         "date": "2026-10-27",
         "id": "greenhouse:5186992007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5186992007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Search Infrastructure",
@@ -106043,112 +106236,128 @@
         "date": "2026-10-27",
         "id": "greenhouse:5125621007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5125621007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Training/Inference (C++)",
         "date": "2026-10-27",
         "id": "greenhouse:4533894007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4533894007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - Voice Model",
         "date": "2026-10-27",
         "id": "greenhouse:5051966007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5051966007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - X Data Engineering",
         "date": "2026-10-27",
         "id": "greenhouse:5182183007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5182183007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - X Developer Platform",
         "date": "2026-10-27",
         "id": "greenhouse:5204788007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5204788007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer - X Money",
         "date": "2026-10-27",
         "id": "greenhouse:5108231007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5108231007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, X Money",
         "date": "2026-10-27",
         "id": "greenhouse:5107958007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5107958007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sous Chef - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5224784007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5224784007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Spring 2027 Business Operations Internship/Co-op",
         "date": "2026-10-27",
         "id": "greenhouse:5255113007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255113007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Spring 2027 Software Engineering Internship/Co-op",
         "date": "2026-10-27",
         "id": "greenhouse:5252108007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5252108007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Construction Project Manager, Electrical Infrastructure - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5218222007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5218222007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Electrical Commissioning Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5127510007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5127510007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Electrical Construction Project Engineer - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5218218007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5218218007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. IT Data Engineer",
         "date": "2026-10-27",
         "id": "greenhouse:5167318007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5167318007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Manager, Data Center Facilities - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5212192007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5212192007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Manager, Materials Management - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5275741007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5275741007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Manager, Power Plant Operations - Memphis",
@@ -106171,42 +106380,48 @@
         "date": "2026-10-27",
         "id": "greenhouse:5261818007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5261818007",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Security Engineer - GRC Fintech & Financial Services",
         "date": "2026-10-27",
         "id": "greenhouse:5198194007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5198194007",
-        "location": "Palo Alto, CA; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Structural Engineer, Data Centers - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5012694007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5012694007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Business Operations Internship/Co-op",
         "date": "2026-10-27",
         "id": "greenhouse:5255116007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255116007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship/Co-op",
         "date": "2026-10-27",
         "id": "greenhouse:5255111007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255111007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supercompute Operations Engineering",
         "date": "2026-10-27",
         "id": "greenhouse:5273689007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5273689007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supercompute Operations Specialist - Memphis",
@@ -106221,70 +106436,80 @@
         "date": "2026-10-27",
         "id": "greenhouse:5268262007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5268262007",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Critical Facility Operations",
         "date": "2026-10-27",
         "id": "greenhouse:5265155007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5265155007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Data Center Facilities - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5212216007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5212216007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Data Center Operations",
         "date": "2026-10-27",
         "id": "greenhouse:5206597007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5206597007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Electrical Maintenance (Medium Voltage) - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5228822007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5228822007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Facilities - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5201135007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5201135007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Facility Operations - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:4821683007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4821683007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Fiber - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5192318007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5192318007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Fiber - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5257355007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5257355007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Fleet Maintenance",
         "date": "2026-10-27",
         "id": "greenhouse:5272326007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5272326007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Logistics - Memphis",
@@ -106299,14 +106524,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5255793007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255793007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Power Generation - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5248787007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5248787007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Production Coordination (Logistics) - Memphis",
@@ -106329,63 +106556,72 @@
         "date": "2026-10-27",
         "id": "greenhouse:4940364007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4940364007",
-        "location": "Austin, TX; Bastrop, TX"
+        "location": "Austin, TX; Bastrop, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Technical Account Manager",
         "date": "2026-10-27",
         "id": "greenhouse:5191183007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5191183007",
-        "location": "Austin, TX; Bastrop, TX"
+        "location": "Austin, TX; Bastrop, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Technical Recruiter - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5135086007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5135086007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Threat Intelligence Analyst, Threat Disruption",
         "date": "2026-10-27",
         "id": "greenhouse:5216075007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5216075007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Turbine Technician - Memphis",
         "date": "2026-10-27",
         "id": "greenhouse:5244119007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5244119007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Vulnerabilty Analyst",
         "date": "2026-10-27",
         "id": "greenhouse:5248703007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5248703007",
-        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC"
+        "location": "Palo Alto, CA; Austin, TX; New York, NY; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Web Engineer, X",
         "date": "2026-10-27",
         "id": "greenhouse:5063930007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5063930007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Mechanical Engineer - Memphis",
         "date": "2026-10-29",
         "id": "greenhouse:5278993007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5278993007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Analyst, Monetization Operations",
         "date": "2026-10-29",
         "id": "greenhouse:5278701007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5278701007",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "KYC Analyst",
@@ -106393,35 +106629,40 @@
         "id": "greenhouse:5279620007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5279620007",
         "location": "Palo Alto, CA; New York, NY",
-        "early": "Comfortable working a high-volume queue CAMS certification Entry-level candidates with strong analytical skills are welcome COMPENSATION AND BENEFITS: $100,000"
+        "early": "Comfortable working a high-volume queue CAMS certification Entry-level candidates with strong analytical skills are welcome COMPENSATION AND BENEFITS: $100,000",
+        "closed": "2026-11-30"
       },
       {
         "title": "Operation & Maintenance Engineer (Power Plant) - Memphis",
         "date": "2026-10-30",
         "id": "greenhouse:5279894007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5279894007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Superintendent, Fluid/Mechanical - Memphis",
         "date": "2026-10-30",
         "id": "greenhouse:5280771007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5280771007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Instrumentation & Controls Technician (Power Plant) - Memphis",
         "date": "2026-10-30",
         "id": "greenhouse:5280433007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5280433007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Model Engineer, Mid-training",
         "date": "2026-11-02",
         "id": "greenhouse:5280957007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5280957007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Model Engineer, Model Training",
@@ -106436,42 +106677,48 @@
         "date": "2026-11-02",
         "id": "greenhouse:5280958007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5280958007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Dispute Analyst, X Money",
         "date": "2026-11-03",
         "id": "greenhouse:4959599007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/4959599007",
-        "location": "Bastrop, TX"
+        "location": "Bastrop, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Associate Asset Manager - Memphis",
         "date": "2026-11-03",
         "id": "greenhouse:5272719007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5272719007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Business Operations Manager",
         "date": "2026-11-03",
         "id": "greenhouse:5282312007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5282312007",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Manager, Fiber - Memphis",
         "date": "2026-11-04",
         "id": "greenhouse:5283880007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5283880007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Manager, Fluid/Mechanical - Memphis",
         "date": "2026-11-04",
         "id": "greenhouse:5283878007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5283878007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Barista - Memphis",
@@ -106486,28 +106733,32 @@
         "date": "2026-11-04",
         "id": "greenhouse:5194492007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5194492007",
-        "location": "Bastrop, TX"
+        "location": "Bastrop, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Model Engineer, RL Training Framework",
         "date": "2026-11-04",
         "id": "greenhouse:5280951007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5280951007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Software Engineer, Kernels/CUDA (C++)",
         "date": "2026-11-04",
         "id": "greenhouse:5285268007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5285268007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Software Engineer, Linux Kernel",
         "date": "2026-11-04",
         "id": "greenhouse:5285164007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5285164007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Software Engineer, Network (C++)",
@@ -106522,35 +106773,40 @@
         "date": "2026-11-04",
         "id": "greenhouse:5285276007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5285276007",
-        "location": "Palo Alto, CA; Seattle, WA"
+        "location": "Palo Alto, CA; Seattle, WA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Talent Sourcer",
         "date": "2026-11-04",
         "id": "greenhouse:5285000007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5285000007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Mobile iOS Engineer",
         "date": "2026-11-04",
         "id": "greenhouse:5285483007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5285483007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Mobile Android Engineer",
         "date": "2026-11-04",
         "id": "greenhouse:5285490007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5285490007",
-        "location": "Palo Alto, CA; New York, NY"
+        "location": "Palo Alto, CA; New York, NY",
+        "closed": "2026-11-30"
       },
       {
         "title": "Data Center Operations Technician - Memphis",
         "date": "2026-11-05",
         "id": "greenhouse:5286282007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5286282007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Commercial Counsel, Public Sector",
@@ -106565,35 +106821,40 @@
         "date": "2026-11-05",
         "id": "greenhouse:5286889007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5286889007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Manager, Electrical - Mobile Construction",
         "date": "2026-11-05",
         "id": "greenhouse:5283867007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5283867007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Manager, Structural - Mobile Construction",
         "date": "2026-11-05",
         "id": "greenhouse:5283864007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5283864007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Superintendent, Electrical - Mobile Construction",
         "date": "2026-11-05",
         "id": "greenhouse:5279988007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5279988007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Construction Superintendent, Structural - Mobile Construction",
         "date": "2026-11-05",
         "id": "greenhouse:5280765007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5280765007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Model Engineer, Multimodal Understanding",
@@ -106608,14 +106869,16 @@
         "date": "2026-11-06",
         "id": "greenhouse:5286968007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5286968007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Software Engineer, Data Engineering (X)",
         "date": "2026-11-06",
         "id": "greenhouse:5286971007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5286971007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Model Engineer, Imagine",
@@ -106630,7 +106893,8 @@
         "date": "2026-11-06",
         "id": "greenhouse:5286973007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5286973007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Engineer, AI Infrastructure (C++, C)",
@@ -106645,7 +106909,8 @@
         "date": "2026-11-09",
         "id": "greenhouse:5289470007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5289470007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Data Center Operations Technician - Memphis",
@@ -106660,77 +106925,88 @@
         "date": "2026-11-09",
         "id": "greenhouse:5286891007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5286891007",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-11-30"
       },
       {
         "title": "Global Government Affairs Director",
         "date": "2026-11-10",
         "id": "greenhouse:5290235007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5290235007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Hardware Reliability Engineer - Memphis",
         "date": "2026-11-10",
         "id": "greenhouse:5229783007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5229783007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Security Analyst, Third Party Risk Management",
         "date": "2026-11-10",
         "id": "greenhouse:5282197007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5282197007",
-        "location": "Austin, TX; New York, NY; Palo Alto, CA; Washington, DC"
+        "location": "Austin, TX; New York, NY; Palo Alto, CA; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Spanish - Temporary",
         "date": "2026-11-11",
         "id": "greenhouse:5090264007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5090264007",
-        "location": "Remote, International"
+        "location": "Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Chinese - Temporary",
         "date": "2026-11-11",
         "id": "greenhouse:5090180007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5090180007",
-        "location": "Remote, International"
+        "location": "Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Irish - Temporary",
         "date": "2026-11-11",
         "id": "greenhouse:5292792007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5292792007",
-        "location": "Remote, International"
+        "location": "Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Maltese - Temporary",
         "date": "2026-11-11",
         "id": "greenhouse:5292793007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5292793007",
-        "location": "Remote, International"
+        "location": "Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "Government Cloud Security Engineer",
         "date": "2026-11-12",
         "id": "greenhouse:5294116007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5294116007",
-        "location": "Austin, TX; New York, NY; Palo Alto, CA; Washington, DC"
+        "location": "Austin, TX; New York, NY; Palo Alto, CA; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Supervisor, Fire Protection - Memphis",
         "date": "2026-11-13",
         "id": "greenhouse:5294031007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5294031007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Consumer Subscriptions",
         "date": "2026-11-13",
         "id": "greenhouse:5290321007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5290321007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Cook",
@@ -106738,168 +107014,192 @@
         "id": "greenhouse:5214370007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5214370007",
         "location": "Palo Alto, CA",
-        "early": "ABOUT THE ROLE: This is an entry-level line cook position for individuals who are familiar with basic cooking principles and techniques, have a firm understanding of all basic food safety principles, and can identify a\u2026"
+        "early": "ABOUT THE ROLE: This is an entry-level line cook position for individuals who are familiar with basic cooking principles and techniques, have a firm understanding of all basic food safety principles, and can identify a\u2026",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Super Intelligence",
         "date": "2026-11-15",
         "id": "greenhouse:5295932007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5295932007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Starlink Country Growth Director (Japan)",
         "date": "2026-11-16",
         "id": "greenhouse:5295393007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5295393007",
-        "location": "Japan"
+        "location": "Japan",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sales Director, Brazil",
         "date": "2026-11-16",
         "id": "greenhouse:5296414007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5296414007",
-        "location": "Sao Paulo, Brazil"
+        "location": "Sao Paulo, Brazil",
+        "closed": "2026-11-30"
       },
       {
         "title": "Manager, Human Data Operations",
         "date": "2026-11-16",
         "id": "greenhouse:5191800007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5191800007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Software Engineer, Ads Serving",
         "date": "2026-11-16",
         "id": "greenhouse:5297207007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5297207007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Ads Serving",
         "date": "2026-11-16",
         "id": "greenhouse:5297311007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5297311007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Software Engineer, Safety",
         "date": "2026-11-16",
         "id": "greenhouse:5297316007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5297316007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Sr. Software Engineer, Safety",
         "date": "2026-11-16",
         "id": "greenhouse:5297314007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5297314007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Business Operations Analyst (Human Data)",
         "date": "2026-11-17",
         "id": "greenhouse:5216863007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5216863007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Biology - Temporary",
         "date": "2026-11-18",
         "id": "greenhouse:5298891007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5298891007",
-        "location": "Remote, International"
+        "location": "Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Chemistry - Temporary",
         "date": "2026-11-18",
         "id": "greenhouse:5298892007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5298892007",
-        "location": "Remote US; Remote, International"
+        "location": "Remote US; Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "AI Tutor, Medicine - Temporary",
         "date": "2026-11-18",
         "id": "greenhouse:5298893007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5298893007",
-        "location": "Remote US; Remote, International"
+        "location": "Remote US; Remote, International",
+        "closed": "2026-11-30"
       },
       {
         "title": "Content Compliance Analyst",
         "date": "2026-11-18",
         "id": "greenhouse:5299078007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5299078007",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Technical Program Manager, Safety Compliance",
         "date": "2026-11-18",
         "id": "greenhouse:5300875007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5300875007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Infrastructure Security Engineer",
         "date": "2026-11-18",
         "id": "greenhouse:5090998007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5090998007",
-        "location": "Austin, TX; New York, NY; Palo Alto, CA; Seattle, WA; Washington, DC"
+        "location": "Austin, TX; New York, NY; Palo Alto, CA; Seattle, WA; Washington, DC",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Operations Engineer, Construction & Site Efficiency - Memphis",
         "date": "2026-11-20",
         "id": "greenhouse:5303782007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5303782007",
-        "location": "Southaven, MS; Memphis, TN"
+        "location": "Southaven, MS; Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Brand Strategist, Mexico City",
         "date": "2026-11-24",
         "id": "greenhouse:5308291007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5308291007",
-        "location": "Mexico"
+        "location": "Mexico",
+        "closed": "2026-11-30"
       },
       {
         "title": "Global Supervisor, Law Enforcement Response Team",
         "date": "2026-11-24",
         "id": "greenhouse:5308378007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5308378007",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Automation & Controls Engineer, Data Center Facilities",
         "date": "2026-11-24",
         "id": "greenhouse:5308892007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Automation & Controls Engineer, Data Center Facilities",
         "date": "2026-11-24",
         "id": "greenhouse:5301426007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5301426007",
-        "location": "Memphis, TN"
+        "location": "Memphis, TN",
+        "closed": "2026-11-30"
       },
       {
         "title": "Executive Assistant (EMEA/MENA Sales)",
         "date": "2026-11-25",
         "id": "greenhouse:5308347007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007",
-        "location": "London, England, United Kingdom"
+        "location": "London, England, United Kingdom",
+        "closed": "2026-11-30"
       },
       {
         "title": "Lead Software Engineer, X Chat",
         "date": "2026-11-25",
         "id": "greenhouse:5308947007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "Principal Software Engineer, X Chat",
         "date": "2026-11-25",
         "id": "greenhouse:5308958007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       }
     ],
     "Thinking Machines Lab": [
@@ -126104,28 +126404,32 @@
         "date": "N/A",
         "id": "greenhouse:5255113007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255113007",
-        "location": "New York, NY; Palo Alto, CA"
+        "location": "New York, NY; Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Spring 2027 Software Engineering Internship/Co-op",
         "date": "N/A",
         "id": "greenhouse:5252108007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5252108007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Business Operations Internship/Co-op",
         "date": "N/A",
         "id": "greenhouse:5255116007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255116007",
-        "location": "New York, NY; Palo Alto, CA"
+        "location": "New York, NY; Palo Alto, CA",
+        "closed": "2026-11-30"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship/Co-op",
         "date": "N/A",
         "id": "greenhouse:5255111007",
         "url": "https://job-boards.greenhouse.io/xai/jobs/5255111007",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-11-30"
       }
     ],
     "TSMC": [
@@ -142167,7 +142471,6 @@
     "Realtime Robotics": "2026-11-30",
     "John Deere": "2026-11-30",
     "Anthropic": "2026-11-30",
-    "xAI": "2026-11-30",
     "Thinking Machines Lab": "2026-11-30",
     "Bot Auto": "2026-11-30",
     "Slate Auto": "2026-11-30",
@@ -142228,7 +142531,6 @@
     "Databricks": "2026-11-30",
     "Rockwell Automation": "2026-11-30",
     "Siemens": "2026-11-30",
-    "X": "2026-11-30",
     "TSMC": "2026-11-30",
     "Boston Scientific": "2026-11-30",
     "Cloudflare": "2026-11-30",
@@ -142359,14 +142661,6 @@
     "Razer": {
       "since": "2026-11-30",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "xAI": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true"
-    },
-    "X": {
-      "since": "2026-11-30",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true"
     },
     "Rockwell Automation": {
       "since": "2026-11-30",
