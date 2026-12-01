@@ -46271,7 +46271,8 @@
         "date": "N/A",
         "id": "ashby:efdef8c6-ccd6-4721-aeff-e04e63732622",
         "url": "https://jobs.ashbyhq.com/applied/efdef8c6-ccd6-4721-aeff-e04e63732622",
-        "location": "Stockholm +1"
+        "location": "Stockholm +1",
+        "closed": "2026-12-01"
       },
       {
         "title": "Technical Program Manager - Offroad",
@@ -49875,7 +49876,8 @@
         "date": "2026-11-03",
         "id": "ashby:d3d10352-9d7d-4dd5-9a16-685429762ebd",
         "url": "https://jobs.ashbyhq.com/humanoid/d3d10352-9d7d-4dd5-9a16-685429762ebd",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-01"
       },
       {
         "title": "Field Operations Associate",
@@ -52072,6 +52074,13 @@
         "id": "google:91092632792376006",
         "url": "https://www.google.com/about/careers/applications/jobs/results/91092632792376006",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Product Manager, New Verticals, DeepMind",
+        "date": "2026-12-01",
+        "id": "google:123871067281203910",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/123871067281203910",
+        "location": "Mountain View, CA +1"
       }
     ],
     "Wing": [
@@ -64960,8 +64969,7 @@
         "date": "2026-11-12",
         "id": "workday:R-107564",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Schaffhausen-Switzerland/Trainee-Qualittssicherung--QA----Parenterale-Produkte_R-107564",
-        "location": "Schaffhausen, Switzerland",
-        "closed": "2026-11-29"
+        "location": "Schaffhausen, Switzerland"
       },
       {
         "title": "Epidemiology Trainee",
@@ -94040,8 +94048,7 @@
         "date": "2026-10-22",
         "id": "lever:5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
         "url": "https://jobs.eu.lever.co/mobileye/5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-11-29"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "Experienced Software Engineer - Data Systems & Tools",
