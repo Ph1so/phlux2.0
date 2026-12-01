@@ -8010,7 +8010,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8017301003",
         "url": "https://www.zipline.com/open-roles/8017301003?gh_jid=8017301003",
-        "location": "South San Francisco, California, USA"
+        "location": "South San Francisco, California, USA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Data Analytics Intern (Spring 2027)",
@@ -9883,6 +9884,13 @@
         "date": "2026-11-30",
         "id": "lever:6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
         "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+        "location": "Los Altos, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Seedling Foundry Intern, Human-Scale Mobility",
+        "date": "2026-12-01",
+        "id": "lever:ffaf099f-9456-44bb-aa0a-bbacc003e704",
+        "url": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704",
         "location": "Los Altos, CA"
       }
     ],
@@ -11842,6 +11850,13 @@
         "date": "2026-11-26",
         "id": "smartrecruiters:744000163908429",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000163908429",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Product Analytics & Data Science Intern",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164650119",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
         "location": "Sunnyvale, CA"
       }
     ],
@@ -24251,7 +24266,8 @@
         "date": "N/A",
         "id": "lever:bf983498-1063-4c02-8ea6-8f037c2b0c56",
         "url": "https://jobs.lever.co/zoox/bf983498-1063-4c02-8ea6-8f037c2b0c56",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Infrastructure Development Manager",
@@ -24676,7 +24692,8 @@
         "date": "N/A",
         "id": "lever:8321d00e-9e2b-4947-a37e-fdbad7dcd637",
         "url": "https://jobs.lever.co/zoox/8321d00e-9e2b-4947-a37e-fdbad7dcd637",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Plant Issue Resolution Engineer - Electrical Systems",
@@ -27564,7 +27581,8 @@
         "date": "N/A",
         "id": "greenhouse:8196053",
         "url": "https://nuro.ai/careersitem?gh_jid=8196053",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Embedded Software Engineer",
@@ -31920,7 +31938,8 @@
         "date": "N/A",
         "id": "greenhouse:5261363007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261363007?gh_jid=5261363007",
-        "location": "Reston, Virginia, United States"
+        "location": "Reston, Virginia, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "2027 Early Career Electrical Engineer",
@@ -35461,7 +35480,8 @@
         "date": "2026-11-24",
         "id": "greenhouse:5188929007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5188929007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Embedded Software Engineer, RF Software",
@@ -36094,7 +36114,8 @@
         "date": "N/A",
         "id": "greenhouse:8675426002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8675426002?gh_jid=8675426002",
-        "location": "Nashville, TN"
+        "location": "Nashville, TN",
+        "closed": "2026-12-01"
       },
       {
         "title": "Account Manager, Automotive Vertical",
@@ -43375,7 +43396,8 @@
         "date": "N/A",
         "id": "ashby:8b46de7d-06c9-4823-b42e-3b4c7f2ffbaa",
         "url": "https://jobs.ashbyhq.com/wayve/8b46de7d-06c9-4823-b42e-3b4c7f2ffbaa",
-        "location": "Sunnyvale, California USA"
+        "location": "Sunnyvale, California USA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Fleet Service and Maintenance Technician",
@@ -45242,7 +45264,8 @@
         "date": "N/A",
         "id": "ashby:2d428add-0d4c-4bdb-97b5-7b37e91b9526",
         "url": "https://jobs.ashbyhq.com/applied/2d428add-0d4c-4bdb-97b5-7b37e91b9526",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-01"
       },
       {
         "title": "Robotic Software Engineer, Perception",
@@ -58341,7 +58364,8 @@
         "date": "2026-11-10",
         "id": "ashby:5a0a0fe8-f3c2-4a01-8234-bb7b86f79ca9",
         "url": "https://jobs.ashbyhq.com/saronic/5a0a0fe8-f3c2-4a01-8234-bb7b86f79ca9",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-01"
       },
       {
         "title": "Quality Engineer \u2013 Continuous Improvement & Operational Risk",
@@ -58755,6 +58779,13 @@
         "date": "2026-12-01",
         "id": "ashby:4c324c31-3e65-49ee-a7e2-b919e3e63211",
         "url": "https://jobs.ashbyhq.com/saronic/4c324c31-3e65-49ee-a7e2-b919e3e63211",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Senior Software Engineer - Product Platform",
+        "date": "2026-12-01",
+        "id": "ashby:d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
+        "url": "https://jobs.ashbyhq.com/saronic/d2df8a36-c628-4f39-9b18-f1ca9cc603ac",
         "location": "Austin, TX"
       }
     ],
@@ -66992,6 +67023,13 @@
         "id": "workday:R8640",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Senior-System-Test-Engineer_R8640",
         "location": "USA Wilmington, MA - ITC"
+      },
+      {
+        "title": "Project Planner",
+        "date": "2026-12-01",
+        "id": "workday:R8629",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Project-Planner_R8629",
+        "location": "USA Remote & Travel"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -75576,6 +75614,20 @@
         "id": "successfactors:1454904700",
         "url": "https://jobs.teradyne.com/Teradyne/job/Wixom-Electro-mechanical-Assembler-%28Teradyne%2C-Wixom%2C-MI%29-MI/1454904700/",
         "location": "Wixom, MI"
+      },
+      {
+        "title": "Senior Electrical Design Engineer (Compute Test, Arden Hills, MN)",
+        "date": "2026-12-01",
+        "id": "successfactors:1454943300",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Arden-Hills-Senior-Electrical-Design-Engineer-%28Compute-Test%2C-Arden-Hills%2C-MN%29-MN-55112/1454943300/",
+        "location": "Arden Hills, MN"
+      },
+      {
+        "title": "Field Applications Team Leader (SEG; San Jose, CA)",
+        "date": "2026-12-01",
+        "id": "successfactors:1436073800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Field-Applications-Team-Leader-%28SEG-San-Jose%2C-CA%29-CA-95101/1436073800/",
+        "location": "San Jose, CA"
       }
     ],
     "KUKA": [
@@ -83792,8 +83844,7 @@
         "date": "2026-10-22",
         "id": "greenhouse:4987733101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=4987733101&gh_jid=4987733101",
-        "location": "Hatfield, United Kingdom",
-        "closed": "2026-11-03"
+        "location": "Hatfield, United Kingdom"
       },
       {
         "title": "Senior Director Of Sales",
@@ -95595,7 +95646,8 @@
         "title": "\u2b50\ufe0f Systems Engineer (Modeling & Simulation) - Intern",
         "date": "2026-10-22",
         "id": "eightfold:996477362267",
-        "closed": "N/A"
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257710",
+        "location": "Moorestown, NJ"
       },
       {
         "title": "\u2b50\ufe0f IT Intern",
@@ -97400,6 +97452,20 @@
         "id": "eightfold:996478092398",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
         "location": "Liverpool, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Engineer (Integration & Test) - Intern",
+        "date": "2026-12-01",
+        "id": "eightfold:996478257280",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257280",
+        "location": "Moorestown, NJ"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Engineer (Design) - Intern",
+        "date": "2026-12-01",
+        "id": "eightfold:996478247197",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247197",
+        "location": "Moorestown, NJ"
       }
     ],
     "Vecna Robotics": [
@@ -104731,8 +104797,7 @@
         "date": "2026-11-20",
         "id": "greenhouse:5480893008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480893008",
-        "location": "San Francisco, CA | New York City, NY",
-        "closed": "2026-12-01"
+        "location": "San Francisco, CA | New York City, NY"
       },
       {
         "title": "Strategic Account Executive, Hedge Funds",
@@ -104964,6 +105029,13 @@
         "id": "greenhouse:5446607008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446607008",
         "location": "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC"
+      },
+      {
+        "title": "Content Marketing Manager, Enterprise",
+        "date": "2026-12-01",
+        "id": "greenhouse:5497268008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497268008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -108893,7 +108965,8 @@
         "date": "2026-10-27",
         "id": "workday:JR101564",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Manufacturing-Site/Controls-Engineer---Body_JR101564",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-01"
       },
       {
         "title": "Culinary Manager",
@@ -109382,7 +109455,8 @@
         "date": "2026-10-27",
         "id": "workday:JR101114",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Central-Facilities-Training-Coordinator_JR101114",
-        "location": "Warsaw, Indiana"
+        "location": "Warsaw, Indiana",
+        "closed": "2026-12-01"
       },
       {
         "title": "Plant Manager - Crew B",
@@ -111582,6 +111656,13 @@
         "id": "workday:R52294",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Jefferson-City-Tennessee-United-States/Welder-Apprentice_R52294",
         "location": "Jefferson City, Tennessee, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Welding Co-op \u2013 Earn While You Learn!",
+        "date": "2026-12-01",
+        "id": "workday:R52395",
+        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Murfreesboro-Tennessee-United-States/Welding-Co-op---Earn-While-You-Learn-_R52395",
+        "location": "Murfreesboro, Tennessee, United States"
       }
     ],
     "General Robotics": [
@@ -121297,6 +121378,13 @@
         "id": "talentbrew:25147",
         "url": "https://jobs.intuit.com/job/toronto/winter-2027-product-design-co-op-intuit-design-system-8-months/27595/103274381168",
         "location": "Toronto, Canada"
+      },
+      {
+        "title": "SWE 1 Mobile Developer (Native iOS)",
+        "date": "2026-12-01",
+        "id": "talentbrew:25341",
+        "url": "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704",
+        "location": "Toronto, Canada"
       }
     ],
     "Nokia": [
@@ -124122,6 +124210,13 @@
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345686",
         "location": "Austin, TX",
         "closed": "2026-11-16"
+      },
+      {
+        "title": "Oracle Cloud Sales Development Representative - March 2027",
+        "date": "2026-12-01",
+        "id": "oraclehcm:352218",
+        "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352218",
+        "location": "Nashville, TN +1"
       }
     ],
     "Susquehanna": [
@@ -127788,8 +127883,7 @@
         "date": "2026-11-30",
         "id": "eightfold:563602813783098",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813783098",
-        "location": "Arden Hills, MN",
-        "closed": "2026-11-30"
+        "location": "Arden Hills, MN"
       },
       {
         "title": "\u2b50\ufe0f Commercial Sales & Marketing Intern - Endoscopy",
@@ -128339,6 +128433,13 @@
         "id": "jibe:143278",
         "url": "https://careers.se.com/global/jobs/143278",
         "location": "Boston, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Specialist Intern",
+        "date": "2026-12-01",
+        "id": "jibe:140625",
+        "url": "https://careers.se.com/global/jobs/140625",
+        "location": "Seattle, WA +2"
       }
     ],
     "Roku": [
@@ -130299,6 +130400,13 @@
         "id": "talentbrew:103741798672",
         "url": "https://www.disneycareers.com/en/job/the-woodlands/media-engineering-intern/391/103741798672",
         "location": "The Woodlands, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Intern, Summer 2027",
+        "date": "2026-12-01",
+        "id": "talentbrew:104046887328",
+        "url": "https://www.disneycareers.com/en/job/orlando/software-engineering-intern-summer-2027/391/104046887328",
+        "location": "Orlando, FL +1"
       }
     ],
     "Goldman Sachs": [
@@ -134291,6 +134399,13 @@
         "id": "workday:REQ380868",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Unleashed-Fellowship_REQ380868",
         "location": "Bellevue, Washington"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship",
+        "date": "2026-12-01",
+        "id": "workday:REQ384368",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368",
+        "location": "Atlanta, Georgia"
       }
     ],
     "Akuna Capital": [
@@ -135069,7 +135184,8 @@
         "date": "2026-11-24",
         "id": "workday:JR003188",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/HWIL---Real-Time-Simulation-Intern--Summer-2027-_JR003188",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Simulation Engineering Intern (Summer 2027)",
@@ -136893,7 +137009,8 @@
         "date": "N/A",
         "id": "pinpoint:581796",
         "url": "https://impulsespace.pinpointhq.com/en/postings/8dee4a6c-d186-436d-b2a5-6f6433e71e91",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Network Engineer (Corporate IT)",
@@ -137387,6 +137504,13 @@
         "date": "2026-12-01",
         "id": "pinpoint:629342",
         "url": "https://impulsespace.pinpointhq.com/en/postings/605aa390-d444-46d8-8879-426624d249cb",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "IT Systems Administrator",
+        "date": "2026-12-01",
+        "id": "pinpoint:629363",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/f0dbfca9-cad0-49c0-873b-995a8ab4ecaa",
         "location": "Redondo Beach, CA"
       }
     ],
@@ -140003,7 +140127,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1450514900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Energy-Manager-MA-02420/1450514900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Cyber Resilience and Operations Researcher: Technical Staff",
@@ -140768,6 +140893,27 @@
         "date": "2026-12-01",
         "id": "successfactors:1454904200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-Senior-Electronics-Engineer-MA-02420/1454904200/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Associate Staff 3/4 - Straylight Analysis",
+        "date": "2026-12-01",
+        "id": "successfactors:1454934700",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-34-Straylight-Analysis-MA-02420/1454934700/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Technical Staff 5/6 - Optical Engineering (Lens Design and Straylight Analysis)",
+        "date": "2026-12-01",
+        "id": "successfactors:1454929000",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-Optical-Engineering-%28Lens-Design-and-Straylight-Analysis%29-MA-02420/1454929000/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Technical Staff 5/6 - Digital Engineering Lead",
+        "date": "2026-12-01",
+        "id": "successfactors:1454941500",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-Digital-Engineering-Lead-MA-02420/1454941500/",
         "location": "Lexington, MA"
       }
     ],
@@ -146258,6 +146404,34 @@
     "Amazon Robotics": {
       "since": "2026-12-01",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
+    },
+    "Nvidia": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     }
   },
   "closures_untracked": {
