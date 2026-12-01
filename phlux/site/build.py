@@ -59,6 +59,11 @@ NEW_GRAD_SINCE = date(2026, 11, 6)
 # A past season with fewer dated internships than this is too thin to show
 # (Summer 2025: tracking began in June 2025, so it is nearly all backlog).
 PAST_MIN_DATED = 200
+# The All jobs tab's other postings (~12k, about as big as the rest of the
+# page) sit in this file beside the page, fetched only when the tab opens.
+JOBS_FILE = "jobs.json"
+# Their fields: no map, season or degree, which full-time roles don't have.
+OTHER_FIELDS = ["company", "title", "url", "location", "found", "closed", "field"]
 
 # The document around template.html for the site; artifact previews get the
 # same reset from claude.ai.
@@ -145,6 +150,17 @@ def new_grad_rows(name: str, entries: Iterable[Any], today: date) -> List[Dict[s
         elif entry.get("early") and not is_senior_title(title):
             rows.append({**_row(name, entry, title), "early": entry["early"]})
     return rows
+
+
+def other_rows(name: str, entries: Iterable[Any], today: date) -> List[Dict[str, Any]]:
+    """Return the site's rows for one company's other stored postings.
+
+    Everything open or closed lately that is neither an internship nor a
+    new-grad role (:func:`new_grad_rows`), so the All jobs tab, which adds
+    those two lists, shows each posting once.
+    """
+    return [_row(name, e, e["title"].strip()) for e in entries
+            if _listed(e, today) and not e["title"].startswith(STAR) and not new_grad_rows(name, [e], today)]
 
 
 def season_window(cycle: int) -> tuple[date, date]:
@@ -310,10 +326,32 @@ def build_payload(
             "since": max(STORAGE.epoch_start, NEW_GRAD_SINCE).isoformat(),
             "postings": columns(new_grad),
         },
+        # The All jobs tab's other postings (see other_jobs), fetched when it
+        # opens; the build time in the URL keeps a cached copy from pairing
+        # with a newer page, whose company numbers may differ.
+        "allJobs": {"src": f"{JOBS_FILE}?v={now:%Y%m%d%H%M}"},
         "past": past_seasons(history, index, cycle),
         "map": {"width": geo.WIDTH, "height": geo.HEIGHT, "states": state_paths, "names": STATES,
                 "towns": mapper.towns} if mapper else None,
     }
+
+
+def other_jobs(storage: Dict[str, Any], companies: List[Company], today: date) -> Dict[str, Any]:
+    """Return :data:`JOBS_FILE`'s contents: every company's :func:`other_rows`.
+
+    Companies are numbered by their place in *companies*, as on the page.
+    """
+    stored = storage.get("companies", {})
+    postings = []
+    for i, company in enumerate(companies):
+        for r in other_rows(company.name, stored.get(company.name, []), today):
+            postings.append([i if f == "company" else r[f] for f in OTHER_FIELDS])
+    return {"fields": OTHER_FIELDS, "postings": postings}
+
+
+def _json(value: Any) -> str:
+    # NaN (pandas' missing value) isn't JSON: the page would fail to load.
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
 
 
 def render(payload: Dict[str, Any], template: str, document: bool = True) -> str:
@@ -324,9 +362,8 @@ def render(payload: Dict[str, Any], template: str, document: bool = True) -> str
     """
     if DATA_MARKER not in template:
         raise ValueError(f"template has no {DATA_MARKER} marker")
-    # A literal "</script>" in a title would close the data block early, and
-    # NaN (pandas' missing value) isn't JSON: the page would fail to load.
-    data = json.dumps(payload, ensure_ascii=False, separators=(",", ":"), allow_nan=False).replace("</", "<\\/")
+    # A literal "</script>" in a title would close the data block early.
+    data = _json(payload).replace("</", "<\\/")
     body = template.replace(DATA_MARKER, data)
     return DOCUMENT.format(body=body) if document else body
 
@@ -360,9 +397,12 @@ def build_site(out_dir: Path, now: Optional[datetime] = None, document: bool = T
     payload = build_payload(storage, companies, forecasts, load_industries(), icons, now, history,
                             Gazetteer(geo.load_places()), geo.load_states(),
                             listed=[c.name for c in listed] if listed is not None else None)
+    jobs = other_jobs(storage, companies, now.date())
     out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / JOBS_FILE).write_text(_json(jobs), encoding="utf-8")
     path = out_dir / "index.html"
     path.write_text(render(payload, TEMPLATE.read_text(encoding="utf-8"), document), encoding="utf-8")
-    logger.info("wrote %s: %d companies, %d internships, %d new-grad roles", path, len(payload["companies"]),
-                len(payload["postings"]), len(payload["newGrad"]["postings"]))
+    logger.info("wrote %s: %d companies, %d internships, %d new-grad roles, %d other jobs", path,
+                len(payload["companies"]), len(payload["postings"]), len(payload["newGrad"]["postings"]),
+                len(jobs["postings"]))
     return path

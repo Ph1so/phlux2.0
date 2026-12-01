@@ -5,7 +5,8 @@ from datetime import date, datetime
 import pytest
 
 from phlux.models import Company
-from phlux.site.build import TEMPLATE, build_payload, internship_rows, new_grad_rows, render
+from phlux.site.build import (OTHER_FIELDS, TEMPLATE, build_payload, internship_rows, new_grad_rows, other_jobs,
+                              other_rows, render)
 from phlux.site.forecast import SOON, Forecast, Opening
 
 TODAY = date(2026, 11, 1)
@@ -63,6 +64,42 @@ class TestNewGradRows:
         ]
         rows = new_grad_rows("Acme", entries, TODAY)
         assert [(r["title"], r["early"]) for r in rows] == [("Controls Engineer", line)]
+
+
+class TestOtherRows:
+    ENTRIES = [
+        {"title": "⭐️ Robotics Intern", "date": "2026-10-20"},  # internship
+        {"title": "Software Engineer - New Grad (2027)", "date": "2026-10-20"},  # new grad
+        {"title": "Controls Engineer", "date": "2026-10-20", "early": "New grads welcome."},  # new grad by description
+        {"title": "Senior Perception Engineer", "date": "2026-10-21", "url": "https://jobs.example/3",
+         "location": "Boston, MA"},
+        {"title": "Account Executive ", "date": "N/A", "closed": "2026-10-25"},
+        {"title": "Old Recruiter", "date": "2026-09-01", "closed": "2026-09-15"},  # closed long ago
+        "Legacy string",
+    ]
+
+    def test_keeps_everything_that_is_neither_internship_nor_new_grad(self):
+        rows = other_rows("Acme", self.ENTRIES, TODAY)
+        assert [(r["title"], r["found"], r["closed"]) for r in rows] == [
+            ("Senior Perception Engineer", "2026-10-21", ""),
+            ("Account Executive", "", "2026-10-25"),
+        ]
+        assert rows[0]["url"] == "https://jobs.example/3" and rows[0]["location"] == "Boston, MA"
+
+    def test_with_the_other_two_lists_each_posting_shows_once(self):
+        shown = (internship_rows("Acme", self.ENTRIES, TODAY) + new_grad_rows("Acme", self.ENTRIES, TODAY)
+                 + other_rows("Acme", self.ENTRIES, TODAY))
+        assert len(shown) == 5
+
+    def test_jobs_file_numbers_companies_like_the_page(self):
+        storage = {"companies": {"Beta": [{"title": "Sales Lead", "date": "2026-10-30"}],
+                                 "Gone Co": [{"title": "Analyst", "date": "2026-10-30"}]}}
+        companies = [Company("Acme", "https://a", "@lever"), Company("Beta", "https://b", "@lever")]
+        jobs = other_jobs(storage, companies, TODAY)
+        assert jobs["fields"] == OTHER_FIELDS
+        assert [dict(zip(OTHER_FIELDS, r)) for r in jobs["postings"]] == [
+            {"company": 1, "title": "Sales Lead", "url": "", "location": "", "found": "2026-10-30", "closed": "",
+             "field": "business"}]
 
 
 class TestBuildPayload:
@@ -127,6 +164,9 @@ class TestBuildPayload:
         assert posting["title"] == "Controls Engineer, Early Career"
         assert posting["found"] == "2026-10-31"
         assert payload["newGrad"]["since"] >= payload["seasonStart"]
+
+    def test_all_jobs_file_is_named_with_the_build_time(self):
+        assert self.payload()["allJobs"] == {"src": "jobs.json?v=202611011705"}
 
 
 class TestMapData:

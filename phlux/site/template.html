@@ -286,7 +286,7 @@ th:last-child, td:last-child { padding-right: 18px; text-align: right; }
 .role .t { font-weight: 500; color: var(--text); text-decoration: none; }
 .role a.t:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
 .role .chips { display: flex; flex-wrap: wrap; gap: 5px; }
-.chip.from-desc { background: var(--blue-soft); color: var(--blue); border-color: transparent; }
+.chip.from-desc, .chip.kind { background: var(--blue-soft); color: var(--blue); border-color: transparent; }
 .role .why { margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--text-2); max-width: 62ch; }
 .loc { color: var(--text-2); font-size: 13px; }
 .posted { white-space: nowrap; }
@@ -500,11 +500,13 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     <h1 id="intro-title">Internships</h1>
     <p id="intro-interns">Every internship at <span id="n-companies">the</span> <span class="scope-robotics">robotics </span>companies we track, read straight from their own job boards every hour, with a forecast of who opens next.</p>
     <p id="intro-newgrad" hidden>Every new grad and early career engineering, robotics and AI/ML role at <span id="ng-companies">the</span> <span class="scope-robotics">robotics </span>companies we track, read straight from their own job boards every hour.</p>
+    <p id="intro-all" hidden>Every job the bot reads at <span id="all-companies">the</span> <span class="scope-robotics">robotics </span>companies we track: internships, new grad roles and everything else, straight from their own job boards every hour.</p>
   </section>
 
   <nav class="tabs" aria-label="Season">
     <a class="tab" href="#now" id="tab-now" aria-current="page">This season</a>
     <a class="tab" href="#new-grad" id="tab-newgrad">New grad</a>
+    <a class="tab" href="#all-jobs" id="tab-all">All jobs</a>
     <a class="tab" href="#past" id="tab-past">Past seasons</a>
   </nav>
 
@@ -673,6 +675,53 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   </section>
   </div>
 
+  <div class="view" id="view-all" hidden>
+  <section class="stats" aria-label="All jobs summary">
+    <div class="stat"><span class="k">Open jobs</span><span class="v" id="a-open">–</span><span class="s" id="a-open-sub"></span></div>
+    <div class="stat"><span class="k">New this week</span><span class="v" id="a-new">–</span><span class="s" id="a-new-sub"></span></div>
+    <div class="stat"><span class="k">Hiring now</span><span class="v" id="a-hiring">–</span><span class="s" id="a-hiring-sub"></span></div>
+    <div class="stat"><span class="k">Most jobs</span><span class="v" id="a-top">–</span><span class="s" id="a-top-sub"></span></div>
+  </section>
+
+  <section class="card" id="all-jobs-list" aria-labelledby="all-title">
+    <div class="card-head">
+      <div>
+        <h2 id="all-title">All jobs</h2>
+        <div class="sub">Every posting on the boards we read. A few very large boards are searched for internships and early career roles only, so their other jobs aren't here.</div>
+      </div>
+      <div class="sub" id="all-count" aria-live="polite"></div>
+    </div>
+    <form class="filters" id="all-filters" role="search">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input type="search" id="all-q" placeholder="Search jobs, companies or places" autocomplete="off" aria-label="Search all jobs">
+      </label>
+      <div class="seg" role="group" aria-label="Status" id="all-status">
+        <button type="button" data-v="open" aria-pressed="true">Open</button>
+        <button type="button" data-v="new" aria-pressed="false">New</button>
+        <button type="button" data-v="closed" aria-pressed="false">Closed</button>
+      </div>
+      <select class="pick" id="all-kind" aria-label="Kind">
+        <option value="">Any kind</option>
+        <option value="intern">Internships</option>
+        <option value="newgrad">New grad</option>
+        <option value="other">Everything else</option>
+      </select>
+      <select class="pick" id="all-segment" aria-label="Segment"><option value="">All segments</option></select>
+      <select class="pick" id="all-field" aria-label="Field"><option value="">All fields</option></select>
+    </form>
+    <div class="active" id="all-active" hidden></div>
+    <div class="table-wrap">
+      <table class="stack" id="all-board" hidden>
+        <thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Posted</th></tr></thead>
+        <tbody id="all-rows"></tbody>
+      </table>
+    </div>
+    <p class="none" id="all-none" hidden>No jobs match these filters.</p>
+    <div class="table-foot" id="all-more-row" hidden><button class="btn" type="button" id="all-more">Show more</button></div>
+  </section>
+  </div>
+
   <div class="view" id="view-past" hidden>
     <section class="past-head">
       <div>
@@ -740,7 +789,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   <footer class="notes">
     <div>
       <h3>Where this comes from</h3>
-      <p>A bot reads each company's own job board every hour, mostly through the public APIs behind Greenhouse, Lever, Ashby, Workday and similar systems. Internships are titles that say intern, co-op or student. New grad roles are engineering, robotics and AI/ML titles that say new grad, early career, entry level, junior or university graduate, plus roles whose descriptions welcome recent graduates or ask for 0 years of experience.</p>
+      <p>A bot reads each company's own job board every hour, mostly through the public APIs behind Greenhouse, Lever, Ashby, Workday and similar systems. Internships are titles that say intern, co-op or student. New grad roles are engineering, robotics and AI/ML titles that say new grad, early career, entry level, junior or university graduate, plus roles whose descriptions welcome recent graduates or ask for 0 years of experience. All jobs lists everything else the bot reads too.</p>
     </div>
     <div>
       <h3>How forecasts work</h3>
@@ -783,28 +832,32 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     design: "Design", business: "Business", quant_finance: "Quant", other: "Other"
   };
   var DEGREES = { bachelors: "Bachelor's", masters: "Master's", phd: "PhD" };
+  var KINDS = { intern: "Internship", newgrad: "New grad" };
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   // ── Data ──────────────────────────────────────────────────────────────
   var companies = DATA.companies.map(function (c) { c.open = 0; c.fresh = 0; return c; });
   var F = {};
   DATA.fields.forEach(function (f, i) { F[f] = i; });
-  function toPosting(r) {
-    var c = companies[r[F.company]];
+  // *kind* is "intern", "newgrad" or "other"; *f* maps field names to columns
+  // when the rows have their own fields (the All jobs file's).
+  function toPosting(r, kind, f) {
+    f = f || F;
+    var at = function (name, none) { return f[name] !== undefined && r[f[name]] ? r[f[name]] : none; };
+    var c = companies[r[f.company]];
     var p = {
-      company: c, title: r[F.title], url: r[F.url], location: r[F.location],
-      found: r[F.found] ? parseDay(r[F.found]) : null, closed: r[F.closed],
-      season: r[F.season], year: r[F.year], degree: r[F.degree], field: r[F.field],
-      where: (F.where !== undefined && r[F.where]) || [],
-      early: (F.early !== undefined && r[F.early]) || ""
+      company: c, title: r[f.title], url: at("url", ""), location: at("location", ""),
+      found: r[f.found] ? parseDay(r[f.found]) : null, closed: at("closed", ""),
+      season: at("season", ""), year: at("year", 0), degree: at("degree", ""), field: at("field", ""),
+      where: at("where", []), early: at("early", ""), kind: kind
     };
     p.closedDay = p.closed && p.closed !== "N/A" ? parseDay(p.closed) : null;
     p.isNew = !p.closed && p.found !== null && daysFrom(p.found) >= -7;
-    p.key = r[F.company] + "|" + p.title.toLowerCase();
+    p.key = r[f.company] + "|" + p.title.toLowerCase();
     p.haystack = (p.title + " " + c.name + " " + p.location).toLowerCase();
     return p;
   }
-  var postings = DATA.postings.map(toPosting);
+  var postings = DATA.postings.map(function (r) { return toPosting(r, "intern"); });
   // A role is a title at a company: the same internship posted in several
   // cities is one role. Companies count roles, not postings.
   (function () {
@@ -816,7 +869,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   })();
   // New grad roles: the same fields as internships, shown on their own tab.
   var NG = DATA.newGrad || { since: DATA.seasonStart, postings: [] };
-  var ngPostings = NG.postings.map(toPosting);
+  var ngPostings = NG.postings.map(function (r) { return toPosting(r, "newgrad"); });
   var MAP = DATA.map;
   var TOWNS = MAP ? MAP.towns : [];
   // The states a posting is in, through its towns or bare state codes.
@@ -1077,6 +1130,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     var c = p.company;
     if (!inScope(c) || (s.company && c !== s.company)) return false;
     if (!anyPlace && s.place && !inPlace(p, s.place)) return false;
+    if (s.kind && p.kind !== s.kind) return false;
     if (s.status === "open" && p.closed) return false;
     if (s.status === "new" && !p.isNew) return false;
     if (s.status === "closed" && !p.closedDay) return false;
@@ -1137,8 +1191,9 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     td.appendChild(details);
     return td;
   }
-  // *since* is the day undated roles were already open by; *pick* filters the board by a company.
-  function row(r, since, pick) {
+  // *since* is the day undated roles were already open by; *pick* filters the board by a company;
+  // *kinds* marks internships and new grad roles, for a board that mixes them with other jobs.
+  function row(r, since, pick, kinds) {
     var p = r.first;
     var tr = el("tr", r.closed ? "is-closed" : "");
     tr.appendChild(companyCell(r.company, pick));
@@ -1146,6 +1201,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     var box = el("div", "role");
     box.appendChild(p.url ? link(p.url, "t", r.title) : el("span", "t", r.title));
     var chips = el("div", "chips");
+    if (kinds && KINDS[p.kind]) chips.appendChild(el("span", "chip kind", KINDS[p.kind]));
     [seasonLabel(p.season, p.year), DEGREES[p.degree], FIELDS[p.field]].forEach(function (t) {
       if (t && t !== "Other") chips.appendChild(el("span", "chip", t));
     });
@@ -1348,9 +1404,10 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     renderNewGrad();
     $("new-grad-roles").scrollIntoView({ behavior: "smooth", block: "start" });
   }
-  function renderNewGrad() {
+  // The four headline figures over *list* (the New grad tab's "g-…", All jobs' "a-…").
+  function paintRoleStats(prefix, list) {
     var scoped = companies.filter(inScope);
-    var open = groupRoles(ngPostings.filter(function (p) { return !p.closed && inScope(p.company); }));
+    var open = groupRoles(list.filter(function (p) { return !p.closed && inScope(p.company); }));
     var byCompany = function (roles) {
       var n = {};
       roles.forEach(function (r) { n[r.company.name] = (n[r.company.name] || 0) + 1; });
@@ -1359,42 +1416,101 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     };
     var hiring = byCompany(open), fresh = byCompany(open.filter(function (r) { return r.isNew; }));
     var names = function (list) { return list.slice(0, 2).map(function (x) { return x.name; }).join(", "); };
-    $("ng-companies").textContent = String(scoped.length);
-    $("g-open").textContent = open.length.toLocaleString("en-US");
-    $("g-open-sub").textContent = "at " + plural(hiring.length, "company", "companies");
-    $("g-new").textContent = fresh.reduce(function (t, x) { return t + x.n; }, 0).toLocaleString("en-US");
-    $("g-new-sub").textContent = fresh.length ? "Most from " + names(fresh) : "None this week";
-    $("g-hiring").textContent = String(hiring.length);
-    $("g-hiring-sub").textContent = "of " + plural(scoped.length, "company", "companies") + " tracked";
-    $("g-top").textContent = hiring.length ? String(hiring[0].n) : "–";
-    $("g-top-sub").textContent = hiring.length ? "at " + hiring[0].name + (hiring[1] ? ", then " + hiring[1].name : "") : "";
-
-    var box = $("ng-active");
+    $(prefix + "-open").textContent = open.length.toLocaleString("en-US");
+    $(prefix + "-open-sub").textContent = "at " + plural(hiring.length, "company", "companies");
+    $(prefix + "-new").textContent = fresh.reduce(function (t, x) { return t + x.n; }, 0).toLocaleString("en-US");
+    $(prefix + "-new-sub").textContent = fresh.length ? "Most from " + names(fresh) : "None this week";
+    $(prefix + "-hiring").textContent = String(hiring.length);
+    $(prefix + "-hiring-sub").textContent = "of " + plural(scoped.length, "company", "companies") + " tracked";
+    $(prefix + "-top").textContent = hiring.length ? hiring[0].n.toLocaleString("en-US") : "–";
+    $(prefix + "-top-sub").textContent = hiring.length ? "at " + hiring[0].name + (hiring[1] ? ", then " + hiring[1].name : "") : "";
+    return scoped.length;
+  }
+  // A board of roles under the stats. *s* holds its filters, *list* its
+  // postings, *pickers* the filter menus to mark when set, *since(r)* the day
+  // an undated role was open by; *pick* filters by a company and *redraw*
+  // repaints the board. *kinds* marks internships and new grad roles.
+  function paintBoard(prefix, s, list, pickers, since, pick, redraw, kinds) {
+    var box = $(prefix + "-active");
     box.textContent = "";
-    box.hidden = !ng.company;
-    if (ng.company) {
-      var chip = el("button", "tag-btn", ng.company.name + "  ×");
+    box.hidden = !s.company;
+    if (s.company) {
+      var chip = el("button", "tag-btn", s.company.name + "  ×");
       chip.type = "button";
-      chip.setAttribute("aria-label", "Stop filtering by " + ng.company.name);
-      chip.addEventListener("click", function () { ng.company = null; ng.shown = PAGE; renderNewGrad(); });
+      chip.setAttribute("aria-label", "Stop filtering by " + s.company.name);
+      chip.addEventListener("click", function () { s.company = null; s.shown = PAGE; redraw(); });
       box.appendChild(chip);
     }
-    ["segment", "field", "degree"].forEach(function (k) { $("ng-" + k).classList.toggle("set", !!ng[k]); });
-    var matching = ngPostings.filter(function (p) { return matches(p, false, ng); });
-    var hits = groupRoles(matching).sort(orderFor(ng));
-    var body = $("ng-rows");
+    pickers.forEach(function (k) { $(prefix + "-" + k).classList.toggle("set", !!s[k]); });
+    var matching = list.filter(function (p) { return matches(p, false, s); });
+    var hits = groupRoles(matching).sort(orderFor(s));
+    var body = $(prefix + "-rows");
     body.textContent = "";
-    hits.slice(0, ng.shown).forEach(function (r) { body.appendChild(row(r, NG.since, pickNgCompany)); });
-    $("ng-board").hidden = !hits.length;
-    $("ng-none").hidden = hits.length > 0;
-    $("ng-more-row").hidden = hits.length <= ng.shown;
-    $("ng-more").textContent = "Show " + Math.min(PAGE, hits.length - ng.shown) + " more";
-    var noun = { open: "open", "new": "new this week", closed: "closed in the last " + DATA.recentDays + " days" }[ng.status];
-    var count = $("ng-count");
+    hits.slice(0, s.shown).forEach(function (r) { body.appendChild(row(r, since(r), pick, kinds)); });
+    $(prefix + "-board").hidden = !hits.length;
+    $(prefix + "-none").hidden = hits.length > 0;
+    $(prefix + "-more-row").hidden = hits.length <= s.shown;
+    $(prefix + "-more").textContent = "Show " + Math.min(PAGE, hits.length - s.shown) + " more";
+    var noun = { open: "open", "new": "new this week", closed: "closed in the last " + DATA.recentDays + " days" }[s.status];
+    var count = $(prefix + "-count");
     count.textContent = "";
     count.appendChild(el("b", null, plural(hits.length, "role")));
     count.appendChild(document.createTextNode(" " + noun +
       (matching.length > hits.length ? " · " + plural(matching.length, "posting") : "")));
+    return count;
+  }
+  function renderNewGrad() {
+    $("ng-companies").textContent = String(paintRoleStats("g", ngPostings));
+    paintBoard("ng", ng, ngPostings, ["segment", "field", "degree"], function () { return NG.since; },
+               pickNgCompany, renderNewGrad);
+  }
+
+  // ── All jobs ──────────────────────────────────────────────────────────
+  // Internships and new grad roles are on the page already; every other job
+  // is in DATA.allJobs.src, fetched the first time the tab opens.
+  var all = { q: "", segment: "", field: "", kind: "", status: "open", company: null, shown: PAGE };
+  var allPostings = null, allFailed = false, allLoading = null;
+  function loadAllJobs() {
+    if (allLoading) return allLoading;
+    var src = DATA.allJobs && DATA.allJobs.src;
+    var got = src && window.fetch ? fetch(src).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }) : Promise.reject(new Error("no jobs file"));
+    allLoading = got.then(function (d) {
+      var f = {};
+      d.fields.forEach(function (name, i) { f[name] = i; });
+      return d.postings.map(function (r) { return toPosting(r, "other", f); });
+    }).catch(function () {
+      // A preview without the file, or a stale one: show what the page has.
+      allFailed = true;
+      return [];
+    }).then(function (other) {
+      allPostings = postings.concat(ngPostings, other);
+      rank(allPostings, function (p) { return p.field; }).forEach(function (v) {
+        $("all-field").appendChild(new Option(FIELDS[v] || v, v));
+      });
+      fillSegments();
+      renderAllJobs();
+    });
+    return allLoading;
+  }
+  function pickAllCompany(c) {
+    all.company = c;
+    all.shown = PAGE;
+    renderAllJobs();
+    $("all-jobs-list").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function renderAllJobs() {
+    if (!allPostings) {
+      $("all-count").textContent = "Loading every job…";
+      return;
+    }
+    $("all-companies").textContent = String(paintRoleStats("a", allPostings));
+    var count = paintBoard("all", all, allPostings, ["kind", "segment", "field"], function (r) {
+      return r.first.kind === "intern" ? DATA.seasonStart : NG.since;
+    }, pickAllCompany, renderAllJobs, true);
+    if (allFailed) count.appendChild(document.createTextNode(" · only internships and new grad roles loaded"));
   }
 
   // ── Companies ─────────────────────────────────────────────────────────
@@ -1632,32 +1748,40 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   $("past-filters").addEventListener("submit", function (e) { e.preventDefault(); });
 
   // ── Views ─────────────────────────────────────────────────────────────
-  // #past shows past seasons and #new-grad new grad roles; any other hash is a
-  // place in this season's view.
+  // #past shows past seasons, #new-grad new grad roles and #all-jobs every job;
+  // any other hash is a place in this season's view.
   var currentView = "now";
   function paintScope() {
     Array.prototype.forEach.call($("scope").querySelectorAll("button"), function (b) {
       b.setAttribute("aria-pressed", String((b.dataset.v === "robotics") === roboticsOnly));
     });
     Array.prototype.forEach.call(document.querySelectorAll(".scope-robotics"), function (el) { el.hidden = !roboticsOnly; });
-    var what = currentView === "newgrad" ? "new grad roles" : "internships";
-    $("intro-title").textContent = roboticsOnly ? "Robotics " + what : what.charAt(0).toUpperCase() + what.slice(1);
+    var what = currentView === "newgrad" ? "new grad roles" : currentView === "all" ? "jobs" : "internships";
+    $("intro-title").textContent = roboticsOnly ? "Robotics " + what
+      : currentView === "all" ? "All jobs" : what.charAt(0).toUpperCase() + what.slice(1);
   }
   function route() {
-    var view = currentView = location.hash === "#past" && PAST.length > 0 ? "past" : location.hash === "#new-grad" ? "newgrad" : "now";
+    var view = currentView = location.hash === "#past" && PAST.length > 0 ? "past"
+      : location.hash === "#new-grad" ? "newgrad" : location.hash === "#all-jobs" ? "all" : "now";
     $("view-now").hidden = view !== "now";
     $("view-past").hidden = view !== "past";
     $("view-newgrad").hidden = view !== "newgrad";
+    $("view-all").hidden = view !== "all";
     $("tab-now").setAttribute("aria-current", view === "now" ? "page" : "false");
     $("tab-past").setAttribute("aria-current", view === "past" ? "page" : "false");
     $("tab-newgrad").setAttribute("aria-current", view === "newgrad" ? "page" : "false");
+    $("tab-all").setAttribute("aria-current", view === "all" ? "page" : "false");
     paintScope();
-    $("intro-interns").hidden = view === "newgrad";
+    $("intro-interns").hidden = view === "newgrad" || view === "all";
     $("intro-newgrad").hidden = view !== "newgrad";
+    $("intro-all").hidden = view !== "all";
     if (view === "past") {
       renderPast();
     } else if (view === "newgrad") {
       renderNewGrad();
+    } else if (view === "all") {
+      renderAllJobs();
+      loadAllJobs();
     } else {
       var target = location.hash && location.hash !== "#now" && document.getElementById(location.hash.slice(1));
       if (target) target.scrollIntoView();
@@ -1705,12 +1829,27 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
   });
   $("ng-filters").addEventListener("submit", function (e) { e.preventDefault(); });
   $("ng-more").addEventListener("click", function () { ng.shown += PAGE; renderNewGrad(); });
+  ["kind", "segment", "field"].forEach(function (k) {
+    $("all-" + k).addEventListener("change", function () { all[k] = $("all-" + k).value; all.shown = PAGE; renderAllJobs(); });
+  });
+  $("all-q").addEventListener("input", function () { all.q = $("all-q").value.trim(); all.shown = PAGE; renderAllJobs(); });
+  Array.prototype.forEach.call($("all-status").querySelectorAll("button"), function (b) {
+    b.addEventListener("click", function () {
+      all.status = b.dataset.v;
+      all.shown = PAGE;
+      Array.prototype.forEach.call($("all-status").querySelectorAll("button"), function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+      renderAllJobs();
+    });
+  });
+  $("all-filters").addEventListener("submit", function (e) { e.preventDefault(); });
+  $("all-more").addEventListener("click", function () { all.shown += PAGE; renderAllJobs(); });
   Array.prototype.forEach.call($("scope").querySelectorAll("button"), function (b) {
     b.addEventListener("click", function () {
       roboticsOnly = b.dataset.v === "robotics";
       store("robotics", roboticsOnly ? "1" : "0");
       if (state.company && !inScope(state.company)) state.company = null;
       if (ng.company && !inScope(ng.company)) ng.company = null;
+      if (all.company && !inScope(all.company)) all.company = null;
       renderAll();
     });
   });
@@ -1767,6 +1906,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     function segment(p) { return inScope(p.company) && p.company.segment || null; }
     fill("segment", rank(postings, segment), state);
     fill("ng-segment", rank(ngPostings, segment), ng);
+    if (allPostings) fill("all-segment", rank(allPostings, segment), all);
     if (PAST.length) {
       var seen = {};
       PAST.forEach(function (s) {
@@ -1784,6 +1924,7 @@ tr.is-closed .t, tr.is-closed .loc { color: var(--muted); }
     renderCompanies();
     renderHealth();
     renderNewGrad();
+    if (allPostings) renderAllJobs();
     paintScope();
     if (!$("view-past").hidden) renderPast();
   }
