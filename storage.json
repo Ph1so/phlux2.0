@@ -1406,8 +1406,7 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393556986148",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556986148",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-02"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Coding Agents",
@@ -7295,6 +7294,13 @@
         "id": "jibe:38594",
         "url": "https://careers.rivian.com/careers-home/jobs/38594",
         "location": "Champaign, IL"
+      },
+      {
+        "title": "Early Career - Mechanical Design Engineer, Structures",
+        "date": "2026-12-02",
+        "id": "jibe:37512",
+        "url": "https://careers.rivian.com/careers-home/jobs/37512",
+        "location": "Irvine, CA"
       }
     ],
     "Roblox": [
@@ -7832,7 +7838,8 @@
         "id": "greenhouse:8928271002",
         "url": "https://boards.greenhouse.io/spacex/jobs/8928271002?gh_jid=8928271002",
         "location": "Woodinville, WA",
-        "early": "STARLINK AVIATION PRODUCTION TECHNICIAN (ENTRY LEVEL, TEMPORARY) Build, test, and repair Starlink hardware used on aircraft."
+        "early": "STARLINK AVIATION PRODUCTION TECHNICIAN (ENTRY LEVEL, TEMPORARY) Build, test, and repair Starlink hardware used on aircraft.",
+        "closed": "2026-12-02"
       },
       {
         "title": "Starlink Production Technician - Entry Level",
@@ -10522,7 +10529,8 @@
         "date": "2026-10-13",
         "id": "tesla:284593",
         "url": "https://www.tesla.com/careers/search/job/internship-robotics-electrical-design-engineer-tactile-sensing-optimus-winter-spring-2027-284593",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, Robotics Mechanical Design Engineer, Optimus (Winter/Spring 2027)",
@@ -10887,7 +10895,8 @@
         "date": "2026-10-13",
         "id": "tesla:281113",
         "url": "https://www.tesla.com/careers/search/job/internship-electromagnetic-compatibility-engineer-winter-spring-2027-281113",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, SI Hardware Physical Design Engineer, SI Hardware (Winter/Spring 2027)",
@@ -10970,7 +10979,8 @@
         "date": "2026-10-13",
         "id": "tesla:279760",
         "url": "https://www.tesla.com/careers/search/job/internship-electronic-design-engineer-electronic-systems-winter-spring-2027-279760",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, Thermal Design Engineer, Electronic Devices (Winter/Spring 2027)",
@@ -11005,7 +11015,8 @@
         "date": "2026-10-13",
         "id": "tesla:278963",
         "url": "https://www.tesla.com/careers/search/job/internship-automation-development-tooling-engineer-winter-spring-2027-278963",
-        "location": "Elgin, IL"
+        "location": "Elgin, IL",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, Controls Engineer, Manufacturing (Winter/Spring 2027)",
@@ -11136,14 +11147,16 @@
         "date": "2026-10-13",
         "id": "tesla:280090",
         "url": "https://www.tesla.com/careers/search/job/internship-quality-engineer-manufacturing-winter-spring-2027-280090",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, Equipment or Process Engineer, Manufacturing (Winter/Spring 2027)",
         "date": "2026-10-13",
         "id": "tesla:280826",
         "url": "https://www.tesla.com/careers/search/job/internship-equipment-or-process-engineer-manufacturing-winter-spring-2027-280826",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, Fullstack Engineer, Infrastructure Engineering (Winter/Spring 2027)",
@@ -11259,7 +11272,8 @@
         "date": "2026-10-22",
         "id": "tesla:287545",
         "url": "https://www.tesla.com/careers/search/job/logistics-industrial-engineer-intern-cell-engineering-winter-spring-2027-287545",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Engineering Technician Program Trainee",
@@ -11273,7 +11287,8 @@
         "date": "2026-10-28",
         "id": "tesla:287982",
         "url": "https://www.tesla.com/careers/search/job/internship-data-engineer-energy-winter-spring-2027-287982",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Internship, Actuator Mechanical Design Engineer, Optimus (Summer 2027)",
@@ -11402,6 +11417,174 @@
         "date": "2026-11-30",
         "id": "tesla:291292",
         "url": "https://www.tesla.com/careers/search/job/internship-design-materials-engineering-cell-engineering-winter-spring-2027-291292",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291769",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-engineer-tribology-drive-systems-summer-2027-291769",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, CAE Engineer, Drive Systems (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291767",
+        "url": "https://www.tesla.com/careers/search/job/internship-cae-engineer-drive-systems-summer-2027-291767",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Electronic Design Engineer, Electronic Systems, Vehicle Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291570",
+        "url": "https://www.tesla.com/careers/search/job/internship-electronic-design-engineer-electronic-systems-vehicle-engineering-summer-2027-291570",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Vehicle Manufacturing Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291060",
+        "url": "https://www.tesla.com/careers/search/job/internship-vehicle-manufacturing-engineering-summer-2027-291060",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291533",
+        "url": "https://www.tesla.com/careers/search/job/internship-powertrain-energy-products-manufacturing-engineering-summer-2027-291533",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Automation Development & Tooling Engineer (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291537",
+        "url": "https://www.tesla.com/careers/search/job/internship-automation-development-tooling-engineer-summer-2027-291537",
+        "location": "Elgin, IL"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Powertrain, Manufacturing Automation Controls Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291547",
+        "url": "https://www.tesla.com/careers/search/job/internship-powertrain-manufacturing-automation-controls-engineering-summer-2027-291547",
+        "location": "Sparks, NV"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Test Engineer, Vehicle Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291550",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-test-engineer-vehicle-engineering-summer-2027-291550",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Electrical Test Engineer, Vehicle Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291555",
+        "url": "https://www.tesla.com/careers/search/job/internship-electrical-test-engineer-vehicle-engineering-summer-2027-291555",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Hardware Validation Engineer, Optimus (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291556",
+        "url": "https://www.tesla.com/careers/search/job/internship-hardware-validation-engineer-optimus-summer-2027-291556",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Thermal Modeling Engineer, Product Safety Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291557",
+        "url": "https://www.tesla.com/careers/search/job/internship-thermal-modeling-engineer-product-safety-engineering-summer-2027-291557",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Analysis Engineer, Battery Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291564",
+        "url": "https://www.tesla.com/careers/search/job/internship-analysis-engineer-battery-engineering-summer-2027-291564",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Electrical Design Engineer, Battery Electronics (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291586",
+        "url": "https://www.tesla.com/careers/search/job/internship-electrical-design-engineer-battery-electronics-summer-2027-291586",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Abuse Testing & Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291599",
+        "url": "https://www.tesla.com/careers/search/job/internship-abuse-testing-engineering-summer-2027-291599",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Electrical Engineer, Manufacturing Test (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291604",
+        "url": "https://www.tesla.com/careers/search/job/internship-electrical-engineer-manufacturing-test-summer-2027-291604",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Design Engineer, Lubrication & Thermal, Drive Systems (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291605",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-design-engineer-lubrication-thermal-drive-systems-summer-2027-291605",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Design Engineer, High Voltage Distribution (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291608",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-design-engineer-high-voltage-distribution-summer-2027-291608",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Analysis Engineer, Vehicle Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291627",
+        "url": "https://www.tesla.com/careers/search/job/internship-analysis-engineer-vehicle-engineering-summer-2027-291627",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Design Engineer, Chassis Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291633",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-design-engineer-chassis-engineering-summer-2027-291633",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291635",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-design-engineer-thermal-engineering-summer-2027-291635",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Hardware Validation Engineer, Optimus (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291638",
+        "url": "https://www.tesla.com/careers/search/job/internship-hardware-validation-engineer-optimus-summer-2027-291638",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Manufacturing Test Engineering, Software (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291706",
+        "url": "https://www.tesla.com/careers/search/job/internship-manufacturing-test-engineering-software-summer-2027-291706",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Launch Test Engineer, Manufacturing Testing (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291709",
+        "url": "https://www.tesla.com/careers/search/job/internship-launch-test-engineer-manufacturing-testing-summer-2027-291709",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Design Engineer, Automated Test Equipment (Summer 2027)",
+        "date": "2026-12-02",
+        "id": "tesla:291715",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-design-engineer-automated-test-equipment-summer-2027-291715",
         "location": "Palo Alto, CA"
       }
     ],
@@ -15605,6 +15788,13 @@
         "id": "greenhouse:6274146004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6274146004",
         "location": "Hybrid- Fremont, CA"
+      },
+      {
+        "title": "Senior Corporate Communications Manager",
+        "date": "2026-12-02",
+        "id": "greenhouse:6278443004",
+        "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6278443004",
+        "location": "Remote"
       }
     ],
     "Cobot": [
@@ -24252,7 +24442,8 @@
         "date": "N/A",
         "id": "lever:ad992e12-39da-4046-b766-45f928924575",
         "url": "https://jobs.lever.co/zoox/ad992e12-39da-4046-b766-45f928924575",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Contract Student Worker - Machine Learning Engineer - Data Mining & VLM (Full-time)",
@@ -25245,7 +25436,8 @@
         "date": "N/A",
         "id": "lever:1d37ef04-7968-4cb5-b0ba-be4a99bebd6f",
         "url": "https://jobs.lever.co/zoox/1d37ef04-7968-4cb5-b0ba-be4a99bebd6f",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior/Staff Software Engineer - Behavior Capabilities",
@@ -31380,7 +31572,8 @@
         "date": "2026-11-10",
         "id": "lever:dc50d6cd-befb-4fc2-a26b-77141c80e134",
         "url": "https://jobs.lever.co/rai/dc50d6cd-befb-4fc2-a26b-77141c80e134",
-        "location": "Zurich"
+        "location": "Zurich",
+        "closed": "2026-12-02"
       },
       {
         "title": "Research Engineer - Robotics",
@@ -31479,6 +31672,13 @@
         "id": "lever:f81d9938-fef7-4b81-8ec2-94658b79c982",
         "url": "https://jobs.lever.co/rai/f81d9938-fef7-4b81-8ec2-94658b79c982",
         "location": "Cambridge, MA"
+      },
+      {
+        "title": "Robotics Technician",
+        "date": "2026-12-02",
+        "id": "lever:121d35df-b89c-44d3-9421-dddc40ecce41",
+        "url": "https://jobs.lever.co/rai/121d35df-b89c-44d3-9421-dddc40ecce41",
+        "location": "Zurich"
       }
     ],
     "Sunday": [
@@ -34275,6 +34475,13 @@
         "id": "ashby:85f76a52-86de-43d3-bc0d-db4bf225bb33",
         "url": "https://jobs.ashbyhq.com/AeroVect/85f76a52-86de-43d3-bc0d-db4bf225bb33",
         "location": "Remote"
+      },
+      {
+        "title": "Fleet Readiness Technician (Overnight)",
+        "date": "2026-12-02",
+        "id": "ashby:9dfb8042-9a95-4f46-8fb3-f27381258cc9",
+        "url": "https://jobs.ashbyhq.com/AeroVect/9dfb8042-9a95-4f46-8fb3-f27381258cc9",
+        "location": "Atlanta - Onsite"
       }
     ],
     "Gather AI": [
@@ -43002,6 +43209,13 @@
         "date": "2026-12-02",
         "id": "ashby:db3b9d80-baf9-4d8b-9761-c5fa1bfcbbec",
         "url": "https://jobs.ashbyhq.com/shield/db3b9d80-baf9-4d8b-9761-c5fa1bfcbbec",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "V-BAT Sustainment Project Manager",
+        "date": "2026-12-02",
+        "id": "ashby:b2ef3e1a-f275-4be9-b457-abea1bd69056",
+        "url": "https://jobs.ashbyhq.com/shield/b2ef3e1a-f275-4be9-b457-abea1bd69056",
         "location": "Dallas, TX, US"
       }
     ],
@@ -53738,6 +53952,13 @@
         "id": "lever:755a7b0c-98bb-4645-ab81-193c3994ff06",
         "url": "https://jobs.lever.co/dexterity/755a7b0c-98bb-4645-ab81-193c3994ff06",
         "location": "Redwood City, CA"
+      },
+      {
+        "title": "Electrical Engineer III - Robotics Hardware",
+        "date": "2026-12-02",
+        "id": "lever:06f8ccfa-e222-45b5-b9e0-3ec8d9ac5800",
+        "url": "https://jobs.lever.co/dexterity/06f8ccfa-e222-45b5-b9e0-3ec8d9ac5800",
+        "location": "Redwood City, CA"
       }
     ],
     "Nimble Robotics": [
@@ -59279,6 +59500,20 @@
         "id": "ashby:dc8447f9-2c7e-4570-94f0-ede5689f1014",
         "url": "https://jobs.ashbyhq.com/saronic/dc8447f9-2c7e-4570-94f0-ede5689f1014",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Pre-Construction Manager",
+        "date": "2026-12-02",
+        "id": "ashby:3b668ebc-1983-4e00-822d-8c4b3d98062c",
+        "url": "https://jobs.ashbyhq.com/saronic/3b668ebc-1983-4e00-822d-8c4b3d98062c",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Associate Construction Manager",
+        "date": "2026-12-02",
+        "id": "ashby:b6941a9b-3061-4369-9cd3-71549d093292",
+        "url": "https://jobs.ashbyhq.com/saronic/b6941a9b-3061-4369-9cd3-71549d093292",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -62303,6 +62538,13 @@
         "id": "greenhouse:4522507009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4522507009",
         "location": "Alameda, California, United States"
+      },
+      {
+        "title": "Proposals Manager",
+        "date": "2026-12-02",
+        "id": "greenhouse:4522628009",
+        "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4522628009",
+        "location": "Washington, District of Columbia, United States"
       }
     ],
     "Mytra": [
@@ -64753,6 +64995,34 @@
         "id": "ashby:09d4f103-8c83-4465-8ae4-fe245a88c141",
         "url": "https://jobs.ashbyhq.com/persona.ai/09d4f103-8c83-4465-8ae4-fe245a88c141",
         "location": "Houston, TX"
+      },
+      {
+        "title": "Staff Locomanipulation Research Scientist",
+        "date": "2026-12-02",
+        "id": "ashby:90d2bff7-8f21-4fff-b088-3519b36f32a9",
+        "url": "https://jobs.ashbyhq.com/persona.ai/90d2bff7-8f21-4fff-b088-3519b36f32a9",
+        "location": "Pensacola, FL"
+      },
+      {
+        "title": "Director of Intellectual Property",
+        "date": "2026-12-02",
+        "id": "ashby:f2a639d8-3c0e-4196-9d78-248616b872af",
+        "url": "https://jobs.ashbyhq.com/persona.ai/f2a639d8-3c0e-4196-9d78-248616b872af",
+        "location": "Pensacola, FL"
+      },
+      {
+        "title": "Assistant Office Manager, Pensacola",
+        "date": "2026-12-02",
+        "id": "ashby:7934e960-088e-47f5-b67d-bd95e6c6a659",
+        "url": "https://jobs.ashbyhq.com/persona.ai/7934e960-088e-47f5-b67d-bd95e6c6a659",
+        "location": "Pensacola, FL"
+      },
+      {
+        "title": "Director of Technology Partnerships",
+        "date": "2026-12-02",
+        "id": "ashby:0d9646bd-25d9-48e6-b6cd-b8c71298b7c3",
+        "url": "https://jobs.ashbyhq.com/persona.ai/0d9646bd-25d9-48e6-b6cd-b8c71298b7c3",
+        "location": "Pensacola, FL"
       }
     ],
     "Johnson & Johnson": [
@@ -76279,6 +76549,20 @@
         "id": "successfactors:1455378200",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Strategic-Business-Development-Manager-%28Compute-Test%2C-MA%2C-CA%2C-TX%29-CA-95101/1455378200/",
         "location": "San Jose, CA +2"
+      },
+      {
+        "title": "Engineering Technician (LitePoint, San Jose, CA)",
+        "date": "2026-12-02",
+        "id": "successfactors:1455397000",
+        "url": "https://jobs.teradyne.com/LitePoint/job/San-Jose-Engineering-Technician-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1455397000/",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Senior Engineering Technician (LitePoint, San Jose, CA)",
+        "date": "2026-12-02",
+        "id": "successfactors:1455399400",
+        "url": "https://jobs.teradyne.com/LitePoint/job/San-Jose-Senior-Engineering-Technician-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1455399400/",
+        "location": "San Jose, CA"
       }
     ],
     "KUKA": [
@@ -77801,6 +78085,13 @@
         "url": "https://careers.zimmerbiomet.com/us/en/job/13554/Metrology-Programmer-Technician-Trainee",
         "location": "Warsaw, IN",
         "closed": "2026-11-25"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Spring Co-Op, Mechanical Engineering",
+        "date": "2026-12-02",
+        "id": "phenom:13957",
+        "url": "https://careers.zimmerbiomet.com/us/en/job/13957/2027-Spring-Co-Op-Mechanical-Engineering",
+        "location": "Austin, TX"
       }
     ],
     "Voyager Technologies": [
@@ -78600,8 +78891,7 @@
         "date": "N/A",
         "id": "greenhouse:4398852009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4398852009",
-        "location": "Pueblo, CO",
-        "closed": "2026-11-12"
+        "location": "Pueblo, CO"
       },
       {
         "title": "Modeling & Simulation Systems Engineer III",
@@ -81243,6 +81533,38 @@
       {
         "title": "Integrator Success Engineer - Warehouse Automation & Robotics",
         "date": "2026-11-30"
+      },
+      {
+        "title": "Senior Account Manager - Warehouse Automation - BENELUX",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Senior Product Manager - ASRS",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Technicien de Maintenance Robotique H/F - Ferri\u00e8res-en-Brie",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Alternance - Talent Acquisition",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Field Maintenance Technician | Netherlands",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Cyber Operations Manager",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Tech Talent Acquisition Partner (F/H)",
+        "date": "2026-12-02"
       }
     ],
     "Humble Robotics": [
@@ -94355,6 +94677,13 @@
         "id": "ashby:4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
         "url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
         "location": "San Francisco +2"
+      },
+      {
+        "title": "Growth - Lifecycle Marketing Manager",
+        "date": "2026-12-02",
+        "id": "ashby:4b5199c5-2f07-47bd-aed9-0962c10bf379",
+        "url": "https://jobs.ashbyhq.com/openai/4b5199c5-2f07-47bd-aed9-0962c10bf379",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -97541,8 +97870,7 @@
         "date": "N/A",
         "id": "eightfold:996477816857",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477816857",
-        "location": "Littleton, CO",
-        "closed": "2026-12-02"
+        "location": "Littleton, CO"
       },
       {
         "title": "\u2b50\ufe0f Aeronautical Engineer Intern",
@@ -98556,6 +98884,20 @@
         "id": "eightfold:996477970297",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477970297",
         "location": "Marietta, GA"
+      },
+      {
+        "title": "\u2b50\ufe0f Cyber Security Intern - Summer 2027",
+        "date": "2026-12-02",
+        "id": "eightfold:996478286609",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478286609",
+        "location": "Boulder, CO +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Cyber Security Intern - Summer 2027",
+        "date": "2026-12-02",
+        "id": "eightfold:996478013947",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478013947",
+        "location": "Longmont, CO +1"
       }
     ],
     "Vecna Robotics": [
@@ -100875,8 +101217,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5339199008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5339199008",
-        "location": "Remote-Friendly, United States",
-        "closed": "2026-11-14"
+        "location": "Remote-Friendly, United States"
       },
       {
         "title": "Data Center Capacity Delivery, Canada",
@@ -122289,6 +122630,27 @@
         "id": "bytedance:7704981006856145205",
         "url": "https://lifeattiktok.com/search/7704981006856145205",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "Content Judgement Operations - Graduate (TikTok AI Data Service and Operations) - 2027 Start",
+        "date": "2026-12-02",
+        "id": "bytedance:7714604975856781573",
+        "url": "https://lifeattiktok.com/search/7714604975856781573",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Partner Operations Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start",
+        "date": "2026-12-02",
+        "id": "bytedance:7714592492383684869",
+        "url": "https://lifeattiktok.com/search/7714592492383684869",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "AI Data Strategy Program Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start",
+        "date": "2026-12-02",
+        "id": "bytedance:7714311398222809397",
+        "url": "https://lifeattiktok.com/search/7714311398222809397",
+        "location": "San Jose, CA"
       }
     ],
     "MongoDB": [
@@ -130623,6 +130985,20 @@
         "date": "2026-11-30",
         "id": "ashby:a99c17cf-656d-4f5c-a60f-35865a9999f5",
         "url": "https://jobs.ashbyhq.com/replit/a99c17cf-656d-4f5c-a60f-35865a9999f5",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Managing Director, National Security (MDNS)",
+        "date": "2026-12-02",
+        "id": "ashby:c50edb81-0acd-40e1-85f5-2bc41fc99b26",
+        "url": "https://jobs.ashbyhq.com/replit/c50edb81-0acd-40e1-85f5-2bc41fc99b26",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Cloud Marketplace Lead",
+        "date": "2026-12-02",
+        "id": "ashby:8dd168e2-fba0-4e59-be11-f441ede2aca3",
+        "url": "https://jobs.ashbyhq.com/replit/8dd168e2-fba0-4e59-be11-f441ede2aca3",
         "location": "Foster City, CA"
       }
     ],
@@ -146060,7 +146436,8 @@
         "date": "2026-12-01",
         "id": "ashby:4b5e02a8-6a94-494d-9d49-037f2cfc144d",
         "url": "https://jobs.ashbyhq.com/Perplexity/4b5e02a8-6a94-494d-9d49-037f2cfc144d",
-        "location": "New York City +1"
+        "location": "New York City +1",
+        "closed": "2026-12-02"
       },
       {
         "title": "Product Marketing Manager",
@@ -147963,7 +148340,7 @@
     "Mundane": "2026-12-02",
     "Uber": "2026-12-02",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-11-30",
+    "Tesla": "2026-12-02",
     "Beyond Reach Labs": "2026-12-02",
     "Relling": "2026-12-02",
     "Icarus": "2026-12-02",
@@ -148137,10 +148514,6 @@
       "since": "2026-11-12",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.citadel.com/sitemap/career.xml"
     },
-    "Tesla": {
-      "since": "2026-12-01",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "ABB": {
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
@@ -148161,13 +148534,17 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Snap": {
+    "FANUC America": {
       "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
-    "Slate Auto": {
+    "Unity": {
       "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
