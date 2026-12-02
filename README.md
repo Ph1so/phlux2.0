@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-41.5k-475467?style=flat-square" alt="41,539 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-41.5k-475467?style=flat-square" alt="41,548 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 605 most recent of 41,548 roles tracked across 316 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -46,6 +46,13 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/?workerSubType=fbfd99a3c13201ab06a11542991f9208"><img src="https://cdn.brandfetch.io/bostondynamics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Boston Dynamics" height="20" style="vertical-align:middle; margin-right:6px;"> Boston Dynamics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Intern_R3434">⭐️ Technical Program Manager Intern</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/?workerSubType=fbfd99a3c13201ab06a11542991f9208"><img src="https://cdn.brandfetch.io/bostondynamics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Boston Dynamics" height="20" style="vertical-align:middle; margin-right:6px;"> Boston Dynamics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446">⭐️ Actuation Mechanical Engineer Intern</a></div></td>
   <td>2026-12-02</td>
 </tr>
   <tr>
@@ -81,6 +88,13 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=pathrobotics"><img src="https://cdn.brandfetch.io/path-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Path Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Path Robotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://boards.greenhouse.io/pathrobotics/jobs/8969092002?gh_jid=8969092002">Sales Development Representative Manager</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.kula.ai/sanctuary-ai"><img src="https://cdn.brandfetch.io/sanctuary.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sanctuary AI" height="20" style="vertical-align:middle; margin-right:6px;"> Sanctuary AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.kula.ai/sanctuary-ai/69935">⭐️ Product Management Internship (8-Month Contract)</a></div></td>
   <td>2026-12-02</td>
 </tr>
   <tr>
@@ -190,6 +204,13 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/nimblerobotics"><img src="https://cdn.brandfetch.io/nimblerobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Nimble Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Nimble Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/nimblerobotics/jobs/4531116009">Robotics Field Engineer (Electrical Diagnostics)</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/standardbots"><img src="https://cdn.brandfetch.io/standardbots.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Standard Bots" height="20" style="vertical-align:middle; margin-right:6px;"> Standard Bots</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/StandardBots/ac970483-5eb1-4f34-848c-29bc5e6de78d">Seasonal Production Operations Associate (Glen Cove, NY)</a></div></td>
@@ -274,6 +295,27 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.teradyne.com/teradyne/search/?q=&locationsearch=United+States&sortColumn=referencedate&sortDirection=desc"><img src="https://cdn.brandfetch.io/teradyne.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Teradyne" height="20" style="vertical-align:middle; margin-right:6px;"> Teradyne</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.teradyne.com/Teradyne/job/Deer-Park-Product-Manager%2C-Software-&amp;-Systems-%28Power-Test%2C-Deer-Park%2C-IL%29-IL/1455289400/">Product Manager, Software & Systems (Power Test, Deer Park, IL)</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.teradyne.com/teradyne/search/?q=&locationsearch=United+States&sortColumn=referencedate&sortDirection=desc"><img src="https://cdn.brandfetch.io/teradyne.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Teradyne" height="20" style="vertical-align:middle; margin-right:6px;"> Teradyne</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.teradyne.com/Teradyne/job/Arden-Hills-Hardware-Engineering-Manager%2C-Digital-Instrumentation-%28Compute-Test%2C-Arden-Hills%2C-MN%29-MN-55112/1455298000/">Hardware Engineering Manager, Digital Instrumentation (Compute Test, Arden Hills, MN)</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.teradyne.com/teradyne/search/?q=&locationsearch=United+States&sortColumn=referencedate&sortDirection=desc"><img src="https://cdn.brandfetch.io/teradyne.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Teradyne" height="20" style="vertical-align:middle; margin-right:6px;"> Teradyne</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.teradyne.com/Teradyne/job/Chandler-Customer-Production-Support-Engineer-%28Teradyne%2C-Chandler-AZ%29-AZ-85224/1455307500/">Customer Production Support Engineer (Teradyne, Chandler AZ)</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc"><img src="https://cdn.brandfetch.io/voyagertechnologies.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Voyager Technologies" height="20" style="vertical-align:middle; margin-right:6px;"> Voyager Technologies</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4525756009">Director of Business Development — Lunar Power Systems</a></div></td>
@@ -305,6 +347,13 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc"><img src="https://cdn.brandfetch.io/voyagertechnologies.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Voyager Technologies" height="20" style="vertical-align:middle; margin-right:6px;"> Voyager Technologies</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4528804009">Mechanical Integration & Test Engineer</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc"><img src="https://cdn.brandfetch.io/voyagertechnologies.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Voyager Technologies" height="20" style="vertical-align:middle; margin-right:6px;"> Voyager Technologies</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530703009">Mechanical Engineer VI - Team Manager</a></div></td>
   <td>2026-12-02</td>
 </tr>
   <tr>
@@ -652,6 +701,20 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=US&query=%22Intern%22"><img src="https://cdn.brandfetch.io/amentum.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amentum" height="20" style="vertical-align:middle; margin-right:6px;"> Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Spring 2027 Intern - PGS Project Support & Digital Records Management</div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=US&query=%22Intern%22"><img src="https://cdn.brandfetch.io/amentum.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amentum" height="20" style="vertical-align:middle; margin-right:6px;"> Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Mechanical Engineering Summer Intern</div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.ll.mit.edu/search/?q=&sortColumn=referencedate&sortDirection=desc"><img src="https://www.google.com/s2/favicons?domain=www.ll.mit.edu&sz=128" alt="MIT Lincoln Laboratory" height="20" style="vertical-align:middle; margin-right:6px;"> MIT Lincoln Laboratory</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.ll.mit.edu/job/Lexington-Associate-Staff-%28Level-4%29-Aerospace-Engineer-MA-02420/1455134200/">Associate Staff (Level 4) - Aerospace Engineer</a></div></td>
@@ -732,6 +795,20 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961">Associate, Corporate Development</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385">Principal Software Engineer- Observability</a></div></td>
+  <td>2026-12-02</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253">Principal Software Engineer- Observability</a></div></td>
   <td>2026-12-02</td>
 </tr>
   <tr>
@@ -4190,76 +4267,6 @@ Showing the 604 most recent of 41,539 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/7120217?gh_jid=7120217">Account Executive, Small Business - Benelux (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/7120216?gh_jid=7120216">Account Executive, Small Business - Benelux (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986171?gh_jid=5986171">Account Executive, Small Business - Central & East Europe</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986173?gh_jid=5986173">Account Executive, Small Business - Central & East Europe</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986963?gh_jid=5986963">Account Executive, Small Business - Nordics and Benelux (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/6158968?gh_jid=6158968">Account Executive, Small Business - Nordics & Benelux (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986965?gh_jid=5986965">Account Executive, Small Business - Nordics & Benelux (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986964?gh_jid=5986964">Account Executive, Small Business - Nordics & Benelux (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986374?gh_jid=5986374">Account Executive, Small Business - Nordics (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/7292163?gh_jid=7292163">Account Executive, Small Business - Nordics (English Speaking)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.hubspot.com/careers/jobs/5986372?gh_jid=5986372">Account Executive, Small Business - Nordics (English Speaking)</a></div></td>
   <td>2026-12-01</td>
 </tr>
 

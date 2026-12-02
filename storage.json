@@ -7796,7 +7796,8 @@
         "id": "greenhouse:8854394002",
         "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002",
         "location": "Hawthorne, CA",
-        "early": "NEW GRADUATE ENGINEER, SOFTWARE (STARFALL) As a Software Engineer on the Starfall Engineering organization, you will design and implement software and firmware for the next generation of avionics systems at SpaceX."
+        "early": "NEW GRADUATE ENGINEER, SOFTWARE (STARFALL) As a Software Engineer on the Starfall Engineering organization, you will design and implement software and firmware for the next generation of avionics systems at SpaceX.",
+        "closed": "2026-12-02"
       },
       {
         "title": "New Graduate Engineer, Software (Starship)",
@@ -7843,7 +7844,8 @@
         "id": "greenhouse:8939697002",
         "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002",
         "location": "Hawthorne, CA",
-        "early": "NEW GRADUATE ENGINEER, AEROSPACE SOFTWARE (STARFALL) As a Software Engineer on the Starfall Engineering organization, you will design and implement software and firmware for the next generation of avionics systems at S\u2026"
+        "early": "NEW GRADUATE ENGINEER, AEROSPACE SOFTWARE (STARFALL) As a Software Engineer on the Starfall Engineering organization, you will design and implement software and firmware for the next generation of avionics systems at S\u2026",
+        "closed": "2026-12-02"
       },
       {
         "title": "New Graduate Engineer, Electrical (Starfall)",
@@ -8573,6 +8575,13 @@
         "id": "workday:R3434",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Intern_R3434",
         "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Actuation Mechanical Engineer Intern",
+        "date": "2026-12-02",
+        "id": "workday:R3446",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446",
+        "location": "Waltham Office (POST)"
       }
     ],
     "Skydio": [
@@ -8984,8 +8993,7 @@
         "date": "N/A",
         "id": "greenhouse:4328677009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4328677009",
-        "location": "Mountain View, CA",
-        "closed": "2026-11-18"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Staff, Harness Engineering Manager",
@@ -17292,11 +17300,13 @@
         "date": "N/A",
         "id": "greenhouse:8003878003",
         "url": "https://motional.com/open-positions/?gh_jid=8003878003#/8003878003",
-        "location": "Pittsburgh, Pennsylvania, United States"
+        "location": "Pittsburgh, Pennsylvania, United States",
+        "closed": "2026-12-02"
       },
       {
         "title": "Autonomous Driving Test Operator",
-        "date": "N/A"
+        "date": "N/A",
+        "closed": "2026-12-02"
       },
       {
         "title": "Autonomous Vehicle Test Operator II",
@@ -19444,6 +19454,13 @@
         "date": "2026-10-13",
         "id": "kula:66607",
         "url": "https://careers.kula.ai/sanctuary-ai/66607",
+        "location": "Vancouver, Canada"
+      },
+      {
+        "title": "\u2b50\ufe0f Product Management Internship (8-Month Contract)",
+        "date": "2026-12-02",
+        "id": "kula:69935",
+        "url": "https://careers.kula.ai/sanctuary-ai/69935",
         "location": "Vancouver, Canada"
       }
     ],
@@ -25070,8 +25087,7 @@
         "date": "N/A",
         "id": "lever:87653bd9-b1ff-43de-9ba7-b9b2bc1cc878",
         "url": "https://jobs.lever.co/zoox/87653bd9-b1ff-43de-9ba7-b9b2bc1cc878",
-        "location": "Foster City, CA",
-        "closed": "2026-11-13"
+        "location": "Foster City, CA"
       },
       {
         "title": "Senior Systems Technical Program Manager",
@@ -36731,7 +36747,8 @@
         "date": "N/A",
         "id": "greenhouse:8796052002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002",
-        "location": "Montreal, Canada"
+        "location": "Montreal, Canada",
+        "closed": "2026-12-02"
       },
       {
         "title": "Stagiaire en ing\u00e9nierie d'industrialisation (\u00e9t\u00e9 2027)",
@@ -36863,7 +36880,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8796054002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
-        "location": "Montreal, Canada"
+        "location": "Montreal, Canada",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern, Backend (Summer 2027 - SF)",
@@ -40819,7 +40837,8 @@
         "date": "N/A",
         "id": "ashby:1623bd6c-8a02-435c-b173-dfbd99298e17",
         "url": "https://jobs.ashbyhq.com/shield/1623bd6c-8a02-435c-b173-dfbd99298e17",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Staff Engineer Power System, Launch Recovery Vehicle (R6025)",
@@ -50638,7 +50657,8 @@
         "date": "2026-10-15",
         "id": "ashby:63ea8a24-5d45-4b76-824f-aff4f4b50427",
         "url": "https://jobs.ashbyhq.com/niantic-spatial/63ea8a24-5d45-4b76-824f-aff4f4b50427",
-        "location": "London"
+        "location": "London",
+        "closed": "2026-12-02"
       },
       {
         "title": "3D Computer Vision Research Engineer - World Map",
@@ -54030,6 +54050,13 @@
         "date": "2026-11-24",
         "id": "greenhouse:4520309009",
         "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4520309009",
+        "location": "Haslet, TX"
+      },
+      {
+        "title": "Robotics Field Engineer (Electrical Diagnostics)",
+        "date": "2026-12-02",
+        "id": "greenhouse:4531116009",
+        "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4531116009",
         "location": "Haslet, TX"
       }
     ],
@@ -62542,7 +62569,8 @@
         "date": "2026-10-21",
         "id": "rippling:9bf52e38-b9f1-4cdb-ba36-a704d652efda",
         "url": "https://ats.rippling.com/mytra/jobs/9bf52e38-b9f1-4cdb-ba36-a704d652efda",
-        "location": "Brisbane, CA"
+        "location": "Brisbane, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Automation Engineer, Safety",
@@ -62699,7 +62727,8 @@
         "date": "2026-10-14",
         "id": "rippling:7fc7363a-0e1f-4960-adb2-51f5d24e29a5",
         "url": "https://ats.rippling.com/overland-ai/jobs/7fc7363a-0e1f-4960-adb2-51f5d24e29a5",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Technical Recruiter (Contract)",
@@ -76130,7 +76159,8 @@
         "date": "2026-12-01",
         "id": "successfactors:1454985300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1454985300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Field Service Engineer, New College Graduate, (Teradyne, Austin, TX)",
@@ -76173,6 +76203,27 @@
         "id": "successfactors:1455208100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Commodity-Manager%2C-Memory-&-Compute-%28Tereadyne%2C-N-Reading%2C-MA%29-MA/1455208100/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "Product Manager, Software & Systems (Power Test, Deer Park, IL)",
+        "date": "2026-12-02",
+        "id": "successfactors:1455289400",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Product-Manager%2C-Software-&-Systems-%28Power-Test%2C-Deer-Park%2C-IL%29-IL/1455289400/",
+        "location": "Deer Park, IL +1"
+      },
+      {
+        "title": "Hardware Engineering Manager, Digital Instrumentation (Compute Test, Arden Hills, MN)",
+        "date": "2026-12-02",
+        "id": "successfactors:1455298000",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Arden-Hills-Hardware-Engineering-Manager%2C-Digital-Instrumentation-%28Compute-Test%2C-Arden-Hills%2C-MN%29-MN-55112/1455298000/",
+        "location": "Arden Hills, MN"
+      },
+      {
+        "title": "Customer Production Support Engineer (Teradyne, Chandler AZ)",
+        "date": "2026-12-02",
+        "id": "successfactors:1455307500",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Chandler-Customer-Production-Support-Engineer-%28Teradyne%2C-Chandler-AZ%29-AZ-85224/1455307500/",
+        "location": "Chandler, AZ"
       }
     ],
     "KUKA": [
@@ -79385,6 +79436,13 @@
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4528804009",
         "location": "Pittsburgh, PA",
         "early": "0-2+ years of relevant experience with integration, assembly, or testing of electro-mechanical and/or fluid systems."
+      },
+      {
+        "title": "Mechanical Engineer VI - Team Manager",
+        "date": "2026-12-02",
+        "id": "greenhouse:4530703009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530703009",
+        "location": "Folsom, CA; Reno, NV; Huntsville, AL; Long Beach, CA"
       }
     ],
     "FANUC America": [
@@ -83456,7 +83514,8 @@
       },
       {
         "title": "Business Development Manager",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-02"
       },
       {
         "title": "Lead Robotics Technician",
@@ -134016,8 +134075,7 @@
         "date": "N/A",
         "id": "workday:R0000450297",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/2255-S-El-Camino-Real-OceansideCA-92054-6318/Store-Executive-Intern--Store-Leadership-Intern----San-Diego-North-County--CA--Starting-Summer-2027-_R0000450297",
-        "location": "5 Locations",
-        "closed": "2026-11-12"
+        "location": "5 Locations"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 Manhattan Beach, CA (Starting Summer 2027)",
@@ -134112,8 +134170,7 @@
         "date": "N/A",
         "id": "workday:R0000449492",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/777-E-Colorado-Blvd-PasadenaCA-91101-2104/Store-Executive-Intern--Store-Leadership-Intern----Greater-Pasadena--CA--Starting-Summer-2027-_R0000449492",
-        "location": "4 Locations",
-        "closed": "2026-11-12"
+        "location": "4 Locations"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 North/West of Sacramento, CA (Starting Summer 2027)",
@@ -134610,16 +134667,14 @@
         "date": "N/A",
         "id": "workday:R0000450280",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/205-S-Clovis-Ave-FresnoCA-93727-4223/Store-Executive-Intern--Store-Leadership-Intern----Fresno--CA--Starting-Summer-2027-_R0000450280",
-        "location": "2 Locations",
-        "closed": "2026-11-12"
+        "location": "2 Locations"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 West Portland, OR (Starting Summer 2027)",
         "date": "N/A",
         "id": "workday:R0000450277",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/10775-SW-Beaverton-Hillsdale-Hwy-BeavertonOR-97005-3001/Store-Executive-Intern--Store-Leadership-Intern----West-Portland--OR--Starting-Summer-2027-_R0000450277",
-        "location": "4 Locations",
-        "closed": "2026-11-12"
+        "location": "4 Locations"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 Eugene, OR (Starting Summer 2027)",
@@ -134971,6 +135026,14 @@
       {
         "title": "\u2b50\ufe0f DOD SkillBridge Intern - Software Engineering",
         "date": "2026-12-01"
+      },
+      {
+        "title": "\u2b50\ufe0f Spring 2027 Intern - PGS Project Support & Digital Records Management",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineering Summer Intern",
+        "date": "2026-12-02"
       }
     ],
     "Mercedes Benz": [],
@@ -135019,7 +135082,8 @@
         "date": "N/A",
         "id": "talentbrew:102866903728",
         "url": "https://jobs.boeing.com/job/wichita/finance-co-op/185/102866903728",
-        "location": "Wichita, KS"
+        "location": "Wichita, KS",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Mandatory Internship - Future Flight Operations Research m/f/d",
@@ -137695,8 +137759,7 @@
         "date": "N/A",
         "id": "pinpoint:588113",
         "url": "https://impulsespace.pinpointhq.com/en/postings/c5a821bc-1c2b-40e8-8d1b-623dad05dde7",
-        "location": "Redondo Beach, CA",
-        "closed": "2026-11-18"
+        "location": "Redondo Beach, CA"
       },
       {
         "title": "Avionics Manufacturing Engineer (Harnessing)",
@@ -146818,7 +146881,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5990225",
         "url": "https://www.hubspot.com/careers/jobs/5990225?gh_jid=5990225",
-        "location": "Remote - USA"
+        "location": "Remote - USA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Account Executive, Small Business - Benelux (English Speaking)",
@@ -147288,7 +147352,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5988617",
         "url": "https://www.hubspot.com/careers/jobs/5988617?gh_jid=5988617",
-        "location": "Remote - Ontario, Canada"
+        "location": "Remote - Ontario, Canada",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Account Executive - Mid Market, UK/I Market (Ireland Based: Office, Flex or Remote)",
@@ -147428,6 +147493,20 @@
         "date": "2026-12-02",
         "id": "greenhouse:8044961",
         "url": "https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961",
+        "location": "Remote - USA"
+      },
+      {
+        "title": "Principal Software Engineer- Observability",
+        "date": "2026-12-02",
+        "id": "greenhouse:8438385",
+        "url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
+        "location": "Flex - Cambridge, Massachusetts"
+      },
+      {
+        "title": "Principal Software Engineer- Observability",
+        "date": "2026-12-02",
+        "id": "greenhouse:8098253",
+        "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
         "location": "Remote - USA"
       }
     ]
@@ -147820,6 +147899,22 @@
     "Amazon Robotics": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
+    },
+    "Snap": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
