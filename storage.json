@@ -971,7 +971,8 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -12398,7 +12399,8 @@
         "date": "2026-11-19",
         "id": "talentbrew:103509078096",
         "url": "https://careers.irobot.com/job/las-rozas-de-madrid/customer-care-coordinator-emea/42682/103509078096",
-        "location": "Las Rozas de Madrid, Madrid"
+        "location": "Las Rozas de Madrid, Madrid",
+        "closed": "2026-12-01"
       },
       {
         "title": "Customer Care Program Coordinator",
@@ -16956,7 +16958,8 @@
         "date": "N/A",
         "id": "greenhouse:7819101003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7819101003",
-        "location": "Auckland, NZ"
+        "location": "Auckland, NZ",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Indirect Procurement Intern Spring 2027",
@@ -35580,7 +35583,8 @@
         "date": "2026-11-21",
         "id": "greenhouse:5273149007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5273149007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineer Intern - Summer 2027",
@@ -37999,7 +38003,8 @@
         "date": "2026-11-12",
         "id": "ashby:ec8a822c-ccbf-4b4e-b41c-2f0db5c8342d",
         "url": "https://jobs.ashbyhq.com/shield/ec8a822c-ccbf-4b4e-b41c-2f0db5c8342d",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Solution Systems Engineer (6537, 6540, 6541)",
@@ -53276,6 +53281,13 @@
         "id": "ashby:fbd13195-81fe-460e-8269-661ba6cf5f35",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/fbd13195-81fe-460e-8269-661ba6cf5f35",
         "location": "Redwood City, CA"
+      },
+      {
+        "title": "Head of US Manufacturing",
+        "date": "2026-12-01",
+        "id": "ashby:28c07463-3d1f-4b16-a5e3-1c2f449b3ab3",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/28c07463-3d1f-4b16-a5e3-1c2f449b3ab3",
+        "location": "Austin, TX"
       }
     ],
     "Dexterity": [
@@ -91801,7 +91813,8 @@
         "date": "2026-11-04",
         "id": "ashby:5cc72bc7-e6a0-40e0-9f60-23474cd9acdb",
         "url": "https://jobs.ashbyhq.com/openai/5cc72bc7-e6a0-40e0-9f60-23474cd9acdb",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-01"
       },
       {
         "title": "Technical Program Manager, Research Compute Services",
@@ -98777,7 +98790,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4395725009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4395725009",
-        "location": "San Francisco, CA USA"
+        "location": "San Francisco, CA USA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior / Principal Chemist, AI Safety",
@@ -115146,7 +115160,8 @@
         "date": "N/A",
         "id": "bankofamerica:13956",
         "url": "https://careers.bankofamerica.com/en-us/students/job-detail/13956/latin-america-investment-banking-summer-associate-program-x2013-2027-new-york-new-york-united-states",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Global Investment Banking Summer Associate Program - 2027",
@@ -146571,12 +146586,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Bank of America": {
-      "since": "2026-12-01T20:44-05:00",
-      "keys": [
-        "bankofamerica:13956"
-      ]
     }
   },
   "checked": {
@@ -146913,11 +146922,7 @@
     },
     "Honda Research Insitute": {
       "since": "2026-12-01",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='usa.honda-ri.com', port=443): Read timed out. (read timeout=30)"
-    },
-    "General Motors": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://usa.honda-ri.com/intern-positions"
     },
     "Samsung": {
       "since": "2026-12-01",
