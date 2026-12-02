@@ -1477,7 +1477,8 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075527",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Deep Learning Group",
@@ -1491,7 +1492,8 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -16017,7 +16019,8 @@
         "date": "N/A",
         "id": "greenhouse:8527131002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8527131002?gh_jid=8527131002",
-        "location": "Columbus, Ohio or Remote"
+        "location": "Columbus, Ohio or Remote",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Robotics Software Engineer",
@@ -16526,6 +16529,13 @@
         "id": "greenhouse:8959233002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8959233002?gh_jid=8959233002",
         "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Senior Machine Learning Engineer (World Models, Robot Learning, Reinforcement Learning)",
+        "date": "2026-12-02",
+        "id": "greenhouse:8968350002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8968350002?gh_jid=8968350002",
+        "location": "Columbus, OH / San Francisco, CA"
       }
     ],
     "Figure AI": [
@@ -83805,7 +83815,8 @@
         "date": "2026-10-22",
         "id": "workday:R0000387802",
         "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802",
-        "location": "Nashville, Tennessee"
+        "location": "Nashville, Tennessee",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Corporate Intern- Manufacturing",
@@ -84240,7 +84251,8 @@
         "date": "2026-10-30",
         "id": "greenhouse:4977578101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=4977578101&gh_jid=4977578101",
-        "location": "Hatfield, United Kingdom"
+        "location": "Hatfield, United Kingdom",
+        "closed": "2026-12-02"
       },
       {
         "title": "Commercial Solutions Graduate 2027",
@@ -84388,7 +84400,8 @@
         "date": "2026-11-18",
         "id": "greenhouse:5036245101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5036245101&gh_jid=5036245101",
-        "location": "Hatfield, United Kingdom"
+        "location": "Hatfield, United Kingdom",
+        "closed": "2026-12-02"
       },
       {
         "title": "Enterprise Risk Manager",
@@ -93825,6 +93838,13 @@
         "id": "ashby:6a0143d8-d21c-42c2-b6f2-ae52b5b1fbaa",
         "url": "https://jobs.ashbyhq.com/openai/6a0143d8-d21c-42c2-b6f2-ae52b5b1fbaa",
         "location": "Singapore"
+      },
+      {
+        "title": "Applied AI Engineer, Startups (Korean-speaking)",
+        "date": "2026-12-02",
+        "id": "ashby:0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
+        "url": "https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
+        "location": "Seoul, South Korea"
       }
     ],
     "John Deere": [
@@ -94840,11 +94860,13 @@
         "date": "2026-10-22",
         "id": "lever:da4f0a8d-6af3-4150-9acf-1898e83d5a61",
         "url": "https://jobs.eu.lever.co/mobileye/e58368d8-ec21-4e5e-871d-40707762b959",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-02"
       },
       {
         "title": "C++ Developer \u2013 Neural Network Integration & Production 3D Sensing Systems",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-02"
       },
       {
         "title": "C++ Software Developer",
@@ -94965,11 +94987,13 @@
         "date": "2026-10-22",
         "id": "lever:0568658c-174c-43ff-86c8-7a42202cbd8f",
         "url": "https://jobs.eu.lever.co/mobileye/0568658c-174c-43ff-86c8-7a42202cbd8f",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior C++ Developer \u2013 Neural Network Integration & Production 3D Sensing Systems",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Computer Vision Data Engineer",
@@ -95466,16 +95490,14 @@
         "date": "2026-11-04",
         "id": "lever:b1abd9a9-39f4-466b-b14b-f16013202861",
         "url": "https://jobs.eu.lever.co/mobileye/b1abd9a9-39f4-466b-b14b-f16013202861",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-11-25"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "AI Implementer",
         "date": "2026-11-04",
         "id": "lever:e190d4bb-4ef0-4aaa-ab44-b55858a29d14",
         "url": "https://jobs.eu.lever.co/mobileye/e190d4bb-4ef0-4aaa-ab44-b55858a29d14",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-11-25"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "DV Integration and Validation Architect",
@@ -95817,7 +95839,8 @@
         "date": "2026-11-17",
         "id": "lever:2aa6daf7-93a0-4053-ae47-6d4d5f6bcebc",
         "url": "https://jobs.eu.lever.co/mobileye/2aa6daf7-93a0-4053-ae47-6d4d5f6bcebc",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior AV Product Manager - Drive & Urban",
@@ -96082,6 +96105,20 @@
         "id": "lever:ae850c97-bb95-431d-ad86-591855ac5f63",
         "url": "https://jobs.eu.lever.co/mobileye/ae850c97-bb95-431d-ad86-591855ac5f63",
         "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+        "date": "2026-12-02",
+        "id": "lever:a5f9e2a7-0642-4bfd-8d00-25730788a521",
+        "url": "https://jobs.eu.lever.co/mobileye/a5f9e2a7-0642-4bfd-8d00-25730788a521",
+        "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Deep Learning Algorithm Engineer \u2013 Sensing Group (Temporary Position)",
+        "date": "2026-12-02",
+        "id": "lever:eb428a41-16a8-43b4-9ef9-6eea2153c974",
+        "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974",
+        "location": "Ramat Gan, Israel"
       }
     ],
     "Dusty Robotics": [
@@ -131019,7 +131056,8 @@
         "date": "2026-11-17",
         "id": "talentbrew:103426473040",
         "url": "https://www.disneycareers.com/en/job/santa-monica/data-engineering-intern/391/103426473040",
-        "location": "Santa Monica, CA"
+        "location": "Santa Monica, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Tech Data Analytics Intern",
@@ -146927,7 +146965,7 @@
     "Woven by Toyota": "2026-12-02",
     "OpenAI": "2026-12-02",
     "Ocado": "2026-12-02",
-    "Caterpillar": "2026-12-01",
+    "Caterpillar": "2026-12-02",
     "Joby Aviation": "2026-12-02",
     "Mobileye": "2026-12-02",
     "Neura Robotics": "2026-12-02",
@@ -146959,7 +146997,7 @@
     "ispace": "2026-12-02",
     "Pinterest": "2026-12-02",
     "Intel": "2026-12-02",
-    "LinkedIn": "2026-12-01",
+    "LinkedIn": "2026-12-02",
     "Liberty Mutual": "2026-12-02",
     "Salesforce": "2026-12-02",
     "PayPal": "2026-12-02",
@@ -147133,17 +147171,21 @@
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
-    "Target": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Johnson & Johnson": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Caterpillar": {
+    "Snap": {
       "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
