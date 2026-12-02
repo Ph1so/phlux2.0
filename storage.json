@@ -26435,6 +26435,13 @@
         "id": "lever:96440f8d-7e55-463d-887b-5a6d83051e56",
         "url": "https://jobs.lever.co/zoox/96440f8d-7e55-463d-887b-5a6d83051e56",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Body Structures Engineer",
+        "date": "2026-12-02",
+        "id": "lever:7dbf86d0-074b-4bce-8b0a-2112e7e4357d",
+        "url": "https://jobs.lever.co/zoox/7dbf86d0-074b-4bce-8b0a-2112e7e4357d",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -37420,7 +37427,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:8948519002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8948519002?gh_jid=8948519002",
-        "location": "Nashville, TN"
+        "location": "Nashville, TN",
+        "closed": "2026-12-02"
       },
       {
         "title": "People Project Manager",
@@ -42622,8 +42630,7 @@
         "date": "N/A",
         "id": "ashby:5010fe7b-da8f-4e2b-b6b8-5227ab21e546",
         "url": "https://jobs.ashbyhq.com/shield/5010fe7b-da8f-4e2b-b6b8-5227ab21e546",
-        "location": "Arlington, VA, US",
-        "closed": "2026-12-01"
+        "location": "Arlington, VA, US"
       },
       {
         "title": "Sr Manager, Identity & Access Management",
@@ -42963,6 +42970,20 @@
         "id": "ashby:cb87c556-1d70-488b-8081-3f008190369f",
         "url": "https://jobs.ashbyhq.com/shield/cb87c556-1d70-488b-8081-3f008190369f",
         "location": "Arlington, VA, US"
+      },
+      {
+        "title": "Senior Engineer, Aircraft Integration (R6582)",
+        "date": "2026-12-02",
+        "id": "ashby:2e9dc6f1-a915-48e9-91dd-a0c831d5dac7",
+        "url": "https://jobs.ashbyhq.com/shield/2e9dc6f1-a915-48e9-91dd-a0c831d5dac7",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Engineer, Electromechanical (R6570)",
+        "date": "2026-12-02",
+        "id": "ashby:db3b9d80-baf9-4d8b-9761-c5fa1bfcbbec",
+        "url": "https://jobs.ashbyhq.com/shield/db3b9d80-baf9-4d8b-9761-c5fa1bfcbbec",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -59311,7 +59332,8 @@
         "date": "2026-10-14",
         "id": "ashby:282ce91e-0c11-4e4a-9fc8-633a81d124cf",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/282ce91e-0c11-4e4a-9fc8-633a81d124cf",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2026-12-02"
       },
       {
         "title": "Sr. Flight Test Engineer",
@@ -60953,7 +60975,9 @@
       {
         "title": "Pay Transparency",
         "date": "2026-10-14",
-        "closed": "N/A"
+        "id": "ashby:06a182ac-13b6-429d-b959-c215b6732624",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/06a182ac-13b6-429d-b959-c215b6732624",
+        "location": "Los Angeles, CA"
       },
       {
         "title": "Polymer Manufacturing Engineer, Additive",
@@ -65108,7 +65132,9 @@
       {
         "title": "\u2b50\ufe0f J&J Manufacturing Co-op Spring 2027",
         "date": "2026-10-20",
-        "closed": "N/A"
+        "id": "workday:R-098715",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/San-Angelo-Texas-United-States-of-America/J-J-Manufacturing-Co-op-Spring-2027_R-098715",
+        "location": "San Angelo, Texas, United States of America"
       },
       {
         "title": "\u2b50\ufe0f Environmental Health Safety Summer Intern",
@@ -65762,7 +65788,8 @@
         "date": "2026-11-18",
         "id": "workday:R-111973",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Technology-2027-Spring-Co-Op_R-111973",
-        "location": "10 Locations"
+        "location": "10 Locations",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Oncology Discovery Scientist Summer Intern",
@@ -76138,7 +76165,8 @@
         "date": "2026-12-01",
         "id": "successfactors:1454904700",
         "url": "https://jobs.teradyne.com/Teradyne/job/Wixom-Electro-mechanical-Assembler-%28Teradyne%2C-Wixom%2C-MI%29-MI/1454904700/",
-        "location": "Wixom, MI"
+        "location": "Wixom, MI",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Electrical Design Engineer (Compute Test, Arden Hills, MN)",
@@ -76159,8 +76187,7 @@
         "date": "2026-12-01",
         "id": "successfactors:1454985300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1454985300/",
-        "location": "North Reading, MA",
-        "closed": "2026-12-02"
+        "location": "North Reading, MA"
       },
       {
         "title": "Field Service Engineer, New College Graduate, (Teradyne, Austin, TX)",
@@ -79443,6 +79470,13 @@
         "id": "greenhouse:4530703009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530703009",
         "location": "Folsom, CA; Reno, NV; Huntsville, AL; Long Beach, CA"
+      },
+      {
+        "title": "Senior Propulsion Engineer \u2013 Launch Systems",
+        "date": "2026-12-02",
+        "id": "greenhouse:4520411009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4520411009",
+        "location": "Mojave, CA"
       }
     ],
     "FANUC America": [
@@ -85725,6 +85759,13 @@
         "id": "workday:R10262739",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Northridge/XMLNAME-2027-Supply-Chain-Intern---Northridge-CA_R10262739",
         "location": "United States-California-Northridge"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Software Engineering Intern - Chandler AZ",
+        "date": "2026-12-02",
+        "id": "workday:R10262806-1",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
+        "location": "United States-Arizona-Chandler"
       }
     ],
     "OpenAI": [
@@ -91111,7 +91152,8 @@
         "date": "2026-10-22",
         "id": "ashby:6428a0f8-4c4c-40b0-afd5-d73af172699f",
         "url": "https://jobs.ashbyhq.com/openai/6428a0f8-4c4c-40b0-afd5-d73af172699f",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-02"
       },
       {
         "title": "Cyber Operations Lead, Critical Harm Operations",
@@ -91235,7 +91277,8 @@
         "date": "2026-10-22",
         "id": "ashby:b65f9125-2c3a-4507-bb20-6213952b5f2c",
         "url": "https://jobs.ashbyhq.com/openai/b65f9125-2c3a-4507-bb20-6213952b5f2c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Support Engineer - Dublin",
@@ -94257,6 +94300,13 @@
         "id": "ashby:00fdad34-20a7-4e8c-9471-afba29ebcbc4",
         "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Corporate Security Program Manager, Office Technology & Design and Construction",
+        "date": "2026-12-02",
+        "id": "ashby:4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+        "url": "https://jobs.ashbyhq.com/openai/4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d",
+        "location": "San Francisco +2"
       }
     ],
     "John Deere": [
@@ -97192,8 +97242,7 @@
         "date": "N/A",
         "id": "eightfold:996477477010",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477477010",
-        "location": "Virtual Three, AL",
-        "closed": "2026-11-27"
+        "location": "Virtual Three, AL"
       },
       {
         "title": "\u2b50\ufe0f DevSecOps Intern - Summer 2027",
@@ -98452,6 +98501,13 @@
         "id": "eightfold:996477427398",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477427398",
         "location": "Cape Canaveral, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern",
+        "date": "2026-12-02",
+        "id": "eightfold:996477970297",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477970297",
+        "location": "Marietta, GA"
       }
     ],
     "Vecna Robotics": [
@@ -106134,6 +106190,34 @@
         "id": "greenhouse:5498549008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498549008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "EHS Lead, Hardware Research Labs",
+        "date": "2026-12-02",
+        "id": "greenhouse:5497865008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "External Affairs, US Federal",
+        "date": "2026-12-02",
+        "id": "greenhouse:5498556008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498556008",
+        "location": "Washington, DC"
+      },
+      {
+        "title": "Staff+ Software Engineer, Claude for Platforms",
+        "date": "2026-12-02",
+        "id": "greenhouse:5392335008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392335008",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Staff+ Software Engineer, Internal Tooling Platform",
+        "date": "2026-12-02",
+        "id": "greenhouse:5499334008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008",
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
       }
     ],
     "xAI": [
@@ -110487,7 +110571,8 @@
         "date": "2026-10-27",
         "id": "workday:JR101396",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Lead-Software-Engineer_JR101396",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-02"
       },
       {
         "title": "DRE - Body Closures",
@@ -110958,7 +111043,8 @@
         "date": "2026-11-05",
         "id": "workday:JR101674",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Body-Electronics-Validation-Engineer_JR101674",
-        "location": "Troy, Michigan"
+        "location": "Troy, Michigan",
+        "closed": "2026-12-02"
       },
       {
         "title": "Business Development Manager, Federal",
@@ -111043,6 +111129,20 @@
         "id": "workday:JR101715",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Manufacturing-Site/Plant-Vehicle-Engineering-Technician--Electrical-Systems---Harness-Support_JR101715",
         "location": "Warsaw Manufacturing Site"
+      },
+      {
+        "title": "SI&OP Analyst",
+        "date": "2026-12-02",
+        "id": "workday:JR100762",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-CA/SI-OP-Analyst_JR100762",
+        "location": "4 Locations"
+      },
+      {
+        "title": "3PL Fulfillment Partner Manager",
+        "date": "2026-12-02",
+        "id": "workday:JR100761",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-CA/XMLNAME-3PL-Partner-Manager_JR100761",
+        "location": "4 Locations"
       }
     ],
     "Beyond Reach Labs": [
@@ -131677,6 +131777,13 @@
         "id": "talentbrew:104046887328",
         "url": "https://www.disneycareers.com/en/job/orlando/software-engineering-intern-summer-2027/391/104046887328",
         "location": "Orlando, FL +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Hulu Originals Documentary Development Intern, Spring 2027",
+        "date": "2026-12-02",
+        "id": "talentbrew:104094607184",
+        "url": "https://www.disneycareers.com/en/job/burbank/hulu-originals-documentary-development-intern-spring-2027/391/104094607184",
+        "location": "Burbank, CA"
       }
     ],
     "Goldman Sachs": [
@@ -131929,21 +132036,24 @@
         "date": "N/A",
         "id": "oraclehcm:171470",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171470",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Los Angeles | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171474",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171474",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | New York City Area | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171482",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171482",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Miami | Wealth Management, Private Wealth Management | New Associate",
@@ -131964,14 +132074,16 @@
         "date": "N/A",
         "id": "oraclehcm:171489",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171489",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Washington D.C. | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171493",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171493",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Seattle | Wealth Management, Private Wealth Management | New Associate",
@@ -131985,35 +132097,40 @@
         "date": "N/A",
         "id": "oraclehcm:171494",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171494",
-        "location": "West Palm Beach, FL"
+        "location": "West Palm Beach, FL",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Atlanta | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171501",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171501",
-        "location": "Atlanta, GA"
+        "location": "Atlanta, GA",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Boston | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171504",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171504",
-        "location": "Boston, MA"
+        "location": "Boston, MA",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Chicago | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171506",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171506",
-        "location": "Chicago, IL"
+        "location": "Chicago, IL",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Dallas Metro Area | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:171509",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171509",
-        "location": "Dallas, TX"
+        "location": "Dallas, TX",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | New York City Area | The Core Quantitative Strats | Summer Analyst",
@@ -132198,7 +132315,8 @@
         "date": "N/A",
         "id": "oraclehcm:181752",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/181752",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Cincinnati | Wealth Management, Private Wealth Management | New Associate",
@@ -132212,28 +132330,32 @@
         "date": "N/A",
         "id": "oraclehcm:181754",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/181754",
-        "location": "Minneapolis, MN"
+        "location": "Minneapolis, MN",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Austin | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:181756",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/181756",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Detroit | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:181760",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/181760",
-        "location": "Detroit, MI"
+        "location": "Detroit, MI",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | San Diego | Wealth Management, Private Wealth Management | New Associate",
         "date": "N/A",
         "id": "oraclehcm:181761",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/181761",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "2027 | Americas | Nashville | Wealth Management, Private Wealth Management | New Associate",
@@ -132724,7 +132846,8 @@
         "date": "2026-11-23",
         "id": "workday:R-00197572",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Mechanical-Design-Intern_R-00197572",
-        "location": "Huntsville, AL"
+        "location": "Huntsville, AL",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Analysis Intern",
@@ -133211,7 +133334,8 @@
         "date": "N/A",
         "id": "ashby:fa522ac5-fc9f-4ce1-a191-842496a235a2",
         "url": "https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2",
-        "location": "Vienna, Austria"
+        "location": "Vienna, Austria",
+        "closed": "2026-12-02"
       },
       {
         "title": "Software Engineer, New Grad (2027)",
@@ -133219,7 +133343,8 @@
         "id": "ashby:f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2",
         "url": "https://jobs.ashbyhq.com/sentry/f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2",
         "location": "Vienna, Austria",
-        "early": "New grad hires are rad hires."
+        "early": "New grad hires are rad hires.",
+        "closed": "2026-12-02"
       }
     ],
     "Tencent": [
@@ -134327,7 +134452,8 @@
         "date": "N/A",
         "id": "workday:R0000449085",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/2621-W-Schaumburg-Rd-SchaumburgIL-60194-3894/Store-Executive-Intern--Store-Leadership-Intern----Schaumburg--IL--Starting-Summer-2027---_R0000449085",
-        "location": "9 Locations"
+        "location": "9 Locations",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - Arlington Heights, IL (Starting Summer 2027) \u200b",
@@ -134378,7 +134504,8 @@
         "date": "N/A",
         "id": "workday:R0000449088",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/5901-Douglas-Ave-Des-MoinesIA-50322-3303/Store-Executive-Intern--Store-Leadership-Intern--Des-Moines--IA--Starting-Summer-2027---_R0000449088",
-        "location": "9 Locations"
+        "location": "9 Locations",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - Melrose Park, IL (Starting Summer 2027) \u200b",
@@ -134443,7 +134570,8 @@
         "date": "N/A",
         "id": "workday:R0000450394-1",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1100-E-Valley-Rd-OconomowocWI-53066-4821/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Oconomowoc--WI_R0000450394-1",
-        "location": "1100 E Valley Rd, Oconomowoc,WI 53066-4821"
+        "location": "1100 E Valley Rd, Oconomowoc,WI 53066-4821",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Operation Manager Intern (Starting Summer 2027) Regional Distribution Center - Indianapolis, IN",
@@ -137053,7 +137181,8 @@
         "id": "greenhouse:7820458003",
         "url": "https://boards.greenhouse.io/morsecorp/jobs/7820458003?gh_jid=7820458003",
         "location": "Cambridge, MA",
-        "early": "\u2026ntain a Top Secret Clearance High School Diploma or equivalent, and minimum of 4 years of prior relevant experience, or 0 to 2 years of prior related experience with 2 years post-Secondary/Associates Degree Experience\u2026"
+        "early": "\u2026ntain a Top Secret Clearance High School Diploma or equivalent, and minimum of 4 years of prior relevant experience, or 0 to 2 years of prior related experience with 2 years post-Secondary/Associates Degree Experience\u2026",
+        "closed": "2026-12-02"
       },
       {
         "title": "Systems Engineer",
@@ -137083,6 +137212,13 @@
         "id": "greenhouse:8207239003",
         "url": "https://boards.greenhouse.io/morsecorp/jobs/8207239003?gh_jid=8207239003",
         "location": "Cambridge, MA, Arlington, VA, Seattle, WA"
+      },
+      {
+        "title": "Lead Electro-Mechanical Engineer",
+        "date": "2026-12-02",
+        "id": "greenhouse:8222644003",
+        "url": "https://boards.greenhouse.io/morsecorp/jobs/8222644003?gh_jid=8222644003",
+        "location": "Cambridge, MA"
       }
     ],
     "Navier": [],
@@ -142278,6 +142414,20 @@
         "id": "successfactors:1455134200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-%28Level-4%29-Aerospace-Engineer-MA-02420/1455134200/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Senior Cyber Security Analyst",
+        "date": "2026-12-02",
+        "id": "successfactors:1455331900",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Senior-Cyber-Security-Analyst-MA-02420/1455331900/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Sector Manager-IT",
+        "date": "2026-12-02",
+        "id": "successfactors:1455332600",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Sector-Manager-IT-MA-02420/1455332600/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -146839,7 +146989,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5988680",
         "url": "https://www.hubspot.com/careers/jobs/5988680?gh_jid=5988680",
-        "location": "Bogot\u00e1, Colombia"
+        "location": "Bogot\u00e1, Colombia",
+        "closed": "2026-12-02"
       },
       {
         "title": "Account Executive (Mexican territory, Colombia based)",
@@ -147508,6 +147659,20 @@
         "id": "greenhouse:8098253",
         "url": "https://careers.hubspot.com/en/jobs/8098253?gh_jid=8098253",
         "location": "Remote - USA"
+      },
+      {
+        "title": "Principal Software Engineer- Data Infrastructure (SQL)",
+        "date": "2026-12-02",
+        "id": "greenhouse:8312339",
+        "url": "https://careers.hubspot.com/en/jobs/8312339?gh_jid=8312339",
+        "location": "Remote - USA"
+      },
+      {
+        "title": "Principal Software Engineer- Data Infrastructure (SQL)",
+        "date": "2026-12-02",
+        "id": "greenhouse:8439050",
+        "url": "https://careers.hubspot.com/en/jobs/8439050?gh_jid=8439050",
+        "location": "Flex - Cambridge, Massachusetts"
       }
     ]
   },
@@ -147539,13 +147704,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Sentry": {
-      "since": "2026-12-02T13:36-05:00",
-      "keys": [
-        "ashby:f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2",
-        "ashby:fa522ac5-fc9f-4ce1-a191-842496a235a2"
-      ]
     }
   },
   "checked": {
@@ -147888,10 +148046,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Slate Auto": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
-    },
     "AWS": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
@@ -147900,21 +148054,13 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Snap": {
+    "PROCEPT BioRobotics": {
       "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
     },
-    "Unity": {
+    "Oshkosh": {
       "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
