@@ -1477,8 +1477,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075527",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-02"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Deep Learning Group",
@@ -1492,8 +1491,7 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-02"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -44717,6 +44715,13 @@
         "id": "ashby:ea455d95-01ef-4a48-a3ad-1d8b05a93b0b",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b",
         "location": "New York, NY +1"
+      },
+      {
+        "title": "Data Scientist, Safety",
+        "date": "2026-12-02",
+        "id": "ashby:6bdf1631-35c1-429c-939a-a72757c5ff7a",
+        "url": "https://jobs.ashbyhq.com/bedrock-robotics/6bdf1631-35c1-429c-939a-a72757c5ff7a",
+        "location": "New York, NY +1"
       }
     ],
     "Applied Intuition": [
@@ -49706,7 +49711,8 @@
         "date": "N/A",
         "id": "ashby:7bb7fa2a-5359-48f7-b6cb-71c6e9d67773",
         "url": "https://jobs.ashbyhq.com/humanoid/7bb7fa2a-5359-48f7-b6cb-71c6e9d67773",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-02"
       },
       {
         "title": "Finance Operations Analyst",
@@ -65543,7 +65549,8 @@
         "date": "2026-11-18",
         "id": "workday:R-100323",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Madrid-Spain/Market-Access-Intern_R-100323",
-        "location": "Madrid, Spain"
+        "location": "Madrid, Spain",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Technology 2027 Spring Co-Op",
@@ -67304,6 +67311,13 @@
         "id": "workday:R8629",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Project-Planner_R8629",
         "location": "USA Remote & Travel"
+      },
+      {
+        "title": "Senior Embedded Software Engineer, RTOS",
+        "date": "2026-12-02",
+        "id": "workday:R8637",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Senior-Embedded-Software-Engineer--RTOS_R8637",
+        "location": "2 Locations"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -88828,7 +88842,8 @@
         "date": "2026-10-22",
         "id": "ashby:e96c039a-0ecb-4aad-8e45-caa11524644c",
         "url": "https://jobs.ashbyhq.com/openai/e96c039a-0ecb-4aad-8e45-caa11524644c",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-02"
       },
       {
         "title": "Workday Engineer",
@@ -90531,7 +90546,8 @@
         "date": "2026-10-22",
         "id": "ashby:f76d120b-7d1b-4e80-aaf8-5d2c6b38a7ca",
         "url": "https://jobs.ashbyhq.com/openai/f76d120b-7d1b-4e80-aaf8-5d2c6b38a7ca",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-02"
       },
       {
         "title": "Technical Program Manager, AI Safety & Safeguards",
@@ -95996,7 +96012,8 @@
         "date": "2026-11-25",
         "id": "lever:603cb801-760e-4155-be2c-f7f8951d75dc",
         "url": "https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-02"
       },
       {
         "title": "SW Testing Engineer",
@@ -96025,7 +96042,8 @@
         "date": "2026-11-26",
         "id": "lever:e9798a49-299d-465e-a00c-c5270381c0e6",
         "url": "https://jobs.eu.lever.co/mobileye/e9798a49-299d-465e-a00c-c5270381c0e6",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Signal Processing Algorithm Developer",
@@ -96119,6 +96137,20 @@
         "id": "lever:eb428a41-16a8-43b4-9ef9-6eea2153c974",
         "url": "https://jobs.eu.lever.co/mobileye/eb428a41-16a8-43b4-9ef9-6eea2153c974",
         "location": "Ramat Gan, Israel"
+      },
+      {
+        "title": "Control Algorithms Engineer",
+        "date": "2026-12-02",
+        "id": "lever:06289ebe-d521-4dcd-81a8-a1b388367ecd",
+        "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd",
+        "location": "Ramat Gan, Israel"
+      },
+      {
+        "title": "Linux System Administrator",
+        "date": "2026-12-02",
+        "id": "lever:459dcdea-8e2e-4f7c-a25b-efcb348b4c8f",
+        "url": "https://jobs.eu.lever.co/mobileye/459dcdea-8e2e-4f7c-a25b-efcb348b4c8f",
+        "location": "Jerusalem, Israel"
       }
     ],
     "Dusty Robotics": [
@@ -126068,7 +126100,8 @@
         "date": "N/A",
         "id": "jibe:11104",
         "url": "https://careers.sig.com/jobs/11104",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Equity Research Internship: Summer 2027",
@@ -147099,7 +147132,7 @@
     "Impulse Space": "2026-12-02",
     "Hadrian": "2026-12-02",
     "Saildrone": "2026-12-02",
-    "Johnson & Johnson": "2026-12-01",
+    "Johnson & Johnson": "2026-12-02",
     "Stryker": "2026-12-02",
     "PROCEPT BioRobotics": "2026-12-02",
     "Berkshire Grey": "2026-12-02",
@@ -147171,10 +147204,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
-    "Johnson & Johnson": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
     "Snap": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -147186,6 +147215,26 @@
     "Samsung": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
