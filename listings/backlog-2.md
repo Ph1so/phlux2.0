@@ -5,7 +5,7 @@
 | Company | Role | Date Found |
 | --- | --- | --- |
 | <img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Lyft][c0] | Treasury Analyst | N/A |
-| <img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Lyft][c0] | Executive Business Partner | N/A |
+| <img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Lyft][c0] | [Executive Business Partner](<https://app.careerpuck.com/job-board/lyft/job/8965932002?gh_jid=8965932002>) | N/A |
 | <img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Lyft][c0] | [Firmware Engineering Manager, Lyft Urban Solutions](<https://app.careerpuck.com/job-board/lyft/job/8795869002?gh_jid=8795869002>) | N/A |
 | <img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Lyft][c0] | Operations Specialist, Bluebikes | N/A |
 | <img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Lyft][c0] | [Analyste en Planification des Actifs](<https://app.careerpuck.com/job-board/lyft/job/8860849002?gh_jid=8860849002>) | N/A |
