@@ -971,8 +971,7 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -26342,6 +26341,13 @@
         "date": "2026-12-01",
         "id": "lever:23ee90f0-2b28-492b-95ad-91b58d7f3c8c",
         "url": "https://jobs.lever.co/zoox/23ee90f0-2b28-492b-95ad-91b58d7f3c8c",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Program Engineering Manager",
+        "date": "2026-12-01",
+        "id": "lever:96440f8d-7e55-463d-887b-5a6d83051e56",
+        "url": "https://jobs.lever.co/zoox/96440f8d-7e55-463d-887b-5a6d83051e56",
         "location": "Foster City, CA"
       }
     ],
@@ -53288,6 +53294,13 @@
         "id": "ashby:28c07463-3d1f-4b16-a5e3-1c2f449b3ab3",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/28c07463-3d1f-4b16-a5e3-1c2f449b3ab3",
         "location": "Austin, TX"
+      },
+      {
+        "title": "NPI Engineer, US Manufacturing",
+        "date": "2026-12-01",
+        "id": "ashby:a4fef068-2845-41b2-ac3e-3db93d67ef9e",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/a4fef068-2845-41b2-ac3e-3db93d67ef9e",
+        "location": "Redwood City, CA"
       }
     ],
     "Dexterity": [
@@ -79030,6 +79043,13 @@
         "id": "greenhouse:4511980009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4511980009",
         "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Systems Engineer \u2013 Project Engineer III",
+        "date": "2026-12-01",
+        "id": "greenhouse:4391376009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4391376009",
+        "location": "Long Beach, CA"
       }
     ],
     "FANUC America": [
@@ -82533,6 +82553,13 @@
         "id": "lever:7314e017-bebe-4b96-b809-c6bf69a87fdb",
         "url": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
         "location": "Tokyo"
+      },
+      {
+        "title": "\u6a5f\u68b0\u5b66\u7fd2\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbPerception (\u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7\uff09",
+        "date": "2026-12-01",
+        "id": "lever:62ba4c39-0125-4dad-93b9-846c7cb36555",
+        "url": "https://jobs.lever.co/woven-by-toyota/62ba4c39-0125-4dad-93b9-846c7cb36555",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
       }
     ],
     "Generalist AI": [
@@ -101930,7 +101957,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5153924008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5153924008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Product Manager, Multi-Cloud Trust & Safety",
@@ -105440,6 +105468,13 @@
         "id": "greenhouse:5497077008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497077008",
         "location": "New York City, NY; San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Lifecycle Marketing, Claude.ai Retention & Monetization",
+        "date": "2026-12-01",
+        "id": "greenhouse:5498537008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498537008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -125500,7 +125535,8 @@
         "date": "N/A",
         "id": "jibe:9205",
         "url": "https://careers.sig.com/jobs/9205",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Research Internship - PhD: 2027",
@@ -146920,13 +146956,33 @@
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Honda Research Insitute": {
+    "Nvidia": {
       "since": "2026-12-01",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://usa.honda-ri.com/intern-positions"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Samsung": {
+    "Blue Origin": {
       "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
