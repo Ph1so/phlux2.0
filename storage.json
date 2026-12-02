@@ -9442,7 +9442,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:4511215009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4511215009",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Vehicle Integration Engineer",
@@ -32191,7 +32192,8 @@
         "date": "N/A",
         "id": "greenhouse:5268704007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268704007?gh_jid=5268704007",
-        "location": "Costa Mesa, California, United States"
+        "location": "Costa Mesa, California, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "2027 New Grad GNC Engineer",
@@ -35593,7 +35595,8 @@
         "date": "2026-11-21",
         "id": "greenhouse:5278981007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "UAV Technician - Ukraine",
@@ -42781,6 +42784,13 @@
         "id": "ashby:35c4e10c-ec77-46dd-b587-e847c9618a29",
         "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Engineer, Propulsion Design - BlueSky (R6407)",
+        "date": "2026-12-01",
+        "id": "ashby:782c1803-832a-47f3-bc42-b999ee2315bc",
+        "url": "https://jobs.ashbyhq.com/shield/782c1803-832a-47f3-bc42-b999ee2315bc",
+        "location": "Remote"
       }
     ],
     "Swarm Aero": [
@@ -82504,6 +82514,13 @@
         "id": "lever:7ebc0525-c34d-496c-a4e2-31f44ff06836",
         "url": "https://jobs.lever.co/woven-by-toyota/7ebc0525-c34d-496c-a4e2-31f44ff06836",
         "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u2b50\ufe0f Machine Learning Engineer , Perception (Internship)",
+        "date": "2026-12-01",
+        "id": "lever:7314e017-bebe-4b96-b809-c6bf69a87fdb",
+        "url": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
+        "location": "Tokyo"
       }
     ],
     "Generalist AI": [
@@ -93611,7 +93628,8 @@
         "date": "2026-12-01",
         "id": "ashby:336b5a18-1360-49f0-bcb9-b7d2d9331feb",
         "url": "https://jobs.ashbyhq.com/openai/336b5a18-1360-49f0-bcb9-b7d2d9331feb",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-01"
       },
       {
         "title": "Head of Enablement Leads, AMER",
@@ -93682,6 +93700,13 @@
         "id": "ashby:35a63caa-1dc7-4c27-adad-2a9f2ea44142",
         "url": "https://jobs.ashbyhq.com/openai/35a63caa-1dc7-4c27-adad-2a9f2ea44142",
         "location": "San Francisco"
+      },
+      {
+        "title": "Manager, Applied AI Engineering (SMB & Mid-Market)",
+        "date": "2026-12-01",
+        "id": "ashby:6af8c527-2ac7-4a17-8f4b-e8450eae2a85",
+        "url": "https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85",
+        "location": "San Francisco +1"
       }
     ],
     "John Deere": [
@@ -115201,6 +115226,13 @@
         "id": "greenhouse:8431597",
         "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
         "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Legal Intern, Privacy",
+        "date": "2026-12-01",
+        "id": "greenhouse:8431495",
+        "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+        "location": "United States"
       }
     ],
     "Spotify": [],
@@ -121274,6 +121306,13 @@
         "id": "bytedance:7684619278115490053",
         "url": "https://lifeattiktok.com/search/7684619278115490053",
         "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f AI for SE Research Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
+        "date": "2026-12-01",
+        "id": "bytedance:7704981006856145205",
+        "url": "https://lifeattiktok.com/search/7704981006856145205",
+        "location": "San Jose, CA"
       }
     ],
     "MongoDB": [
@@ -131646,7 +131685,8 @@
         "date": "N/A",
         "id": "workday:R-00195576",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00195576",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Project Management Intern",
@@ -131681,28 +131721,32 @@
         "date": "N/A",
         "id": "workday:R-00193769",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193769",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193327",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193327",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193767",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193767",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193770",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Junior Software Engineer / Data Scientist Intern",
@@ -133931,6 +133975,13 @@
         "id": "workday:R0000450423-1",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1",
         "location": "4333 Power Way, Midlothian,TX 76065-8800"
+      },
+      {
+        "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 South Bay Area, CA (Starting Summer 2027)",
+        "date": "2026-12-01",
+        "id": "workday:R0000482555",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1061-Cochrane-Rd-Morgan-HillCA-95037-9305/Store-Executive-Intern--Store-Leadership-Intern----South-Bay-Area--CA--Starting-Summer-2027-_R0000482555",
+        "location": "1061 Cochrane Rd, Morgan Hill,CA 95037-9305"
       }
     ],
     "DRW": [
@@ -137560,7 +137611,8 @@
         "date": "N/A",
         "id": "pinpoint:569277",
         "url": "https://impulsespace.pinpointhq.com/en/postings/a5d84171-843a-49fd-ad87-bee014c03608",
-        "location": "Mojave, CA"
+        "location": "Mojave, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)",
@@ -146519,6 +146571,12 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Bank of America": {
+      "since": "2026-12-01T20:44-05:00",
+      "keys": [
+        "bankofamerica:13956"
+      ]
     }
   },
   "checked": {
@@ -146861,13 +146919,9 @@
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "AWS": {
+    "Samsung": {
       "since": "2026-12-01",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
-    },
-    "Amazon Robotics": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
