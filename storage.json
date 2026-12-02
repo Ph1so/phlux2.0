@@ -1582,6 +1582,20 @@
         "id": "eightfold:1970393557109739",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
         "location": "United States, Washington, Redmond +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern - AI-Assisted Hardware Design and Security",
+        "date": "2026-12-01",
+        "id": "eightfold:1970393557113289",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+        "location": "United States, Washington, Redmond"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern - Crypto Agility for Hardware Root of Trust",
+        "date": "2026-12-01",
+        "id": "eightfold:1970393557113294",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+        "location": "United States, Washington, Redmond"
       }
     ],
     "Amazon": [
@@ -11863,8 +11877,7 @@
         "date": "2026-11-17",
         "id": "smartrecruiters:744000162128885",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000162128885",
-        "location": "Sunnyvale, CA",
-        "closed": "2026-11-23"
+        "location": "Sunnyvale, CA"
       },
       {
         "title": "\u2b50\ufe0f Learning Experience Research Intern",
@@ -11893,6 +11906,48 @@
         "date": "2026-12-01",
         "id": "smartrecruiters:744000164650119",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Manufacturing & Label Engineering Intern",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164669499",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164669499",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Data Science & Analytics Engineering Intern",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164668224",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f AI Solutions Engineering Intern, Global Operations",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164668000",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Intern",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164668929",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Embedded Software Engineering Intern",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164668489",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Medical Imaging Intern",
+        "date": "2026-12-01",
+        "id": "smartrecruiters:744000164668289",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
         "location": "Sunnyvale, CA"
       }
     ],
@@ -35515,7 +35570,8 @@
         "date": "2026-11-21",
         "id": "greenhouse:5273167007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5273167007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern - Summer 2027",
@@ -37054,7 +37110,8 @@
         "date": "N/A",
         "id": "greenhouse:8834157002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8834157002?gh_jid=8834157002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Product Manager, Driver Experience",
@@ -61908,8 +61965,7 @@
         "date": "2026-11-25",
         "id": "greenhouse:4522507009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4522507009",
-        "location": "Alameda, California, United States",
-        "closed": "2026-11-28"
+        "location": "Alameda, California, United States"
       }
     ],
     "Mytra": [
@@ -78153,7 +78209,8 @@
         "date": "N/A",
         "id": "greenhouse:4476671009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4476671009",
-        "location": "Reno, NV"
+        "location": "Reno, NV",
+        "closed": "2026-12-01"
       },
       {
         "title": "Optical Technician",
@@ -78233,7 +78290,8 @@
         "date": "N/A",
         "id": "greenhouse:4392687009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4392687009",
-        "location": "Minden, LA"
+        "location": "Minden, LA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Production Planner",
@@ -78363,7 +78421,8 @@
         "date": "N/A",
         "id": "greenhouse:4384807009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4384807009",
-        "location": "Pueblo, CO; Penrose, CO"
+        "location": "Pueblo, CO; Penrose, CO",
+        "closed": "2026-12-01"
       },
       {
         "title": "Senior Process Engineer",
@@ -93073,7 +93132,8 @@
         "date": "2026-11-20",
         "id": "ashby:019170f9-ae56-49fc-8450-f505d39180bb",
         "url": "https://jobs.ashbyhq.com/openai/019170f9-ae56-49fc-8450-f505d39180bb",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-01"
       },
       {
         "title": "GTM Operations & Agentic Workflows",
@@ -93615,6 +93675,13 @@
         "id": "ashby:f8220ab7-4a34-44bd-8bcb-b080bde9532c",
         "url": "https://jobs.ashbyhq.com/openai/f8220ab7-4a34-44bd-8bcb-b080bde9532c",
         "location": "Singapore"
+      },
+      {
+        "title": "Head of Commercial Growth, Scaled - Ads Solutions",
+        "date": "2026-12-01",
+        "id": "ashby:35a63caa-1dc7-4c27-adad-2a9f2ea44142",
+        "url": "https://jobs.ashbyhq.com/openai/35a63caa-1dc7-4c27-adad-2a9f2ea44142",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -100760,7 +100827,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5357947008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357947008",
-        "location": "San Francisco, CA | Seattle, WA"
+        "location": "San Francisco, CA | Seattle, WA",
+        "closed": "2026-12-01"
       },
       {
         "title": "Finance Systems Engineer, Finance and Strategy",
@@ -121764,7 +121832,8 @@
         "date": "N/A",
         "id": "oraclehcm:41218",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41218",
-        "location": "United States"
+        "location": "United States",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Mixed Signal Circuit Design Coop",
@@ -132358,6 +132427,13 @@
         "date": "N/A",
         "id": "tencent:2002912013084418048",
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-intern-Omni-Modal---_R106650",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Data Science Intern 108213",
+        "date": "2026-12-01",
+        "id": "tencent:2109484272145580032",
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
         "location": "Palo Alto, CA"
       }
     ],
@@ -146781,21 +146857,17 @@
       "since": "2026-12-01",
       "error": "ReadTimeout: HTTPSConnectionPool(host='usa.honda-ri.com', port=443): Read timed out. (read timeout=30)"
     },
-    "Unity": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "AWS": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
+    },
+    "Amazon Robotics": {
+      "since": "2026-12-01",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     }
   },
   "closures_untracked": {
