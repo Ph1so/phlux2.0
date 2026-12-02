@@ -1029,7 +1029,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1273,7 +1274,8 @@
         "date": "2026-10-28",
         "id": "eightfold:1970393557049981",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Systems Research Group - Redmond",
@@ -1462,7 +1464,8 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
@@ -29051,6 +29054,13 @@
         "id": "lever:3b50faf5-8024-4b6f-a89c-d1246e8b9616",
         "url": "https://jobs.lever.co/aeva/3b50faf5-8024-4b6f-a89c-d1246e8b9616",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Product Quality Manager, Thailand",
+        "date": "2026-12-01",
+        "id": "lever:09374725-39f6-4353-a25a-e128f72a27cf",
+        "url": "https://jobs.lever.co/aeva/09374725-39f6-4353-a25a-e128f72a27cf",
+        "location": "Chonburi"
       }
     ],
     "Bosch": [
@@ -33682,6 +33692,13 @@
         "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
         "location": "Sunnyvale, CA",
         "early": "We\u2019re looking for a New Grad Software Engineer who will build the core architecture that allows AI agents to interact with and control complex, real-world physical systems."
+      },
+      {
+        "title": "System Safety Engineer",
+        "date": "2026-12-01",
+        "id": "ashby:762dce86-f01a-4ba2-9ea8-518a493a8763",
+        "url": "https://jobs.ashbyhq.com/scout-ai/762dce86-f01a-4ba2-9ea8-518a493a8763",
+        "location": "Remote"
       }
     ],
     "AeroVect": [
@@ -82560,6 +82577,13 @@
         "id": "lever:62ba4c39-0125-4dad-93b9-846c7cb36555",
         "url": "https://jobs.lever.co/woven-by-toyota/62ba4c39-0125-4dad-93b9-846c7cb36555",
         "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u2b50\ufe0f AI / ML Engineer, Digital Twin Platform (Internship)",
+        "date": "2026-12-01",
+        "id": "lever:e56cc0db-ba40-4899-b618-fc17fb82f4b8",
+        "url": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8",
+        "location": "Tokyo"
       }
     ],
     "Generalist AI": [
@@ -105475,6 +105499,13 @@
         "id": "greenhouse:5498537008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498537008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Commercial Counsel, Product Partnerships",
+        "date": "2026-12-01",
+        "id": "greenhouse:5494132008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494132008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -146596,12 +146627,12 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-01",
-      "message_id": "<179612664275.2544.10214309032215998020@phlux>"
+      "date": "2026-12-02",
+      "message_id": "<179618803290.2534.10476792038433569116@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-01",
-      "message_id": "<179612664443.2544.9483023719727156527@phlux>"
+      "date": "2026-12-02",
+      "message_id": "<179618803398.2534.3733889485002577958@phlux>"
     }
   },
   "pending_closures": {
@@ -146862,7 +146893,7 @@
     "Comcast": "2026-12-01",
     "HP": "2026-12-01",
     "UKG": "2026-12-01",
-    "Target": "2026-12-01",
+    "Target": "2026-12-02",
     "DRW": "2026-12-01",
     "Amentum": "2026-12-01",
     "Mercedes Benz": "2026-12-01",
@@ -146956,22 +146987,6 @@
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
     "Razer": {
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
@@ -146983,6 +146998,14 @@
     "Slate Auto": {
       "since": "2026-12-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
