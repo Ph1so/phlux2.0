@@ -43316,7 +43316,8 @@
         "date": "2026-12-02",
         "id": "ashby:b2ef3e1a-f275-4be9-b457-abea1bd69056",
         "url": "https://jobs.ashbyhq.com/shield/b2ef3e1a-f275-4be9-b457-abea1bd69056",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f 2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
@@ -53037,6 +53038,27 @@
         "id": "google:128145521813398214",
         "url": "https://www.google.com/about/careers/applications/jobs/results/128145521813398214",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Technical Program Manager III, DeepMind",
+        "date": "2026-12-03",
+        "id": "google:128799456354017990",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/128799456354017990",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Europe AI Policy Manager, DeepMind (Fixed-Term Contract) (English)",
+        "date": "2026-12-03",
+        "id": "google:77542423290356422",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77542423290356422",
+        "location": "Brussels, Belgium"
+      },
+      {
+        "title": "Executive Recruiter, DeepMind",
+        "date": "2026-12-03",
+        "id": "google:126688394028688070",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/126688394028688070",
+        "location": "Mountain View, CA +2"
       }
     ],
     "Wing": [
@@ -58000,7 +58022,8 @@
         "date": "2026-10-14",
         "id": "ashby:dfd3a5c4-e49e-4db2-af43-7881b7d0024b",
         "url": "https://jobs.ashbyhq.com/saronic/dfd3a5c4-e49e-4db2-af43-7881b7d0024b",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-03"
       },
       {
         "title": "Supplier Quality Engineer",
@@ -59515,7 +59538,8 @@
         "date": "2026-11-23",
         "id": "ashby:5045e397-6285-43c4-9023-ba66dbc9ae57",
         "url": "https://jobs.ashbyhq.com/saronic/5045e397-6285-43c4-9023-ba66dbc9ae57",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-03"
       },
       {
         "title": "Strategic Operations Manager",
@@ -59662,6 +59686,13 @@
         "date": "2026-12-02",
         "id": "ashby:b6941a9b-3061-4369-9cd3-71549d093292",
         "url": "https://jobs.ashbyhq.com/saronic/b6941a9b-3061-4369-9cd3-71549d093292",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Supplier Quality Systems Engineer",
+        "date": "2026-12-03",
+        "id": "ashby:f818fdb4-7802-4bbd-9d0b-b3deb883cf4a",
+        "url": "https://jobs.ashbyhq.com/saronic/f818fdb4-7802-4bbd-9d0b-b3deb883cf4a",
         "location": "Austin, TX"
       }
     ],
@@ -66331,6 +66362,41 @@
         "id": "workday:R-103998",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/_R-103998",
         "location": "Shanghai, China"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - Statistics & Decision Sciences",
+        "date": "2026-12-03",
+        "id": "workday:R-112985",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---Statistics---Decision-Sciences_R-112985",
+        "location": "Tempo Maidenhead, Berkshire, United Kingdom"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - Statistics & Decision Sciences",
+        "date": "2026-12-03",
+        "id": "workday:R-114529",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Beerse-Antwerp-Belgium/Summer-Intern---Statistics---Decision-Sciences_R-114529",
+        "location": "Beerse, Antwerp, Belgium"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - Statistics & Decision Sciences",
+        "date": "2026-12-03",
+        "id": "workday:R-114532",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Leiden-South-Holland-Netherlands/Summer-Intern---Statistics---Decision-Sciences_R-114532",
+        "location": "Leiden, South Holland, Netherlands"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - Statistics & Decision Sciences",
+        "date": "2026-12-03",
+        "id": "workday:R-114530",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Allschwil-Basel-Country-Switzerland/Summer-Intern---Statistics---Decision-Sciences_R-114530",
+        "location": "Allschwil, Basel-Country, Switzerland"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - Statistics & Decision Sciences",
+        "date": "2026-12-03",
+        "id": "workday:R-114531-1",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Prague-Czechia/Summer-Intern---Statistics---Decision-Sciences_R-114531-1",
+        "location": "Prague, Czechia"
       }
     ],
     "PlusAI": [
@@ -68589,8 +68655,7 @@
         "date": "2026-10-14",
         "id": "workday:JR00050091",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaasa-Ostrobothnia-Finland/Implementation-Manager---Quote-to-Order_JR00050091",
-        "location": "3 Locations",
-        "closed": "2026-11-26"
+        "location": "3 Locations"
       },
       {
         "title": "R&D Engineer",
@@ -72362,7 +72427,8 @@
         "date": "N/A",
         "id": "workday:JR00045127-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LIS-SWGR-Production-Operator-1st-shift_JR00045127-1",
-        "location": "USA, NC, Mebane"
+        "location": "USA, NC, Mebane",
+        "closed": "2026-12-03"
       },
       {
         "title": "ELDS LV SWGR Production Operator 1st shift",
@@ -74110,6 +74176,13 @@
         "id": "workday:JR00054688",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Business-Development-Manager--Transformers_JR00054688",
         "location": "184 Locations"
+      },
+      {
+        "title": "Machine Operator-CNC - 2nd Shift",
+        "date": "2026-12-03",
+        "id": "workday:JR00055470",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator-CNC---2nd-Shift_JR00055470",
+        "location": "Ormond Beach, Florida, United States of America"
       }
     ],
     "Teradyne": [
@@ -76891,6 +76964,13 @@
         "id": "successfactors:1455452800",
         "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Customer-Production-Support-Engineer-%28Global-Customer-Service-GCS%29-Austin%2C-TX-TX-73301/1455452800/",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Field Service Engineer (Teradyne, Irvine CA)",
+        "date": "2026-12-03",
+        "id": "successfactors:1455506400",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Service-Engineer-%28Teradyne%2C-Irvine-CA%29-CA-92602/1455506400/",
+        "location": "Irvine, CA"
       }
     ],
     "KUKA": [
@@ -86543,6 +86623,13 @@
         "id": "workday:R10262868",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868",
         "location": "United States-Maryland-Sykesville"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Computer Systems Analyst Intern - Baltimore MD",
+        "date": "2026-12-03",
+        "id": "workday:R10262887",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
+        "location": "United States-Maryland-Linthicum"
       }
     ],
     "OpenAI": [
@@ -99293,7 +99380,8 @@
         "date": "2026-11-30",
         "id": "eightfold:996478246927",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478246927",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f College Student Tech",
@@ -107145,6 +107233,13 @@
         "id": "greenhouse:5497805008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497805008",
         "location": "London, UK"
+      },
+      {
+        "title": "Workforce Transformation Program Manager",
+        "date": "2026-12-03",
+        "id": "greenhouse:5497737008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -130614,7 +130709,8 @@
         "date": "N/A",
         "id": "jibe:132771",
         "url": "https://careers.se.com/global/jobs/132771",
-        "location": "Lyndhurst, NJ"
+        "location": "Lyndhurst, NJ",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Product Engineering Co-Op",
@@ -136385,8 +136481,7 @@
         "date": "2026-11-27",
         "id": "talentbrew:103871599200",
         "url": "https://jobs.boeing.com/job/gdansk/intern-software-engineer/185/103871599200",
-        "location": "Gdansk, Poland",
-        "closed": "2026-12-03"
+        "location": "Gdansk, Poland"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern",
@@ -137174,6 +137269,13 @@
         "id": "workday:R29368",
         "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-GA---Atlanta/Supply-Chain---Data-Analytics---Analyst-Co-op_R29368",
         "location": "US, GA - Atlanta"
+      },
+      {
+        "title": "\u2b50\ufe0f Copywriter Co-op",
+        "date": "2026-12-03",
+        "id": "workday:R29365",
+        "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Copywriter-Co-op_R29365",
+        "location": "2 Locations"
       }
     ],
     "Northwood Space": [
@@ -143543,6 +143645,13 @@
         "id": "successfactors:1455495900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Head-of-EHS-Office-MA-02420/1455495900/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Deputy Chief Information Security Officer",
+        "date": "2026-12-03",
+        "id": "successfactors:1455508400",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Deputy-Chief-Information-Security-Officer-MA-02420/1455508400/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -149176,57 +149285,9 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://myjobs.adp.com/public/staffing/v1/career-site/fanuc"
     },
-    "Rockwell Automation": {
+    "Tesla": {
       "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "PROCEPT BioRobotics": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
