@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-41.7k-475467?style=flat-square" alt="41,708 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-41.7k-475467?style=flat-square" alt="41,710 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 616 most recent of 41,708 roles tracked across 316 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 616 most recent of 41,710 roles tracked across 316 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -74,6 +74,13 @@ Showing the 616 most recent of 41,708 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/128145521813398214">Staff Technical Program Manager, Compute and Capacity Planning, DeepMind</a></div></td>
+  <td>2026-12-03</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/nimblerobotics"><img src="https://cdn.brandfetch.io/nimblerobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Nimble Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Nimble Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009">Senior Infrastructure Engineer</a></div></td>
   <td>2026-12-03</td>
 </tr>
   <tr>
@@ -158,6 +165,13 @@ Showing the 616 most recent of 41,708 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://join.qq.com/post.html?query=p_2,w_407,w_408,w_401&c_t=2"><img src="https://cdn.brandfetch.io/tencent.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Tencent" height="20" style="vertical-align:middle; margin-right:6px;"> Tencent</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Marketing-Intern-So-Paulo--Brazil-_R108211">⭐️ Marketing Intern（Palo Alto） 108211</a></div></td>
+  <td>2026-12-03</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.ll.mit.edu/search/?q=&sortColumn=referencedate&sortDirection=desc"><img src="https://www.google.com/s2/favicons?domain=www.ll.mit.edu&sz=128" alt="MIT Lincoln Laboratory" height="20" style="vertical-align:middle; margin-right:6px;"> MIT Lincoln Laboratory</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.ll.mit.edu/job/Lexington-Head-of-EHS-Office-MA-02420/1455495900/">Head of EHS Office</a></div></td>
   <td>2026-12-03</td>
 </tr>
   <tr>
@@ -4330,20 +4344,6 @@ Showing the 616 most recent of 41,708 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/9a570310-305d-4f4e-9807-b8862b31194b">Enterprise Customer Success Manager</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/977b626c-5546-42c6-95c8-4e2350ec41c9">Governance, Risk & Compliance Analyst</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/e4777627-ff8f-4257-8612-3a016bb58592">Member of Technical Staff (AI Inference Engineer)</a></div></td>
   <td>2026-12-01</td>
 </tr>
 

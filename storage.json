@@ -16069,15 +16069,16 @@
       {
         "title": "Data & Process Engineer",
         "date": "2026-10-13",
-        "closed": "N/A"
+        "id": "teamio:2001568610",
+        "url": "https://brightpick.ai/careers/?r=detail&id=2001568610",
+        "location": "Bratislava-Ru\u017einov, Slovensko"
       },
       {
         "title": "Robotics field technician/On-site service technician [York, PA 17401]",
         "date": "2026-10-13",
         "id": "teamio:2001356990",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001356990",
-        "location": "York, PA",
-        "closed": "2026-12-01"
+        "location": "York, PA"
       },
       {
         "title": "Delivery Project Manager",
@@ -54452,6 +54453,13 @@
         "id": "greenhouse:4531116009",
         "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4531116009",
         "location": "Haslet, TX"
+      },
+      {
+        "title": "Senior Infrastructure Engineer",
+        "date": "2026-12-03",
+        "id": "greenhouse:4531880009",
+        "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009",
+        "location": "San Francisco, CA"
       }
     ],
     "Outrider": [
@@ -56295,7 +56303,8 @@
         "date": "2026-10-28",
         "id": "lever:b214ba2e-4592-4ccf-8bcd-6d074397c1bb",
         "url": "https://jobs.lever.co/waabi/b214ba2e-4592-4ccf-8bcd-6d074397c1bb",
-        "location": "San Francisco, CA +2"
+        "location": "San Francisco, CA +2",
+        "closed": "2026-12-03"
       },
       {
         "title": "Creative Director",
@@ -102119,8 +102128,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5440855008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440855008",
-        "location": "London, UK",
-        "closed": "2026-11-18"
+        "location": "London, UK"
       },
       {
         "title": "Enterprise Account Executive, DoW/IC",
@@ -136377,7 +136385,8 @@
         "date": "2026-11-27",
         "id": "talentbrew:103871599200",
         "url": "https://jobs.boeing.com/job/gdansk/intern-software-engineer/185/103871599200",
-        "location": "Gdansk, Poland"
+        "location": "Gdansk, Poland",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern",
@@ -140248,7 +140257,8 @@
         "date": "N/A",
         "id": "icims:5002",
         "url": "https://careersus-shure.icims.com/jobs/5002/unified-communication-%28uc%29-technology-intern/job",
-        "location": "Skokie, IL"
+        "location": "Skokie, IL",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Tool Engineering Intern",
@@ -140458,7 +140468,8 @@
         "date": "N/A",
         "id": "icims:4964",
         "url": "https://careersus-shure.icims.com/jobs/4964/automated-test-software-engineering-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Acoustical Engineering Intern",
@@ -143524,6 +143535,13 @@
         "date": "2026-12-02",
         "id": "successfactors:1455332600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Sector-Manager-IT-MA-02420/1455332600/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Head of EHS Office",
+        "date": "2026-12-03",
+        "id": "successfactors:1455495900",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Head-of-EHS-Office-MA-02420/1455495900/",
         "location": "Lexington, MA"
       }
     ],
@@ -148533,14 +148551,16 @@
         "date": "2026-12-01",
         "id": "greenhouse:5986419",
         "url": "https://www.hubspot.com/careers/jobs/5986419?gh_jid=5986419",
-        "location": "Remote - Ireland"
+        "location": "Remote - Ireland",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Account Executive - Central & East Europe",
         "date": "2026-12-01",
         "id": "greenhouse:5986418",
         "url": "https://www.hubspot.com/careers/jobs/5986418?gh_jid=5986418",
-        "location": "Remote - Germany"
+        "location": "Remote - Germany",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Account Executive, Mid Market - Benelux (English Speaking)",
@@ -148575,21 +148595,24 @@
         "date": "2026-12-01",
         "id": "greenhouse:5986358",
         "url": "https://www.hubspot.com/careers/jobs/5986358?gh_jid=5986358",
-        "location": "Remote - United Kingdom"
+        "location": "Remote - United Kingdom",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Account Executive, Mid Market - Israeli Market",
         "date": "2026-12-01",
         "id": "greenhouse:5986360",
         "url": "https://www.hubspot.com/careers/jobs/5986360?gh_jid=5986360",
-        "location": "Remote - Ireland"
+        "location": "Remote - Ireland",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Account Executive, Mid Market - Middle East",
         "date": "2026-12-01",
         "id": "greenhouse:5986399",
         "url": "https://www.hubspot.com/careers/jobs/5986399?gh_jid=5986399",
-        "location": "Flex - Dublin, Ireland"
+        "location": "Flex - Dublin, Ireland",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Account Executive, Mid Market - Nordics (English Speaking)",
@@ -149153,10 +149176,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://myjobs.adp.com/public/staffing/v1/career-site/fanuc"
     },
-    "Tesla": {
-      "since": "2026-12-03",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Rockwell Automation": {
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
@@ -149169,10 +149188,6 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -149181,9 +149196,37 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Slate Auto": {
+    "Nvidia": {
       "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "PROCEPT BioRobotics": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
