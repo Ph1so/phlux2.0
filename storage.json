@@ -1056,7 +1056,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -1309,7 +1310,8 @@
         "date": "2026-10-30",
         "id": "eightfold:1970393557051409",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Security & Identity Intern Opportunities for University Students, Redmond",
@@ -3178,6 +3180,13 @@
         "id": "amazon:10619808",
         "url": "https://www.amazon.jobs/en/jobs/10619808/sr-science-recruiter-business-partner-amazon-university-talent-acquisition-auta-science-recruiting-team",
         "location": "Arlington, VA +2"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics - System Admin Engineer Intern 2027",
+        "date": "2026-12-03",
+        "id": "amazon:10620592",
+        "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
+        "location": "Austin, TX"
       }
     ],
     "Meta": [
@@ -10656,7 +10665,8 @@
         "date": "2026-10-13",
         "id": "tesla:284003",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineering-people-products-winter-spring-2027-284003",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Internship, Electrical Engineer, Power Electronics, Optimus (Winter/Spring 2027)",
@@ -16929,7 +16939,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:4676467006",
         "url": "https://job-boards.greenhouse.io/figureai/jobs/4676467006",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Firmware Engineering Intern [Winter 2027]",
@@ -19260,6 +19271,13 @@
         "id": "greenhouse:6268151004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6268151004?gh_jid=6268151004",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Staff Mechanical Engineer - Robot Hand Structures Tech Lead",
+        "date": "2026-12-03",
+        "id": "greenhouse:6280159004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6280159004?gh_jid=6280159004",
+        "location": "Austin, TX"
       }
     ],
     "Titan Robotics": [
@@ -22858,6 +22876,14 @@
         "id": "ashby:1a1444e4-10a0-4e07-9937-af67471a6f79",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/1a1444e4-10a0-4e07-9937-af67471a6f79",
         "location": "Dallas, TX"
+      },
+      {
+        "title": "Software Engineer - Customer Experience",
+        "date": "2026-12-03",
+        "id": "ashby:dff3de6a-d620-46ce-88b6-347f433f370e",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e",
+        "location": "Dallas, TX",
+        "early": "0\u20132 years of professional software engineering experience; internships and substantial projects count"
       }
     ],
     "Zoox": [
@@ -26837,6 +26863,13 @@
         "id": "lever:17553007-7510-462d-b51f-be00606f7265",
         "url": "https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Team Lead, Vehicle Technicians (2nd Shift)",
+        "date": "2026-12-03",
+        "id": "lever:d2e5385e-4ea1-41eb-8160-15bab47aad91",
+        "url": "https://jobs.lever.co/zoox/d2e5385e-4ea1-41eb-8160-15bab47aad91",
+        "location": "San Francisco, CA"
       }
     ],
     "Pony.ai": [
@@ -28187,7 +28220,8 @@
         "date": "N/A",
         "id": "greenhouse:7702403",
         "url": "https://nuro.ai/careersitem?gh_jid=7702403",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Commercial Counsel",
@@ -32271,7 +32305,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:5257693007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257693007?gh_jid=5257693007",
-        "location": "Costa Mesa, California, United States"
+        "location": "Costa Mesa, California, United States",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f 2027 Flight Test Engineer Intern",
@@ -32439,7 +32474,8 @@
         "date": "2026-10-22",
         "id": "greenhouse:5236592007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236592007?gh_jid=5236592007",
-        "location": "Quincy, Massachusetts, United States"
+        "location": "Quincy, Massachusetts, United States",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Winter 2027 Systems Engineer Co-op",
@@ -32453,7 +32489,8 @@
         "date": "2026-10-22",
         "id": "greenhouse:5236571007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236571007?gh_jid=5236571007",
-        "location": "Washington, District of Columbia, United States"
+        "location": "Washington, District of Columbia, United States",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Winter 2027 Test & Evaluation Engineer Co-op",
@@ -32547,21 +32584,24 @@
         "date": "N/A",
         "id": "greenhouse:4802172007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802172007?gh_jid=4802172007",
-        "location": "Costa Mesa, California, United States; Fort Collins, Colorado, United States"
+        "location": "Costa Mesa, California, United States; Fort Collins, Colorado, United States",
+        "closed": "2026-12-03"
       },
       {
         "title": "2026 Early Career Manufacturing Engineer",
         "date": "N/A",
         "id": "greenhouse:5176254007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176254007?gh_jid=5176254007",
-        "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States"
+        "location": "Costa Mesa, California, United States; Irvine, California, United States; Santa Ana, California, United States",
+        "closed": "2026-12-03"
       },
       {
         "title": "2026 Early Career Mechanical Engineer",
         "date": "N/A",
         "id": "greenhouse:4802167007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802167007?gh_jid=4802167007",
-        "location": "Costa Mesa, California, United States"
+        "location": "Costa Mesa, California, United States",
+        "closed": "2026-12-03"
       },
       {
         "title": "2026 Early Career Software Engineer",
@@ -38274,6 +38314,13 @@
         "id": "greenhouse:5316138007",
         "url": "https://job-boards.greenhouse.io/glydways/jobs/5316138007",
         "location": "United States, Remote"
+      },
+      {
+        "title": "Executive Assistant",
+        "date": "2026-12-03",
+        "id": "greenhouse:5316536007",
+        "url": "https://job-boards.greenhouse.io/glydways/jobs/5316536007",
+        "location": "Richmond, CA - Hybrid"
       }
     ],
     "Scythe Robotics": [],
@@ -44902,7 +44949,8 @@
         "date": "2026-11-13",
         "id": "ashby:da57d5dc-f228-4fa3-87b1-08685205f28f",
         "url": "https://jobs.ashbyhq.com/wayve/da57d5dc-f228-4fa3-87b1-08685205f28f",
-        "location": "Sunnyvale, California USA"
+        "location": "Sunnyvale, California USA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Robotics Engineer - Offline Sensor Calibration",
@@ -63972,6 +64020,13 @@
         "id": "rippling:5b8b4578-52df-4178-b94c-dc86946c59da",
         "url": "https://ats.rippling.com/overland-ai/jobs/5b8b4578-52df-4178-b94c-dc86946c59da",
         "location": "Burlingame, CA +2"
+      },
+      {
+        "title": "Senior Manager, USAF Growth",
+        "date": "2026-12-03",
+        "id": "rippling:baec3426-e9d2-40cc-8463-1bdece389888",
+        "url": "https://ats.rippling.com/overland-ai/jobs/baec3426-e9d2-40cc-8463-1bdece389888",
+        "location": "Washington, DC"
       }
     ],
     "Berkshire Grey": [
@@ -64531,8 +64586,7 @@
         "date": "N/A",
         "id": "workday:R572950",
         "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Columbia-City-Indiana/Summer-2027-Internship-R-D-engineer---Columbia-City--IN_R572950",
-        "location": "Columbia City, Indiana",
-        "closed": "2026-11-20"
+        "location": "Columbia City, Indiana"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Internship - Interaction Design - Washington",
@@ -78795,6 +78849,13 @@
         "id": "adp:576211",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=576211&lang=en_US",
         "location": "Houston, TX"
+      },
+      {
+        "title": "Senior Manager - Technical Accounting",
+        "date": "2026-12-03",
+        "id": "adp:576560",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=576560&lang=en_US",
+        "location": "Houston, TX"
       }
     ],
     "Zimmer Biomet": [
@@ -80700,6 +80761,20 @@
         "id": "greenhouse:4519563009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519563009",
         "location": "San Diego, CA"
+      },
+      {
+        "title": "Cybersecurity Operations Lead",
+        "date": "2026-12-03",
+        "id": "greenhouse:4530709009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530709009",
+        "location": "Remote"
+      },
+      {
+        "title": "Vulnerability Management Lead",
+        "date": "2026-12-03",
+        "id": "greenhouse:4530646009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530646009",
+        "location": "Remote"
       }
     ],
     "FANUC America": [
@@ -90246,7 +90321,8 @@
         "date": "2026-10-22",
         "id": "ashby:e8ab15cc-f1f9-43cd-8658-e51d925af98c",
         "url": "https://jobs.ashbyhq.com/openai/e8ab15cc-f1f9-43cd-8658-e51d925af98c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-03"
       },
       {
         "title": "Marketing Scientist",
@@ -101732,7 +101808,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5446657008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446657008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-03"
       },
       {
         "title": "Applied AI Architect, Commercial",
@@ -107943,6 +108020,13 @@
         "date": "2026-12-03",
         "id": "greenhouse:5499955008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Partner Sales Manager, Beneficial Deployments",
+        "date": "2026-12-03",
+        "id": "greenhouse:5494235008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494235008",
         "location": "San Francisco, CA | New York City, NY"
       }
     ],
@@ -120025,7 +120109,8 @@
         "date": "N/A",
         "id": "ashby:6d2d5e2e-46bd-4da5-9e03-573578424976",
         "url": "https://jobs.ashbyhq.com/cohere/6d2d5e2e-46bd-4da5-9e03-573578424976",
-        "location": "Toronto +1"
+        "location": "Toronto +1",
+        "closed": "2026-12-03"
       },
       {
         "title": "Content Strategist",
@@ -129711,6 +129796,13 @@
         "id": "jibe:11174",
         "url": "https://careers.sig.com/jobs/11174",
         "location": "Chicago, IL"
+      },
+      {
+        "title": "Workplace Technology Mover | Experienced Hire",
+        "date": "2026-12-03",
+        "id": "jibe:15248",
+        "url": "https://careers.sig.com/jobs/15248",
+        "location": "Bala Cynwyd (Greater Philadelphia), PA"
       }
     ],
     "Adobe": [
@@ -137994,6 +138086,13 @@
         "id": "workday:REQ384028",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
         "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Launch Readiness Internship",
+        "date": "2026-12-03",
+        "id": "workday:REQ383931",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Launch-Readiness-Internship_REQ383931",
+        "location": "Bellevue, Washington"
       }
     ],
     "Akuna Capital": [
@@ -138815,6 +138914,20 @@
         "id": "workday:JR002563",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563",
         "location": "St. Petersburg, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Concepts & Design Intern (Summer 2027)",
+        "date": "2026-12-03",
+        "id": "workday:JR003210",
+        "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
+        "location": "Cambridge, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Engineering Intern (Summer 2027)",
+        "date": "2026-12-03",
+        "id": "workday:JR003202-1",
+        "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+        "location": "Cambridge, MA"
       }
     ],
     "JP Morgan Chase": [
@@ -141152,6 +141265,13 @@
         "id": "pinpoint:631072",
         "url": "https://impulsespace.pinpointhq.com/en/postings/5bf5c058-aa75-47d7-b620-563a98365edf",
         "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Test Specialist (Avionics)",
+        "date": "2026-12-03",
+        "id": "pinpoint:631300",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/53d95326-bdf6-43b4-8100-71f33f0febe0",
+        "location": "Redondo Beach, CA"
       }
     ],
     "Shure": [
@@ -141449,14 +141569,16 @@
         "date": "N/A",
         "id": "icims:4975",
         "url": "https://careersus-shure.icims.com/jobs/4975/cloud-devops-engineer-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Packaging Engineer Intern",
         "date": "N/A",
         "id": "icims:4974",
         "url": "https://careersus-shure.icims.com/jobs/4974/packaging-engineer-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Audio Test Engineering Intern",
@@ -141479,7 +141601,8 @@
         "date": "N/A",
         "id": "icims:4971",
         "url": "https://careersus-shure.icims.com/jobs/4971/audio-dsp-engineering-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f North American Customer Experience Intern",
@@ -145981,7 +146104,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8895165002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8895165002",
-        "location": "Bogot\u00e1, COL"
+        "location": "Bogot\u00e1, COL",
+        "closed": "2026-12-03"
       },
       {
         "title": "Associate Construction Project Manager",
@@ -150334,14 +150458,6 @@
     "FANUC America": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://myjobs.adp.com/public/staffing/v1/career-site/fanuc"
-    },
-    "Tesla": {
-      "since": "2026-12-03",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "IBM": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www-api.ibm.com/search/api/v2"
     }
   },
   "closures_untracked": {
