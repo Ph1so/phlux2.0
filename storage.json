@@ -76795,6 +76795,20 @@
         "id": "successfactors:1455417500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Chandler-Field-Production-Support-Team-Lead-%28Global-Customer-Services-GCS%29-Chandler%2C-AZ-AZ-85224/1455417500/",
         "location": "Chandler, AZ"
+      },
+      {
+        "title": "Senior Field Service Engineer (Global Customer Service - GCS) - Austin, TX",
+        "date": "2026-12-02",
+        "id": "successfactors:1455450900",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Senior-Field-Service-Engineer-%28Global-Customer-Service-GCS%29-Austin%2C-TX-TX-73301/1455450900/",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Customer Production Support Engineer (Global Customer Service - GCS) - Austin, TX",
+        "date": "2026-12-02",
+        "id": "successfactors:1455452800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Customer-Production-Support-Engineer-%28Global-Customer-Service-GCS%29-Austin%2C-TX-TX-73301/1455452800/",
+        "location": "Austin, TX"
       }
     ],
     "KUKA": [
@@ -129895,6 +129909,10 @@
       {
         "title": "\u2b50\ufe0f \u3010IT Internship Recruitment\u3011 2027 Poland Job Fair (DevOps Intern)",
         "date": "2026-11-25"
+      },
+      {
+        "title": "\u2b50\ufe0f \u3010IT Internship Recruitment\u3011 2027 Poland Job Fair (Software Intern)",
+        "date": "2026-12-02"
       }
     ],
     "Boston Scientific": [
@@ -148946,10 +148964,6 @@
       "since": "2026-12-02",
       "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
-    "Snap": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Unity": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
@@ -148962,10 +148976,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Symbotic": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
-    },
     "ABB": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
@@ -148973,6 +148983,18 @@
     "General Motors": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-02",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Target": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
