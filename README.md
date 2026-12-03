@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-41.7k-475467?style=flat-square" alt="41,706 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-41.7k-475467?style=flat-square" alt="41,708 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 616 most recent of 41,706 roles tracked across 316 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 616 most recent of 41,708 roles tracked across 316 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -71,6 +71,13 @@ Showing the 616 most recent of 41,706 roles tracked across 316 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/128145521813398214">Staff Technical Program Manager, Compute and Capacity Planning, DeepMind</a></div></td>
+  <td>2026-12-03</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jj.wd5.myworkdayjobs.com/en-US/JJ?workerSubType=ca32b336cc4a472a863c62c03f6e63b6&workerSubType=c8cdc206cb91013d31d96bb30f801468"><img src="https://cdn.brandfetch.io/jnj.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Johnson & Johnson" height="20" style="vertical-align:middle; margin-right:6px;"> Johnson & Johnson</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/_R-103998">医美产品数字营销实习生</a></div></td>
@@ -109,6 +116,13 @@ Showing the 616 most recent of 41,706 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80">Research Engineer / Research Scientist, Life Sciences</a></div></td>
+  <td>2026-12-03</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.eu.lever.co/mobileye"><img src="https://cdn.brandfetch.io/mobileye.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Mobileye" height="20" style="vertical-align:middle; margin-right:6px;"> Mobileye</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.eu.lever.co/mobileye/d2a8b735-bd43-4607-8957-7465f177cc19">AV Project Validation Engineer</a></div></td>
   <td>2026-12-03</td>
 </tr>
   <tr>
@@ -4330,20 +4344,6 @@ Showing the 616 most recent of 41,706 roles tracked across 316 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/e4777627-ff8f-4257-8612-3a016bb58592">Member of Technical Staff (AI Inference Engineer)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/6c9b3c71-85ba-47db-bce5-44fd9fa95d03">Member of Technical Staff (Software Engineer, Security)</a></div></td>
-  <td>2026-12-01</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2">⭐️ Internship - Search Machine Learning Engineer</a></div></td>
   <td>2026-12-01</td>
 </tr>
 

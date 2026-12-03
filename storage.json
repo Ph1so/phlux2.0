@@ -42023,7 +42023,8 @@
         "date": "N/A",
         "id": "ashby:f08cc4e1-ad07-430f-8a55-4156203fdcae",
         "url": "https://jobs.ashbyhq.com/shield/f08cc4e1-ad07-430f-8a55-4156203fdcae",
-        "location": "Abu Dhabi, UAE"
+        "location": "Abu Dhabi, UAE",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Recruiter - G&A",
@@ -53028,6 +53029,13 @@
         "id": "google:101874890490946246",
         "url": "https://www.google.com/about/careers/applications/jobs/results/101874890490946246",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Staff Technical Program Manager, Compute and Capacity Planning, DeepMind",
+        "date": "2026-12-03",
+        "id": "google:128145521813398214",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/128145521813398214",
+        "location": "Mountain View, CA"
       }
     ],
     "Wing": [
@@ -55689,7 +55697,8 @@
         "date": "2026-10-14",
         "id": "lever:ebe37947-7f32-47f1-bbf8-0ae27d6bb9e3",
         "url": "https://jobs.lever.co/waabi/ebe37947-7f32-47f1-bbf8-0ae27d6bb9e3",
-        "location": "San Francisco, CA +3"
+        "location": "San Francisco, CA +3",
+        "closed": "2026-12-03"
       },
       {
         "title": "Sensors Team Lead",
@@ -85395,7 +85404,8 @@
         "date": "2026-11-02",
         "id": "greenhouse:5018802101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5018802101&gh_jid=5018802101",
-        "location": "Hatfield, United Kingdom"
+        "location": "Hatfield, United Kingdom",
+        "closed": "2026-12-03"
       },
       {
         "title": "Field Service Engineer- Eastern PA",
@@ -97040,8 +97050,7 @@
         "date": "2026-11-15",
         "id": "lever:3c6b8b90-1034-4027-864d-63fbf4660e53",
         "url": "https://jobs.eu.lever.co/mobileye/3c6b8b90-1034-4027-864d-63fbf4660e53",
-        "location": "Munich, Germany",
-        "closed": "2026-11-23"
+        "location": "Munich, Germany"
       },
       {
         "title": "\u2b50\ufe0f Algorithm Developer Student",
@@ -97426,6 +97435,13 @@
         "date": "2026-12-02",
         "id": "lever:6eee8461-c4ee-4bef-bdba-d5126a7241d6",
         "url": "https://jobs.eu.lever.co/mobileye/6eee8461-c4ee-4bef-bdba-d5126a7241d6",
+        "location": "Petah Tikva, Israel"
+      },
+      {
+        "title": "AV Project Validation Engineer",
+        "date": "2026-12-03",
+        "id": "lever:d2a8b735-bd43-4607-8957-7465f177cc19",
+        "url": "https://jobs.eu.lever.co/mobileye/d2a8b735-bd43-4607-8957-7465f177cc19",
         "location": "Petah Tikva, Israel"
       }
     ],
@@ -129859,7 +129875,8 @@
         "date": "N/A",
         "id": "directemployers:BEA3D9F1FF4D4EF9A6396F0538ABA615",
         "url": "https://jobs.sw.siemens.com/charlotte-nc/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/BEA3D9F1FF4D4EF9A6396F0538ABA615/job/",
-        "location": "Charlotte, NC"
+        "location": "Charlotte, NC",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Software Development Co-Op (EBS; Spring 2027)",
@@ -129874,21 +129891,24 @@
         "date": "N/A",
         "id": "directemployers:FCEB0583CE384C588A8EF85EE092B6FA",
         "url": "https://jobs.sw.siemens.com/santa-clara-ca/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/FCEB0583CE384C588A8EF85EE092B6FA/job/",
-        "location": "Santa Clara, CA"
+        "location": "Santa Clara, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
         "date": "N/A",
         "id": "directemployers:BCD501A620104CCEB7C9023C5ACE976C",
         "url": "https://jobs.sw.siemens.com/detroit-mi/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/BCD501A620104CCEB7C9023C5ACE976C/job/",
-        "location": "Detroit, MI"
+        "location": "Detroit, MI",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Digital Enterprise Software Applications Internship (Summer 2027, GSCS)",
         "date": "N/A",
         "id": "directemployers:AB07F3F4AD7548DBAC579BD5394EC76C",
         "url": "https://jobs.sw.siemens.com/chicago-il/strategic-student-program-digital-enterprise-software-applications-internship-summer-2027-gscs/AB07F3F4AD7548DBAC579BD5394EC76C/job/",
-        "location": "Chicago, IL"
+        "location": "Chicago, IL",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Digital Thread & Systems Engineering Internship (Spring 2027, GSCS)",
@@ -129911,7 +129931,8 @@
         "date": "2026-11-19",
         "id": "directemployers:3FCDEFC95663489BA53C261A9C7788BE",
         "url": "https://jobs.sw.siemens.com/maryland-heights-mo/strategic-student-program-thermo-mechanical-product-engineering-internship-spring-2027-sim-sts/3FCDEFC95663489BA53C261A9C7788BE/job/",
-        "location": "Maryland Heights, MO"
+        "location": "Maryland Heights, MO",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Electronics Reliability Product Engineering Internship (Spring 2027, SIM STS)",
@@ -132825,7 +132846,8 @@
         "date": "2026-11-24",
         "id": "talentbrew:103741798672",
         "url": "https://www.disneycareers.com/en/job/the-woodlands/media-engineering-intern/391/103741798672",
-        "location": "The Woodlands, TX"
+        "location": "The Woodlands, TX",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern, Summer 2027",
@@ -136355,8 +136377,7 @@
         "date": "2026-11-27",
         "id": "talentbrew:103871599200",
         "url": "https://jobs.boeing.com/job/gdansk/intern-software-engineer/185/103871599200",
-        "location": "Gdansk, Poland",
-        "closed": "2026-12-02"
+        "location": "Gdansk, Poland"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern",
@@ -148794,16 +148815,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Siemens": {
-      "since": "2026-12-03T06:16-05:00",
-      "keys": [
-        "directemployers:3FCDEFC95663489BA53C261A9C7788BE",
-        "directemployers:AB07F3F4AD7548DBAC579BD5394EC76C",
-        "directemployers:BCD501A620104CCEB7C9023C5ACE976C",
-        "directemployers:BEA3D9F1FF4D4EF9A6396F0538ABA615",
-        "directemployers:FCEB0583CE384C588A8EF85EE092B6FA"
-      ]
     }
   },
   "checked": {
@@ -149141,6 +149152,38 @@
     "FANUC America": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://myjobs.adp.com/public/staffing/v1/career-site/fanuc"
+    },
+    "Tesla": {
+      "since": "2026-12-03",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     }
   },
   "closures_untracked": {
