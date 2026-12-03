@@ -40633,7 +40633,8 @@
         "date": "N/A",
         "id": "ashby:6333c722-0718-4fa3-aa89-e06f6999182a",
         "url": "https://jobs.ashbyhq.com/shield/6333c722-0718-4fa3-aa89-e06f6999182a",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior Engineer, Autonomy Software Integration - San Mateo (R6246)",
@@ -94988,6 +94989,20 @@
         "id": "ashby:6a54037b-0a71-497c-b665-a9c35a806a19",
         "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
         "location": "San Francisco"
+      },
+      {
+        "title": "Software Engineer, Inference Services - Multicloud",
+        "date": "2026-12-02",
+        "id": "ashby:1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+        "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Sales Compensation Operations Analyst",
+        "date": "2026-12-02",
+        "id": "ashby:51c0c25d-fa2b-409c-aca4-5589317d8b15",
+        "url": "https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15",
+        "location": "US - Remote"
       }
     ],
     "John Deere": [
@@ -106951,6 +106966,13 @@
         "id": "greenhouse:5316565008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316565008",
         "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+      },
+      {
+        "title": "AI Outcomes Manager, Life Sciences",
+        "date": "2026-12-02",
+        "id": "greenhouse:5498624008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498624008",
+        "location": "Austin, TX; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC"
       }
     ],
     "xAI": [
@@ -136154,7 +136176,8 @@
         "date": "2026-11-27",
         "id": "talentbrew:103871599200",
         "url": "https://jobs.boeing.com/job/gdansk/intern-software-engineer/185/103871599200",
-        "location": "Gdansk, Poland"
+        "location": "Gdansk, Poland",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern",
@@ -148923,9 +148946,33 @@
       "since": "2026-12-02",
       "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
-    "Tesla": {
+    "Snap": {
       "since": "2026-12-02",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
