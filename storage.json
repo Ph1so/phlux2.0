@@ -8608,7 +8608,8 @@
         "date": "N/A",
         "id": "ashby:611a7f87-bc4c-468f-976f-ecd33b731fa3",
         "url": "https://jobs.ashbyhq.com/skydio/611a7f87-bc4c-468f-976f-ecd33b731fa3",
-        "location": "Zurich, Switzerland"
+        "location": "Zurich, Switzerland",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Camera & Imaging Intern",
@@ -26668,6 +26669,20 @@
         "id": "lever:7dbf86d0-074b-4bce-8b0a-2112e7e4357d",
         "url": "https://jobs.lever.co/zoox/7dbf86d0-074b-4bce-8b0a-2112e7e4357d",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Machine Learning Engineer - Planning",
+        "date": "2026-12-02",
+        "id": "lever:d6b1e528-9f98-4058-933c-5db49ccccb08",
+        "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+        "location": "Foster City, CA +2"
+      },
+      {
+        "title": "Senior / Staff Machine Learning Engineer - Planning",
+        "date": "2026-12-02",
+        "id": "lever:1394e247-f0fe-47eb-bafd-f2e26ac50138",
+        "url": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138",
+        "location": "Foster City, CA +2"
       }
     ],
     "Pony.ai": [
@@ -34723,6 +34738,13 @@
         "id": "ashby:eee63959-506e-4214-aeaf-8d5e7bb15667",
         "url": "https://jobs.ashbyhq.com/carbon-robotics/eee63959-506e-4214-aeaf-8d5e7bb15667",
         "location": "Seattle, WA"
+      },
+      {
+        "title": "Manufacturing Engineer",
+        "date": "2026-12-02",
+        "id": "ashby:605b6d11-45e9-4453-ad48-12e891f547b9",
+        "url": "https://jobs.ashbyhq.com/carbon-robotics/605b6d11-45e9-4453-ad48-12e891f547b9",
+        "location": "Richland, WA"
       }
     ],
     "Anywhere Robotics": [
@@ -36014,6 +36036,13 @@
         "date": "2026-12-01",
         "id": "greenhouse:5313273007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5313273007",
+        "location": "Torrance, California, United States"
+      },
+      {
+        "title": "Head of IT",
+        "date": "2026-12-02",
+        "id": "greenhouse:5313863007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5313863007",
         "location": "Torrance, California, United States"
       }
     ],
@@ -44968,7 +44997,8 @@
         "date": "2026-10-14",
         "id": "ashby:c4b8a367-42dc-4bae-871a-c47e442ac02a",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/c4b8a367-42dc-4bae-871a-c47e442ac02a",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Mechanical Systems Integration Engineer",
@@ -48174,6 +48204,13 @@
         "id": "ashby:43878984-c94f-4772-90b0-c3d0ffb0a810",
         "url": "https://jobs.ashbyhq.com/applied/43878984-c94f-4772-90b0-c3d0ffb0a810",
         "location": "London"
+      },
+      {
+        "title": "Fleet Reliability Engineer",
+        "date": "2026-12-02",
+        "id": "ashby:144b24d2-49b6-4dc7-8e39-996d02c69c5b",
+        "url": "https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b",
+        "location": "Sunnyvale"
       }
     ],
     "FieldAI": [
@@ -55015,6 +55052,13 @@
         "id": "lever:4d1206f7-77f6-492d-a0e9-16a3ae0be780",
         "url": "https://jobs.lever.co/brightmachines/4d1206f7-77f6-492d-a0e9-16a3ae0be780",
         "location": "Guadalajara Area, Mexico"
+      },
+      {
+        "title": "Staff Robotics Software Engineer",
+        "date": "2026-12-02",
+        "id": "lever:19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc",
+        "url": "https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc",
+        "location": "Burlingame, California"
       }
     ],
     "Formic": [
@@ -94771,6 +94815,13 @@
         "id": "ashby:984d1e7c-a35e-4707-9ac0-47d946513bb9",
         "url": "https://jobs.ashbyhq.com/openai/984d1e7c-a35e-4707-9ac0-47d946513bb9",
         "location": "San Francisco +4"
+      },
+      {
+        "title": "Technical Sourcer, Applied Engineering Leadership",
+        "date": "2026-12-02",
+        "id": "ashby:3e3389b0-c723-4500-b154-f329fee00e74",
+        "url": "https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74",
+        "location": "San Francisco +2"
       }
     ],
     "John Deere": [
@@ -105223,7 +105274,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5305631008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5305631008",
-        "location": "San Francisco, CA | New York City, NY | Washington, DC"
+        "location": "San Francisco, CA | New York City, NY | Washington, DC",
+        "closed": "2026-12-02"
       },
       {
         "title": "Threat Intel Manager, Model Exploitation & Fraud",
@@ -113654,6 +113706,13 @@
         "id": "rippling:81210182-e140-438a-b7f5-2af72e441d72",
         "url": "https://ats.rippling.com/bonsairoboticsmain/jobs/81210182-e140-438a-b7f5-2af72e441d72",
         "location": "Watsonville, CA"
+      },
+      {
+        "title": "Head of Customer Success",
+        "date": "2026-12-02",
+        "id": "rippling:d8107d0c-2dca-4c18-96ae-3828719dbb74",
+        "url": "https://ats.rippling.com/bonsairoboticsmain/jobs/d8107d0c-2dca-4c18-96ae-3828719dbb74",
+        "location": "San Jose, CA"
       }
     ],
     "Welch's": [],
@@ -134465,7 +134524,8 @@
         "date": "N/A",
         "id": "talentbrew:100700683792",
         "url": "https://jobs.comcast.com/job/chennai/intern/45483/100700683792",
-        "location": "Chennai, Tamil Nadu"
+        "location": "Chennai, Tamil Nadu",
+        "closed": "2026-12-02"
       },
       {
         "title": "\u2b50\ufe0f Spring Events Intern",
@@ -148704,15 +148764,51 @@
     },
     "FANUC America": {
       "since": "2026-12-02",
-      "error": "TooManyRedirects: Exceeded 30 redirects."
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     "Tesla": {
       "since": "2026-12-02",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Exception: --------------------- Failed to connect to brow; undetected-chromedriver: Refused: page d"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 429; undetected-chromedriver: Refused: page denied)"
     },
     "Snap": {
       "since": "2026-12-02",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "PROCEPT BioRobotics": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Slate Auto": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-02",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
