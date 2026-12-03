@@ -4615,6 +4615,13 @@
         "id": "meta:1416472113892601",
         "url": "https://www.metacareers.com/profile/job_details/1416472113892601/",
         "location": "Redmond, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, Agentic Robot Policy (PhD)",
+        "date": "2026-12-03",
+        "id": "meta:2145755106044175",
+        "url": "https://www.metacareers.com/profile/job_details/2145755106044175/",
+        "location": "Redmond, WA"
       }
     ],
     "Apple": [
@@ -17295,11 +17302,13 @@
         "date": "2026-10-02",
         "id": "greenhouse:8001399003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8001399003",
-        "location": "Littleton, CO"
+        "location": "Littleton, CO",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Government Operations Intern Spring 2027",
-        "date": "2026-10-02"
+        "date": "2026-10-02",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Government Operations Intern Summer 2027",
@@ -19257,7 +19266,8 @@
         "date": "N/A",
         "id": "jazzhr:IpJPpfVzxO",
         "url": "https://nearearthautonomy.applytojob.com/apply/IpJPpfVzxO/Senior-Robotics-Software-Engineer",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Software Integration Engineer",
@@ -38146,6 +38156,13 @@
         "id": "greenhouse:5311825007",
         "url": "https://job-boards.greenhouse.io/glydways/jobs/5311825007",
         "location": "Richmond, CA"
+      },
+      {
+        "title": "System Test Lead",
+        "date": "2026-12-03",
+        "id": "greenhouse:5316138007",
+        "url": "https://job-boards.greenhouse.io/glydways/jobs/5316138007",
+        "location": "United States, Remote"
       }
     ],
     "Scythe Robotics": [],
@@ -43463,6 +43480,20 @@
         "id": "ashby:064152ad-d169-478d-bec5-16365f5d785d",
         "url": "https://jobs.ashbyhq.com/shield/064152ad-d169-478d-bec5-16365f5d785d",
         "location": "Remote"
+      },
+      {
+        "title": "Principal Engineer, Electric Power System",
+        "date": "2026-12-03",
+        "id": "ashby:f798dbf0-3f27-4104-982a-83313c773a63",
+        "url": "https://jobs.ashbyhq.com/shield/f798dbf0-3f27-4104-982a-83313c773a63",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Principal Engineer, Electric Power System",
+        "date": "2026-12-03",
+        "id": "ashby:310ed9da-847f-4cce-a1cd-34e51fbbf137",
+        "url": "https://jobs.ashbyhq.com/shield/310ed9da-847f-4cce-a1cd-34e51fbbf137",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -50999,7 +51030,8 @@
         "date": "2026-11-20",
         "id": "ashby:1ba80e1e-90c8-4968-bcf3-b548d8baa786",
         "url": "https://jobs.ashbyhq.com/humanoid/1ba80e1e-90c8-4968-bcf3-b548d8baa786",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior Counsel, Contracts",
@@ -53208,6 +53240,13 @@
         "id": "google:135707687911334598",
         "url": "https://www.google.com/about/careers/applications/jobs/results/135707687911334598",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Senior Software Engineer, DeepMind",
+        "date": "2026-12-03",
+        "id": "google:139353118713225926",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139353118713225926",
+        "location": "Z\u00fcrich, Switzerland +1"
       }
     ],
     "Wing": [
@@ -59014,8 +59053,7 @@
         "date": "2026-10-22",
         "id": "ashby:404e7bcd-e794-4409-934f-2d8190ed5371",
         "url": "https://jobs.ashbyhq.com/saronic/404e7bcd-e794-4409-934f-2d8190ed5371",
-        "location": "Austin, TX",
-        "closed": "2026-11-23"
+        "location": "Austin, TX"
       },
       {
         "title": "Quality Inspector 2nd Shift",
@@ -74386,6 +74424,13 @@
         "id": "workday:JR00054252",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Operations-Planner_JR00054252",
         "location": "USA, MS, Senatobia"
+      },
+      {
+        "title": "ELSP-Sales Support Specialist",
+        "date": "2026-12-03",
+        "id": "workday:JR00054355",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELSP-Sales-Support-Specialist_JR00054355",
+        "location": "USA, NC, Mebane"
       }
     ],
     "Teradyne": [
@@ -78035,8 +78080,7 @@
         "date": "N/A",
         "id": "adp:571806",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=571806&lang=en_US",
-        "location": "Houston, TX",
-        "closed": "2026-12-02"
+        "location": "Houston, TX"
       },
       {
         "title": "Software Quality & Test Lead Engineer",
@@ -78300,8 +78344,7 @@
         "date": "N/A",
         "id": "adp:559899",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=559899&lang=en_US",
-        "location": "Houston, TX",
-        "closed": "2026-12-02"
+        "location": "Houston, TX"
       },
       {
         "title": "\u2b50\ufe0f Marketing & Communications Operations Intern",
@@ -84898,7 +84941,8 @@
         "date": "2026-10-22",
         "id": "ashby:0d99362e-37d5-42d1-b364-3ccffbd600ee",
         "url": "https://jobs.ashbyhq.com/mindrobotics/0d99362e-37d5-42d1-b364-3ccffbd600ee",
-        "location": "Palo Alto"
+        "location": "Palo Alto",
+        "closed": "2026-12-03"
       },
       {
         "title": "Supplier Industrialization Engineer",
@@ -90159,14 +90203,16 @@
         "date": "2026-10-22",
         "id": "ashby:d8915225-1d6b-4de5-96e3-e8e8511f1288",
         "url": "https://jobs.ashbyhq.com/openai/d8915225-1d6b-4de5-96e3-e8e8511f1288",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-03"
       },
       {
         "title": "Deal Lead, Special Situations",
         "date": "2026-10-22",
         "id": "ashby:f16eaf44-208f-4374-b576-f033ed6e5eed",
         "url": "https://jobs.ashbyhq.com/openai/f16eaf44-208f-4374-b576-f033ed6e5eed",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-03"
       },
       {
         "title": "Growth Partnerships Manager, Korea",
@@ -95477,6 +95523,34 @@
         "id": "ashby:e3f811af-474c-45dd-8563-ba9877e78046",
         "url": "https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046",
         "location": "Ontario - Remote"
+      },
+      {
+        "title": "Recruiting Coordinator",
+        "date": "2026-12-03",
+        "id": "ashby:53479b67-0159-4012-88b9-b91d2fdad505",
+        "url": "https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Recruiting Coordinator Lead",
+        "date": "2026-12-03",
+        "id": "ashby:1f68b933-1b7f-46dd-9c55-6fe09f47fab7",
+        "url": "https://jobs.ashbyhq.com/openai/1f68b933-1b7f-46dd-9c55-6fe09f47fab7",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Risk & Fraud Analyst - Toronto",
+        "date": "2026-12-03",
+        "id": "ashby:08ee6514-216d-48f6-bbcc-71952ed783b6",
+        "url": "https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6",
+        "location": "Ontario - Remote"
+      },
+      {
+        "title": "Executive Recruiting Coordinator",
+        "date": "2026-12-03",
+        "id": "ashby:ee68d519-f91d-452e-b0fd-65b325299a72",
+        "url": "https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -97884,8 +97958,7 @@
         "date": "2026-10-22",
         "id": "eightfold:996477452662",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477452684",
-        "location": "Virtual Four, MI",
-        "closed": "2026-11-12"
+        "location": "Virtual Four, MI"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - N3",
@@ -102123,21 +102196,24 @@
         "date": "2026-10-27",
         "id": "greenhouse:5450099008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450099008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-03"
       },
       {
         "title": "Data Engineer, GTM",
         "date": "2026-10-27",
         "id": "greenhouse:5418610008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418610008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-03"
       },
       {
         "title": "Data Engineer, Product",
         "date": "2026-10-27",
         "id": "greenhouse:5448481008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448481008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Data Operations Manager, Human Data",
@@ -102774,7 +102850,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5386793008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386793008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-03"
       },
       {
         "title": "Finance & Strategy, GTM - Korea",
@@ -107306,7 +107383,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5496887008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496887008",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-03"
       },
       {
         "title": "Partner Account Manager, DACH",
@@ -107517,6 +107595,13 @@
         "id": "greenhouse:5497737008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Executive Services Program Manager",
+        "date": "2026-12-03",
+        "id": "greenhouse:5385626008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385626008",
+        "location": "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC"
       }
     ],
     "xAI": [
@@ -111060,6 +111145,13 @@
         "date": "2026-11-25",
         "id": "ashby:fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
         "url": "https://jobs.ashbyhq.com/ThinkingMachines/fdb92624-9df4-4a0f-bc23-bfb60b69d7cb",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Product & Research Counsel",
+        "date": "2026-12-03",
+        "id": "ashby:65ee79a4-1657-4c10-a0f0-d8c3d5be3ede",
+        "url": "https://jobs.ashbyhq.com/ThinkingMachines/65ee79a4-1657-4c10-a0f0-d8c3d5be3ede",
         "location": "San Francisco"
       }
     ],
@@ -115542,7 +115634,8 @@
         "date": "N/A",
         "id": "ibm:130049",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130049",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Silicon Technology Research and Development Research Scientist Intern - 2027",
@@ -116945,8 +117038,7 @@
         "date": "N/A",
         "id": "ibm:138550",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=138550",
-        "location": "Tucson",
-        "closed": "2026-11-30"
+        "location": "Tucson"
       },
       {
         "title": "Associate Package Consultant - Salesforce 2027",
@@ -116996,8 +117088,7 @@
         "date": "2026-11-12",
         "id": "ibm:129918",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129918",
-        "location": "Poughkeepsie",
-        "closed": "2026-11-30"
+        "location": "Poughkeepsie"
       },
       {
         "title": "Entry Level IBM Z Engineering System Test Hardware Engineer - Poughkeepsie, NY - 2027",
@@ -117336,6 +117427,27 @@
         "date": "2026-12-02",
         "id": "ibm:147833",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=147833",
+        "location": "Poughkeepsie"
+      },
+      {
+        "title": "\u2b50\ufe0f Operations Integration Intern 2027",
+        "date": "2026-12-03",
+        "id": "ibm:133422",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=133422",
+        "location": "New York"
+      },
+      {
+        "title": "\u2b50\ufe0f Supply Chain Sustainability Intern 2027",
+        "date": "2026-12-03",
+        "id": "ibm:130091",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=130091",
+        "location": "Research Triangle Park"
+      },
+      {
+        "title": "Entry Level QA/Test Engineer-Poughkeepsie-NY",
+        "date": "2026-12-03",
+        "id": "ibm:130379",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=130379",
         "location": "Poughkeepsie"
       }
     ],
@@ -117923,8 +118035,7 @@
         "date": "N/A",
         "id": "morganstanley:21828",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21828",
-        "location": "Frankfurt, Germany",
-        "closed": "2026-11-29"
+        "location": "Frankfurt, Germany"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Sustainability and Client Engagement (London)",
@@ -129740,7 +129851,8 @@
         "date": "N/A",
         "id": "workday:R26-8569-2",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--User-Experience---Robotics_R26-8569-2",
-        "location": "Waterloo, Ontario, Canada"
+        "location": "Waterloo, Ontario, Canada",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Intern, Product Management",
@@ -131245,6 +131357,13 @@
         "id": "jibe:145241",
         "url": "https://careers.se.com/global/jobs/145241",
         "location": "Nashville, TN +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Facilities and Workplace Improvement Intern",
+        "date": "2026-12-03",
+        "id": "jibe:152849",
+        "url": "https://careers.se.com/global/jobs/152849",
+        "location": "Seneca, SC"
       }
     ],
     "Roku": [
@@ -134375,6 +134494,13 @@
         "id": "workday:R-00194266",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Chesapeake-VA/Naval-Architecture-and-Marine-Engineering-Intern_R-00194266",
         "location": "Chesapeake, VA"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Intern",
+        "date": "2026-12-03",
+        "id": "workday:R-00198247",
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00198247",
+        "location": "6314 Remote/Teleworker US"
       }
     ],
     "Radix Trading": [
@@ -146782,6 +146908,13 @@
         "id": "greenhouse:8968943002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8968943002",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Staff Firmware Engineer",
+        "date": "2026-12-03",
+        "id": "greenhouse:8970875002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/8970875002",
+        "location": "San Francisco, CA"
       }
     ],
     "Ixian Robotics": [
@@ -147109,14 +147242,16 @@
         "date": "2026-12-01",
         "id": "greenhouse:4893275008",
         "url": "https://boards.greenhouse.io/mavenrobotics/jobs/4893275008?gh_jid=4893275008",
-        "location": "Santa Clara, CA"
+        "location": "Santa Clara, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "DevOps Engineer",
         "date": "2026-12-01",
         "id": "greenhouse:4632905008",
         "url": "https://boards.greenhouse.io/mavenrobotics/jobs/4632905008?gh_jid=4632905008",
-        "location": "Santa Clara, CA"
+        "location": "Santa Clara, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Embedded Software Engineer, Real-Time Embedded",
@@ -147144,7 +147279,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5456490008",
         "url": "https://boards.greenhouse.io/mavenrobotics/jobs/5456490008?gh_jid=5456490008",
-        "location": "Santa Clara, CA"
+        "location": "Santa Clara, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Fleet Operations Software Engineer",
@@ -147214,7 +147350,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5456486008",
         "url": "https://boards.greenhouse.io/mavenrobotics/jobs/5456486008?gh_jid=5456486008",
-        "location": "Santa Clara, CA"
+        "location": "Santa Clara, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Robotics AI Research Engineer",
@@ -147230,14 +147367,16 @@
         "id": "greenhouse:5482238008",
         "url": "https://boards.greenhouse.io/mavenrobotics/jobs/5482238008?gh_jid=5482238008",
         "location": "Santa Clara, CA",
-        "early": "We are hiring across all levels (from early-career to staff/principal)."
+        "early": "We are hiring across all levels (from early-career to staff/principal).",
+        "closed": "2026-12-03"
       },
       {
         "title": "Robotics Lab Inventory & Materials Coordinator",
         "date": "2026-12-01",
         "id": "greenhouse:5477573008",
         "url": "https://boards.greenhouse.io/mavenrobotics/jobs/5477573008?gh_jid=5477573008",
-        "location": "Santa Clara, CA"
+        "location": "Santa Clara, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "Robotic System Integration Engineer",
@@ -148415,6 +148554,13 @@
         "id": "ashby:a2c00e70-8d38-441a-8633-ff1dbfbc94ee",
         "url": "https://jobs.ashbyhq.com/Perplexity/a2c00e70-8d38-441a-8633-ff1dbfbc94ee",
         "location": "San Francisco"
+      },
+      {
+        "title": "Member of Technical Staff (Software Engineer, Privacy)",
+        "date": "2026-12-03",
+        "id": "ashby:b36dddf5-83e6-465a-8009-01c32e284c44",
+        "url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44",
+        "location": "Remote (United States) +2"
       }
     ],
     "Ultra": [
@@ -148559,7 +148705,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:7137634",
         "url": "https://www.hubspot.com/careers/jobs/7137634?gh_jid=7137634",
-        "location": "Remote - Colombia"
+        "location": "Remote - Colombia",
+        "closed": "2026-12-03"
       },
       {
         "title": "Account Executive - Mid Market, DACH",
