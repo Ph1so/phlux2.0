@@ -68379,8 +68379,7 @@
         "date": "2026-10-14",
         "id": "workday:JR00046302",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Athens-260-Dennis-St/Mechanic-Electrician--C2_JR00046302",
-        "location": "USA, TN, Athens, 260 Dennis St.",
-        "closed": "2026-11-18"
+        "location": "USA, TN, Athens, 260 Dennis St."
       },
       {
         "title": "HSE Specialist",
@@ -68416,7 +68415,9 @@
       {
         "title": "Field Service Engineer, Data Centers - ELSE",
         "date": "2026-10-14",
-        "closed": "N/A"
+        "id": "workday:JR00046427",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-USA/Field-Service-Engineer--Data-Centers---ELSE_JR00046427",
+        "location": "5 Locations"
       },
       {
         "title": "Machine Operator- Auto Punch Press Operator",
@@ -68440,7 +68441,8 @@
         "date": "2026-10-14",
         "id": "workday:JR00041627",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Senior-Revenue-Management-Data-Scientist_JR00041627",
-        "location": "New Berlin, Wisconsin, United States of America"
+        "location": "New Berlin, Wisconsin, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "2nd Shift Production Supervisor",
@@ -68459,8 +68461,7 @@
         "date": "2026-10-14",
         "id": "workday:JR00045180",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Maintenance-A-Technician---2nd-Shift---Bring-Your-Skills-to-ABB_JR00045180",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-11-27"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "Global Sales & Operations Planning Leader",
@@ -69443,7 +69444,8 @@
         "date": "2026-10-20",
         "id": "workday:JR00039369-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-USA/Business-Development-Engineer_JR00039369-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-02"
       },
       {
         "title": "IS Applications Associate",
@@ -69588,8 +69590,7 @@
         "date": "2026-10-21",
         "id": "workday:JR00051226",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Maintenance-A-1st-Shift_JR00051226",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-11-18"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "Technical Project Manager",
@@ -69617,7 +69618,8 @@
         "date": "2026-10-21",
         "id": "workday:JR00051240",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MO-Saint-Louis/Auto-Punch--Press-Operator_JR00051240",
-        "location": "USA, MO, Saint Louis"
+        "location": "USA, MO, Saint Louis",
+        "closed": "2026-12-02"
       },
       {
         "title": "Oil & Gas/Chemical Segment Leader",
@@ -69704,7 +69706,8 @@
         "date": "N/A",
         "id": "workday:JR00053153",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Tennessee-United-States-of-America/Learning-Technology-Specialist_JR00053153",
-        "location": "Remote, Tennessee, United States of America"
+        "location": "Remote, Tennessee, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Bid & Proposal Specialist",
@@ -69817,16 +69820,14 @@
         "date": "N/A",
         "id": "workday:JR00048430",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Raleigh/Multiphysics---Engineering-Intern--Summer-2027_JR00048430",
-        "location": "USA, NC, Raleigh",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Raleigh"
       },
       {
         "title": "Robotics Paint Mechanical Project Engineer",
         "date": "N/A",
         "id": "workday:JR00039797",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MI-Auburn-Hills/Robotics-Paint-Mechanical-Project-Engineer_JR00039797",
-        "location": "USA, MI, Auburn Hills",
-        "closed": "2026-11-27"
+        "location": "USA, MI, Auburn Hills"
       },
       {
         "title": "Maintenance Manager",
@@ -69954,8 +69955,7 @@
         "date": "N/A",
         "id": "workday:JR00051089",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Mechanical-Engineering-Co-op--Summer-2027_JR00051089",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Assembler",
@@ -70124,7 +70124,8 @@
         "date": "N/A",
         "id": "workday:JR00052473-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Customer-Service-Coordinator_JR00052473-1",
-        "location": "New Berlin, Wisconsin, United States of America"
+        "location": "New Berlin, Wisconsin, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Grid Components Product Specialist",
@@ -70378,14 +70379,16 @@
         "date": "N/A",
         "id": "workday:JR00050847",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/PLANNING---FULFILLMENT-SPECIALIST_JR00050847",
-        "location": "Richmond, Virginia, United States of America"
+        "location": "Richmond, Virginia, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Construction Sales Engineer",
         "date": "N/A",
         "id": "workday:JR00051792",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Cincinnati-Ohio-USA/Construction-Sales-Engineer_JR00051792",
-        "location": "Cincinnati, Ohio, USA"
+        "location": "Cincinnati, Ohio, USA",
+        "closed": "2026-12-02"
       },
       {
         "title": "Fabrication Supervisor - 2nd Shift",
@@ -70399,7 +70402,8 @@
         "date": "N/A",
         "id": "workday:JR00052649-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-AR-Jonesboro/XMLNAME-1st-Shift-Press-Team-Lead_JR00052649-1",
-        "location": "USA, AR, Jonesboro"
+        "location": "USA, AR, Jonesboro",
+        "closed": "2026-12-02"
       },
       {
         "title": "1st Shift Setup Operator",
@@ -70436,24 +70440,21 @@
         "date": "N/A",
         "id": "workday:JR00048711",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
-        "location": "USA, NC, Cary",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Cary"
       },
       {
         "title": "\u2b50\ufe0f AI Engineering, Business Systems Intern- Summer 2027",
         "date": "N/A",
         "id": "workday:JR00048714",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
-        "location": "USA, NC, Cary",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Cary"
       },
       {
         "title": "\u2b50\ufe0f Global Customer Support Intern- Summer 2027",
         "date": "N/A",
         "id": "workday:JR00027244",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Global-Customer-Support-Intern--Summer-2027_JR00027244",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-12-01"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "Channel Application Engineer",
@@ -70497,7 +70498,8 @@
         "date": "N/A",
         "id": "workday:JR00051819",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Production-Operations-Manager_JR00051819",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Services Sales Manager",
@@ -70548,7 +70550,8 @@
         "date": "N/A",
         "id": "workday:JR00052507-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Production-Operator--2nd-shift-Plastic-Case_JR00052507-1",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Assembler",
@@ -70577,7 +70580,8 @@
         "date": "N/A",
         "id": "workday:JR00052493",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Quality-Tester---1st-Shift_JR00052493",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Order Management Specialist",
@@ -70599,14 +70603,16 @@
         "date": "N/A",
         "id": "workday:JR00052279",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Warehouse-Internal-Logistics-Operator---Entry----1st-Shift-Shipping_JR00052279",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "CED-Assembler-1st shift",
         "date": "N/A",
         "id": "workday:JR00051970",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/CED-Assembler-1st-shift_JR00051970",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Core Operator--2nd Shift",
@@ -70620,21 +70626,24 @@
         "date": "N/A",
         "id": "workday:JR00052486-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Quality-Inspector---1st-Shift_JR00052486-1",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "CED-Assembler-1st shift",
         "date": "N/A",
         "id": "workday:JR00051973",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/CED-Assembler-1st-shift_JR00051973",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Warehouse/Internal Logistics Operator - (Reach Truck)",
         "date": "N/A",
         "id": "workday:JR00052466",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Phoenix-Arizona-United-States-of-America/Warehouse-Internal-Logistics-Operator----Reach-Truck-_JR00052466",
-        "location": "Phoenix, Arizona, United States of America"
+        "location": "Phoenix, Arizona, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "R&D Senior Mechanical Engineer",
@@ -70649,8 +70658,7 @@
         "date": "N/A",
         "id": "workday:JR00023178",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Fabrication--2nd-shift-1_JR00023178",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS LV SWGR Production Operator 2nd shift",
@@ -70678,16 +70686,14 @@
         "date": "N/A",
         "id": "workday:JR00047119",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Trainer-Assembly-2nd-shift_JR00047119",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS LV SWGR Wiring Harness Technician 1st shift",
         "date": "N/A",
         "id": "workday:JR00047127",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Wiring-Harness-Technician-1st-shift_JR00047127",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS MV SWGR Production Operator 2nd shift",
@@ -70729,8 +70735,7 @@
         "date": "N/A",
         "id": "workday:JR00049448",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Production-Operator-Epoxy--1st-shift_JR00049448",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS Team Leader Warehouse Internal Logistics 1st shift",
@@ -70905,8 +70910,7 @@
         "date": "N/A",
         "id": "workday:JR00051373",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Texas-United-States-of-America/Sales-Development-Leader---South-Texas_JR00051373",
-        "location": "Remote, Texas, United States of America",
-        "closed": "2026-11-27"
+        "location": "Remote, Texas, United States of America"
       },
       {
         "title": "ELDS LV SWGR Supervisor 2nd shift",
@@ -70960,16 +70964,14 @@
         "date": "N/A",
         "id": "workday:JR00028662",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Lead-Technical-Trainer_JR00028662",
-        "location": "USA, NC, Cary",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Cary"
       },
       {
         "title": "ELSP - Quality Lead",
         "date": "N/A",
         "id": "workday:JR00046142",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELSP---Quality-Lead_JR00046142",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Planning & Fulfillment Manager",
@@ -70984,40 +70986,35 @@
         "date": "N/A",
         "id": "workday:JR00041219",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Component-Engineer---Mechanical-and-Engineering-Parts_JR00041219",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-01"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Customer Quality Specialist",
         "date": "N/A",
         "id": "workday:JR00046128",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Customer-Quality-Specialist_JR00046128",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-12-01"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Integrated Production Unit Leader",
         "date": "N/A",
         "id": "workday:JR00048464",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Integrated-Production-Unit-Leader_JR00048464",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-01"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Integrated Production Unit Leader",
         "date": "N/A",
         "id": "workday:JR00047441",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Integrated-Production-Unit-Leader_JR00047441",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-01"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Process Quality Specialist",
         "date": "N/A",
         "id": "workday:JR00034743",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Process-Quality-Specialist_JR00034743",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-01"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "North Region Channel Development Manager",
@@ -71055,8 +71052,7 @@
         "date": "N/A",
         "id": "workday:JR00050041",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Production-Supervisor---2nd-Shift_JR00050041",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-11-25"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "HR Generalist (Ormond Beach, FL)",
@@ -71087,23 +71083,22 @@
         "date": "N/A",
         "id": "workday:JR00051682-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELSP-Production-Operator_JR00051682-1",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-27"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Associate Technical Proposal Specialist",
         "date": "N/A",
         "id": "workday:JR00046986",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Associate-Technical-Proposal-Specialist_JR00046986",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "ELSP Production Operator",
         "date": "N/A",
         "id": "workday:JR00051681",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELSP-Production-Operator_JR00051681",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-27"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Robotics Applications Engineer",
@@ -71218,8 +71213,7 @@
         "date": "N/A",
         "id": "workday:JR00048204",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Memphis/Corporate-Finance-Intern--Summer-2027_JR00048204",
-        "location": "USA, TN, Memphis",
-        "closed": "2026-11-24"
+        "location": "USA, TN, Memphis"
       },
       {
         "title": "Process Analyst - Customer Care",
@@ -71304,8 +71298,7 @@
         "date": "N/A",
         "id": "workday:JR00049799",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Health--Safety---Environment-Intern-Mebane--NC---Summer_JR00049799",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Data Center COE Senior PLC Technician",
@@ -71320,8 +71313,7 @@
         "date": "N/A",
         "id": "workday:JR00049159-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Lancaster-Texas-USA/Demand-Planner_JR00049159-1",
-        "location": "Lancaster, Texas, USA",
-        "closed": "2026-11-26"
+        "location": "Lancaster, Texas, USA"
       },
       {
         "title": "Senior Maintenance A Shift 5AM - 3PM",
@@ -71336,24 +71328,21 @@
         "date": "N/A",
         "id": "workday:JR00047750",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/R-D-Power-System-Control-Engineer_JR00047750",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-11-27"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Business Development Manager \u2013 Chemical Oil and Gas Industry (VFDs)",
         "date": "N/A",
         "id": "workday:JR00038220",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Texas-United-States-of-America/Business-Development-Manager---Chemical-Oil-and-Gas-Industry--VFDs-_JR00038220",
-        "location": "2 Locations",
-        "closed": "2026-11-26"
+        "location": "2 Locations"
       },
       {
         "title": "Technical Trainer - Critical Power",
         "date": "N/A",
         "id": "workday:JR00049202",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Technical-Trainer---Critical-Power_JR00049202",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-11-27"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "ELDS Warehouse/Internal Logistics Specialist",
@@ -71427,8 +71416,7 @@
         "date": "N/A",
         "id": "workday:JR00024354",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-MV-SWGR-Production-Operator--2nd-shift_JR00024354",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS MV SWGR Production Operator 2nd shift",
@@ -71449,16 +71437,14 @@
         "date": "N/A",
         "id": "workday:JR00042949",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Production-Operator-1st-shift-6_JR00042949",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS Production Operator 1st shift",
         "date": "N/A",
         "id": "workday:JR00042947",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Production-Operator-1st-shift_JR00042947",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS MV SWGR Team Leader 1st shift",
@@ -71508,8 +71494,7 @@
         "date": "N/A",
         "id": "workday:JR00039228",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Operations-Supply-Planner_JR00039228",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-11-26"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "\u2b50\ufe0f Automation Engineer Intern - Summer 2027",
@@ -71568,7 +71553,8 @@
         "date": "N/A",
         "id": "workday:JR00037020",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Continuous-Improvement-Specialist---Building-B_JR00037020",
-        "location": "Pinetops, North Carolina, United States of America"
+        "location": "Pinetops, North Carolina, United States of America",
+        "closed": "2026-12-02"
       },
       {
         "title": "Hands On Circuit Breaker Shop Supervisor",
@@ -71705,8 +71691,7 @@
         "date": "N/A",
         "id": "workday:JR00050661",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Alpharetta-Georgia-United-States-of-America/Technical-Trainer_JR00050661",
-        "location": "Alpharetta, Georgia, United States of America",
-        "closed": "2026-11-24"
+        "location": "Alpharetta, Georgia, United States of America"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineering Intern \u2013 Summer 2027",
@@ -71826,8 +71811,7 @@
         "date": "N/A",
         "id": "workday:JR00038331",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Georgia-USA/Mechatronics-Sales-Lead_JR00038331",
-        "location": "7 Locations",
-        "closed": "2026-11-24"
+        "location": "7 Locations"
       },
       {
         "title": "IS Functional Analyst - ERP Technical Integration and BTP",
@@ -71841,8 +71825,7 @@
         "date": "N/A",
         "id": "workday:JR00034560",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Indiana-United-States-of-America/System-Drives-Field-Service-Technician_JR00034560",
-        "location": "Remote, Indiana, United States of America",
-        "closed": "2026-11-24"
+        "location": "Remote, Indiana, United States of America"
       },
       {
         "title": "Project Controller",
@@ -71865,8 +71848,7 @@
         "date": "N/A",
         "id": "workday:JR00042104",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Pennsylvania-United-States-of-America/Senior-Project-Engineer--Turbine_JR00042104",
-        "location": "2 Locations",
-        "closed": "2026-11-24"
+        "location": "2 Locations"
       },
       {
         "title": "Engineering Manager - Automation",
@@ -72047,8 +72029,7 @@
         "date": "N/A",
         "id": "workday:JR00051615",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Team-Leader-1st-shift_JR00051615",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "ELDS LV SWGR Production Operator 1st shift",
@@ -72656,8 +72637,7 @@
         "date": "2026-11-12",
         "id": "workday:JR00051091",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Electrical-Engineering-Co-op--Summer-2027_JR00051091",
-        "location": "USA, NC, Mebane",
-        "closed": "2026-11-24"
+        "location": "USA, NC, Mebane"
       },
       {
         "title": "Product Manager",
@@ -73063,7 +73043,8 @@
         "date": "2026-11-17",
         "id": "workday:JR00051611",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MI-Auburn-Hills/Project-Manager--Automotive-Robotics_JR00051611",
-        "location": "USA, MI, Auburn Hills"
+        "location": "USA, MI, Auburn Hills",
+        "closed": "2026-12-02"
       },
       {
         "title": "Production Engineering Technician - 3rd shift",
@@ -73197,7 +73178,8 @@
         "date": "2026-11-18",
         "id": "workday:JR00043605",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-AR-Jonesboro/Maintenance-Technician--3rd-shift-_JR00043605",
-        "location": "USA, AR, Jonesboro"
+        "location": "USA, AR, Jonesboro",
+        "closed": "2026-12-02"
       },
       {
         "title": "Agile Coach NAM C&I",
@@ -73396,8 +73378,7 @@
         "date": "2026-11-20",
         "id": "workday:JR00054227",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Associate-HSE-Specialist_JR00054227",
-        "location": "New Berlin, Wisconsin, United States of America",
-        "closed": "2026-11-26"
+        "location": "New Berlin, Wisconsin, United States of America"
       },
       {
         "title": "Senior Marine Commissioning Engineer",
@@ -73537,7 +73518,8 @@
         "date": "2026-11-24",
         "id": "workday:JR00053501",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Sesto-San-Giovanni-Milano-Italy/Global-Project-Controller_JR00053501",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-12-02"
       },
       {
         "title": "Senior R&D Electronics Engineer",
@@ -73742,7 +73724,8 @@
         "date": "2026-12-01",
         "id": "workday:JR00053324",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Selmer/Manufacturing-Financial-Analyst_JR00053324",
-        "location": "USA, TN, Selmer"
+        "location": "USA, TN, Selmer",
+        "closed": "2026-12-02"
       },
       {
         "title": "Manufacturing HSE Specialist",
@@ -73883,6 +73866,167 @@
         "id": "workday:JR00054261",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/IMS-Program-Specialist_JR00054261",
         "location": "New Berlin, Wisconsin, United States of America"
+      },
+      {
+        "title": "Category Specialist",
+        "date": "2026-12-02",
+        "id": "workday:JR00052487",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Category-Specialist_JR00052487",
+        "location": "USA, MS, Senatobia"
+      },
+      {
+        "title": "Manufacturing HR Generalist - High-Volume Recruiting",
+        "date": "2026-12-02",
+        "id": "workday:JR00053956-1",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Manufacturing-HR-Generalist---High-Volume-Recruiting_JR00053956-1",
+        "location": "USA, MS, Senatobia"
+      },
+      {
+        "title": "HR Assistant (2nd Shift, Tues. - Sat.)",
+        "date": "2026-12-02",
+        "id": "workday:JR00053962",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/HR-Assistant--2nd-Shift--Tues---Sat-_JR00053962",
+        "location": "USA, MS, Senatobia"
+      },
+      {
+        "title": "Operator - 2nd Shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00055146",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ozark-Arkansas-USA/Operator---2nd-Shift_JR00055146",
+        "location": "Ozark, Arkansas, USA"
+      },
+      {
+        "title": "BWS Operator - 2nd Shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00055453",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/BWS-Operator---2nd-Shift_JR00055453",
+        "location": "USA, MS, Columbus, Home Office"
+      },
+      {
+        "title": "MV Final - Production Operator - Urethane Casting - 2nd shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00055465",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/MV-Final---Production-Operator---Urethane-Casting---2nd-shift_JR00055465",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "Area Sales Manager - C&I (NYC/NJ)",
+        "date": "2026-12-02",
+        "id": "workday:JR00054777",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-New-Jersey-United-States-of-America/Area-Sales-Manager---C-I--NYC-NJ-_JR00054777",
+        "location": "2 Locations"
+      },
+      {
+        "title": "Area Sales Manager - C&I (DC/Baltimore/Philly)",
+        "date": "2026-12-02",
+        "id": "workday:JR00054782",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Washington-DC-District-of-Columbia-United-States-of-America/Area-Sales-Manager---C-I--DC-Baltimore-Philly-_JR00054782",
+        "location": "3 Locations"
+      },
+      {
+        "title": "Direct Sales Manager - Instrumentation",
+        "date": "2026-12-02",
+        "id": "workday:JR00043482",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Texas-USA/Direct-Sales-Manager---Instrumentation_JR00043482",
+        "location": "2 Locations"
+      },
+      {
+        "title": "Senior Electrical Design Project Specialist",
+        "date": "2026-12-02",
+        "id": "workday:JR00051499-1",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NY-Schenectady/Senior-Electrical-Design-Project-Specialist_JR00051499-1",
+        "location": "USA, NY, Schenectady"
+      },
+      {
+        "title": "Machine Operator-CNC4",
+        "date": "2026-12-02",
+        "id": "workday:JR00055454-1",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator-CNC4_JR00055454-1",
+        "location": "Ormond Beach, Florida, United States of America"
+      },
+      {
+        "title": "ELDS MV SWGR Quality Control Technician Inspector 2nd shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00055342",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Quality-Control-Technician-Inspector-2nd-shift_JR00055342",
+        "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "Production Supervisor - 3rd Shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00054367",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-AR-Ozark/Production-Supervisor---3rd-Shift_JR00054367",
+        "location": "USA, AR, Ozark"
+      },
+      {
+        "title": "FT Production Operator 1st shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00055301",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/FT-Production-Operator-1st-shift_JR00055301",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "production operator-material handler 1st shift",
+        "date": "2026-12-02",
+        "id": "workday:JR00055312",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/production-operator-material-handler-1st-shift_JR00055312",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "Production Manager",
+        "date": "2026-12-02",
+        "id": "workday:JR00054091",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Mechanicsville-Virginia-United-States-of-America/Production-Manager_JR00054091",
+        "location": "Mechanicsville, Virginia, United States of America"
+      },
+      {
+        "title": "Digital Twin BIM Drafting Specialist",
+        "date": "2026-12-02",
+        "id": "workday:JR00054713",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Digital-Twin-BIM-Drafting-Specialist_JR00054713",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "Testing Technology Manager",
+        "date": "2026-12-02",
+        "id": "workday:JR00054648",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Testing-Technology-Manager_JR00054648",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "Digital Transformation Lead",
+        "date": "2026-12-02",
+        "id": "workday:JR00054480",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Digital-Transformation-Lead_JR00054480",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "Software Developer",
+        "date": "2026-12-02",
+        "id": "workday:JR00054543",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Software-Developer_JR00054543",
+        "location": "Pinetops, North Carolina, United States of America"
+      },
+      {
+        "title": "Product Marketing Manager - Switchboards",
+        "date": "2026-12-02",
+        "id": "workday:JR00048571",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Product-Marketing-Specialist---Switchboards_JR00048571",
+        "location": "5 Locations"
+      },
+      {
+        "title": "Senior Production Planner",
+        "date": "2026-12-02",
+        "id": "workday:JR00052816",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Senior-Production-Planner_JR00052816",
+        "location": "New Berlin, Wisconsin, United States of America"
+      },
+      {
+        "title": "Business Development Manager, Transformers",
+        "date": "2026-12-02",
+        "id": "workday:JR00054688",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Business-Development-Manager--Transformers_JR00054688",
+        "location": "184 Locations"
       }
     ],
     "Teradyne": [
@@ -86261,6 +86405,20 @@
         "id": "workday:R10262865",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/R10262860-2027-Global-Supply-Chain-Intern---Redondo-Beach-CA_R10262865",
         "location": "United States-California-Redondo Beach"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Process Engineering Intern - San Diego CA",
+        "date": "2026-12-02",
+        "id": "workday:R10262873",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873",
+        "location": "United States-California-San Diego"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Test Engineer Intern - Sykesville MD",
+        "date": "2026-12-02",
+        "id": "workday:R10262868",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868",
+        "location": "United States-Maryland-Sykesville"
       }
     ],
     "OpenAI": [
@@ -94447,7 +94605,8 @@
         "date": "2026-11-24",
         "id": "ashby:76709e27-2fe8-4930-ac87-76a8ef484a67",
         "url": "https://jobs.ashbyhq.com/openai/76709e27-2fe8-4930-ac87-76a8ef484a67",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-02"
       },
       {
         "title": "Partner Director, BCG AMER",
@@ -94822,6 +94981,13 @@
         "id": "ashby:3e3389b0-c723-4500-b154-f329fee00e74",
         "url": "https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74",
         "location": "San Francisco +2"
+      },
+      {
+        "title": "Learning Specialist, Forward-Deployed Engineering",
+        "date": "2026-12-02",
+        "id": "ashby:6a54037b-0a71-497c-b665-a9c35a806a19",
+        "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -123350,8 +123516,7 @@
         "date": "N/A",
         "id": "oraclehcm:41022",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41022",
-        "location": "United States",
-        "closed": "2026-11-13"
+        "location": "United States"
       },
       {
         "title": "\u2b50\ufe0f Silicon Photonics Packaging Engineer Co-op",
@@ -148703,7 +148868,7 @@
     "Starship Technologies": "2026-12-02",
     "Shure": "2026-12-02",
     "Northrop Grumman": "2026-12-02",
-    "ABB": "2026-12-01",
+    "ABB": "2026-12-02",
     "Exotec": "2026-12-02",
     "Lockheed Martin": "2026-12-02",
     "Simbe Robotics": "2026-12-02",
@@ -148746,14 +148911,6 @@
       "since": "2026-11-12",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.citadel.com/sitemap/career.xml"
     },
-    "ABB": {
-      "since": "2026-12-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "AWS": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
@@ -148768,47 +148925,7 @@
     },
     "Tesla": {
       "since": "2026-12-02",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 429; undetected-chromedriver: Refused: page denied)"
-    },
-    "Snap": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "PROCEPT BioRobotics": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proceptbiorobotics.wd108.myworkdayjobs.com/wday/cxs/proceptbiorobotics/PROCEPT/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Slate Auto": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-02",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
