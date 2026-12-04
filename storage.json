@@ -186,7 +186,8 @@
         "date": "2026-10-06",
         "id": "workday:JR2026704",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PCIe-Design-Verification-Intern---Spring-2027_JR2026704",
-        "location": "US, CA, Santa Clara"
+        "location": "US, CA, Santa Clara",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f PCIe Design Verification Intern - Summer 2027",
@@ -689,6 +690,13 @@
         "id": "workday:JR2026667",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Media and Entertainment Product Marketing Intern \u2013 Summer 2027",
+        "date": "2026-12-03",
+        "id": "workday:JR2029604",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Media-and-Entertainment-Product-Marketing-Intern---Summer-2027_JR2029604",
+        "location": "2 Locations"
       }
     ],
     "Google": [
@@ -1004,8 +1012,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1",
-        "closed": "2026-12-03"
+        "location": "United States, Massachusetts, Cambridge +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -1450,16 +1457,14 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6",
-        "closed": "2026-12-03"
+        "location": "United States, Washington, Redmond +6"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
         "date": "2026-11-17",
         "id": "eightfold:1970393557075140",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-03"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
@@ -1473,8 +1478,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-03"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
@@ -22698,7 +22702,8 @@
         "date": "2026-10-28",
         "id": "ashby:ce5ad079-0588-402a-aa0e-b5efe0ba28f1",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/ce5ad079-0588-402a-aa0e-b5efe0ba28f1",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Lidar R&D and Architecture Intern",
@@ -68633,6 +68638,20 @@
         "id": "workday:R8665",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Technical-Program-Manager---Software_R8665",
         "location": "USA Wilmington, MA - HQ"
+      },
+      {
+        "title": "BIM Coordinator",
+        "date": "2026-12-03",
+        "id": "workday:R8678",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/BIM-Coordinator_R8678",
+        "location": "USA Remote & Travel"
+      },
+      {
+        "title": "BIM Coordinator",
+        "date": "2026-12-03",
+        "id": "workday:R8679",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/BIM-Coordinator_R8679",
+        "location": "USA Wilmington, MA - HQ"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -84530,14 +84549,16 @@
         "date": "2026-12-03",
         "id": "lever:ee2075e3-c547-448a-a2f7-5ed1706d6e90",
         "url": "https://jobs.lever.co/woven-by-toyota/ee2075e3-c547-448a-a2f7-5ed1706d6e90",
-        "location": "Tokyo"
+        "location": "Tokyo",
+        "closed": "2026-12-03"
       },
       {
         "title": "DevOps\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbArene ONS Data Team",
         "date": "2026-12-03",
         "id": "lever:ecc9cab5-73f5-4ca3-9616-b97198765f0f",
         "url": "https://jobs.lever.co/woven-by-toyota/ecc9cab5-73f5-4ca3-9616-b97198765f0f",
-        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a",
+        "closed": "2026-12-03"
       },
       {
         "title": "Systems Engineer & Software Architect, Arene Base Platform",
@@ -130788,14 +130809,16 @@
         "date": "N/A",
         "id": "workday:R26-6980",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Co-op, AI Software Engineering (6-8 months)",
         "date": "N/A",
         "id": "workday:R26-6982",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Co-op--AI-Software-Engineering--6-8-months-_R26-6982",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Intern, Continuous Improvement (LCS)",
@@ -137663,7 +137686,8 @@
         "date": "N/A",
         "id": "talentbrew:100378295168",
         "url": "https://jobs.boeing.com/job/wichita/boeing-wichita-summer-2027-internship-program-paid-supplier-quality-assurance-and-compliance/185/100378295168",
-        "location": "Wichita, KS"
+        "location": "Wichita, KS",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Finance Co-Op",
@@ -150721,10 +150745,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Nvidia": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "General Motors": {
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -150733,13 +150753,21 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Slate Auto": {
+    "Tesla": {
       "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Johnson & Johnson": {
+    "Razer": {
       "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-03",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
