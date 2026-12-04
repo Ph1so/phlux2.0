@@ -93,8 +93,7 @@
         "date": "N/A",
         "id": "workday:JR2023856",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Summer-Internships--PhD-Engineering_JR2023856",
-        "location": "US, CA, Santa Clara",
-        "closed": "2026-11-19"
+        "location": "US, CA, Santa Clara"
       },
       {
         "title": "\u2b50\ufe0f PhD Research Intern, Autonomous Systems and Physical AI Research - 2027",
@@ -697,6 +696,13 @@
         "id": "workday:JR2029604",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Media-and-Entertainment-Product-Marketing-Intern---Summer-2027_JR2029604",
         "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027",
+        "date": "2026-12-04",
+        "id": "workday:JR2030933",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -9659,7 +9665,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720740649",
         "url": "https://careers.qualcomm.com/careers/job/446720740649",
-        "location": "San Diego, CA +4"
+        "location": "San Diego, CA +4",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
@@ -9673,14 +9680,16 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741668",
         "url": "https://careers.qualcomm.com/careers/job/446720741668",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Internship \u2013 Summer 2027",
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
@@ -9744,14 +9753,16 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740640",
         "url": "https://careers.qualcomm.com/careers/job/446720740640",
-        "location": "San Diego, CA +1"
+        "location": "San Diego, CA +1",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
         "date": "2026-10-14",
         "id": "eightfold:446720740525",
         "url": "https://careers.qualcomm.com/careers/job/446720740525",
-        "location": "San Diego, CA +6"
+        "location": "San Diego, CA +6",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Embedded Engineering Internship - Summer 2027",
@@ -13645,6 +13656,27 @@
         "id": "greyorange:1211198",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-treasury-gurugram-hq-2026120111350977",
         "location": "Gurugram - HQ"
+      },
+      {
+        "title": "Manager- Regional Hardware Commissioning and Support",
+        "date": "2026-12-04",
+        "id": "greyorange:1212851",
+        "url": "https://careers.greyorange.com/greyorange/jobview/manager-regional-hardware-commissioning-and-support-georgia-2026120202445867",
+        "location": "Georgia"
+      },
+      {
+        "title": "Senior Engineer",
+        "date": "2026-12-04",
+        "id": "greyorange:1212857",
+        "url": "https://careers.greyorange.com/greyorange/jobview/senior-engineer-georgia-2026120202451464",
+        "location": "Georgia"
+      },
+      {
+        "title": "Engineer - Software Development",
+        "date": "2026-12-04",
+        "id": "greyorange:1216891",
+        "url": "https://careers.greyorange.com/greyorange/jobview/engineer-software-development-gurugram-hq-2026120211514239",
+        "location": "Gurugram - HQ"
       }
     ],
     "General Motors": [
@@ -16615,7 +16647,8 @@
         "date": "N/A",
         "id": "greenhouse:8533123002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8533123002?gh_jid=8533123002",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-04"
       },
       {
         "title": "Product Manager, Technical Commercialization",
@@ -42016,7 +42049,8 @@
         "date": "N/A",
         "id": "ashby:40a64edd-dd5a-4d7a-a7c3-86fad8496eff",
         "url": "https://jobs.ashbyhq.com/shield/40a64edd-dd5a-4d7a-a7c3-86fad8496eff",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-04"
       },
       {
         "title": "Staff Engineer, HMS DevOps/DevEx (R6196)",
@@ -68079,7 +68113,8 @@
         "date": "2026-10-22",
         "id": "workday:R6995",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Bot-Field-Service-Maintenance-Technician_R6995",
-        "location": "USA Remote & Travel"
+        "location": "USA Remote & Travel",
+        "closed": "2026-12-04"
       },
       {
         "title": "Senior\u202fSecurity\u202fAutomation Engineer",
@@ -108401,6 +108436,13 @@
         "id": "greenhouse:5496219008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496219008",
         "location": "Munich, Germany"
+      },
+      {
+        "title": "Strategic Pursuits Lead - APAC",
+        "date": "2026-12-04",
+        "id": "greenhouse:5499034008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499034008",
+        "location": "Sydney, Australia"
       }
     ],
     "xAI": [
@@ -131810,7 +131852,8 @@
         "date": "N/A",
         "id": "jibe:135737",
         "url": "https://careers.se.com/global/jobs/135737",
-        "location": "Fort Collins, CO"
+        "location": "Fort Collins, CO",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Systems Specialist, Intern",
@@ -135406,7 +135449,8 @@
         "date": "2026-11-23",
         "id": "workday:R-00197543",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/SharePoint---Systems-Engineering-Intern_R-00197543",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern",
@@ -150549,6 +150593,13 @@
         "id": "greenhouse:8316770",
         "url": "https://careers.hubspot.com/en/jobs/8316770?gh_jid=8316770",
         "location": "Sydney, Australia"
+      },
+      {
+        "title": "Head of Growth Marketing",
+        "date": "2026-12-04",
+        "id": "greenhouse:8118941",
+        "url": "https://careers.hubspot.com/en/jobs/8118941?gh_jid=8118941",
+        "location": "Remote - USA"
       }
     ]
   },
@@ -150585,7 +150636,7 @@
   "checked": {
     "Google": "2026-12-04",
     "Meta": "2026-12-04",
-    "Nvidia": "2026-12-03",
+    "Nvidia": "2026-12-04",
     "AWS": "2026-12-02",
     "Amazon": "2026-12-04",
     "Netflix": "2026-12-04",
@@ -150811,7 +150862,7 @@
     "Duolingo": "2026-12-04",
     "Leidos": "2026-12-04",
     "Radix Trading": "2026-12-04",
-    "Razer": "2026-12-03",
+    "Razer": "2026-12-04",
     "Docusign": "2026-12-04",
     "Sentry": "2026-12-04",
     "Tencent": "2026-12-04",
@@ -150820,7 +150871,7 @@
     "Comcast": "2026-12-04",
     "HP": "2026-12-04",
     "UKG": "2026-12-04",
-    "Target": "2026-12-03",
+    "Target": "2026-12-04",
     "DRW": "2026-12-04",
     "Amentum": "2026-12-04",
     "Mercedes Benz": "2026-12-04",
@@ -150873,7 +150924,7 @@
     "Lightwheel": "2026-12-04",
     "Tutor Intelligence": "2026-12-04",
     "AMD": "2026-12-04",
-    "Unity": "2026-12-03",
+    "Unity": "2026-12-04",
     "Konrad": "2026-12-04",
     "MIT Lincoln Laboratory": "2026-12-04",
     "General Intuition": "2026-12-04",
@@ -150922,29 +150973,13 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Razer": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Snap": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
     "Oshkosh": {
       "since": "2026-12-04",
@@ -150953,6 +150988,14 @@
     "Tesla": {
       "since": "2026-12-04",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
