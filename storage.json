@@ -14898,6 +14898,13 @@
         "id": "workday:JR-202625048",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
         "location": "Warren, Michigan, United States of America"
+      },
+      {
+        "title": "Software Engineer AV HIL Platform and Services (Early Career)",
+        "date": "2026-12-04",
+        "id": "workday:JR-202625139",
+        "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
+        "location": "Sunnyvale, California, United States of America"
       }
     ],
     "Locus Robotics": [
@@ -15322,7 +15329,8 @@
         "date": "N/A",
         "id": "greenhouse:6190376004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6190376004",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-04"
       },
       {
         "title": "People Operations Specialist",
@@ -21009,7 +21017,8 @@
         "date": "N/A",
         "id": "greenhouse:4017800009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4017800009",
-        "location": "Austin, Texas"
+        "location": "Austin, Texas",
+        "closed": "2026-12-04"
       },
       {
         "title": "Robot Service Technician Assistant \u2013 Part Time Evenings",
@@ -32453,6 +32462,13 @@
         "date": "2026-12-03",
         "id": "ashby:b52bbab3-89f7-41b0-8bc3-8fde27cbdd96",
         "url": "https://jobs.ashbyhq.com/sunday/b52bbab3-89f7-41b0-8bc3-8fde27cbdd96",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Developer Infrastructure Engineer",
+        "date": "2026-12-04",
+        "id": "ashby:cec429ef-0567-433a-9c48-d892e32f3700",
+        "url": "https://jobs.ashbyhq.com/sunday/cec429ef-0567-433a-9c48-d892e32f3700",
         "location": "Redwood City, CA"
       }
     ],
@@ -44355,7 +44371,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8227633",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633",
-        "location": "Mountain View, CA, USA"
+        "location": "Mountain View, CA, USA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, MS/PhD, Product Data Science",
@@ -46941,7 +46958,8 @@
         "date": "N/A",
         "id": "ashby:ad48ec73-2f2e-4e11-8322-5f68624d18ab",
         "url": "https://jobs.ashbyhq.com/applied/ad48ec73-2f2e-4e11-8322-5f68624d18ab",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-04"
       },
       {
         "title": "Solutions Architect - Modeling & Simulation (Defense)",
@@ -62578,7 +62596,9 @@
       {
         "title": "Maintenance Engineer",
         "date": "2026-10-15",
-        "closed": "N/A"
+        "id": "ashby:e2a2d04c-429d-4a8c-9e37-13101299c3a7",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/e2a2d04c-429d-4a8c-9e37-13101299c3a7",
+        "location": "Dallas, TX"
       },
       {
         "title": "Metal Manufacturing Engineer, Additive (DED)",
@@ -63318,11 +63338,13 @@
         "date": "2026-10-14",
         "id": "greenhouse:4111840009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4111840009",
-        "location": "Alameda, California, United States"
+        "location": "Alameda, California, United States",
+        "closed": "2026-12-04"
       },
       {
         "title": "Vehicle Assembly and Service Technician",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-04"
       },
       {
         "title": "Composite Technician",
@@ -96123,7 +96145,8 @@
         "date": "2026-11-20",
         "id": "ashby:62032f94-87e8-45b8-968c-db9b8893e907",
         "url": "https://jobs.ashbyhq.com/openai/62032f94-87e8-45b8-968c-db9b8893e907",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-04"
       },
       {
         "title": "Research Engineer / Research Scientist, Post-Training \u2014 Collective Alignment (User Signals)",
@@ -96928,6 +96951,20 @@
         "date": "2026-12-04",
         "id": "ashby:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
         "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Software Engineer, Safety Data Flywheel",
+        "date": "2026-12-04",
+        "id": "ashby:cc51d660-e03a-498f-bd45-44525ba3dffa",
+        "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Engineering Manager, AI for Law",
+        "date": "2026-12-04",
+        "id": "ashby:cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+        "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
         "location": "San Francisco"
       }
     ],
@@ -107926,7 +107963,8 @@
         "date": "2026-11-03",
         "id": "greenhouse:5464485008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5464485008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-04"
       },
       {
         "title": "Accounting Analytics & BI Engineer",
@@ -109172,6 +109210,13 @@
         "date": "2026-12-04",
         "id": "greenhouse:5498570008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498570008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Commercial Counsel, Procurement",
+        "date": "2026-12-04",
+        "id": "greenhouse:5499848008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008",
         "location": "San Francisco, CA | New York City, NY"
       }
     ],
@@ -118777,7 +118822,8 @@
         "date": "2026-11-13",
         "id": "ibm:143344",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=143344",
-        "location": "Rochester"
+        "location": "Rochester",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Hardware Developer Intern - Austin, TX - 2027",
@@ -119940,7 +119986,8 @@
         "date": "N/A",
         "id": "phenom:2025611",
         "url": "https://careers.cisco.com/global/en/job/2025611/Software-Engineer-Data-AI-PhD-Intern-United-States",
-        "location": "San Jose, CA +2"
+        "location": "San Jose, CA +2",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Hardware Engineer PhD (Intern) - United States",
@@ -132629,6 +132676,13 @@
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813584308",
         "location": "Maple Grove, MN",
         "closed": "2026-12-02"
+      },
+      {
+        "title": "\u2b50\ufe0f Design Assurance Engineer Intern",
+        "date": "2026-12-04",
+        "id": "eightfold:563602814053047",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602814053047",
+        "location": "Maple Grove, MN"
       }
     ],
     "Cloudflare": [
@@ -151971,29 +152025,13 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Samsung": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
     "ABB": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Slate Auto": {
+    "Tesla": {
       "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
