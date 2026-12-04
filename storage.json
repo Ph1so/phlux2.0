@@ -1004,7 +1004,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1"
+        "location": "United States, Massachusetts, Cambridge +1",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -1449,14 +1450,16 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6"
+        "location": "United States, Washington, Redmond +6",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
         "date": "2026-11-17",
         "id": "eightfold:1970393557075140",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
@@ -1470,7 +1473,8 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-03"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
@@ -11710,6 +11714,20 @@
         "id": "tesla:291584",
         "url": "https://www.tesla.com/careers/search/job/internship-cell-engineer-cell-engineering-summer-2027-291584",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Safety Engineer, Product Safety Engineering (Summer 2027)",
+        "date": "2026-12-03",
+        "id": "tesla:291771",
+        "url": "https://www.tesla.com/careers/search/job/internship-safety-engineer-product-safety-engineering-summer-2027-291771",
+        "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Software Engineer, Robotaxi (Summer 2027)",
+        "date": "2026-12-03",
+        "id": "tesla:291830",
+        "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-robotaxi-summer-2027-291830",
+        "location": "Austin, TX"
       }
     ],
     "Gecko Robotics": [
@@ -28491,7 +28509,8 @@
         "date": "N/A",
         "id": "greenhouse:8097555",
         "url": "https://nuro.ai/careersitem?gh_jid=8097555",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-03"
       },
       {
         "title": "Senior/Staff Software Engineer, Applied Controls",
@@ -28628,7 +28647,8 @@
         "date": "N/A",
         "id": "greenhouse:8122990",
         "url": "https://nuro.ai/careersitem?gh_jid=8122990",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-03"
       },
       {
         "title": "Software Engineer, Autonomy Visualization",
@@ -78031,6 +78051,13 @@
         "id": "successfactors:1377558155",
         "url": "https://jobs.kuka.com/job/Shelby-Township-Account-Manager-Geo-MI/1377558155/",
         "location": "Shelby Township, MI"
+      },
+      {
+        "title": "Manager Software Engineering, Customer Service",
+        "date": "2026-12-03",
+        "id": "successfactors:1379624155",
+        "url": "https://jobs.kuka.com/job/Atlanta-Manager-Software-Engineering%2C-Customer-Service-GA-30301/1379624155/",
+        "location": "Atlanta"
       }
     ],
     "Intuitive Machines": [
@@ -104280,8 +104307,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5257689008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-        "closed": "2026-11-24"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
       },
       {
         "title": "Podcast Media Manager",
@@ -135208,8 +135234,7 @@
         "date": "2026-11-23",
         "id": "workday:R-00197543",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/SharePoint---Systems-Engineering-Intern_R-00197543",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-11-24"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern",
@@ -148149,6 +148174,13 @@
         "id": "ashby:18915914-4ff5-4695-be31-0bb526eb5ee6",
         "url": "https://jobs.ashbyhq.com/mecka.ai/18915914-4ff5-4695-be31-0bb526eb5ee6",
         "location": "San Francisco +2"
+      },
+      {
+        "title": "Machine Learning Engineer, Robotic Data Quality and Evals",
+        "date": "2026-12-03",
+        "id": "ashby:1d9ffdb0-c56a-4ea2-881c-636b36fcd4d9",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/1d9ffdb0-c56a-4ea2-881c-636b36fcd4d9",
+        "location": "San Francisco +1"
       }
     ],
     "Maven Robotics": [
@@ -150693,22 +150725,6 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Snap": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -150721,65 +150737,9 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
     },
-    "Caterpillar": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-03",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Leidos": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Bose": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "Johnson & Johnson": {
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
