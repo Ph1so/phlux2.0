@@ -1064,8 +1064,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-04"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -1153,8 +1152,7 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-04"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1319,8 +1317,7 @@
         "date": "2026-10-30",
         "id": "eightfold:1970393557051409",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-04"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Security & Identity Intern Opportunities for University Students, Redmond",
@@ -1402,8 +1399,7 @@
         "date": "2026-11-06",
         "id": "eightfold:1970393557056017",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-        "location": "United States, NY +1",
-        "closed": "2026-12-04"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Next-Generation AI Agents",
@@ -1432,8 +1428,7 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-04"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -1483,8 +1478,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-04"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
@@ -66192,7 +66186,8 @@
         "date": "2026-10-20",
         "id": "workday:R-098715",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/San-Angelo-Texas-United-States-of-America/J-J-Manufacturing-Co-op-Spring-2027_R-098715",
-        "location": "San Angelo, Texas, United States of America"
+        "location": "San Angelo, Texas, United States of America",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Environmental Health Safety Summer Intern",
@@ -66945,7 +66940,8 @@
         "date": "2026-12-02",
         "id": "workday:R-114238",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Zug-Switzerland/Intern-Marketing---Sales_R-114238",
-        "location": "Zug, Switzerland"
+        "location": "Zug, Switzerland",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u533b\u7f8e\u4ea7\u54c1\u6570\u5b57\u8425\u9500\u5b9e\u4e60\u751f",
@@ -66988,6 +66984,34 @@
         "id": "workday:R-114531-1",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Prague-Czechia/Summer-Intern---Statistics---Decision-Sciences_R-114531-1",
         "location": "Prague, Czechia"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - AI/ML",
+        "date": "2026-12-04",
+        "id": "workday:R-113002",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002",
+        "location": "Tempo Maidenhead, Berkshire, United Kingdom"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - AI/ML",
+        "date": "2026-12-04",
+        "id": "workday:R-114730",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Prague-Czechia/Summer-Intern---AI-ML_R-114730",
+        "location": "Prague, Czechia"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - AI/ML",
+        "date": "2026-12-04",
+        "id": "workday:R-114729",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Allschwil-Basel-Country-Switzerland/Summer-Intern---AI-ML_R-114729",
+        "location": "Allschwil, Basel-Country, Switzerland"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Intern - AI/ML",
+        "date": "2026-12-04",
+        "id": "workday:R-114728",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Beerse-Antwerp-Belgium/Summer-Intern---AI-ML_R-114728",
+        "location": "Beerse, Antwerp, Belgium"
       }
     ],
     "PlusAI": [
@@ -80974,6 +80998,13 @@
         "id": "greenhouse:4530646009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530646009",
         "location": "Remote"
+      },
+      {
+        "title": "Senior Director, Advanced Technology",
+        "date": "2026-12-04",
+        "id": "greenhouse:4530745009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530745009",
+        "location": "Los Angeles, CA; Washington D.C."
       }
     ],
     "FANUC America": [
@@ -86688,7 +86719,8 @@
         "date": "2026-10-22",
         "id": "workday:R10256077",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798",
-        "location": "United States-Colorado-Boulder"
+        "location": "United States-Colorado-Boulder",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f 2027 Software Engineering Intern - Colorado Springs",
@@ -87374,7 +87406,8 @@
         "date": "2026-12-01",
         "id": "workday:R10262501",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501",
-        "location": "United States-Utah-Magna"
+        "location": "United States-Utah-Magna",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f 2027 Engineering Intern - Radford VA",
@@ -87437,7 +87470,8 @@
         "date": "2026-12-02",
         "id": "workday:R10245255",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255",
-        "location": "United States-Florida-Melbourne"
+        "location": "United States-Florida-Melbourne",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f R10262860 2027 Global Supply Chain Intern - Linthicum MD",
@@ -132629,7 +132663,8 @@
         "date": "N/A",
         "id": "workday:REF088578W-2",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum_REF088578W-2",
-        "location": "US - Foster City, CA"
+        "location": "US - Foster City, CA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern",
@@ -135425,7 +135460,8 @@
         "date": "2026-12-01",
         "id": "workday:R-00197802-1",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
-        "location": "Huntsville, AL"
+        "location": "Huntsville, AL",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Naval Architecture and Marine Engineering Intern",
@@ -137800,7 +137836,8 @@
         "date": "N/A",
         "id": "talentbrew:100378295168",
         "url": "https://jobs.boeing.com/job/wichita/boeing-wichita-summer-2027-internship-program-paid-supplier-quality-assurance-and-compliance/185/100378295168",
-        "location": "Wichita, KS"
+        "location": "Wichita, KS",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Finance Co-Op",
@@ -144340,7 +144377,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1440028600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Sr-Technician-%28E-M%29-MA-02420/1440028600/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Quantum-Enabled Computation (Group 08-89)",
@@ -145141,6 +145179,13 @@
         "date": "2026-12-03",
         "id": "successfactors:1316028700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Electronics-for-Contested-Space-IT-Co-Op-%28Spring-2027%29-Group-09-94-MA-02420/1316028700/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Asst. Carpenter Supervisor",
+        "date": "2026-12-04",
+        "id": "successfactors:1455897800",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Asst_-Carpenter-Supervisor-MA-02420/1455897800/",
         "location": "Lexington, MA"
       }
     ],
@@ -150560,7 +150605,7 @@
     "SpaceX": "2026-12-04",
     "Neuralink": "2026-12-04",
     "Zipline": "2026-12-04",
-    "Boston Dynamics": "2026-12-03",
+    "Boston Dynamics": "2026-12-04",
     "Scale AI": "2026-12-04",
     "Relativity": "2026-12-04",
     "Palantir": "2026-12-04",
@@ -150671,7 +150716,7 @@
     "Woven by Toyota": "2026-12-04",
     "OpenAI": "2026-12-04",
     "Ocado": "2026-12-04",
-    "Caterpillar": "2026-12-03",
+    "Caterpillar": "2026-12-04",
     "Joby Aviation": "2026-12-04",
     "Mobileye": "2026-12-04",
     "Neura Robotics": "2026-12-04",
@@ -150682,7 +150727,7 @@
     "Anthropic": "2026-12-04",
     "Thinking Machines Lab": "2026-12-04",
     "Bot Auto": "2026-12-04",
-    "Slate Auto": "2026-12-03",
+    "Slate Auto": "2026-12-04",
     "Ford": "2026-12-04",
     "Mundane": "2026-12-04",
     "Uber": "2026-12-04",
@@ -150738,7 +150783,7 @@
     "Susquehanna": "2026-12-04",
     "Adobe": "2026-12-04",
     "Databricks": "2026-12-04",
-    "Rockwell Automation": "2026-12-03",
+    "Rockwell Automation": "2026-12-04",
     "Siemens": "2026-12-04",
     "TSMC": "2026-12-04",
     "Boston Scientific": "2026-12-04",
@@ -150750,7 +150795,7 @@
     "RedHat": "2026-12-04",
     "Capital One": "2026-12-04",
     "Twitch": "2026-12-04",
-    "Visa": "2026-12-03",
+    "Visa": "2026-12-04",
     "Replit": "2026-12-04",
     "Github": "2026-12-04",
     "Epic Games": "2026-12-04",
@@ -150764,7 +150809,7 @@
     "Goldman Sachs": "2026-12-04",
     "Beli": "2026-12-04",
     "Duolingo": "2026-12-04",
-    "Leidos": "2026-12-03",
+    "Leidos": "2026-12-04",
     "Radix Trading": "2026-12-04",
     "Razer": "2026-12-03",
     "Docusign": "2026-12-04",
@@ -150780,9 +150825,9 @@
     "Amentum": "2026-12-04",
     "Mercedes Benz": "2026-12-04",
     "Boeing": "2026-12-04",
-    "Mosaic": "2026-12-03",
+    "Mosaic": "2026-12-04",
     "Samsung": "2026-12-03",
-    "Medtronic": "2026-12-03",
+    "Medtronic": "2026-12-04",
     "T-Mobile": "2026-12-04",
     "Akuna Capital": "2026-12-04",
     "Bose": "2026-12-04",
@@ -150791,7 +150836,7 @@
     "Northwood Space": "2026-12-04",
     "Zillow": "2026-12-04",
     "Mitre": "2026-12-04",
-    "Draper": "2026-12-03",
+    "Draper": "2026-12-04",
     "Lyft": "2026-12-04",
     "Glydways": "2026-12-04",
     "JP Morgan Chase": "2026-12-04",
@@ -150805,8 +150850,8 @@
     "Impulse Space": "2026-12-04",
     "Hadrian": "2026-12-04",
     "Saildrone": "2026-12-04",
-    "Johnson & Johnson": "2026-12-03",
-    "Stryker": "2026-12-03",
+    "Johnson & Johnson": "2026-12-04",
+    "Stryker": "2026-12-04",
     "PROCEPT BioRobotics": "2026-12-04",
     "Berkshire Grey": "2026-12-04",
     "Teradyne": "2026-12-04",
@@ -150817,7 +150862,7 @@
     "FANUC America": "2026-12-04",
     "Starship Technologies": "2026-12-04",
     "Shure": "2026-12-04",
-    "Northrop Grumman": "2026-12-03",
+    "Northrop Grumman": "2026-12-04",
     "ABB": "2026-12-03",
     "Exotec": "2026-12-04",
     "Lockheed Martin": "2026-12-04",
@@ -150885,10 +150930,6 @@
       "since": "2026-12-03",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-03",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "Nvidia": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
@@ -150897,61 +150938,21 @@
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
     "Target": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Mosaic": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Slate Auto": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://recar.wd108.myworkdayjobs.com/wday/cxs/recar/SLATEcareers/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-04",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
