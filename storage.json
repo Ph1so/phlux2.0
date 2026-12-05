@@ -60691,6 +60691,13 @@
         "id": "ashby:a092def7-5710-44c4-920e-f4d102e83de5",
         "url": "https://jobs.ashbyhq.com/saronic/a092def7-5710-44c4-920e-f4d102e83de5",
         "location": "Arlington, VA"
+      },
+      {
+        "title": "Senior Contracts Manager",
+        "date": "2026-12-05",
+        "id": "ashby:dcddef26-1599-43d8-bd32-8bb4a0baf497",
+        "url": "https://jobs.ashbyhq.com/saronic/dcddef26-1599-43d8-bd32-8bb4a0baf497",
+        "location": "Arlington, VA"
       }
     ],
     "Built Robotics": [
@@ -64709,6 +64716,13 @@
         "id": "rippling:0cb4fb1e-0ea7-40be-8b23-2ba6acee3f12",
         "url": "https://ats.rippling.com/overland-ai/jobs/0cb4fb1e-0ea7-40be-8b23-2ba6acee3f12",
         "location": "Columbus, OH +2"
+      },
+      {
+        "title": "Chief Engineer, Autonomous Ground Systems",
+        "date": "2026-12-05",
+        "id": "rippling:c70f32e1-52ed-4229-b7eb-236eadb5e362",
+        "url": "https://ats.rippling.com/overland-ai/jobs/c70f32e1-52ed-4229-b7eb-236eadb5e362",
+        "location": "Seattle, WA"
       }
     ],
     "Berkshire Grey": [
@@ -152244,41 +152258,45 @@
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Draper": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "Nvidia": {
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
     },
     "Leidos": {
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
-    "Sony": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-05",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Snap": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
