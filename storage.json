@@ -1405,7 +1405,8 @@
         "date": "2026-11-04",
         "id": "eightfold:1970393557054069",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI & Human Systems",
@@ -1568,8 +1569,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557078227",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-04"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
@@ -114872,7 +114872,8 @@
         "date": "2026-12-02",
         "id": "lever:2676c09f-0973-46eb-983c-5ad33616676f",
         "url": "https://jobs.lever.co/pyka/2676c09f-0973-46eb-983c-5ad33616676f",
-        "location": "Alameda HQ"
+        "location": "Alameda HQ",
+        "closed": "2026-12-04"
       }
     ],
     "Tuesday Labs": [
@@ -137193,6 +137194,13 @@
         "id": "tencent:2110918686738137088",
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Marketing-Intern-So-Paulo--Brazil-_R108211",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Large Model Algorithm Researcher Intern 108458",
+        "date": "2026-12-04",
+        "id": "tencent:2129007905511489536",
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
+        "location": "Palo Alto, CA"
       }
     ],
     "Point72": [
@@ -152174,6 +152182,22 @@
     "Razer": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-04",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: HTTP 429; nodriver: Refused: HTTP 403; undetected-chromedriver: Refused: page denied)"
+    },
+    "General Motors": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
