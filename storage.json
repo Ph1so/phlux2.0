@@ -1018,8 +1018,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1",
-        "closed": "2026-12-04"
+        "location": "United States, Massachusetts, Cambridge +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -3322,7 +3321,8 @@
         "date": "2026-10-13",
         "id": "meta:2192664358300823",
         "url": "https://www.metacareers.com/profile/job_details/2192664358300823/",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, AI & System Co-Design (PhD)",
@@ -9758,8 +9758,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446721246663",
         "url": "https://careers.qualcomm.com/careers/job/446721246663",
-        "location": "Los Altos, CA",
-        "closed": "2026-12-04"
+        "location": "Los Altos, CA"
       },
       {
         "title": "\u2b50\ufe0f Wireless Systems Engineering Internship - Summer 2027",
@@ -11739,7 +11738,8 @@
         "date": "2026-12-02",
         "id": "tesla:291715",
         "url": "https://www.tesla.com/careers/search/job/internship-mechanical-design-engineer-automated-test-equipment-summer-2027-291715",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Internship, Cell Materials Engineer, Cell Engineering (Summer 2027)",
@@ -41921,7 +41921,8 @@
         "date": "N/A",
         "id": "ashby:6ad0d18f-5e5d-43f9-a1e0-0b1da3e47d6e",
         "url": "https://jobs.ashbyhq.com/shield/6ad0d18f-5e5d-43f9-a1e0-0b1da3e47d6e",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-04"
       },
       {
         "title": "Senior Engineer, Reliability (R5950)",
@@ -109274,6 +109275,34 @@
         "id": "greenhouse:5499871008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
         "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      {
+        "title": "Administrative Business Partner, Reinforcement Learning",
+        "date": "2026-12-04",
+        "id": "greenhouse:5503243008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+        "date": "2026-12-04",
+        "id": "greenhouse:5498587008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      {
+        "title": "Safeguards Enforcement Analyst, Elections",
+        "date": "2026-12-04",
+        "id": "greenhouse:5503213008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503213008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      {
+        "title": "Safeguards Enforcement Lead, Integrity & Authenticity",
+        "date": "2026-12-04",
+        "id": "greenhouse:5503211008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503211008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
       }
     ],
     "xAI": [
@@ -120224,7 +120253,8 @@
         "date": "2026-12-03",
         "id": "phenom:2033077",
         "url": "https://careers.cisco.com/global/en/job/2033077/Financial-Analyst-Intern-United-States-Finance-SF-ETR",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineer II (Intern) - United States",
@@ -134102,6 +134132,13 @@
         "id": "ashby:8dd168e2-fba0-4e59-be11-f441ede2aca3",
         "url": "https://jobs.ashbyhq.com/replit/8dd168e2-fba0-4e59-be11-f441ede2aca3",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Field & Event Marketing Manager",
+        "date": "2026-12-04",
+        "id": "ashby:673adeda-0d98-47a2-b737-071b2382d86b",
+        "url": "https://jobs.ashbyhq.com/replit/673adeda-0d98-47a2-b737-071b2382d86b",
+        "location": "Remote - US"
       }
     ],
     "Github": [
@@ -137768,6 +137805,13 @@
         "id": "eightfold:44544764",
         "url": "https://apply.hp.com/careers/job/44544764",
         "location": "Rio Rancho, NM"
+      },
+      {
+        "title": "\u2b50\ufe0f Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
+        "date": "2026-12-04",
+        "id": "eightfold:43322782",
+        "url": "https://apply.hp.com/careers/job/43322782",
+        "location": "Corvallis, OR"
       }
     ],
     "UKG": [
@@ -152093,13 +152137,53 @@
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Tesla": {
-      "since": "2026-12-04",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Samsung": {
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
