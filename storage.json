@@ -1449,7 +1449,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073455",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Marketing MBA Internship Opportunities, United States",
@@ -1632,14 +1633,16 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
         "date": "2026-12-03",
         "id": "eightfold:1970393557114605",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       }
     ],
     "Amazon": [
@@ -44169,6 +44172,13 @@
         "id": "ashby:fc9026d1-1ef0-4d96-ab60-c1a563d590b8",
         "url": "https://jobs.ashbyhq.com/shield/fc9026d1-1ef0-4d96-ab60-c1a563d590b8",
         "location": "Seattle, WA, US +3"
+      },
+      {
+        "title": "Senior Staff Talent Sourcer - G&A",
+        "date": "2026-12-05",
+        "id": "ashby:3c5e47fc-ed6d-4c97-9017-203967e2d657",
+        "url": "https://jobs.ashbyhq.com/shield/3c5e47fc-ed6d-4c97-9017-203967e2d657",
+        "location": "Dallas, TX, US +4"
       }
     ],
     "Swarm Aero": [
@@ -152133,7 +152143,7 @@
     "Mercedes Benz": "2026-12-05",
     "Boeing": "2026-12-05",
     "Mosaic": "2026-12-05",
-    "Samsung": "2026-12-04",
+    "Samsung": "2026-12-05",
     "Medtronic": "2026-12-05",
     "T-Mobile": "2026-12-05",
     "Akuna Capital": "2026-12-05",
@@ -152225,13 +152235,13 @@
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Tesla": {
+    "Nvidia": {
       "since": "2026-12-05",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
