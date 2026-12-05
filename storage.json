@@ -1018,7 +1018,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1"
+        "location": "United States, Massachusetts, Cambridge +1",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -9757,7 +9758,8 @@
         "date": "2026-10-13",
         "id": "eightfold:446721246663",
         "url": "https://careers.qualcomm.com/careers/job/446721246663",
-        "location": "Los Altos, CA"
+        "location": "Los Altos, CA",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Wireless Systems Engineering Internship - Summer 2027",
@@ -23114,6 +23116,13 @@
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e",
         "location": "Dallas, TX",
         "early": "0\u20132 years of professional software engineering experience; internships and substantial projects count"
+      },
+      {
+        "title": "Staff Network Engineer",
+        "date": "2026-12-04",
+        "id": "ashby:e611c4d0-6d0a-4673-9677-5aaebe33fb87",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/e611c4d0-6d0a-4673-9677-5aaebe33fb87",
+        "location": "Mountain View, CA"
       }
     ],
     "Zoox": [
@@ -27484,6 +27493,27 @@
         "id": "ashby:20fffc61-3b67-4c43-8999-4544110fdd23",
         "url": "https://jobs.ashbyhq.com/serverobotics/20fffc61-3b67-4c43-8999-4544110fdd23",
         "location": "USA (remote) +5"
+      },
+      {
+        "title": "Staff Information Security Engineer",
+        "date": "2026-12-04",
+        "id": "ashby:8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc",
+        "url": "https://jobs.ashbyhq.com/serverobotics/8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc",
+        "location": "USA (remote) +7"
+      },
+      {
+        "title": "Staff Cloud Security Engineer",
+        "date": "2026-12-04",
+        "id": "ashby:05b97d79-b3d2-453d-b505-e5a5e20ddfa6",
+        "url": "https://jobs.ashbyhq.com/serverobotics/05b97d79-b3d2-453d-b505-e5a5e20ddfa6",
+        "location": "USA (remote) +8"
+      },
+      {
+        "title": "Staff Product Security Engineer",
+        "date": "2026-12-04",
+        "id": "ashby:937c9d76-c7b4-4019-a32e-93a3a0cfdf42",
+        "url": "https://jobs.ashbyhq.com/serverobotics/937c9d76-c7b4-4019-a32e-93a3a0cfdf42",
+        "location": "USA (remote) +8"
       }
     ],
     "Nuro": [
@@ -37914,7 +37944,8 @@
         "date": "2026-10-20",
         "id": "greenhouse:8900188002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8900188002?gh_jid=8900188002",
-        "location": "Mexico City, Mexico"
+        "location": "Mexico City, Mexico",
+        "closed": "2026-12-04"
       },
       {
         "title": "Software Engineer, Growth Platforms",
@@ -42231,7 +42262,8 @@
         "date": "N/A",
         "id": "ashby:935c6fa9-a510-42c4-8a9e-f4df06f5ba45",
         "url": "https://jobs.ashbyhq.com/shield/935c6fa9-a510-42c4-8a9e-f4df06f5ba45",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-04"
       },
       {
         "title": "Technician II, Mechanical Test (R6165)",
@@ -63244,6 +63276,20 @@
         "id": "ashby:9aabb2ce-169b-4552-a28d-8c5bda0f6b0f",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/9aabb2ce-169b-4552-a28d-8c5bda0f6b0f",
         "location": "Los Angeles, CA +1"
+      },
+      {
+        "title": "Manager, Tooling Engineering",
+        "date": "2026-12-04",
+        "id": "ashby:5fcbc333-90e6-4397-9882-c95a01f646f9",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/5fcbc333-90e6-4397-9882-c95a01f646f9",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Director, CapEx",
+        "date": "2026-12-04",
+        "id": "ashby:90fa85c4-5363-423c-9ee2-b8f996500cf2",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/90fa85c4-5363-423c-9ee2-b8f996500cf2",
+        "location": "San Francisco Bay Area, CA +1"
       }
     ],
     "Saildrone": [
@@ -105385,7 +105431,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5434369008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434369008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-04"
       },
       {
         "title": "Product Manager, Multi-Cloud Growth - Google",
@@ -106440,14 +106487,16 @@
         "date": "2026-10-27",
         "id": "greenhouse:5139038008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5139038008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "closed": "2026-12-04"
       },
       {
         "title": "Staff Engineer, Datacenter Server Lifecycle",
         "date": "2026-10-27",
         "id": "greenhouse:5309917008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309917008",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-04"
       },
       {
         "title": "Staff Forward Deployed Engineer",
@@ -109218,6 +109267,13 @@
         "id": "greenhouse:5499848008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Product Policy Manager, Technical Policy",
+        "date": "2026-12-04",
+        "id": "greenhouse:5499871008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
       }
     ],
     "xAI": [
@@ -121898,6 +121954,13 @@
         "date": "2026-12-02",
         "id": "atlassian:27403",
         "url": "https://www.atlassian.com/company/careers/details/27403",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "AI Product Marketing Manager- MBA, 2027 Graduate U.S.",
+        "date": "2026-12-04",
+        "id": "atlassian:26004",
+        "url": "https://www.atlassian.com/company/careers/details/26004",
         "location": "San Francisco, CA"
       }
     ],
@@ -140075,7 +140138,8 @@
         "date": "N/A",
         "id": "phenom:R117895",
         "url": "https://careers.mitre.org/us/en/job/R117895/SATCOM-Intern-Airborne-SATCOM-Connectivity",
-        "location": "Wright-Patterson AFB - Fairborn, OH +1"
+        "location": "Wright-Patterson AFB - Fairborn, OH +1",
+        "closed": "2026-12-04"
       },
       {
         "title": "\u2b50\ufe0f Organizational Science Graduate Intern",
@@ -152032,6 +152096,10 @@
     "Tesla": {
       "since": "2026-12-04",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Samsung": {
+      "since": "2026-12-04",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
