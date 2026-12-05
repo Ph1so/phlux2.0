@@ -14278,7 +14278,8 @@
         "date": "2026-10-02",
         "id": "workday:JR-202621697",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern \u2013 Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)",
@@ -87373,7 +87374,8 @@
         "date": "2026-10-22",
         "id": "workday:R10249196",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Tampa/XMLNAME-2027-Cyber-Systems-Engineer-Intern-Tampa-FL_R10249196",
-        "location": "United States-Florida-Tampa"
+        "location": "United States-Florida-Tampa",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f 2027 Subsystems Design Modeling Internship - Linthicum MD",
@@ -88080,7 +88082,8 @@
         "date": "2026-11-25",
         "id": "workday:R10262127",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262127",
-        "location": "7 Locations"
+        "location": "7 Locations",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f 2027 Enterprise Productivity Solutions Intern - Falls Church VA",
@@ -88103,7 +88106,8 @@
         "date": "2026-12-01",
         "id": "workday:R10262497",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Charlottesville-VA_R10262497",
-        "location": "United States-Virginia-Charlottesville"
+        "location": "United States-Virginia-Charlottesville",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f 2027 Industrial Safety Engineering Intern (Spring) - Magna UT",
@@ -88118,7 +88122,8 @@
         "date": "2026-12-01",
         "id": "workday:R10262600",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Radford/XMLNAME-2027-Engineering-Intern---Radford-VA_R10262600",
-        "location": "United States-Virginia-Radford"
+        "location": "United States-Virginia-Radford",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f 2027 International Strategy and Business Development Intern - McLean VA",
@@ -88167,7 +88172,8 @@
         "date": "2026-12-02",
         "id": "workday:R10262806-1",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
-        "location": "United States-Arizona-Chandler"
+        "location": "United States-Arizona-Chandler",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern Software Engineer",
@@ -131850,7 +131856,8 @@
         "date": "N/A",
         "id": "workday:R26-5253-2",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/EDGE--Technical-Sales---Consulting--Account-Manager--US-_R26-5253-2",
-        "location": "26 Locations"
+        "location": "26 Locations",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Intern, Software Developer/Engineering",
@@ -151890,7 +151897,7 @@
   "checked": {
     "Google": "2026-12-05",
     "Meta": "2026-12-05",
-    "Nvidia": "2026-12-04",
+    "Nvidia": "2026-12-05",
     "AWS": "2026-12-02",
     "Amazon": "2026-12-05",
     "Netflix": "2026-12-05",
@@ -151898,7 +151905,7 @@
     "Apple": "2026-12-05",
     "Optiver": "2026-12-05",
     "Citadel": "2026-11-12",
-    "Blue Origin": "2026-12-04",
+    "Blue Origin": "2026-12-05",
     "Hudson River Trading": "2026-12-05",
     "Riot Games": "2026-12-05",
     "DE Shaws": "2026-12-05",
@@ -151910,7 +151917,7 @@
     "SpaceX": "2026-12-05",
     "Neuralink": "2026-12-05",
     "Zipline": "2026-12-05",
-    "Boston Dynamics": "2026-12-04",
+    "Boston Dynamics": "2026-12-05",
     "Scale AI": "2026-12-05",
     "Relativity": "2026-12-05",
     "Palantir": "2026-12-05",
@@ -151985,7 +151992,7 @@
     "FieldAI": "2026-12-05",
     "Humanoid": "2026-12-05",
     "World Labs": "2026-12-05",
-    "General Motors": "2026-12-04",
+    "General Motors": "2026-12-05",
     "Niantic Spatial": "2026-12-05",
     "Wing": "2026-12-05",
     "Physical Intelligence": "2026-12-05",
@@ -152037,7 +152044,7 @@
     "Mundane": "2026-12-05",
     "Uber": "2026-12-05",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-04",
+    "Tesla": "2026-12-05",
     "Beyond Reach Labs": "2026-12-05",
     "Relling": "2026-12-05",
     "Icarus": "2026-12-05",
@@ -152045,7 +152052,7 @@
     "Tuesday Labs": "2026-12-05",
     "Weave Robotics": "2026-12-05",
     "Boost Robotics": "2026-12-05",
-    "Oshkosh": "2026-12-04",
+    "Oshkosh": "2026-12-05",
     "General Robotics": "2026-12-05",
     "Eka Robotics": "2026-12-05",
     "Bonsai Robotics": "2026-12-05",
@@ -152063,8 +152070,8 @@
     "Spotify": "2026-12-05",
     "Morgan Stanley": "2026-12-05",
     "Cisco": "2026-12-05",
-    "TwoSigma": "2026-12-04",
-    "Snap": "2026-12-04",
+    "TwoSigma": "2026-12-05",
+    "Snap": "2026-12-05",
     "Workday": "2026-12-05",
     "Stripe": "2026-12-05",
     "Cohere": "2026-12-05",
@@ -152088,7 +152095,7 @@
     "Susquehanna": "2026-12-05",
     "Adobe": "2026-12-05",
     "Databricks": "2026-12-05",
-    "Rockwell Automation": "2026-12-04",
+    "Rockwell Automation": "2026-12-05",
     "Siemens": "2026-12-05",
     "TSMC": "2026-12-05",
     "Boston Scientific": "2026-12-05",
@@ -152097,7 +152104,7 @@
     "Roku": "2026-12-05",
     "Deloitte": "2026-12-05",
     "Verkada": "2026-12-05",
-    "RedHat": "2026-12-04",
+    "RedHat": "2026-12-05",
     "Capital One": "2026-12-05",
     "Twitch": "2026-12-05",
     "Visa": "2026-12-05",
@@ -152114,7 +152121,7 @@
     "Goldman Sachs": "2026-12-05",
     "Beli": "2026-12-05",
     "Duolingo": "2026-12-05",
-    "Leidos": "2026-12-04",
+    "Leidos": "2026-12-05",
     "Radix Trading": "2026-12-05",
     "Razer": "2026-12-05",
     "Docusign": "2026-12-05",
@@ -152125,7 +152132,7 @@
     "Comcast": "2026-12-05",
     "HP": "2026-12-05",
     "UKG": "2026-12-05",
-    "Target": "2026-12-04",
+    "Target": "2026-12-05",
     "DRW": "2026-12-05",
     "Amentum": "2026-12-05",
     "Mercedes Benz": "2026-12-05",
@@ -152133,15 +152140,15 @@
     "Mosaic": "2026-12-05",
     "Samsung": "2026-12-04",
     "Medtronic": "2026-12-05",
-    "T-Mobile": "2026-12-04",
+    "T-Mobile": "2026-12-05",
     "Akuna Capital": "2026-12-05",
-    "Bose": "2026-12-04",
+    "Bose": "2026-12-05",
     "Stoke Space": "2026-12-05",
     "RocketLab": "2026-12-05",
     "Northwood Space": "2026-12-05",
-    "Zillow": "2026-12-04",
+    "Zillow": "2026-12-05",
     "Mitre": "2026-12-05",
-    "Draper": "2026-12-04",
+    "Draper": "2026-12-05",
     "Lyft": "2026-12-05",
     "Glydways": "2026-12-05",
     "JP Morgan Chase": "2026-12-05",
@@ -152155,8 +152162,8 @@
     "Impulse Space": "2026-12-05",
     "Hadrian": "2026-12-05",
     "Saildrone": "2026-12-05",
-    "Johnson & Johnson": "2026-12-04",
-    "Stryker": "2026-12-04",
+    "Johnson & Johnson": "2026-12-05",
+    "Stryker": "2026-12-05",
     "PROCEPT BioRobotics": "2026-12-05",
     "Berkshire Grey": "2026-12-05",
     "Teradyne": "2026-12-05",
@@ -152167,7 +152174,7 @@
     "FANUC America": "2026-12-05",
     "Starship Technologies": "2026-12-05",
     "Shure": "2026-12-05",
-    "Northrop Grumman": "2026-12-04",
+    "Northrop Grumman": "2026-12-05",
     "ABB": "2026-12-04",
     "Exotec": "2026-12-05",
     "Lockheed Martin": "2026-12-05",
@@ -152178,7 +152185,7 @@
     "Lightwheel": "2026-12-05",
     "Tutor Intelligence": "2026-12-05",
     "AMD": "2026-12-05",
-    "Unity": "2026-12-04",
+    "Unity": "2026-12-05",
     "Konrad": "2026-12-05",
     "MIT Lincoln Laboratory": "2026-12-05",
     "General Intuition": "2026-12-05",
@@ -152227,85 +152234,9 @@
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Tesla": {
-      "since": "2026-12-04",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "General Motors": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-04",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "TwoSigma": {
+    "Razer": {
       "since": "2026-12-05",
-      "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://careers.twosigma.com/careers/OpenRoles/?5086=%5B16718737%5D&5086_format=3149&listFilterMode=1&jobRecordsPerPage=10&"
-    },
-    "Blue Origin": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Bose": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
