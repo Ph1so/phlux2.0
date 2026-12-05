@@ -16252,7 +16252,8 @@
         "date": "2026-10-13",
         "id": "teamio:2001281579",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001281579",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-12-05"
       },
       {
         "title": "Receptionist (Part-Time)",
@@ -16309,7 +16310,8 @@
         "date": "2026-10-13",
         "id": "teamio:2001362428",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001362428",
-        "location": "Broomfield, CO"
+        "location": "Broomfield, CO",
+        "closed": "2026-12-05"
       },
       {
         "title": "Technical Consultant - L2 Support for AI Robotic Systems",
@@ -16404,7 +16406,8 @@
         "date": "2026-11-05",
         "id": "teamio:2001517860",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001517860",
-        "location": "Fairhope, AL"
+        "location": "Fairhope, AL",
+        "closed": "2026-12-05"
       },
       {
         "title": "Service Technician",
@@ -52617,7 +52620,8 @@
         "date": "N/A",
         "id": "google:141005755825169094",
         "url": "https://www.google.com/about/careers/applications/jobs/results/141005755825169094",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-05"
       },
       {
         "title": "Research Scientist, Frontier Computation, DeepMind",
@@ -52856,7 +52860,8 @@
         "date": "N/A",
         "id": "google:98284566535381702",
         "url": "https://www.google.com/about/careers/applications/jobs/results/98284566535381702",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-05"
       },
       {
         "title": "Group Product Manager, Architectural Advances, Frontier AI, DeepMind",
@@ -53050,7 +53055,8 @@
         "date": "N/A",
         "id": "google:82319932577981126",
         "url": "https://www.google.com/about/careers/applications/jobs/results/82319932577981126",
-        "location": "New York, NY +2"
+        "location": "New York, NY +2",
+        "closed": "2026-12-05"
       },
       {
         "title": "Senior Software Engineer, Gemini Deployment and Performance, DeepMind",
@@ -53258,7 +53264,8 @@
         "date": "2026-10-30",
         "id": "google:123440770613945030",
         "url": "https://www.google.com/about/careers/applications/jobs/results/123440770613945030",
-        "location": "Mountain View, CA +2"
+        "location": "Mountain View, CA +2",
+        "closed": "2026-12-05"
       },
       {
         "title": "Software Engineer, Applied AI Agents, Professional Intelligence, DeepMind",
@@ -152250,53 +152257,17 @@
       "since": "2026-12-04",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "General Motors": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
     "Samsung": {
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
     "Tesla": {
       "since": "2026-12-05",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Snap": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
     "Razer": {
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
