@@ -999,14 +999,16 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1046,11 +1048,13 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393556983221",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
-        "date": "2026-10-13"
+        "date": "2026-10-13",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Security Research Group, Microsoft Research Redmond",
@@ -1158,7 +1162,8 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -1172,28 +1177,32 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1"
+        "location": "United States, NY +1",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
         "date": "2026-10-16",
         "id": "eightfold:1970393557042156",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms Group: Generative Modeling",
@@ -1246,7 +1255,8 @@
         "date": "2026-10-22",
         "id": "eightfold:1970393556922922",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Data Science - Forward Deployed Engineer: PhD Internship Opportunities",
@@ -1471,14 +1481,16 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6"
+        "location": "United States, Washington, Redmond +6",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
         "date": "2026-11-17",
         "id": "eightfold:1970393557075140",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
@@ -1576,7 +1588,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393556922923",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f UX Engineer: Intern Opportunities for University Students",
@@ -1590,7 +1603,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393556922929",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-05"
       },
       {
         "title": "\u2b50\ufe0f Product Design: Internship Opportunities for University Students",
@@ -1604,8 +1618,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557075895",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075895",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-05"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Mind Gliders",
@@ -40121,7 +40134,8 @@
         "date": "N/A",
         "id": "ashby:522f5374-3aee-4875-bb61-437a528dedbd",
         "url": "https://jobs.ashbyhq.com/shield/522f5374-3aee-4875-bb61-437a528dedbd",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-05"
       },
       {
         "title": "Senior Software Engineer, Autonomy Behaviors (R4588)",
@@ -152251,17 +152265,9 @@
       "since": "2026-12-05",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Snap": {
+    "Razer": {
       "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
