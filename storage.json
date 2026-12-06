@@ -999,16 +999,14 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1414,8 +1412,7 @@
         "date": "2026-11-06",
         "id": "eightfold:1970393557056017",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-        "location": "United States, NY +1",
-        "closed": "2026-12-06"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Next-Generation AI Agents",
@@ -1488,8 +1485,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075136",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Center and AI Networking",
@@ -1517,8 +1513,7 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
@@ -1616,8 +1611,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557109739",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI-Assisted Hardware Design and Security",
@@ -1638,16 +1632,14 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
         "date": "2026-12-03",
         "id": "eightfold:1970393557114605",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       }
     ],
     "Amazon": [
@@ -78831,6 +78823,13 @@
         "id": "successfactors:1379624155",
         "url": "https://jobs.kuka.com/job/Atlanta-Manager-Software-Engineering%2C-Customer-Service-GA-30301/1379624155/",
         "location": "Atlanta"
+      },
+      {
+        "title": "Maintenance Technician",
+        "date": "2026-12-06",
+        "id": "successfactors:1379841055",
+        "url": "https://jobs.kuka.com/job/Redditch-Maintenance-Technician/1379841055/",
+        "location": "Redditch, United Kingdom"
       }
     ],
     "Intuitive Machines": [
@@ -146750,6 +146749,20 @@
         "id": "ashby:51fb97ed-e0fc-4702-ba02-c2c916e1b7fe",
         "url": "https://jobs.ashbyhq.com/ami/51fb97ed-e0fc-4702-ba02-c2c916e1b7fe",
         "location": "New York +1"
+      },
+      {
+        "title": "Lead Counsel, AI, Data & IP",
+        "date": "2026-12-06",
+        "id": "ashby:dae520dd-f44a-483d-a990-e5ea2036d0d1",
+        "url": "https://jobs.ashbyhq.com/ami/dae520dd-f44a-483d-a990-e5ea2036d0d1",
+        "location": "Paris +1"
+      },
+      {
+        "title": "IT Operations Manager",
+        "date": "2026-12-06",
+        "id": "ashby:808a83a9-5f71-4c8b-a143-7f7975048d35",
+        "url": "https://jobs.ashbyhq.com/ami/808a83a9-5f71-4c8b-a143-7f7975048d35",
+        "location": "New York"
       }
     ],
     "Odyssey": [
@@ -152322,7 +152335,7 @@
     },
     "Tesla": {
       "since": "2026-12-05",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: HTTP 429)"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: HTTP 403)"
     },
     "Nvidia": {
       "since": "2026-12-06",
@@ -152340,21 +152353,25 @@
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
-    "Boston Dynamics": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
     "Draper": {
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Target": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
