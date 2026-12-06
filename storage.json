@@ -52620,8 +52620,7 @@
         "date": "N/A",
         "id": "google:141005755825169094",
         "url": "https://www.google.com/about/careers/applications/jobs/results/141005755825169094",
-        "location": "Mountain View, CA",
-        "closed": "2026-12-05"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Research Scientist, Frontier Computation, DeepMind",
@@ -52860,8 +52859,7 @@
         "date": "N/A",
         "id": "google:98284566535381702",
         "url": "https://www.google.com/about/careers/applications/jobs/results/98284566535381702",
-        "location": "London, UK",
-        "closed": "2026-12-05"
+        "location": "London, UK"
       },
       {
         "title": "Group Product Manager, Architectural Advances, Frontier AI, DeepMind",
@@ -53055,8 +53053,7 @@
         "date": "N/A",
         "id": "google:82319932577981126",
         "url": "https://www.google.com/about/careers/applications/jobs/results/82319932577981126",
-        "location": "New York, NY +2",
-        "closed": "2026-12-05"
+        "location": "New York, NY +2"
       },
       {
         "title": "Senior Software Engineer, Gemini Deployment and Performance, DeepMind",
@@ -53264,8 +53261,7 @@
         "date": "2026-10-30",
         "id": "google:123440770613945030",
         "url": "https://www.google.com/about/careers/applications/jobs/results/123440770613945030",
-        "location": "Mountain View, CA +2",
-        "closed": "2026-12-05"
+        "location": "Mountain View, CA +2"
       },
       {
         "title": "Software Engineer, Applied AI Agents, Professional Intelligence, DeepMind",
@@ -152268,6 +152264,22 @@
     "Razer": {
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-05",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
