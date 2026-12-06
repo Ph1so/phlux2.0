@@ -98118,7 +98118,8 @@
         "date": "2026-10-22",
         "id": "lever:5d034aa4-279a-4538-9e76-ba5300a6dfc8",
         "url": "https://jobs.eu.lever.co/mobileye/5d034aa4-279a-4538-9e76-ba5300a6dfc8",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-06"
       },
       {
         "title": "Camera System Engineer",
@@ -132391,6 +132392,13 @@
         "id": "workday:R26-7438",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Software-Engineering--Intern_R26-7438",
         "location": "Pune, India"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, Electrical Engineering",
+        "date": "2026-12-06",
+        "id": "workday:R26-8341",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Electrical-Engineering_R26-8341",
+        "location": "Chelmsford, Massachusetts, United States"
       }
     ],
     "Siemens": [
@@ -137280,7 +137288,8 @@
         "date": "N/A",
         "id": "tencent:2094852842950148096",
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Tencent-Cloud-CPaaS-Product-Management-Intern_R108019",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Tencent Cloud CPaaS Product Management Intern 108020",
@@ -151938,8 +151947,8 @@
       "message_id": "<179647184087.2469.14177583786098664585@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-05",
-      "message_id": "<179647184203.2469.10530032564762948180@phlux>"
+      "date": "2026-12-06",
+      "message_id": "<179656377872.2605.4084852865870487705@phlux>"
     }
   },
   "pending_closures": {
@@ -151965,7 +151974,7 @@
   "checked": {
     "Google": "2026-12-06",
     "Meta": "2026-12-06",
-    "Nvidia": "2026-12-05",
+    "Nvidia": "2026-12-06",
     "AWS": "2026-12-02",
     "Amazon": "2026-12-06",
     "Netflix": "2026-12-06",
@@ -152139,7 +152148,7 @@
     "Morgan Stanley": "2026-12-06",
     "Cisco": "2026-12-06",
     "TwoSigma": "2026-12-06",
-    "Snap": "2026-12-05",
+    "Snap": "2026-12-06",
     "Workday": "2026-12-06",
     "Stripe": "2026-12-06",
     "Cohere": "2026-12-06",
@@ -152163,7 +152172,7 @@
     "Susquehanna": "2026-12-06",
     "Adobe": "2026-12-06",
     "Databricks": "2026-12-06",
-    "Rockwell Automation": "2026-12-05",
+    "Rockwell Automation": "2026-12-06",
     "Siemens": "2026-12-06",
     "TSMC": "2026-12-06",
     "Boston Scientific": "2026-12-06",
@@ -152189,7 +152198,7 @@
     "Goldman Sachs": "2026-12-06",
     "Beli": "2026-12-06",
     "Duolingo": "2026-12-06",
-    "Leidos": "2026-12-05",
+    "Leidos": "2026-12-06",
     "Radix Trading": "2026-12-06",
     "Razer": "2026-12-06",
     "Docusign": "2026-12-06",
@@ -152200,13 +152209,13 @@
     "Comcast": "2026-12-06",
     "HP": "2026-12-06",
     "UKG": "2026-12-06",
-    "Target": "2026-12-05",
+    "Target": "2026-12-06",
     "DRW": "2026-12-06",
     "Amentum": "2026-12-06",
     "Mercedes Benz": "2026-12-06",
     "Boeing": "2026-12-06",
     "Mosaic": "2026-12-06",
-    "Samsung": "2026-12-05",
+    "Samsung": "2026-12-06",
     "Medtronic": "2026-12-06",
     "T-Mobile": "2026-12-06",
     "Akuna Capital": "2026-12-06",
@@ -152230,7 +152239,7 @@
     "Impulse Space": "2026-12-06",
     "Hadrian": "2026-12-06",
     "Saildrone": "2026-12-06",
-    "Johnson & Johnson": "2026-12-05",
+    "Johnson & Johnson": "2026-12-06",
     "Stryker": "2026-12-06",
     "PROCEPT BioRobotics": "2026-12-06",
     "Berkshire Grey": "2026-12-06",
@@ -152253,7 +152262,7 @@
     "Lightwheel": "2026-12-06",
     "Tutor Intelligence": "2026-12-06",
     "AMD": "2026-12-06",
-    "Unity": "2026-12-05",
+    "Unity": "2026-12-06",
     "Konrad": "2026-12-06",
     "MIT Lincoln Laboratory": "2026-12-06",
     "General Intuition": "2026-12-06",
@@ -152302,45 +152311,9 @@
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Tesla": {
       "since": "2026-12-05",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Snap": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-05",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 403; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
