@@ -36659,6 +36659,34 @@
         "id": "greenhouse:5298410007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5298410007",
         "location": "Swindon, England, United Kingdom"
+      },
+      {
+        "title": "SMT Material Handler",
+        "date": "2026-12-06",
+        "id": "greenhouse:5317271007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5317271007",
+        "location": "Torrance, California, United States"
+      },
+      {
+        "title": "SMT Specialist",
+        "date": "2026-12-06",
+        "id": "greenhouse:5315058007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5315058007",
+        "location": "Torrance, California, United States"
+      },
+      {
+        "title": "SMT Technician",
+        "date": "2026-12-06",
+        "id": "greenhouse:5317241007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5317241007",
+        "location": "Torrance, California, United States"
+      },
+      {
+        "title": "Soldering Technician",
+        "date": "2026-12-06",
+        "id": "greenhouse:5317303007",
+        "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5317303007",
+        "location": "Torrance, California, United States"
       }
     ],
     "Lyft": [
@@ -43020,7 +43048,8 @@
         "date": "N/A",
         "id": "ashby:3b700195-ef38-4b9c-8675-d78c4a0c58f6",
         "url": "https://jobs.ashbyhq.com/shield/3b700195-ef38-4b9c-8675-d78c4a0c58f6",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-06"
       },
       {
         "title": "Senior Field Services Engineer (R6380)",
@@ -57438,7 +57467,8 @@
         "date": "2026-11-02",
         "id": "greenhouse:5282007007",
         "url": "https://job-boards.greenhouse.io/stackav/jobs/5282007007",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Research Intern (PhD), Autonomy",
@@ -106051,7 +106081,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5412944008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412944008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "Research Operations, Reinforcement Learning",
@@ -131381,6 +131412,20 @@
         "id": "jibe:15248",
         "url": "https://careers.sig.com/jobs/15248",
         "location": "Bala Cynwyd (Greater Philadelphia), PA"
+      },
+      {
+        "title": "Graduate Quantitative Strategy Developer: 2028",
+        "date": "2026-12-06",
+        "id": "jibe:15446",
+        "url": "https://careers.sig.com/jobs/15446",
+        "location": "Sydney, Australia"
+      },
+      {
+        "title": "Graduate Trading Operations Analyst: 2028",
+        "date": "2026-12-06",
+        "id": "jibe:15413",
+        "url": "https://careers.sig.com/jobs/15413",
+        "location": "Sydney, Australia"
       }
     ],
     "Adobe": [
@@ -152334,81 +152379,13 @@
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Tesla": {
-      "since": "2026-12-06",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Nvidia": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
     "Snap": {
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Workday": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
     "Samsung": {
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
