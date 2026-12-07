@@ -942,7 +942,8 @@
         "date": "2026-11-12",
         "id": "eightfold:790319427586",
         "url": "https://explore.jobs.netflix.net/careers/job/790319427586",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning/AI Scientist Intern (PhD), Summer 2027",
@@ -134198,7 +134199,8 @@
         "date": "N/A",
         "id": "ashby:9a56d0ac-db44-4dc1-b960-2364557bf4c8",
         "url": "https://jobs.ashbyhq.com/replit/9a56d0ac-db44-4dc1-b960-2364557bf4c8",
-        "location": "Foster City, CA +1"
+        "location": "Foster City, CA +1",
+        "closed": "2026-12-06"
       },
       {
         "title": "Cohort 0",
@@ -152060,6 +152062,16 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "PayPal": {
+      "since": "2026-12-06T20:03-05:00",
+      "keys": [
+        "eightfold:274922982812",
+        "eightfold:274922982814",
+        "eightfold:274922982818",
+        "eightfold:274922982821",
+        "eightfold:274922983149"
+      ]
     }
   },
   "checked": {
