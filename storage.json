@@ -987,8 +987,7 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-06"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -20956,8 +20955,7 @@
         "date": "N/A",
         "id": "greenhouse:4376067009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4376067009",
-        "location": "Austin, Texas",
-        "closed": "2026-11-30"
+        "location": "Austin, Texas"
       },
       {
         "title": "Data Scientist \u2013 AV Metrics & Evaluation Analytics",
@@ -117111,35 +117109,40 @@
         "date": "N/A",
         "id": "eightfold:274922982812",
         "url": "https://paypal.eightfold.ai/careers/job/274922982812",
-        "location": "San Jose, CA +3"
+        "location": "San Jose, CA +3",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:274922982814",
         "url": "https://paypal.eightfold.ai/careers/job/274922982814",
-        "location": "San Jose, CA +4"
+        "location": "San Jose, CA +4",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Mobile Engineer Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:274922982818",
         "url": "https://paypal.eightfold.ai/careers/job/274922982818",
-        "location": "San Jose, CA +4"
+        "location": "San Jose, CA +4",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Data Scientist Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:274922982821",
         "url": "https://paypal.eightfold.ai/careers/job/274922982821",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Engineer Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:274922983149",
         "url": "https://paypal.eightfold.ai/careers/job/274922983149",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Engineer PhD Intern - Summer 2027",
@@ -120300,7 +120303,8 @@
         "date": "N/A",
         "id": "phenom:2024804",
         "url": "https://careers.cisco.com/global/en/job/2024804/Strategy-and-Planning-Manager-MBA-Intern-United-States",
-        "location": "San Francisco, CA +4"
+        "location": "San Francisco, CA +4",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Amplify Marketing Specialist I (Intern) - United States",
@@ -126459,14 +126463,16 @@
         "date": "N/A",
         "id": "workday:R-105869-1",
         "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Brazil---Sao-Paulo/Business-Development-Intern_R-105869-1",
-        "location": "Brazil - Sao Paulo"
+        "location": "Brazil - Sao Paulo",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Intern - Business Development Associate",
         "date": "N/A",
         "id": "workday:R-106236",
         "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Brazil---Sao-Paulo/Business-Development-Intern_R-106236",
-        "location": "Brazil - Sao Paulo"
+        "location": "Brazil - Sao Paulo",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Applied Science Intern - PhD - 2027 - London",
@@ -134087,7 +134093,8 @@
         "date": "N/A",
         "id": "ashby:234c9a82-2857-4691-af83-308100806df3",
         "url": "https://jobs.ashbyhq.com/replit/234c9a82-2857-4691-af83-308100806df3",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "Cloud Security Lead",
@@ -152072,16 +152079,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "PayPal": {
-      "since": "2026-12-06T20:03-05:00",
-      "keys": [
-        "eightfold:274922982812",
-        "eightfold:274922982814",
-        "eightfold:274922982818",
-        "eightfold:274922982821",
-        "eightfold:274922983149"
-      ]
     }
   },
   "checked": {
@@ -152424,10 +152421,6 @@
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Tesla": {
-      "since": "2026-12-06",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Nvidia": {
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
@@ -152448,10 +152441,6 @@
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Medtronic": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
     "Draper": {
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
@@ -152464,13 +152453,53 @@
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     },
-    "Northrop Grumman": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
