@@ -4728,6 +4728,13 @@
         "id": "meta:975658808735541",
         "url": "https://www.metacareers.com/profile/job_details/975658808735541/",
         "location": "Seattle, WA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
+        "date": "2026-12-07",
+        "id": "meta:1788979895518004",
+        "url": "https://www.metacareers.com/profile/job_details/1788979895518004/",
+        "location": "Seattle, WA"
       }
     ],
     "Apple": [
@@ -10674,7 +10681,8 @@
         "date": "2026-10-13",
         "id": "tesla:284822",
         "url": "https://www.tesla.com/careers/search/job/internship-robotics-technical-program-manager-optimus-hardware-winter-spring-2027-284822",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Internship, SI Hardware Silicon Validation Engineer, SI Hardware (Winter/Spring 2027)",
@@ -17380,6 +17388,13 @@
         "id": "gem:am9icG9zdDpOXJ7cDeLrm18BvI32atOi",
         "url": "https://jobs.gem.com/chef-robotics/am9icG9zdDpOXJ7cDeLrm18BvI32atOi",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Field Engineering Technician, San Francisco Bay Area (All Levels) (Copy)",
+        "date": "2026-12-07",
+        "id": "gem:am9icG9zdDoHLpsn5NpjAoOfNzYo_cGu",
+        "url": "https://jobs.gem.com/chef-robotics/am9icG9zdDoHLpsn5NpjAoOfNzYo_cGu",
+        "location": "Remote, United States +1"
       }
     ],
     "RocketLab": [
@@ -22018,7 +22033,8 @@
         "date": "N/A",
         "id": "greenhouse:8496551002",
         "url": "https://job-boards.greenhouse.io/maymobility/jobs/8496551002",
-        "location": "Ann Arbor, MI - Hybrid"
+        "location": "Ann Arbor, MI - Hybrid",
+        "closed": "2026-12-07"
       },
       {
         "title": "Senior Systems Engineer II",
@@ -22649,7 +22665,8 @@
         "date": "N/A",
         "id": "ashby:71b6dbbd-0512-4b27-a8ef-21756989555e",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/71b6dbbd-0512-4b27-a8ef-21756989555e",
-        "location": "Mountain View, CA +3"
+        "location": "Mountain View, CA +3",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer, Performance Engineering Optimization",
@@ -23271,6 +23288,13 @@
         "id": "ashby:e611c4d0-6d0a-4673-9677-5aaebe33fb87",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/e611c4d0-6d0a-4673-9677-5aaebe33fb87",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Senior Operations Communications & Coordination Program Manager",
+        "date": "2026-12-07",
+        "id": "ashby:ba4483ab-1aa2-400b-aafe-5308947558e5",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/ba4483ab-1aa2-400b-aafe-5308947558e5",
+        "location": "Dallas, TX"
       }
     ],
     "Zoox": [
@@ -34467,6 +34491,13 @@
         "id": "lever:9abaeeae-a182-4079-b8fe-10aba1e681c6",
         "url": "https://jobs.lever.co/picklerobot/9abaeeae-a182-4079-b8fe-10aba1e681c6",
         "location": "Greenville, SC"
+      },
+      {
+        "title": "Senior Firmware Engineer",
+        "date": "2026-12-07",
+        "id": "lever:03fe4ea3-6f77-4a81-882f-f08c125b20e2",
+        "url": "https://jobs.lever.co/picklerobot/03fe4ea3-6f77-4a81-882f-f08c125b20e2",
+        "location": "Charlestown, MA"
       }
     ],
     "ScoutAI": [
@@ -40300,7 +40331,8 @@
         "date": "N/A",
         "id": "ashby:99878d2d-d769-4c9a-862d-7a9e34f789d2",
         "url": "https://jobs.ashbyhq.com/shield/99878d2d-d769-4c9a-862d-7a9e34f789d2",
-        "location": "Wichita, KS, US"
+        "location": "Wichita, KS, US",
+        "closed": "2026-12-07"
       },
       {
         "title": "Power System \u2013 High-Voltage Test Engineer II \u2013 Electric Powertrain & Battery Systems (R4728)",
@@ -44484,6 +44516,27 @@
         "id": "ashby:40c6fc6d-969c-4c1b-90e0-9f3c3930dfb5",
         "url": "https://jobs.ashbyhq.com/shield/40c6fc6d-969c-4c1b-90e0-9f3c3930dfb5",
         "location": "Bangalore, India"
+      },
+      {
+        "title": "Senior Staff Deal Strategist",
+        "date": "2026-12-07",
+        "id": "ashby:e381a8fa-baa3-4442-874c-3f60afaeb506",
+        "url": "https://jobs.ashbyhq.com/shield/e381a8fa-baa3-4442-874c-3f60afaeb506",
+        "location": "Melbourne, Australia"
+      },
+      {
+        "title": "Staff Curriculum Manager",
+        "date": "2026-12-07",
+        "id": "ashby:575352b7-4934-44c4-99f5-c1158abdd5e0",
+        "url": "https://jobs.ashbyhq.com/shield/575352b7-4934-44c4-99f5-c1158abdd5e0",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Staff Engineer, Software Test and Automation (R5415)",
+        "date": "2026-12-07",
+        "id": "ashby:039b7b15-c62a-47d3-88c8-ba7ff5c1ee31",
+        "url": "https://jobs.ashbyhq.com/shield/039b7b15-c62a-47d3-88c8-ba7ff5c1ee31",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -47861,7 +47914,8 @@
         "date": "N/A",
         "id": "ashby:6288cb30-1d6d-4235-962a-d0e5d72a369a",
         "url": "https://jobs.ashbyhq.com/applied/6288cb30-1d6d-4235-962a-d0e5d72a369a",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer - Perception (Fallback Stack)",
@@ -53224,7 +53278,8 @@
         "date": "N/A",
         "id": "google:83696555495695046",
         "url": "https://www.google.com/about/careers/applications/jobs/results/83696555495695046",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Technical Program Manager, Frontier Security and Privacy, DeepMind",
@@ -53404,7 +53459,8 @@
         "date": "N/A",
         "id": "google:124995998941356742",
         "url": "https://www.google.com/about/careers/applications/jobs/results/124995998941356742",
-        "location": "Mountain View, CA +1"
+        "location": "Mountain View, CA +1",
+        "closed": "2026-12-07"
       },
       {
         "title": "Research Scientist, SAMBA, DeepMind",
@@ -57842,7 +57898,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8695202002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8695202002",
-        "location": "Remote, U.S, Ann Arbor, MI, Fort Worth, TX, Blacksburg, VA"
+        "location": "Remote, U.S, Ann Arbor, MI, Fort Worth, TX, Blacksburg, VA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Machine Learning Engineer II - Learned Planning (Reinforcement Learning)",
@@ -64337,7 +64394,9 @@
       {
         "title": "Senior NPI Program Manager",
         "date": "2026-10-14",
-        "closed": "N/A"
+        "id": "rippling:1184d13e-4749-44f9-b5c3-460014ffeb54",
+        "url": "https://ats.rippling.com/mytra/jobs/1184d13e-4749-44f9-b5c3-460014ffeb54",
+        "location": "Brisbane, CA"
       },
       {
         "title": "Senior PLM Specialist",
@@ -89041,6 +89100,20 @@
         "id": "workday:R10263213",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Manufacturing-Process-Engineering-Intern---Rolling-Meadows-IL_R10263213",
         "location": "United States-Illinois-Rolling Meadows"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Industrial Engineering Intern - San Diego CA",
+        "date": "2026-12-07",
+        "id": "workday:R10263245",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Industrial-Engineering-Intern---San-Diego-CA_R10263245",
+        "location": "United States-California-San Diego"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Manufacturing Engineering Intern - San Diego CA",
+        "date": "2026-12-07",
+        "id": "workday:R10263238",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineering-Intern---San-Diego-CA_R10263238",
+        "location": "United States-California-San Diego"
       }
     ],
     "OpenAI": [
@@ -97901,6 +97974,13 @@
         "id": "ashby:495e46c2-a621-46a8-b343-392c8e64bbf4",
         "url": "https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4",
         "location": "San Francisco"
+      },
+      {
+        "title": "Strategic Finance Lead, GTM",
+        "date": "2026-12-07",
+        "id": "ashby:484da208-177b-4625-a490-01beb68bf63a",
+        "url": "https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a",
+        "location": "San Francisco +1"
       }
     ],
     "John Deere": [
@@ -110421,6 +110501,13 @@
         "id": "greenhouse:5504201008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504201008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Platform Security Engineering \u2014 Robotics Security Researcher",
+        "date": "2026-12-07",
+        "id": "greenhouse:5502405008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
+        "location": "San Francisco, CA; Seattle, WA"
       }
     ],
     "xAI": [
@@ -115386,6 +115473,13 @@
         "date": "2026-12-07",
         "id": "workday:JR101687-1",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Lead-HR-Business-Partner_JR101687-1",
+        "location": "Warsaw, Indiana"
+      },
+      {
+        "title": "Maintenance Skilled Trades \u2013 Robotics Technician",
+        "date": "2026-12-07",
+        "id": "workday:JR101775",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Maintenance-Skilled-Trades---Robotics-Technician_JR101775",
         "location": "Warsaw, Indiana"
       }
     ],
@@ -147922,6 +148016,20 @@
         "id": "successfactors:1456507200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-Engineering-%28Group-07-75%29-MA-02420/1456507200/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "HF RF Radar Hardware Engineer (Assoc Staff)",
+        "date": "2026-12-07",
+        "id": "successfactors:1456590500",
+        "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Assoc-Staff%29-MA-02420/1456590500/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "HF RF Radar Hardware Engineer (Asst Staff)",
+        "date": "2026-12-07",
+        "id": "successfactors:1456588800",
+        "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Asst-Staff%29-MA-02420/1456588800/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -152650,6 +152758,13 @@
         "id": "gem:am9icG9zdDp--mbUzvlzcuGAu-ExjqxX",
         "url": "https://jobs.gem.com/ultra/am9icG9zdDp--mbUzvlzcuGAu-ExjqxX",
         "location": "Brooklyn"
+      },
+      {
+        "title": "Executive Assistant",
+        "date": "2026-12-07",
+        "id": "gem:am9icG9zdDpLLN11PM8JktZrPy2GRxgc",
+        "url": "https://jobs.gem.com/ultra/am9icG9zdDpLLN11PM8JktZrPy2GRxgc",
+        "location": "Brooklyn"
       }
     ],
     "HubSpot": [
@@ -153773,21 +153888,29 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Tesla": {
+    "Unity": {
       "since": "2026-12-07",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Hugging Face": {
+    "RedHat": {
       "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
     },
-    "Pony.ai": {
+    "Samsung": {
       "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Realtime Robotics": {
+    "General Motors": {
       "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-07",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-07",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
