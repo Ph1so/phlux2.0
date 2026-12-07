@@ -44209,6 +44209,13 @@
         "id": "ashby:3c5e47fc-ed6d-4c97-9017-203967e2d657",
         "url": "https://jobs.ashbyhq.com/shield/3c5e47fc-ed6d-4c97-9017-203967e2d657",
         "location": "Dallas, TX, US +4"
+      },
+      {
+        "title": "Senior Manager, Engineering",
+        "date": "2026-12-06",
+        "id": "ashby:874e20d3-8485-4ee3-a4c1-186871d3c67f",
+        "url": "https://jobs.ashbyhq.com/shield/874e20d3-8485-4ee3-a4c1-186871d3c67f",
+        "location": "Melbourne, Australia"
       }
     ],
     "Swarm Aero": [
@@ -152399,13 +152406,9 @@
       "since": "2026-12-06",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Draper": {
+    "Tesla": {
       "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
