@@ -474,7 +474,8 @@
         "date": "2026-11-03",
         "id": "workday:JR2029220-1",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1",
-        "location": "US, TX, Austin"
+        "location": "US, TX, Austin",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027",
@@ -942,7 +943,8 @@
         "date": "2026-11-12",
         "id": "eightfold:790319427586",
         "url": "https://explore.jobs.netflix.net/careers/job/790319427586",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning/AI Scientist Intern (PhD), Summer 2027",
@@ -1548,8 +1550,7 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079428",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-07"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - CXL Memory",
@@ -31814,6 +31815,13 @@
         "id": "smartrecruiters:744000165741529",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529",
         "location": "Pineville, NC"
+      },
+      {
+        "title": "\u2b50\ufe0f Quality Engineering Co-op 2027",
+        "date": "2026-12-07",
+        "id": "smartrecruiters:744000165785707",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165785707",
+        "location": "Pineville, NC"
       }
     ],
     "Intrinsic": [
@@ -35657,7 +35665,8 @@
         "date": "2026-11-04",
         "id": "greenhouse:8196006003",
         "url": "https://job-boards.greenhouse.io/diligentrobotics/jobs/8196006003",
-        "location": "Anywhere in the US"
+        "location": "Anywhere in the US",
+        "closed": "2026-12-07"
       },
       {
         "title": "Technical Support Specialist - Robotics (overnight)",
@@ -38379,7 +38388,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:8944659002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8944659002?gh_jid=8944659002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-07"
       },
       {
         "title": "People Project Coordinator",
@@ -52232,8 +52242,7 @@
         "date": "N/A",
         "id": "google:119625608341660358",
         "url": "https://www.google.com/about/careers/applications/jobs/results/119625608341660358",
-        "location": "Mountain View, CA +3",
-        "closed": "2026-11-30"
+        "location": "Mountain View, CA +3"
       },
       {
         "title": "Research Engineer, Tech Lead Manager, Frontier and AGI Security, DeepMind",
@@ -76550,7 +76559,8 @@
         "date": "2026-10-21",
         "id": "successfactors:1442500600",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Principal-High-Speed-Board-Designer-%28TERADYNE%2C-Agoura-Hills%2C-CA%29-CA-91301/1442500600/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Product Engineering Manager (IST, North Reading, MA)",
@@ -76833,7 +76843,8 @@
         "date": "N/A",
         "id": "successfactors:1438343400",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mechanical-Engineering-Manager-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1438343400/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "FP&A Analyst (Teradyne, San Jose CA)",
@@ -92045,7 +92056,8 @@
         "date": "2026-10-22",
         "id": "ashby:923eebc8-5591-4057-892f-5825de1a5460",
         "url": "https://jobs.ashbyhq.com/openai/923eebc8-5591-4057-892f-5825de1a5460",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-07"
       },
       {
         "title": "People Research Data Scientist, AI Fairness & Bias",
@@ -94500,7 +94512,8 @@
         "date": "2026-10-26",
         "id": "ashby:7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9",
         "url": "https://jobs.ashbyhq.com/openai/7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-07"
       },
       {
         "title": "Value Engineer - San Francisco",
@@ -94878,7 +94891,8 @@
         "date": "2026-10-29",
         "id": "ashby:88d4dce1-a3ef-495f-b711-54988812336b",
         "url": "https://jobs.ashbyhq.com/openai/88d4dce1-a3ef-495f-b711-54988812336b",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2026-12-07"
       },
       {
         "title": "Service Designer, Intelligence & Investigations",
@@ -97460,6 +97474,13 @@
         "id": "ashby:e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee",
         "url": "https://jobs.ashbyhq.com/openai/e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee",
         "location": "Paris, France"
+      },
+      {
+        "title": "Controls Engineer, Power Generation & Microgrid",
+        "date": "2026-12-07",
+        "id": "ashby:13aea5c2-b971-48a7-8e8a-c105afd6c2ef",
+        "url": "https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef",
+        "location": "US - Remote"
       }
     ],
     "John Deere": [
@@ -99855,7 +99876,8 @@
         "date": "2026-11-05",
         "id": "rippling:8b8e117f-6ef5-4e03-ae8c-f0b2a6d27d85",
         "url": "https://ats.rippling.com/dusty-robotics-inc/jobs/8b8e117f-6ef5-4e03-ae8c-f0b2a6d27d85",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-07"
       }
     ],
     "Lockheed Martin": [
@@ -100541,8 +100563,7 @@
         "date": "N/A",
         "id": "eightfold:996477268095",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477268095",
-        "location": "Liverpool, NY",
-        "closed": "2026-11-25"
+        "location": "Liverpool, NY"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern",
@@ -100948,8 +100969,7 @@
         "date": "N/A",
         "id": "eightfold:996477268012",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477268012",
-        "location": "Moorestown, NJ",
-        "closed": "2026-11-25"
+        "location": "Moorestown, NJ"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Intern",
@@ -101788,6 +101808,20 @@
         "id": "eightfold:996477640857",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477640857",
         "location": "King of Prussia, PA"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer (Cyber/Information Systems) - Intern",
+        "date": "2026-12-07",
+        "id": "eightfold:996478226301",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
+        "location": "Huntsville, AL"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer (OOP) - Intern",
+        "date": "2026-12-07",
+        "id": "eightfold:996478226317",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226317",
+        "location": "Huntsville, AL"
       }
     ],
     "Vecna Robotics": [
@@ -109877,6 +109911,20 @@
         "id": "greenhouse:5499347008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
         "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+      },
+      {
+        "title": "Head of Deal Desk - International",
+        "date": "2026-12-07",
+        "id": "greenhouse:5358100008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5358100008",
+        "location": "Dublin, IE"
+      },
+      {
+        "title": "Product Engineer, Finetuning",
+        "date": "2026-12-07",
+        "id": "greenhouse:5503755008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA"
       }
     ],
     "xAI": [
@@ -114821,6 +114869,13 @@
         "id": "workday:JR100761",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-CA/XMLNAME-3PL-Partner-Manager_JR100761",
         "location": "4 Locations"
+      },
+      {
+        "title": "Capital Market Transaction Manager",
+        "date": "2026-12-07",
+        "id": "workday:JR101761",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Capital-Market-Transaction-Manager_JR101761",
+        "location": "Remote"
       }
     ],
     "Beyond Reach Labs": [
@@ -116024,7 +116079,8 @@
         "date": "2026-11-02",
         "id": "workday:R49232",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Treasury-Intern_R49232",
-        "location": "Oshkosh, Wisconsin, United States"
+        "location": "Oshkosh, Wisconsin, United States",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Quality Engineering Intern",
@@ -116229,7 +116285,8 @@
         "date": "2026-11-02",
         "id": "workday:R50271",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Finance---Accounting-Intern_R50271",
-        "location": "Oshkosh, Wisconsin, United States"
+        "location": "Oshkosh, Wisconsin, United States",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Program Management Intern",
@@ -116569,6 +116626,13 @@
         "id": "workday:R50320",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320",
         "location": "New Hudson, Michigan, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Digital Manufacturing Intern - Summer",
+        "date": "2026-12-07",
+        "id": "workday:R52493-1",
+        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Digital-Manufacturing-Intern---Summer_R52493-1",
+        "location": "Oshkosh, Wisconsin, United States"
       }
     ],
     "General Robotics": [
@@ -117276,6 +117340,20 @@
         "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Manufacturing-Engineering-Undergraduate-Intern_JR0287160",
         "location": "4 Locations",
         "closed": "2026-12-03"
+      },
+      {
+        "title": "\u2b50\ufe0f Graduate AI and GPU Research Intern",
+        "date": "2026-12-07",
+        "id": "workday:JR0289746",
+        "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Graduate-AI-and-GPU-Research-Intern_JR0289746",
+        "location": "4 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f AI and GPU Research Undergraduate Intern",
+        "date": "2026-12-07",
+        "id": "workday:JR0289744",
+        "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744",
+        "location": "4 Locations"
       }
     ],
     "LinkedIn": [
@@ -130364,7 +130442,8 @@
         "date": "N/A",
         "id": "jibe:11535",
         "url": "https://careers.sig.com/jobs/11535",
-        "location": "Bala Cynwyd (Philadelphia Area), PA"
+        "location": "Bala Cynwyd (Philadelphia Area), PA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Technical Project Manager",
@@ -133320,8 +133399,7 @@
         "date": "2026-11-13",
         "id": "eightfold:563602813519128",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813519128",
-        "location": "Maple Grove, MN",
-        "closed": "2026-12-05"
+        "location": "Maple Grove, MN"
       },
       {
         "title": "\u2b50\ufe0f AI Acceleration Intern",
@@ -139412,6 +139490,20 @@
         "id": "workday:R0000482555",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1061-Cochrane-Rd-Morgan-HillCA-95037-9305/Store-Executive-Intern--Store-Leadership-Intern----South-Bay-Area--CA--Starting-Summer-2027-_R0000482555",
         "location": "1061 Cochrane Rd, Morgan Hill,CA 95037-9305"
+      },
+      {
+        "title": "Apprentice - Retail Ops",
+        "date": "2026-12-07",
+        "id": "workday:R0000483035",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035",
+        "location": "2 Locations"
+      },
+      {
+        "title": "Apprentice - Technology",
+        "date": "2026-12-07",
+        "id": "workday:R0000483032-1",
+        "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1",
+        "location": "2 Locations"
       }
     ],
     "DRW": [
@@ -141121,7 +141213,8 @@
         "date": "2026-11-20",
         "id": "workday:JR003160",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Process-Automation-Co-Op_JR003160",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Operational Analysis Intern (Summer 2027)",
@@ -147029,7 +147122,8 @@
         "date": "2026-12-01",
         "id": "successfactors:1454819500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Special-Security-Representative-IV-TSSCI-MA-02420/1454819500/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Technical Staff 5/6 - Senior Electronics Engineer",
@@ -147127,6 +147221,13 @@
         "date": "2026-12-07",
         "id": "successfactors:1456333500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Security-Officer-MA-02420/1456333500/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Associate Staff - Precision Fabrication",
+        "date": "2026-12-07",
+        "id": "successfactors:1456366300",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-Precision-Fabrication-MA-02420/1456366300/",
         "location": "Lexington, MA"
       }
     ],
@@ -150345,6 +150446,13 @@
         "id": "ashby:1d9ffdb0-c56a-4ea2-881c-636b36fcd4d9",
         "url": "https://jobs.ashbyhq.com/mecka.ai/1d9ffdb0-c56a-4ea2-881c-636b36fcd4d9",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Procurement & Logistics Lead",
+        "date": "2026-12-07",
+        "id": "ashby:395fb024-4f66-47da-90ab-f73711f3c7f4",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/395fb024-4f66-47da-90ab-f73711f3c7f4",
+        "location": "Toronto GTA"
       }
     ],
     "Maven Robotics": [
@@ -152538,6 +152646,13 @@
         "url": "https://careers.hubspot.com/en/jobs/8118941?gh_jid=8118941",
         "location": "Remote - USA",
         "closed": "2026-12-06"
+      },
+      {
+        "title": "Principal Software Engineer, Breeze",
+        "date": "2026-12-07",
+        "id": "greenhouse:8175197",
+        "url": "https://careers.hubspot.com/en/jobs/8175197?gh_jid=8175197",
+        "location": "Remote - USA"
       }
     ]
   },
