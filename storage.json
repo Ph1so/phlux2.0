@@ -942,8 +942,7 @@
         "date": "2026-11-12",
         "id": "eightfold:790319427586",
         "url": "https://explore.jobs.netflix.net/careers/job/790319427586",
-        "location": "Los Angeles, CA",
-        "closed": "2026-12-06"
+        "location": "Los Angeles, CA"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning/AI Scientist Intern (PhD), Summer 2027",
@@ -988,7 +987,8 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -18623,6 +18623,13 @@
         "date": "2026-12-03",
         "id": "greenhouse:8223062003",
         "url": "https://motional.com/open-positions/?gh_jid=8223062003#/8223062003",
+        "location": "Singapore, Central, Singapore"
+      },
+      {
+        "title": "Senior Software Engineer, Remote Vehicle Assistance",
+        "date": "2026-12-06",
+        "id": "greenhouse:8224093003",
+        "url": "https://motional.com/open-positions/?gh_jid=8224093003#/8224093003",
         "location": "Singapore, Central, Singapore"
       }
     ],
@@ -99304,7 +99311,8 @@
         "date": "2026-11-25",
         "id": "lever:39cca7a2-8673-457f-b115-347131b17c67",
         "url": "https://jobs.eu.lever.co/mobileye/39cca7a2-8673-457f-b115-347131b17c67",
-        "location": "Shanghai, China"
+        "location": "Shanghai, China",
+        "closed": "2026-12-06"
       },
       {
         "title": "Experienced Bookkeeper",
@@ -121574,7 +121582,8 @@
         "date": "N/A",
         "id": "ashby:4e3694ee-d051-497f-bb3b-8cff3d7f578f",
         "url": "https://jobs.ashbyhq.com/cohere/4e3694ee-d051-497f-bb3b-8cff3d7f578f",
-        "location": "United States +2"
+        "location": "United States +2",
+        "closed": "2026-12-06"
       },
       {
         "title": "Senior Staff Data Engineer",
@@ -143840,7 +143849,8 @@
         "date": "2026-11-11",
         "id": "greenhouse:5456318008",
         "url": "https://job-boards.greenhouse.io/roboforce/jobs/5456318008",
-        "location": "Milpitas, CA"
+        "location": "Milpitas, CA",
+        "closed": "2026-12-06"
       },
       {
         "title": "\u2b50\ufe0f Robotics Electrical Engineering Intern (Fall/Winter 2026)",
@@ -152414,13 +152424,53 @@
       "since": "2026-12-05",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-06",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "Tesla": {
       "since": "2026-12-06",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Nvidia": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-06",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
