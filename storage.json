@@ -3281,6 +3281,13 @@
         "id": "amazon:10613806",
         "url": "https://www.amazon.jobs/en/jobs/10613806/asic-engineer",
         "location": "Cupertino, CA"
+      },
+      {
+        "title": "Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027",
+        "date": "2026-12-08",
+        "id": "amazon:10623850",
+        "url": "https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027",
+        "location": "Seattle, WA +4"
       }
     ],
     "Meta": [
@@ -7075,8 +7082,7 @@
         "date": "2026-10-12",
         "id": "jibe:34239",
         "url": "https://careers.rivian.com/careers-home/jobs/34239",
-        "location": "Palo Alto, CA",
-        "closed": "2026-12-08"
+        "location": "Palo Alto, CA"
       },
       {
         "title": "\u2b50\ufe0f UIUC Research Park Intern - Low Voltage Electronics",
@@ -27604,6 +27610,13 @@
         "id": "lever:eff843b6-7fe1-441c-9407-d8d9344a7bf0",
         "url": "https://jobs.lever.co/zoox/eff843b6-7fe1-441c-9407-d8d9344a7bf0",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Senior/Staff Software Engineer, ML Performance Optimization",
+        "date": "2026-12-08",
+        "id": "lever:d94592cf-cbc6-4966-9761-e7e07b40da3b",
+        "url": "https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b",
+        "location": "Foster City, CA +1"
       }
     ],
     "Pony.ai": [
@@ -29724,8 +29737,7 @@
         "date": "2026-11-24",
         "id": "greenhouse:7665848",
         "url": "https://nuro.ai/careersitem?gh_jid=7665848",
-        "location": "California - SF",
-        "closed": "2026-12-02"
+        "location": "California - SF"
       },
       {
         "title": "Machine Learning Engineer, Sensor Simulation",
@@ -56954,7 +56966,8 @@
         "date": "2026-10-14",
         "id": "lever:ec448598-89ab-439c-96e5-00a882d5997d",
         "url": "https://jobs.lever.co/brightmachines/ec448598-89ab-439c-96e5-00a882d5997d",
-        "location": "Guadalajara Area, Mexico"
+        "location": "Guadalajara Area, Mexico",
+        "closed": "2026-12-08"
       },
       {
         "title": "Staff Platform Engineer",
@@ -59637,7 +59650,8 @@
         "date": "2026-10-14",
         "id": "ashby:4e997de0-bd5b-4af3-8330-4fe161e0fe0c",
         "url": "https://jobs.ashbyhq.com/saronic/4e997de0-bd5b-4af3-8330-4fe161e0fe0c",
-        "location": "New Orleans, LA"
+        "location": "New Orleans, LA",
+        "closed": "2026-12-08"
       },
       {
         "title": "End of Line Technician",
@@ -62010,8 +62024,7 @@
         "date": "2026-10-14",
         "id": "ashby:d6b0573e-43d4-47d9-8553-b721a5387f58",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/d6b0573e-43d4-47d9-8553-b721a5387f58",
-        "location": "Mountain View, CA +1",
-        "closed": "2026-12-08"
+        "location": "Mountain View, CA +1"
       },
       {
         "title": "FPGA Design Engineer",
@@ -70953,6 +70966,13 @@
         "id": "workday:2026-R363",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/California---Remote/Regional-Business-Director--Southern-California_2026-R363",
         "location": "California - Remote"
+      },
+      {
+        "title": "Senior Territory Manager- South Houston",
+        "date": "2026-12-08",
+        "id": "workday:2026-R361",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Texas/Senior-Territory-Manager--South-Houston_2026-R361",
+        "location": "Texas"
       }
     ],
     "Miso Robotics": [
@@ -78657,7 +78677,8 @@
         "date": "N/A",
         "id": "successfactors:1436423900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer-%28Compute-Test%2C-North-Reading%2C-MA%29-MA/1436423900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Software Engineer (Teradyne, Oregon)",
@@ -83369,6 +83390,13 @@
         "id": "greenhouse:4532517009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4532517009",
         "location": "Webster, TX"
+      },
+      {
+        "title": "Building Services Custodian",
+        "date": "2026-12-08",
+        "id": "greenhouse:4526743009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4526743009",
+        "location": "Penrose, CO"
       }
     ],
     "FANUC America": [
@@ -90193,6 +90221,13 @@
         "id": "workday:R10253504",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Business-Management_R10253504",
         "location": "United States-Florida-Melbourne"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Guidance Navigation and Control Intern Dulles VA",
+        "date": "2026-12-08",
+        "id": "workday:R10246322",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Guidance-Navigation-and-Control-Intern-Dulles-VA_R10246322",
+        "location": "United States-Virginia-Dulles"
       }
     ],
     "OpenAI": [
@@ -92279,7 +92314,8 @@
         "date": "2026-10-22",
         "id": "ashby:78a49da9-b768-427e-ad01-3e61d80cfea8",
         "url": "https://jobs.ashbyhq.com/openai/78a49da9-b768-427e-ad01-3e61d80cfea8",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-08"
       },
       {
         "title": "APAC Sales Development Leader",
@@ -102253,16 +102289,14 @@
         "date": "N/A",
         "id": "eightfold:996477595000",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477595000",
-        "location": "King of Prussia, PA",
-        "closed": "2026-11-26"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f DevSecOps Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:996477594494",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477594494",
-        "location": "King of Prussia, PA",
-        "closed": "2026-11-26"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f Price Analysis (Finance) Supply Chain Intern",
@@ -102465,32 +102499,28 @@
         "date": "N/A",
         "id": "eightfold:996477564655",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564655",
-        "location": "King of Prussia, PA",
-        "closed": "2026-11-26"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f DevSecOps Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:996477564707",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564707",
-        "location": "King of Prussia, PA",
-        "closed": "2026-11-26"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f DevSecOps Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:996477564738",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564738",
-        "location": "King of Prussia, PA",
-        "closed": "2026-11-26"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f DevSecOps Engineering Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:996477564658",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564658",
-        "location": "King of Prussia, PA",
-        "closed": "2026-11-26"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer (AMMM) - Intern",
@@ -111898,6 +111928,20 @@
         "id": "greenhouse:5505078008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505078008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Director, Technical Accounting - Investments",
+        "date": "2026-12-08",
+        "id": "greenhouse:5504226008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504226008",
+        "location": "San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Staff+ Software Engineer, Safeguards Model Releases",
+        "date": "2026-12-08",
+        "id": "greenhouse:5505736008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA"
       }
     ],
     "xAI": [
@@ -118921,6 +118965,13 @@
         "id": "rippling:f5d0f018-db71-4ea9-8b86-483115e8141a",
         "url": "https://ats.rippling.com/bonsairoboticsmain/jobs/f5d0f018-db71-4ea9-8b86-483115e8141a",
         "location": "Watsonville, CA"
+      },
+      {
+        "title": "Staff Mechanical Design Engineer",
+        "date": "2026-12-08",
+        "id": "rippling:86248623-a8a2-49c5-8d17-6012de6c2004",
+        "url": "https://ats.rippling.com/bonsairoboticsmain/jobs/86248623-a8a2-49c5-8d17-6012de6c2004",
+        "location": "Watsonville, CA"
       }
     ],
     "Welch's": [],
@@ -119377,6 +119428,13 @@
         "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744",
         "location": "4 Locations",
         "closed": "2026-12-07"
+      },
+      {
+        "title": "\u2b50\ufe0f SCPO Supply Chain Planning and AI Intern",
+        "date": "2026-12-08",
+        "id": "workday:JR0288879",
+        "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879",
+        "location": "4 Locations"
       }
     ],
     "LinkedIn": [
@@ -120668,7 +120726,8 @@
         "date": "N/A",
         "id": "ibm:128591",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128591",
-        "location": "Dallas"
+        "location": "Dallas",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f SW Developer Intern: Systems Assurance - Austin, TX & Rochester, MN - 2027",
@@ -120764,7 +120823,8 @@
         "date": "N/A",
         "id": "ibm:128560",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128560",
-        "location": "Chicago"
+        "location": "Chicago",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Quantum Control Systems FPGA Developer Internship 2027",
@@ -121220,7 +121280,8 @@
         "date": "N/A",
         "id": "ibm:128766",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128766",
-        "location": "Chicago"
+        "location": "Chicago",
+        "closed": "2026-12-08"
       },
       {
         "title": "Executive Recruiter - Talent Acquisition",
@@ -121324,7 +121385,8 @@
         "date": "N/A",
         "id": "ibm:129888",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129888",
-        "location": "Chicago"
+        "location": "Chicago",
+        "closed": "2026-12-08"
       },
       {
         "title": "Federal Associate Consultant - Salesforce (Rocket Center, WV)",
@@ -129096,6 +129158,13 @@
         "id": "oraclehcm:42628",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42628",
         "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Documentation Writer Summer Intern",
+        "date": "2026-12-08",
+        "id": "oraclehcm:42523",
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523",
+        "location": "United States +1"
       }
     ],
     "Expedia": [
@@ -154338,6 +154407,13 @@
         "id": "ashby:c26fe76f-68a5-411e-85a2-5c5e8203abf4",
         "url": "https://jobs.ashbyhq.com/Perplexity/c26fe76f-68a5-411e-85a2-5c5e8203abf4",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Applied AI Architect, Perplexity Computer (London)",
+        "date": "2026-12-08",
+        "id": "ashby:9c47f4ce-0928-419f-b1c2-169a8e399a81",
+        "url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81",
+        "location": "London"
       }
     ],
     "Ultra": [
@@ -155592,9 +155668,13 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Razer": {
+    "Unity": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
