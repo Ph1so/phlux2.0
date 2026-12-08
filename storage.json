@@ -1057,8 +1057,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-08"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -1388,7 +1387,8 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557052982",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Internship Opportunities",
@@ -2205,7 +2205,8 @@
         "date": "2026-10-22",
         "id": "amazon:10491574",
         "url": "https://www.amazon.jobs/en/jobs/10491574/summer-2027-aws-human-resources-leadership-development-program-internship-aws",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f 2027 MBA Leadership Development Program (MLDP) Intern",
@@ -3268,6 +3269,13 @@
         "date": "2026-12-04",
         "id": "amazon:10621439",
         "url": "https://www.amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+        "location": "Cupertino, CA"
+      },
+      {
+        "title": "ASIC Engineer",
+        "date": "2026-12-08",
+        "id": "amazon:10613806",
+        "url": "https://www.amazon.jobs/en/jobs/10613806/asic-engineer",
         "location": "Cupertino, CA"
       }
     ],
@@ -4510,7 +4518,8 @@
         "date": "2026-11-06",
         "id": "meta:1667187061776108",
         "url": "https://www.metacareers.com/profile/job_details/1667187061776108/",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Generative AI & 3D Generation (PhD)",
@@ -8773,7 +8782,8 @@
         "date": "2026-11-24",
         "id": "workday:R3416",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Co-Op_R3416",
-        "location": "Waltham Office (POST)"
+        "location": "Waltham Office (POST)",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Manipulation Mechanical Engineer Co-Op",
@@ -8808,6 +8818,20 @@
         "date": "2026-12-07",
         "id": "workday:R3465",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+        "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineer Co-op, Atlas Hardware- Head",
+        "date": "2026-12-08",
+        "id": "workday:R3489",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489",
+        "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Compute Electrical Engineer Co-Op",
+        "date": "2026-12-08",
+        "id": "workday:R3488",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
         "location": "Waltham Office (POST)"
       }
     ],
@@ -54274,7 +54298,8 @@
         "date": "2026-11-18",
         "id": "google:82538850013848262",
         "url": "https://www.google.com/about/careers/applications/jobs/results/82538850013848262",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Research Engineer, Benchmarking, Robotics, DeepMind",
@@ -54555,7 +54580,8 @@
         "date": "2026-12-03",
         "id": "google:101874890490946246",
         "url": "https://www.google.com/about/careers/applications/jobs/results/101874890490946246",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Staff Technical Program Manager, Compute and Capacity Planning, DeepMind",
@@ -67144,7 +67170,8 @@
         "date": "2026-12-01",
         "id": "ashby:09d4f103-8c83-4465-8ae4-fe245a88c141",
         "url": "https://jobs.ashbyhq.com/persona.ai/09d4f103-8c83-4465-8ae4-fe245a88c141",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-08"
       },
       {
         "title": "Staff Locomanipulation Research Scientist",
@@ -67173,6 +67200,50 @@
         "id": "ashby:0d9646bd-25d9-48e6-b6cd-b8c71298b7c3",
         "url": "https://jobs.ashbyhq.com/persona.ai/0d9646bd-25d9-48e6-b6cd-b8c71298b7c3",
         "location": "Pensacola, FL"
+      },
+      {
+        "title": "Senior Engineer I, Robot Software",
+        "date": "2026-12-08",
+        "id": "ashby:dd6e18f3-aa39-414d-b69e-ddb3bd728e7f",
+        "url": "https://jobs.ashbyhq.com/persona.ai/dd6e18f3-aa39-414d-b69e-ddb3bd728e7f",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Engineer I, Robot Software",
+        "date": "2026-12-08",
+        "id": "ashby:ee6a2445-6a20-49c5-bf26-15395707fc72",
+        "url": "https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72",
+        "location": "Houston, TX",
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+      },
+      {
+        "title": "Senior Engineer I, SW Infrastructure",
+        "date": "2026-12-08",
+        "id": "ashby:a80bc0b7-7367-4b76-ab3f-b00bd288246f",
+        "url": "https://jobs.ashbyhq.com/persona.ai/a80bc0b7-7367-4b76-ab3f-b00bd288246f",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Engineer I, SW Infrastructure",
+        "date": "2026-12-08",
+        "id": "ashby:6dfbf2fb-1154-445b-8fde-258f513be83a",
+        "url": "https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a",
+        "location": "Houston, TX",
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+      },
+      {
+        "title": "Senior Field Operations Specialist I, Robotics",
+        "date": "2026-12-08",
+        "id": "ashby:c74895e5-16d1-49fa-81c8-1082d9cd7e6b",
+        "url": "https://jobs.ashbyhq.com/persona.ai/c74895e5-16d1-49fa-81c8-1082d9cd7e6b",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Lead, Machine Learning Engineer",
+        "date": "2026-12-08",
+        "id": "ashby:f7eb4bd0-f1f9-496f-930e-a5516cbfd758",
+        "url": "https://jobs.ashbyhq.com/persona.ai/f7eb4bd0-f1f9-496f-930e-a5516cbfd758",
+        "location": "Houston, TX +1"
       }
     ],
     "Johnson & Johnson": [
@@ -69045,7 +69116,8 @@
         "date": "2026-10-19",
         "id": "workday:R8278",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f MBA Intern- Executive Projects",
@@ -69262,7 +69334,8 @@
         "date": "2026-10-22",
         "id": "workday:R8113-1",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Co-op - Software Engineer",
@@ -69712,7 +69785,8 @@
         "date": "2026-11-02",
         "id": "workday:R8402",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/New-Grad--Manufacturing-Engineer_R8402",
-        "location": "USA Wilmington, MA - ITC"
+        "location": "USA Wilmington, MA - ITC",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Intern- Manufacturing Engineer",
@@ -69984,8 +70058,7 @@
         "date": "2026-11-20",
         "id": "workday:R8567-1",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-        "location": "USA Austin, TX",
-        "closed": "2026-11-30"
+        "location": "USA Austin, TX"
       },
       {
         "title": "Warranty Administrator",
@@ -70832,7 +70905,8 @@
         "date": "2026-10-14",
         "id": "workday:JR00052352",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-New-Jersey-United-States-of-America/Associate-Field-Service-Technician_JR00052352",
-        "location": "Remote, New Jersey, United States of America"
+        "location": "Remote, New Jersey, United States of America",
+        "closed": "2026-12-08"
       },
       {
         "title": "Tender / Quotation Specialist (Low Voltage Motor Control Centers)",
@@ -71940,7 +72014,8 @@
         "date": "N/A",
         "id": "workday:JR00051108",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Bid---Proposal-Specialist_JR00051108",
-        "location": "USA, NC, Mebane"
+        "location": "USA, NC, Mebane",
+        "closed": "2026-12-08"
       },
       {
         "title": "Workforce Development Leader",
@@ -74088,8 +74163,7 @@
         "date": "N/A",
         "id": "workday:JR00045188-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Project-Controller_JR00045188-1",
-        "location": "2 Locations",
-        "closed": "2026-11-24"
+        "location": "2 Locations"
       },
       {
         "title": "Sales Specialist, Channel",
@@ -76609,6 +76683,20 @@
         "id": "workday:JR00055626",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-SC-Florence/Data-Management-Specialist_JR00055626",
         "location": "USA, SC, Florence"
+      },
+      {
+        "title": "Channell Team Lead_1st Shift",
+        "date": "2026-12-08",
+        "id": "workday:JR00055923",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Byhalia/Channell-Team-Lead-1st-Shift_JR00055923",
+        "location": "USA, MS, Byhalia"
+      },
+      {
+        "title": "Senior Product Manager - Apparatus",
+        "date": "2026-12-08",
+        "id": "workday:JR00055370",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NJ-Hackettstown/Senior-Product-Manager---Apparatus_JR00055370",
+        "location": "USA, NJ, Hackettstown"
       }
     ],
     "Teradyne": [
@@ -82870,6 +82958,20 @@
         "id": "greenhouse:4531625009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531625009",
         "location": "Pittsburgh, PA; San Diego, CA; Remote"
+      },
+      {
+        "title": "Mechanical Engineer IV",
+        "date": "2026-12-08",
+        "id": "greenhouse:4519660009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519660009",
+        "location": "Long Beach, Reno, NV or Folsom, CA"
+      },
+      {
+        "title": "Mechanical Engineer IV",
+        "date": "2026-12-08",
+        "id": "greenhouse:4519707009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519707009",
+        "location": "Long Beach, Reno, NV or Folsom, CA"
       }
     ],
     "FANUC America": [
@@ -83335,6 +83437,13 @@
         "id": "adp:5001238821506",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001238821506",
         "location": "Mason, OH"
+      },
+      {
+        "title": "Accounts Receivable Specialist",
+        "date": "2026-12-08",
+        "id": "adp:5001240899206",
+        "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001240899206",
+        "location": "Rochester Hills, MI"
       }
     ],
     "Starship Technologies": [
@@ -83923,7 +84032,8 @@
         "date": "2026-11-03",
         "id": "greenhouse:4726643006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4726643006?gh_jid=4726643006",
-        "location": "Phoenix, AZ"
+        "location": "Phoenix, AZ",
+        "closed": "2026-12-08"
       },
       {
         "title": "Regulatory & Compliance Manager",
@@ -107086,7 +107196,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5428014008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Product Engineer, Computer Use",
@@ -111178,21 +111289,24 @@
         "date": "2026-12-07",
         "id": "greenhouse:5503159008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503159008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-08"
       },
       {
         "title": "Audio Producer",
         "date": "2026-12-07",
         "id": "greenhouse:5503145008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503145008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-08"
       },
       {
         "title": "Audio Technical Director and Producer",
         "date": "2026-12-07",
         "id": "greenhouse:5503229008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503229008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-08"
       },
       {
         "title": "Compute & Infrastructure Counsel, Networks & Datacenter Operations",
@@ -120821,7 +120935,8 @@
         "date": "N/A",
         "id": "ibm:138550",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=138550",
-        "location": "Tucson"
+        "location": "Tucson",
+        "closed": "2026-12-08"
       },
       {
         "title": "Associate Package Consultant - Salesforce 2027",
@@ -122127,6 +122242,13 @@
         "id": "morganstanley:22499",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22499",
         "location": "Frankfurt, Germany"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Investment Management Off-Cycle Internship - Real Estate Investing (Paris)",
+        "date": "2026-12-08",
+        "id": "morganstanley:21762",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21762",
+        "location": "Paris, France"
       }
     ],
     "Cisco": [
@@ -128421,6 +128543,13 @@
         "id": "oraclehcm:42619",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
         "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Bell Labs Radio Systems 6G Intern",
+        "date": "2026-12-08",
+        "id": "oraclehcm:42628",
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42628",
+        "location": "United States"
       }
     ],
     "Expedia": [
@@ -134461,7 +134590,8 @@
         "date": "2026-11-26",
         "id": "workday:R26-8756-1",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Seoul-South-Korea/Engineer-in-Training_R26-8756-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-08"
       },
       {
         "title": "Engineer in Training \u2013 Field Service (Perth, WA)",
@@ -138971,6 +139101,13 @@
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Systems-Engineering-Intern_R-00198479",
         "location": "Huntsville, AL",
         "closed": "2026-12-07"
+      },
+      {
+        "title": "\u2b50\ufe0f Finance and Business Operations Intern",
+        "date": "2026-12-08",
+        "id": "workday:R-00198612-1",
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Finance-and-Business-Operations-Intern_R-00198612-1",
+        "location": "Huntsville, AL"
       }
     ],
     "Radix Trading": [
@@ -142079,6 +142216,20 @@
         "id": "workday:REQ384364",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
         "location": "Bellevue, Washington"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Product Owner Internship",
+        "date": "2026-12-08",
+        "id": "workday:REQ383605",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605",
+        "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Broadband Commercial Strategy Internship",
+        "date": "2026-12-08",
+        "id": "workday:REQ385155",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Broadband-Commercial-Strategy-Internship_REQ385155",
+        "location": "Bellevue, Washington"
       }
     ],
     "Akuna Capital": [
@@ -144341,7 +144492,8 @@
         "date": "N/A",
         "id": "pinpoint:609658",
         "url": "https://impulsespace.pinpointhq.com/en/postings/084ece9b-a184-4d8a-91b3-35980845d224",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Mechanical Subassemblies Technician",
@@ -145374,6 +145526,13 @@
         "id": "pinpoint:633206",
         "url": "https://impulsespace.pinpointhq.com/en/postings/d4addfb1-953f-40f6-99eb-f45ca63a85ae",
         "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Avionics Test Supervisor",
+        "date": "2026-12-08",
+        "id": "pinpoint:633209",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/326a72a6-d9f3-43b7-a26a-c7b3f1010c17",
+        "location": "Redondo Beach, CA"
       }
     ],
     "Shure": [
@@ -145731,7 +145890,8 @@
         "date": "N/A",
         "id": "icims:4967",
         "url": "https://careersus-shure.icims.com/jobs/4967/applied-research-science-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Artificial Intelligence (AI) Engineering Intern",
@@ -150415,7 +150575,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8579095002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8579095002",
-        "location": "Bogot\u00e1, COL"
+        "location": "Bogot\u00e1, COL",
+        "closed": "2026-12-08"
       },
       {
         "title": "Claims Coordinator",
@@ -150649,7 +150810,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8717646002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8717646002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Head of Marketing",
@@ -151847,7 +152009,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8948977002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8948977002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "T\u00e9cnico de Servi\u00e7os de Campo (Eletromec\u00e2nico)",
@@ -151928,7 +152091,8 @@
         "date": "2026-12-01",
         "id": "ashby:72e2d73c-613e-44ab-aa67-3a32150fee76",
         "url": "https://jobs.ashbyhq.com/mecka.ai/72e2d73c-613e-44ab-aa67-3a32150fee76",
-        "location": "Toronto GTA"
+        "location": "Toronto GTA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Senior Product Engineer, Sciences",
@@ -154830,10 +154994,6 @@
     "Amazon Robotics": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
-    },
-    "Tesla": {
-      "since": "2026-12-08",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
