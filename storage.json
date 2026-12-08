@@ -1176,7 +1176,8 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1197,8 +1198,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1",
-        "closed": "2026-12-07"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
@@ -5744,7 +5744,8 @@
         "date": "2026-10-13",
         "id": "deshaw:5731",
         "url": "https://www.deshaw.com/careers/proprietary-trading-intern-new-york-summer-2027-5731",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Venture Studio (Startup Incubator) Intern (New York) - Summer 2027",
@@ -44612,6 +44613,13 @@
         "id": "ashby:dde21d57-5319-427a-a395-1e4396103d43",
         "url": "https://jobs.ashbyhq.com/shield/dde21d57-5319-427a-a395-1e4396103d43",
         "location": "Arlington, VA, US"
+      },
+      {
+        "title": "Staff Product Designer (R4854)",
+        "date": "2026-12-07",
+        "id": "ashby:db815961-076f-4318-8313-377f1ea499eb",
+        "url": "https://jobs.ashbyhq.com/shield/db815961-076f-4318-8313-377f1ea499eb",
+        "location": "Seattle, WA, US +1"
       }
     ],
     "Swarm Aero": [
@@ -55364,6 +55372,20 @@
         "date": "2026-12-01",
         "id": "ashby:a4fef068-2845-41b2-ac3e-3db93d67ef9e",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/a4fef068-2845-41b2-ac3e-3db93d67ef9e",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Robotics Software Engineer, Onboard Runtime",
+        "date": "2026-12-07",
+        "id": "ashby:1cc046ce-32d7-43ad-bfea-a97214de9837",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Robotics Software Engineer, Robot API & SDK",
+        "date": "2026-12-07",
+        "id": "ashby:dd51d144-f0fa-466b-a083-ac8633bc4583",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
         "location": "Redwood City, CA"
       }
     ],
@@ -109866,7 +109888,8 @@
         "date": "2026-11-16",
         "id": "greenhouse:5484171008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484171008",
-        "location": "Remote-Friendly, United States"
+        "location": "Remote-Friendly, United States",
+        "closed": "2026-12-07"
       },
       {
         "title": "Partner Marketing Manager, Cloud Partners EMEA",
@@ -154309,17 +154332,21 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Tesla": {
+    "Nvidia": {
       "since": "2026-12-07",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Target": {
+    "Snap": {
       "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Zillow": {
+    "Rockwell Automation": {
       "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-07",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     }
   },
   "closures_untracked": {
