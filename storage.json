@@ -720,6 +720,13 @@
         "id": "workday:JR2030440",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Product Marketing Manager for Local AI MBA Intern, Summer 2027",
+        "date": "2026-12-08",
+        "id": "workday:JR2029396",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Manager-for-Local-AI-MBA-Intern--Summer-2027_JR2029396",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -1169,7 +1176,8 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -17274,6 +17282,20 @@
         "id": "greenhouse:8973187002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8973187002?gh_jid=8973187002",
         "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Facilities Lead",
+        "date": "2026-12-08",
+        "id": "greenhouse:8976068002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8976068002?gh_jid=8976068002",
+        "location": "Columbus, Ohio, United States"
+      },
+      {
+        "title": "Safety Lead",
+        "date": "2026-12-08",
+        "id": "greenhouse:8976107002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8976107002?gh_jid=8976107002",
+        "location": "Columbus, Ohio, United States"
       }
     ],
     "Figure AI": [
@@ -23354,6 +23376,13 @@
         "date": "2026-12-07",
         "id": "ashby:ba4483ab-1aa2-400b-aafe-5308947558e5",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/ba4483ab-1aa2-400b-aafe-5308947558e5",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "Senior Product Operations Engineer",
+        "date": "2026-12-08",
+        "id": "ashby:ea8dc9fa-78aa-4db2-887a-497454419151",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/ea8dc9fa-78aa-4db2-887a-497454419151",
         "location": "Dallas, TX"
       }
     ],
@@ -42316,7 +42345,8 @@
         "date": "N/A",
         "id": "ashby:d4b19c5c-ace7-4b6b-820e-1ad3e667b43b",
         "url": "https://jobs.ashbyhq.com/shield/d4b19c5c-ace7-4b6b-820e-1ad3e667b43b",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-08"
       },
       {
         "title": "RF Engineer II (R6053)",
@@ -69544,7 +69574,8 @@
         "date": "2026-10-29",
         "id": "workday:R8374",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Service-Readiness-Engineer_R8374",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-08"
       },
       {
         "title": "Manager, Release Management",
@@ -99807,8 +99838,7 @@
         "date": "2026-10-27",
         "id": "lever:9495066e-ebcc-49ed-bac5-0480be15753f",
         "url": "https://jobs.eu.lever.co/mobileye/9495066e-ebcc-49ed-bac5-0480be15753f",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-12-08"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "Production Quality Engineer",
@@ -102387,8 +102417,7 @@
         "date": "2026-11-18",
         "id": "eightfold:996477972606",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477972606",
-        "location": "Cape Canaveral, FL",
-        "closed": "2026-12-04"
+        "location": "Cape Canaveral, FL"
       },
       {
         "title": "\u2b50\ufe0f Flight Test Instrumentation Engineer - Intern",
@@ -119290,7 +119319,8 @@
         "date": "N/A",
         "id": "ibm:131175",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131175",
-        "location": "Armonk"
+        "location": "Armonk",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Back End Developer Intern - Poughkeepsie, NY - 2027",
@@ -142589,7 +142619,8 @@
         "date": "2026-11-23",
         "id": "workday:JR003177",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Materials-and-Chemistry-Engineering-Intern--Summer-2027-_JR003177",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f HWIL & Real Time Simulation Intern (Summer 2027)",
@@ -151825,7 +151856,8 @@
         "date": "2026-12-01",
         "id": "ashby:826df471-1193-4731-9ed2-9ac844319c08",
         "url": "https://jobs.ashbyhq.com/mecka.ai/826df471-1193-4731-9ed2-9ac844319c08",
-        "location": "New York +1"
+        "location": "New York +1",
+        "closed": "2026-12-08"
       },
       {
         "title": "Events & Community Lead",
@@ -154160,8 +154192,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-07",
-      "message_id": "<179664549712.2503.4025970558019842730@phlux>"
+      "date": "2026-12-08",
+      "message_id": "<179674148584.2542.14037052581308489969@phlux>"
     },
     "internship_all": {
       "date": "2026-12-08",
@@ -154528,10 +154560,6 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Snap": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -154548,25 +154576,33 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Draper": {
+    "Dassault Systems": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.3ds.com/apisearch/card_search_api?q=%23all+card_content_lang%3Aen+%28card_content_type%3D%22career%22%29+card_content_categories%3"
     },
-    "Stryker": {
+    "TikTok": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts"
     },
-    "Johnson & Johnson": {
+    "Rockwell Automation": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
-    "Symbotic": {
+    "Boston Dynamics": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
     },
-    "Oshkosh": {
+    "Target": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
