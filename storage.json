@@ -9851,8 +9851,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740637",
         "url": "https://careers.qualcomm.com/careers/job/446720740637",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-08"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f Multimedia Engineering Internship \u2013 Summer 2027",
@@ -18822,6 +18821,13 @@
         "date": "2026-12-06",
         "id": "greenhouse:8224093003",
         "url": "https://motional.com/open-positions/?gh_jid=8224093003#/8224093003",
+        "location": "Singapore, Central, Singapore"
+      },
+      {
+        "title": "Principal Software Engineer - Remote Vehicle Assistance",
+        "date": "2026-12-08",
+        "id": "greenhouse:8228390003",
+        "url": "https://motional.com/open-positions/?gh_jid=8228390003#/8228390003",
         "location": "Singapore, Central, Singapore"
       }
     ],
@@ -35911,7 +35917,8 @@
         "date": "2026-11-04",
         "id": "greenhouse:8195984003",
         "url": "https://job-boards.greenhouse.io/diligentrobotics/jobs/8195984003",
-        "location": "Anywhere in the US"
+        "location": "Anywhere in the US",
+        "closed": "2026-12-08"
       },
       {
         "title": "Implementation Technician",
@@ -54555,7 +54562,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8872482002",
         "url": "https://wing.com/careers/8872482002?gh_jid=8872482002",
-        "location": "Palo Alto, California"
+        "location": "Palo Alto, California",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Intern, Summer 2027",
@@ -102748,6 +102756,13 @@
         "id": "eightfold:996478359868",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478359868",
         "location": "Fort Worth, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Engineer (System Safety) - Intern",
+        "date": "2026-12-08",
+        "id": "eightfold:996477968678",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477968678",
+        "location": "King of Prussia, PA"
       }
     ],
     "Vecna Robotics": [
@@ -109418,7 +109433,8 @@
         "date": "2026-11-03",
         "id": "greenhouse:5468875008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468875008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-08"
       },
       {
         "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
@@ -131903,7 +131919,8 @@
         "date": "N/A",
         "id": "jibe:11342",
         "url": "https://careers.sig.com/jobs/11342",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-08"
       },
       {
         "title": "OTC Middle Office Lead",
@@ -148624,6 +148641,13 @@
         "id": "successfactors:1456588800",
         "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Asst-Staff%29-MA-02420/1456588800/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "HF RF Radar Hardware Engineer (Tech Staff)",
+        "date": "2026-12-08",
+        "id": "successfactors:1456705900",
+        "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Tech-Staff%29-MA-02420/1456705900/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -154314,7 +154338,7 @@
     "Mundane": "2026-12-08",
     "Uber": "2026-12-08",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-07",
+    "Tesla": "2026-12-08",
     "Beyond Reach Labs": "2026-12-08",
     "Relling": "2026-12-08",
     "Icarus": "2026-12-08",
@@ -154504,69 +154528,45 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Tesla": {
-      "since": "2026-12-08",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Nvidia": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
     },
     "Snap": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Workday": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
     "Razer": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Target": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Zillow": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
     "Draper": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
