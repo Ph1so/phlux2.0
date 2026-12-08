@@ -1524,7 +1524,8 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
@@ -28841,14 +28842,16 @@
         "date": "N/A",
         "id": "greenhouse:8011527",
         "url": "https://nuro.ai/careersitem?gh_jid=8011527",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Senior Software Engineer, ML Infrastructure Platform",
         "date": "N/A",
         "id": "greenhouse:8122477",
         "url": "https://nuro.ai/careersitem?gh_jid=8122477",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Senior Software Engineer, Networking & Real-Time Systems",
@@ -29007,14 +29010,16 @@
         "date": "N/A",
         "id": "greenhouse:8122528",
         "url": "https://nuro.ai/careersitem?gh_jid=8122528",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Senior/Staff Software Engineer, ML Infrastructure, Optimization",
         "date": "N/A",
         "id": "greenhouse:8011514",
         "url": "https://nuro.ai/careersitem?gh_jid=8011514",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Senior/Staff Systems Engineer, Autonomy Verification",
@@ -29145,28 +29150,32 @@
         "date": "N/A",
         "id": "greenhouse:8122537",
         "url": "https://nuro.ai/careersitem?gh_jid=8122537",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer, ML Infrastructure",
         "date": "N/A",
         "id": "greenhouse:6909931",
         "url": "https://nuro.ai/careersitem?gh_jid=6909931",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer, ML Infrastructure, Optimization",
         "date": "N/A",
         "id": "greenhouse:6916236",
         "url": "https://nuro.ai/careersitem?gh_jid=6916236",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer, ML Infrastructure Platform",
         "date": "N/A",
         "id": "greenhouse:8122483",
         "url": "https://nuro.ai/careersitem?gh_jid=8122483",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer, Offboard Infrastructure",
@@ -44587,6 +44596,20 @@
         "id": "ashby:9fd8f922-a811-46bd-bcff-8d7979a93249",
         "url": "https://jobs.ashbyhq.com/shield/9fd8f922-a811-46bd-bcff-8d7979a93249",
         "location": "Remote"
+      },
+      {
+        "title": "Senior Engineer, Field Services (R6626)",
+        "date": "2026-12-07",
+        "id": "ashby:0dce873e-eadf-407a-9f2f-9b7e5d008bde",
+        "url": "https://jobs.ashbyhq.com/shield/0dce873e-eadf-407a-9f2f-9b7e5d008bde",
+        "location": "San Diego, CA, US"
+      },
+      {
+        "title": "Senior Flight Test Engineer",
+        "date": "2026-12-07",
+        "id": "ashby:dde21d57-5319-427a-a395-1e4396103d43",
+        "url": "https://jobs.ashbyhq.com/shield/dde21d57-5319-427a-a395-1e4396103d43",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -61475,7 +61498,8 @@
         "date": "2026-10-14",
         "id": "ashby:236661b7-1785-4585-ba39-86e07a241d6b",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/236661b7-1785-4585-ba39-86e07a241d6b",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Build Software Engineer",
@@ -61505,7 +61529,8 @@
         "date": "2026-10-14",
         "id": "ashby:6f51ec92-1e34-4e5b-9b54-6705a443eb8c",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/6f51ec92-1e34-4e5b-9b54-6705a443eb8c",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Flight Software Engineer",
@@ -61555,7 +61580,8 @@
         "date": "2026-10-14",
         "id": "ashby:37eff876-c2b6-4798-b2be-3d63d3faff2f",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/37eff876-c2b6-4798-b2be-3d63d3faff2f",
-        "location": "Mountain View, CA +2"
+        "location": "Mountain View, CA +2",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer, Mission Systems",
@@ -61577,7 +61603,8 @@
         "date": "2026-10-14",
         "id": "ashby:a2159a9e-41cf-4b66-972e-4ed8ab874316",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/a2159a9e-41cf-4b66-972e-4ed8ab874316",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Sr. Flight Software Engineer",
@@ -79575,6 +79602,13 @@
         "id": "successfactors:1380019055",
         "url": "https://jobs.kuka.com/job/Denver-Field-Service-Engineer-Rover-%28HIGH-TRAVEL%29-Florida%2C-North-Carolina%2C-or-Maryland-NY-12421/1380019055/",
         "location": "Denver"
+      },
+      {
+        "title": "Field Service Engineer (Resident Technician) - Transport Automation - Chicago, Illinois",
+        "date": "2026-12-07",
+        "id": "successfactors:1380037555",
+        "url": "https://jobs.kuka.com/job/Denver-Field-Service-Engineer-%28Resident-Technician%29-Transport-Automation-Chicago%2C-Illinois-NY-12421/1380037555/",
+        "location": "Denver"
       }
     ],
     "Intuitive Machines": [
@@ -86188,6 +86222,20 @@
         "id": "lever:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
         "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Learning & Development Program Manager",
+        "date": "2026-12-07",
+        "id": "lever:6259046e-4d37-4e17-9a28-55c4b956c6e0",
+        "url": "https://jobs.lever.co/woven-by-toyota/6259046e-4d37-4e17-9a28-55c4b956c6e0",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u4eba\u6750\u958b\u767a (L&D)\u30d7\u30ed\u30b0\u30e9\u30e0\u30de\u30cd\u30fc\u30b8\u30e3\u30fc",
+        "date": "2026-12-07",
+        "id": "lever:d8debcc1-786c-48f6-9011-9ea227f90ac0",
+        "url": "https://jobs.lever.co/woven-by-toyota/d8debcc1-786c-48f6-9011-9ea227f90ac0",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
       }
     ],
     "Generalist AI": [
@@ -88797,8 +88845,7 @@
         "date": "2026-11-17",
         "id": "workday:R10261033",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Sunnyvale-CA_R10261033",
-        "location": "United States-California-Sunnyvale",
-        "closed": "2026-11-21"
+        "location": "United States-California-Sunnyvale"
       },
       {
         "title": "\u2b50\ufe0f 2027 Manufacturing Engineer Intern - Baltimore MD",
@@ -110724,6 +110771,20 @@
         "id": "greenhouse:5501622008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501622008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Product Manager, Platform Intelligence",
+        "date": "2026-12-07",
+        "id": "greenhouse:5504571008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Sales & Use Tax Lead, Infrastructure",
+        "date": "2026-12-07",
+        "id": "greenhouse:5503134008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008",
+        "location": "Remote-Friendly (Travel Required), United States; San Francisco, CA"
       }
     ],
     "xAI": [
@@ -126542,7 +126603,8 @@
         "date": "N/A",
         "id": "bytedance:7670331433437956405",
         "url": "https://lifeattiktok.com/search/7670331433437956405",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start",
@@ -126906,7 +126968,8 @@
         "date": "N/A",
         "id": "bytedance:7670387719826786565",
         "url": "https://lifeattiktok.com/search/7670387719826786565",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-07"
       },
       {
         "title": "Software Engineer Graduate (Video-on-Demand Algorithm) - 2027 Start",
@@ -130461,6 +130524,13 @@
         "id": "bytedance:7714950440836598069",
         "url": "https://joinbytedance.com/search/7714950440836598069",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start",
+        "date": "2026-12-07",
+        "id": "bytedance:7714139341548554501",
+        "url": "https://joinbytedance.com/search/7714139341548554501",
+        "location": "San Jose, CA"
       }
     ],
     "Oracle": [
@@ -132896,6 +132966,13 @@
         "id": "jibe:14357",
         "url": "https://careers.sig.com/jobs/14357",
         "location": "Dublin, Ireland"
+      },
+      {
+        "title": "Business Recruiter, Hong Kong",
+        "date": "2026-12-07",
+        "id": "jibe:11602",
+        "url": "https://careers.sig.com/jobs/11602",
+        "location": "Hong Kong"
       }
     ],
     "Adobe": [
@@ -138040,7 +138117,8 @@
         "date": "N/A",
         "id": "workday:R-00196159",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Execution-Intern_R-00196159",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Power Delivery Engineering Intern",
@@ -138076,21 +138154,24 @@
         "date": "N/A",
         "id": "workday:R-00195528",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Systems-Administration-Intern_R-00195528",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Network Site Design Intern",
         "date": "N/A",
         "id": "workday:R-00195057",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Site-Design-Intern_R-00195057",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Systems, Integration and Software Engineer Intern",
         "date": "N/A",
         "id": "workday:R-00194152",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Systems--Integration-and-Software-Engineer-Intern_R-00194152",
-        "location": "Atlantic City, NJ"
+        "location": "Atlantic City, NJ",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
@@ -138137,7 +138218,8 @@
         "date": "2026-11-13",
         "id": "workday:R-00196859",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Flight Test and Integration Summer Intern",
@@ -138160,14 +138242,16 @@
         "date": "2026-11-16",
         "id": "workday:R-00196657",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Integration-and-Test-Engineer-Intern_R-00196657",
-        "location": "Atlantic City, NJ"
+        "location": "Atlantic City, NJ",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Cybersecurity Intern",
         "date": "2026-11-16",
         "id": "workday:R-00197087",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Cybersecurity-Intern_R-00197087",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern",
@@ -138206,14 +138290,16 @@
         "date": "2026-11-19",
         "id": "workday:R-00197399-1",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer Intern",
         "date": "2026-11-19",
         "id": "workday:R-00197398",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f AI/ML Intern",
@@ -138313,7 +138399,8 @@
         "date": "2026-12-03",
         "id": "workday:R-00194266",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Chesapeake-VA/Naval-Architecture-and-Marine-Engineering-Intern_R-00194266",
-        "location": "Chesapeake, VA"
+        "location": "Chesapeake, VA",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Technical Intern",
@@ -139344,7 +139431,8 @@
         "date": "N/A",
         "id": "talentbrew:100700683792",
         "url": "https://jobs.comcast.com/job/chennai/intern/45483/100700683792",
-        "location": "Chennai, Tamil Nadu"
+        "location": "Chennai, Tamil Nadu",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Spring Events Intern",
@@ -150342,7 +150430,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8858604002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8858604002",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-07"
       },
       {
         "title": "Senior Electrical Engineer",
@@ -153819,31 +153908,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Leidos": {
-      "since": "2026-12-07T19:47-05:00",
-      "keys": [
-        "workday:R-00193282",
-        "workday:R-00195057",
-        "workday:R-00195265",
-        "workday:R-00195528",
-        "workday:R-00195535-1",
-        "workday:R-00195881",
-        "workday:R-00195917",
-        "workday:R-00196159",
-        "workday:R-00196601",
-        "workday:R-00196657",
-        "workday:R-00196859",
-        "workday:R-00197087",
-        "workday:R-00197267",
-        "workday:R-00197398",
-        "workday:R-00197399-1",
-        "workday:R-00197802-1",
-        "workday:R-00198247",
-        "workday:R-00198340",
-        "workday:R-00198355",
-        "workday:R-00198356"
-      ]
     }
   },
   "checked": {
@@ -154186,22 +154250,6 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Intel": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
     "Snap": {
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -154214,17 +154262,9 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "RedHat": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
     "Target": {
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
     },
     "Samsung": {
       "since": "2026-12-07",
@@ -154233,10 +154273,6 @@
     "General Motors": {
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     },
     "Johnson & Johnson": {
       "since": "2026-12-07",
@@ -154249,6 +154285,18 @@
     "Oshkosh": {
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-07",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-07",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-07",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
