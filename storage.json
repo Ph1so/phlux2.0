@@ -1873,7 +1873,8 @@
         "date": "2026-10-08",
         "id": "amazon:10573721",
         "url": "https://www.amazon.jobs/en/jobs/10573721/senior-vendor-manager-us-apparel",
-        "location": "New York, NY +1"
+        "location": "New York, NY +1",
+        "closed": "2026-12-08"
       },
       {
         "title": "Sr Recruiting Business Partner, Amazon University Talent Acquisition",
@@ -9850,7 +9851,8 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740637",
         "url": "https://careers.qualcomm.com/careers/job/446720740637",
-        "location": "San Diego, CA +3"
+        "location": "San Diego, CA +3",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Multimedia Engineering Internship \u2013 Summer 2027",
@@ -54523,6 +54525,13 @@
         "id": "google:107777197757866694",
         "url": "https://www.google.com/about/careers/applications/jobs/results/107777197757866694",
         "location": "London, UK"
+      },
+      {
+        "title": "Harmful Manipulation Lead, DeepMind",
+        "date": "2026-12-08",
+        "id": "google:140949601006822086",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/140949601006822086",
+        "location": "New York, NY +2"
       }
     ],
     "Wing": [
@@ -67985,7 +67994,8 @@
         "date": "2026-11-12",
         "id": "workday:R-108628",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Hyderabad-Andhra-Pradesh-India/C-SP-Intern_R-108628",
-        "location": "Hyderabad, Andhra Pradesh, India"
+        "location": "Hyderabad, Andhra Pradesh, India",
+        "closed": "2026-12-08"
       },
       {
         "title": "Trainee Qualit\u00e4tssicherung (QA) \u2013 Parenterale Produkte",
@@ -96729,14 +96739,16 @@
         "date": "2026-11-13",
         "id": "ashby:b1d19dac-065d-42d3-9f2c-97cc3fe73cdf",
         "url": "https://jobs.ashbyhq.com/openai/b1d19dac-065d-42d3-9f2c-97cc3fe73cdf",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-08"
       },
       {
         "title": "Regional Client Partner, Ads Solutions",
         "date": "2026-11-13",
         "id": "ashby:f56ab5d8-9f0c-4622-906b-554ca28bd0ff",
         "url": "https://jobs.ashbyhq.com/openai/f56ab5d8-9f0c-4622-906b-554ca28bd0ff",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-08"
       },
       {
         "title": "Head of UK, Ad Solutions",
@@ -98626,7 +98638,8 @@
         "date": "2026-10-22",
         "id": "lever:281cb2f1-77e4-4b4a-84aa-028b66e3a441",
         "url": "https://jobs.eu.lever.co/mobileye/281cb2f1-77e4-4b4a-84aa-028b66e3a441",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-08"
       },
       {
         "title": "Digital Marketing Specialist - Temporary Position",
@@ -99786,7 +99799,8 @@
         "date": "2026-10-27",
         "id": "lever:9495066e-ebcc-49ed-bac5-0480be15753f",
         "url": "https://jobs.eu.lever.co/mobileye/9495066e-ebcc-49ed-bac5-0480be15753f",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-08"
       },
       {
         "title": "Production Quality Engineer",
@@ -100311,8 +100325,7 @@
         "date": "2026-11-16",
         "id": "lever:c57aff9f-88fb-4fa2-b970-60c59a16b58b",
         "url": "https://jobs.eu.lever.co/mobileye/c57aff9f-88fb-4fa2-b970-60c59a16b58b",
-        "location": "Petah Tikva, Israel",
-        "closed": "2026-11-25"
+        "location": "Petah Tikva, Israel"
       },
       {
         "title": "Data Product Manager",
@@ -154419,7 +154432,7 @@
     "Impulse Space": "2026-12-08",
     "Hadrian": "2026-12-08",
     "Saildrone": "2026-12-08",
-    "Johnson & Johnson": "2026-12-07",
+    "Johnson & Johnson": "2026-12-08",
     "Stryker": "2026-12-08",
     "PROCEPT BioRobotics": "2026-12-08",
     "Berkshire Grey": "2026-12-08",
@@ -154431,7 +154444,7 @@
     "FANUC America": "2026-12-08",
     "Starship Technologies": "2026-12-08",
     "Shure": "2026-12-08",
-    "Northrop Grumman": "2026-12-07",
+    "Northrop Grumman": "2026-12-08",
     "ABB": "2026-12-07",
     "Exotec": "2026-12-08",
     "Lockheed Martin": "2026-12-08",
@@ -154493,15 +154506,67 @@
     },
     "Tesla": {
       "since": "2026-12-08",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 403; undetected-chromedriver: Refused: page denied)"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Johnson & Johnson": {
+    "Nvidia": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Northrop Grumman": {
+    "Intel": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
