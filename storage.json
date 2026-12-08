@@ -1036,7 +1036,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1"
+        "location": "United States, Massachusetts, Cambridge +1",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -1169,7 +1170,8 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -1218,7 +1220,8 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -1524,8 +1527,7 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-07"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
@@ -1658,7 +1660,8 @@
         "date": "2026-12-07",
         "id": "eightfold:1970393557114913",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-07"
       },
       {
         "title": "\u2b50\ufe0f Product Design INTERN",
@@ -36751,7 +36754,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5277764007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5277764007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-12-07"
       },
       {
         "title": "Quality Inspector (Electro-Mechanical Assembly)",
@@ -42098,7 +42102,8 @@
         "date": "N/A",
         "id": "ashby:1aadc5f3-323b-486f-aef2-4f9862fb193a",
         "url": "https://jobs.ashbyhq.com/shield/1aadc5f3-323b-486f-aef2-4f9862fb193a",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-07"
       },
       {
         "title": "Staff Engineer, Platform (R6019)",
@@ -46529,6 +46534,13 @@
         "id": "ashby:837f99a6-0eaa-40b7-91e5-1c55ef197e58",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/837f99a6-0eaa-40b7-91e5-1c55ef197e58",
         "location": "New York, NY +1"
+      },
+      {
+        "title": "Product Manager, Robotics Products",
+        "date": "2026-12-07",
+        "id": "ashby:4d26f5b3-e993-4f28-b5d3-84aa930951a8",
+        "url": "https://jobs.ashbyhq.com/bedrock-robotics/4d26f5b3-e993-4f28-b5d3-84aa930951a8",
+        "location": "San Francisco, CA"
       }
     ],
     "Applied Intuition": [
@@ -63884,6 +63896,27 @@
         "id": "ashby:cb7387c7-a6c2-49b3-87a1-05f3b9d6e5fe",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/cb7387c7-a6c2-49b3-87a1-05f3b9d6e5fe",
         "location": "Cherokee, AL"
+      },
+      {
+        "title": "Sr. Manager, Growth Operations",
+        "date": "2026-12-07",
+        "id": "ashby:d6036eb5-ef93-4e8c-a9ca-5281cfb27f98",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/d6036eb5-ef93-4e8c-a9ca-5281cfb27f98",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Sr. Manager, Sales Operations",
+        "date": "2026-12-07",
+        "id": "ashby:bc34d7c5-4b9f-4fca-b08c-10ea494bb30b",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/bc34d7c5-4b9f-4fca-b08c-10ea494bb30b",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Sr. Manager, Revenue Operations",
+        "date": "2026-12-07",
+        "id": "ashby:c15194fb-993a-49be-836e-92ae1d346580",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/c15194fb-993a-49be-836e-92ae1d346580",
+        "location": "Los Angeles, CA"
       }
     ],
     "Saildrone": [
@@ -97512,7 +97545,8 @@
         "date": "2026-11-24",
         "id": "ashby:faaf4418-8fea-4781-95b7-8cfc40f8c818",
         "url": "https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-07"
       },
       {
         "title": "Organizational Design Lead",
@@ -106292,7 +106326,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5454142008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454142008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-07"
       },
       {
         "title": "Manager, Technical Deployment",
@@ -138117,8 +138152,7 @@
         "date": "N/A",
         "id": "workday:R-00196159",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Execution-Intern_R-00196159",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-07"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Power Delivery Engineering Intern",
@@ -138162,16 +138196,14 @@
         "date": "N/A",
         "id": "workday:R-00195057",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Site-Design-Intern_R-00195057",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-07"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Systems, Integration and Software Engineer Intern",
         "date": "N/A",
         "id": "workday:R-00194152",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Systems--Integration-and-Software-Engineer-Intern_R-00194152",
-        "location": "Atlantic City, NJ",
-        "closed": "2026-12-07"
+        "location": "Atlantic City, NJ"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
@@ -138218,8 +138250,7 @@
         "date": "2026-11-13",
         "id": "workday:R-00196859",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Chief-Engineer-Intern_R-00196859",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-07"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Flight Test and Integration Summer Intern",
@@ -138242,16 +138273,14 @@
         "date": "2026-11-16",
         "id": "workday:R-00196657",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Integration-and-Test-Engineer-Intern_R-00196657",
-        "location": "Atlantic City, NJ",
-        "closed": "2026-12-07"
+        "location": "Atlantic City, NJ"
       },
       {
         "title": "\u2b50\ufe0f Cybersecurity Intern",
         "date": "2026-11-16",
         "id": "workday:R-00197087",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Cybersecurity-Intern_R-00197087",
-        "location": "Fort Belvoir, VA",
-        "closed": "2026-12-07"
+        "location": "Fort Belvoir, VA"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern",
@@ -138290,16 +138319,14 @@
         "date": "2026-11-19",
         "id": "workday:R-00197399-1",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
-        "location": "Fort Belvoir, VA",
-        "closed": "2026-12-07"
+        "location": "Fort Belvoir, VA"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer Intern",
         "date": "2026-11-19",
         "id": "workday:R-00197398",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398",
-        "location": "Fort Belvoir, VA",
-        "closed": "2026-12-07"
+        "location": "Fort Belvoir, VA"
       },
       {
         "title": "\u2b50\ufe0f AI/ML Intern",
@@ -138399,8 +138426,7 @@
         "date": "2026-12-03",
         "id": "workday:R-00194266",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Chesapeake-VA/Naval-Architecture-and-Marine-Engineering-Intern_R-00194266",
-        "location": "Chesapeake, VA",
-        "closed": "2026-12-07"
+        "location": "Chesapeake, VA"
       },
       {
         "title": "\u2b50\ufe0f Technical Intern",
@@ -152998,6 +153024,20 @@
         "id": "ashby:aafb1cde-3545-4c6f-ac57-6a8d462199c3",
         "url": "https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3",
         "location": "San Francisco"
+      },
+      {
+        "title": "Head of Channel Partnerships",
+        "date": "2026-12-07",
+        "id": "ashby:966d8dc8-2edd-4729-9e13-50e03ac29140",
+        "url": "https://jobs.ashbyhq.com/Perplexity/966d8dc8-2edd-4729-9e13-50e03ac29140",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Partnerships Manager",
+        "date": "2026-12-07",
+        "id": "ashby:c26fe76f-68a5-411e-85a2-5c5e8203abf4",
+        "url": "https://jobs.ashbyhq.com/Perplexity/c26fe76f-68a5-411e-85a2-5c5e8203abf4",
+        "location": "San Francisco +1"
       }
     ],
     "Ultra": [
@@ -154254,18 +154294,6 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -154282,21 +154310,13 @@
       "since": "2026-12-07",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Oshkosh": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
     "Tesla": {
       "since": "2026-12-07",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Boston Dynamics": {
+    "Draper": {
       "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-07",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
