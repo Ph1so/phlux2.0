@@ -1475,7 +1475,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073455",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Marketing MBA Internship Opportunities, United States",
@@ -1497,7 +1498,8 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6"
+        "location": "United States, Washington, Redmond +6",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
@@ -53893,7 +53895,8 @@
         "date": "N/A",
         "id": "google:76482200144356038",
         "url": "https://www.google.com/about/careers/applications/jobs/results/76482200144356038",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Computational Biologist, DeepMind",
@@ -54863,7 +54866,8 @@
         "date": "2026-11-26",
         "id": "google:83811612032410310",
         "url": "https://www.google.com/about/careers/applications/jobs/results/83811612032410310",
-        "location": "Mountain View, CA +1"
+        "location": "Mountain View, CA +1",
+        "closed": "2026-12-08"
       },
       {
         "title": "Agent Swarm Research Scientist, DeepMind",
@@ -64965,6 +64969,13 @@
         "date": "2026-12-07",
         "id": "greenhouse:4539537009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4539537009",
+        "location": "Alameda, California, United States"
+      },
+      {
+        "title": "Network Engineer, Vehicle Communications",
+        "date": "2026-12-08",
+        "id": "greenhouse:4543414009",
+        "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4543414009",
         "location": "Alameda, California, United States"
       }
     ],
@@ -85704,6 +85715,13 @@
         "id": "rippling:91140d9a-2558-42a9-b348-bf2501367951",
         "url": "https://ats.rippling.com/walden-robotics/jobs/91140d9a-2558-42a9-b348-bf2501367951",
         "location": "Cambridge, MA"
+      },
+      {
+        "title": "Principal Product Manager, Apps and Integrations",
+        "date": "2026-12-08",
+        "id": "rippling:868f4280-748a-43f1-b925-44e447c8b90e",
+        "url": "https://ats.rippling.com/walden-robotics/jobs/868f4280-748a-43f1-b925-44e447c8b90e",
+        "location": "Cambridge, MA"
       }
     ],
     "Woven by Toyota": [
@@ -90374,6 +90392,13 @@
         "id": "workday:R10263434",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434",
         "location": "United States-California-Redondo Beach"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern Industrial Security",
+        "date": "2026-12-08",
+        "id": "workday:R10263244",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/XMLNAME-2027-Intern-Industrial-Security_R10263244",
+        "location": "10 Locations"
       }
     ],
     "OpenAI": [
@@ -99322,6 +99347,13 @@
         "id": "ashby:c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
         "url": "https://jobs.ashbyhq.com/openai/c97a63f4-bfa3-4e7d-801e-036fa82e3c9a",
         "location": "San Francisco"
+      },
+      {
+        "title": "Abuse Investigator (Threat to Life)",
+        "date": "2026-12-08",
+        "id": "ashby:ef488192-5cf6-4935-a7cf-9fda0c246638",
+        "url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638",
+        "location": "New York City +1"
       }
     ],
     "John Deere": [
@@ -103750,6 +103782,13 @@
         "id": "eightfold:996478383599",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478383599",
         "location": "Englewood, CO"
+      },
+      {
+        "title": "\u2b50\ufe0f Cyber Security Intern",
+        "date": "2026-12-08",
+        "id": "eightfold:996478009368",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478009368",
+        "location": "Cherry Hill, NJ"
       }
     ],
     "Vecna Robotics": [
@@ -112162,6 +112201,13 @@
         "id": "greenhouse:5506000008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
         "location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA"
+      },
+      {
+        "title": "Research Counsel, Bio & Life Sciences",
+        "date": "2026-12-08",
+        "id": "greenhouse:5505985008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505985008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -129212,7 +129258,8 @@
         "date": "2026-12-08",
         "id": "talentbrew:25319",
         "url": "https://jobs.intuit.com/job/san-diego/software-engineer-1-distributed-tracing-platform/27595/104349906048",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-08"
       }
     ],
     "Nokia": [
@@ -145870,7 +145917,8 @@
         "id": "pinpoint:605149",
         "url": "https://impulsespace.pinpointhq.com/en/postings/98959847-94be-4124-a38e-daa1261b607c",
         "location": "Redondo Beach, CA",
-        "early": "Bachelor\u2019s degree in a technical field 0\u20132+ years of professional or hands-on academic/internship experience in systems engineering, mission integration, or complex technical project execution Foundational understandin\u2026"
+        "early": "Bachelor\u2019s degree in a technical field 0\u20132+ years of professional or hands-on academic/internship experience in systems engineering, mission integration, or complex technical project execution Foundational understandin\u2026",
+        "closed": "2026-12-08"
       },
       {
         "title": "Senior Mission Integration Engineer (National Security)",
@@ -145942,7 +145990,8 @@
         "date": "N/A",
         "id": "pinpoint:569375",
         "url": "https://impulsespace.pinpointhq.com/en/postings/8115d644-70a5-46be-a431-a548a1ff42b8",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Information Technology Intern, Service Delivery (Summer 2027)",
@@ -155913,22 +155962,6 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Snap": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
     "Razer": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
@@ -155937,9 +155970,29 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Northrop Grumman": {
+    "Nvidia": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
