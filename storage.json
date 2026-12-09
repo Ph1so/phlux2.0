@@ -10251,7 +10251,8 @@
         "date": "2026-11-16",
         "id": "lever:3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
         "url": "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Robotics Intern, World Models, Multimodal Sensing",
@@ -11986,7 +11987,8 @@
         "date": "2026-12-03",
         "id": "tesla:291830",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-robotaxi-summer-2027-291830",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Internship, Drive Systems Engineering, Fault Response (Summer 2027)",
@@ -16110,7 +16112,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:6222414004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6222414004",
-        "location": "Onsite- Pittsburgh, PA"
+        "location": "Onsite- Pittsburgh, PA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Deployment Specialist",
@@ -22597,6 +22600,13 @@
         "date": "2026-12-08",
         "id": "paylocity:4718688",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4718688",
+        "location": "Jacksonville, FL"
+      },
+      {
+        "title": "Command Center Agent - Jacksonville",
+        "date": "2026-12-09",
+        "id": "paylocity:4391548",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4391548",
         "location": "Jacksonville, FL"
       }
     ],
@@ -33951,7 +33961,8 @@
         "id": "greenhouse:5196267007",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5196267007?gh_jid=5196267007",
         "location": "Channel Islands, California, United States",
-        "early": "We're seeking a motivated early-career engineer who is eager to learn and contribute to the testing and refinement of our autonomous systems."
+        "early": "We're seeking a motivated early-career engineer who is eager to learn and contribute to the testing and refinement of our autonomous systems.",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Business Systems Engineer Intern",
@@ -39342,6 +39353,13 @@
         "id": "greenhouse:8971621002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8971621002?gh_jid=8971621002",
         "location": "Nashville, TN"
+      },
+      {
+        "title": "Senior Manager Corporate Communications",
+        "date": "2026-12-09",
+        "id": "greenhouse:8977408002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8977408002?gh_jid=8977408002",
+        "location": "Nashville, TN"
       }
     ],
     "Glydways": [
@@ -42557,7 +42575,8 @@
         "date": "N/A",
         "id": "ashby:aa079589-0a90-4de9-8d39-84ee960f2efe",
         "url": "https://jobs.ashbyhq.com/shield/aa079589-0a90-4de9-8d39-84ee960f2efe",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Supplier Development Engineer (R5487)",
@@ -45143,6 +45162,14 @@
         "id": "ashby:1ed976e1-439f-470b-a548-35754414b436",
         "url": "https://jobs.ashbyhq.com/shield/1ed976e1-439f-470b-a548-35754414b436",
         "location": "Arlington, VA, US"
+      },
+      {
+        "title": "Electrical Engineer, Hardware Test",
+        "date": "2026-12-09",
+        "id": "ashby:3584f206-a5f4-43f9-a311-f9b832af6e2a",
+        "url": "https://jobs.ashbyhq.com/shield/3584f206-a5f4-43f9-a311-f9b832af6e2a",
+        "location": "Dallas, TX, US",
+        "early": "in Electrical Engineering or equivalent hands-on experience OR you are an undergraduate, graduate or PhD student expected to graduate in 2026."
       }
     ],
     "Swarm Aero": [
@@ -52945,7 +52972,8 @@
         "date": "N/A",
         "id": "ashby:1fcf3fd5-bc31-407c-9a57-a614b079a819",
         "url": "https://jobs.ashbyhq.com/niantic-spatial/1fcf3fd5-bc31-407c-9a57-a614b079a819",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Head of Talent Acquisition",
@@ -53072,6 +53100,13 @@
         "date": "2026-11-17",
         "id": "ashby:f6ad10ce-1f57-483f-a330-c49b89de1bbb",
         "url": "https://jobs.ashbyhq.com/niantic-spatial/f6ad10ce-1f57-483f-a330-c49b89de1bbb",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Forward Deployed Marketer, Embodied AI",
+        "date": "2026-12-09",
+        "id": "ashby:4aa47ed5-a97d-41d5-97b8-7d5cc1f8567a",
+        "url": "https://jobs.ashbyhq.com/niantic-spatial/4aa47ed5-a97d-41d5-97b8-7d5cc1f8567a",
         "location": "San Francisco, CA"
       }
     ],
@@ -60014,11 +60049,13 @@
         "date": "2026-10-14",
         "id": "ashby:a9050093-5d77-4054-bb6c-06280eb68800",
         "url": "https://jobs.ashbyhq.com/saronic/a9050093-5d77-4054-bb6c-06280eb68800",
-        "location": "Franklin, LA"
+        "location": "Franklin, LA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Materials Supervisor",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-09"
       },
       {
         "title": "Metrology Engineer",
@@ -61017,7 +61054,8 @@
         "date": "2026-10-22",
         "id": "ashby:866d4db6-80ce-4439-ae61-b32052ea1495",
         "url": "https://jobs.ashbyhq.com/saronic/866d4db6-80ce-4439-ae61-b32052ea1495",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-09"
       },
       {
         "title": "Global Security Operations Center (GSOC) Operator",
@@ -70898,6 +70936,13 @@
         "id": "workday:R8681",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Service-Operations-Project-Manager_R8681",
         "location": "USA Remote & Travel"
+      },
+      {
+        "title": "Director, Operations (Mexico)",
+        "date": "2026-12-09",
+        "id": "workday:R8718",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/MX-Silao-Guanajuato/Director--Operations--Mexico-_R8718",
+        "location": "MX Silao, Guanajuato"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -79461,7 +79506,8 @@
         "date": "N/A",
         "id": "successfactors:1443702500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Quality-Applications-Engineering-Co-Op%2C-Spring-2026%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443702500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Engineering Manager - High-Speed Digital & Optical Solutions (Teradyne, North Reading, MA)",
@@ -83870,6 +83916,20 @@
         "id": "greenhouse:4531015009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531015009",
         "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Cyber Incident Response Lead",
+        "date": "2026-12-09",
+        "id": "greenhouse:4541002009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4541002009",
+        "location": "Remote - United States"
+      },
+      {
+        "title": "IT & Cybersecurity Business Process Administrator",
+        "date": "2026-12-09",
+        "id": "greenhouse:4541043009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4541043009",
+        "location": "Remote - United States"
       }
     ],
     "FANUC America": [
@@ -86043,7 +86103,8 @@
         "date": "2026-12-08",
         "id": "rippling:868f4280-748a-43f1-b925-44e447c8b90e",
         "url": "https://ats.rippling.com/walden-robotics/jobs/868f4280-748a-43f1-b925-44e447c8b90e",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-09"
       }
     ],
     "Woven by Toyota": [
@@ -99707,6 +99768,13 @@
         "id": "ashby:dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
         "url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
         "location": "San Francisco"
+      },
+      {
+        "title": "GTM Strategy & Operations, Commercial",
+        "date": "2026-12-09",
+        "id": "ashby:c8b47444-79af-4d42-bcda-8fc8b3d4bec9",
+        "url": "https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9",
+        "location": "San Francisco +1"
       }
     ],
     "John Deere": [
@@ -112607,6 +112675,13 @@
         "id": "greenhouse:5505693008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Treasury, Commodities Risk Management",
+        "date": "2026-12-09",
+        "id": "greenhouse:5506332008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506332008",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA"
       }
     ],
     "xAI": [
@@ -117671,6 +117746,20 @@
         "id": "ashby:44f9f2f2-93c4-40a3-b867-672a3c9214c7",
         "url": "https://jobs.ashbyhq.com/beyondreachlabs/44f9f2f2-93c4-40a3-b867-672a3c9214c7",
         "location": "New York City"
+      },
+      {
+        "title": "Solar Array Engineer",
+        "date": "2026-12-09",
+        "id": "ashby:3fa3cfd6-595a-475f-ade7-9e507d09bb48",
+        "url": "https://jobs.ashbyhq.com/beyondreachlabs/3fa3cfd6-595a-475f-ade7-9e507d09bb48",
+        "location": "New York City"
+      },
+      {
+        "title": "Integration & Test Technician",
+        "date": "2026-12-09",
+        "id": "ashby:e1faeb83-8cc5-408e-b091-b14b9e52cc59",
+        "url": "https://jobs.ashbyhq.com/beyondreachlabs/e1faeb83-8cc5-408e-b091-b14b9e52cc59",
+        "location": "New York City"
       }
     ],
     "Relling": [
@@ -118990,8 +119079,7 @@
         "date": "2026-11-02",
         "id": "workday:R50270",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Global-Procurement---Supply-Chain-Intern_R50270",
-        "location": "Oshkosh, Wisconsin, United States",
-        "closed": "2026-11-18"
+        "location": "Oshkosh, Wisconsin, United States"
       },
       {
         "title": "\u2b50\ufe0f Cyber Security Intern",
@@ -125761,7 +125849,8 @@
         "date": "N/A",
         "id": "bytedance:7668095158915664181",
         "url": "https://lifeattiktok.com/search/7668095158915664181",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern (TikTok- Developer Platform) - 2027 Summer",
@@ -126418,7 +126507,8 @@
         "date": "N/A",
         "id": "bytedance:7668388999509494021",
         "url": "https://lifeattiktok.com/search/7668388999509494021",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Category Manager Intern (TikTok Shop - Operations) - 2027 Summer",
@@ -127056,7 +127146,8 @@
         "date": "N/A",
         "id": "bytedance:7668391824834496773",
         "url": "https://lifeattiktok.com/search/7668391824834496773",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Solutions Engineer Intern (Advertisement Team) - 2027 Summer",
@@ -130061,7 +130152,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -130098,7 +130190,8 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-09"
       }
     ],
     "AMD": [
@@ -135879,7 +135972,8 @@
         "date": "2026-11-20",
         "id": "workday:R26-5070-1",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Lifecycle-Services-Leadership-Development-Program--Delivery-Engineer_R26-5070-1",
-        "location": "Mayfield Heights, Ohio, United States"
+        "location": "Mayfield Heights, Ohio, United States",
+        "closed": "2026-12-09"
       },
       {
         "title": "Lifecycle Services Leadership Development - Managed Support Services Project Management",
@@ -140325,7 +140419,8 @@
         "date": "2026-11-16",
         "id": "workday:R-00196657",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Integration-and-Test-Engineer-Intern_R-00196657",
-        "location": "Atlantic City, NJ"
+        "location": "Atlantic City, NJ",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Cybersecurity Intern",
@@ -140509,7 +140604,8 @@
         "date": "2026-12-03",
         "id": "workday:R-00198340",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Denver-CO/Gas-Utilities-Intern_R-00198340",
-        "location": "8 Locations"
+        "location": "8 Locations",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineering Intern",
@@ -143658,6 +143754,13 @@
         "id": "workday:REQ385155",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Broadband-Commercial-Strategy-Internship_REQ385155",
         "location": "Bellevue, Washington"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 RF Engineering Internship",
+        "date": "2026-12-09",
+        "id": "workday:REQ385251",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Tampa-Florida/Summer-2027-RF-Engineering-Internship_REQ385251",
+        "location": "Tampa, Florida"
       }
     ],
     "Akuna Capital": [
@@ -147133,7 +147236,8 @@
         "date": "N/A",
         "id": "icims:5003",
         "url": "https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Unified Communication (UC) Technology Intern",
@@ -149586,8 +149690,7 @@
         "date": "2026-11-27",
         "id": "successfactors:1450676600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Resilience-and-Operations-Assistant-Researcher-MA-02420/1450676600/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "\u2b50\ufe0f IT CO-OP, Advanced Sensors and Techniques (January - June 2027) - Group 09-92",
@@ -149622,8 +149725,7 @@
         "date": "2026-11-27",
         "id": "successfactors:1450626100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op%2C-%28Jan-Aug-2027%29-Group-02-24-MA-02420/1450626100/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Technical Staff 5/6 - Lead Systems Engineer - Advanced Space Technologies",
@@ -149645,8 +149747,7 @@
         "date": "2026-11-27",
         "id": "successfactors:1450655100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Resilience-and-Operations-Researcher-Technical-Staff-MA-02420/1450655100/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Applied AI/Cyber Researcher: Technical Staff",
@@ -149660,16 +149761,14 @@
         "date": "2026-11-27",
         "id": "successfactors:1450672500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Operational-Technology-Cyber-Resilience-Researcher-Technical-Staff-MA-02420/1450672500/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Cyber Resilience and Operations Associate Researcher",
         "date": "2026-11-27",
         "id": "successfactors:1450695200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Resilience-and-Operations-Associate-Researcher-MA-02420/1450695200/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Sr Technician (E-M)",
@@ -149684,16 +149783,14 @@
         "date": "2026-11-27",
         "id": "successfactors:1440162000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Quantum-Enabled-Computation-%28Group-08-89%29-MA-02420/1440162000/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Embedded Systems Specialist",
         "date": "2026-11-27",
         "id": "successfactors:1430224500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Embedded-Systems-Specialist-MA-02420/1430224500/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Cyber Security Analyst",
@@ -149707,72 +149804,63 @@
         "date": "2026-11-27",
         "id": "successfactors:1440116800",
         "url": "https://careers.ll.mit.edu/job/Westford-Summer-Research-Program-Intern-2027%2C-Lincoln-Space-Surveillance-Complex-%28Group-09-92%29-MA-01886/1440116800/",
-        "location": "Westford, MA",
-        "closed": "2026-12-09"
+        "location": "Westford, MA"
       },
       {
         "title": "Associate Staff 3/4 - Orbital Dynamics",
         "date": "2026-11-27",
         "id": "successfactors:1450418300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-34-Orbital-Dynamics-MA-02420/1450418300/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Systems Analysis: Technical Staff 5/6",
         "date": "2026-11-27",
         "id": "successfactors:1450419300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Systems-Analysis-Technical-Staff-56-MA-02420/1450419300/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Electrical Engineer (Associate Staff 3/4)",
         "date": "2026-11-27",
         "id": "successfactors:1450419000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Electrical-Engineer-%28Associate-Staff-34%29-MA-02420/1450419000/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Project Coordinator - SPMO",
         "date": "2026-11-27",
         "id": "successfactors:1450252900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Project-Coordinator-SPMO-MA-02420/1450252900/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Information Systems Security Manager",
         "date": "2026-11-27",
         "id": "successfactors:1450248400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Information-Systems-Security-Manager-MA-02420/1450248400/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Data Scientist / Systems Analyst",
         "date": "2026-11-27",
         "id": "successfactors:1450392900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Data-Scientist-Systems-Analyst-MA-02420/1450392900/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Group Administrative Assistant (Space Tactics and Test Group)",
         "date": "2026-11-27",
         "id": "successfactors:1450416700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Group-Administrative-Assistant-%28Space-Tactics-and-Test-Group%29-MA-02420/1450416700/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "IT Risk Assessment Auditor -Special Programs",
         "date": "2026-11-27",
         "id": "successfactors:1450247000",
         "url": "https://careers.ll.mit.edu/job/Lexington-IT-Risk-Assessment-Auditor-Special-Programs-MA-02420/1450247000/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Information System Security Officer",
@@ -149786,24 +149874,21 @@
         "date": "2026-11-27",
         "id": "successfactors:1450306500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Microfabrication-Engineering-Co-Op%2C-August-2027-December-2027-%28Group-08-84%29-MA-02420/1450306500/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Information System Security Engineer",
         "date": "2026-11-27",
         "id": "successfactors:1450251800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Information-System-Security-Engineer-MA-02420/1450251800/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "\u2b50\ufe0f Microfabrication Industrial Engineering Co-Op, June 2027 - Dec 2027 (Group 08-84)",
         "date": "2026-11-27",
         "id": "successfactors:1450305200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Microfabrication-Industrial-Engineering-Co-Op%2C-June-2027-Dec-2027-%28Group-08-84%29-MA-02420/1450305200/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Tactical Autonomy (Group 10-03)",
@@ -149825,24 +149910,21 @@
         "date": "2026-11-27",
         "id": "successfactors:1439633800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, - RF, Radar, and Signal Processing (Group 10-07)",
         "date": "2026-11-27",
         "id": "successfactors:1439640600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-RF%2C-Radar%2C-and-Signal-Processing-%28Group-10-07%29-MA-02420/1439640600/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Graduate Intern 2027, Integrated Missile Defense Technology (Group 03-36)",
         "date": "2026-11-27",
         "id": "successfactors:1439751400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027%2C-Integrated-Missile-Defense-Technology-%28Group-03-36%29-MA-02420/1439751400/",
-        "location": "Lexington, MA",
-        "closed": "2026-12-09"
+        "location": "Lexington, MA"
       },
       {
         "title": "Machinist A",
@@ -150518,7 +150600,8 @@
         "date": "2026-12-07",
         "id": "successfactors:1456333500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Security-Officer-MA-02420/1456333500/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Associate Staff - Precision Fabrication",
@@ -150609,6 +150692,20 @@
         "date": "2026-12-09",
         "id": "successfactors:1457169300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-%28Space-Tactics-and-Test%29-MA-02420/1457169300/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Assistant Staff 1/2 - Quantum Science",
+        "date": "2026-12-09",
+        "id": "successfactors:1457200400",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Quantum-Science-MA-02420/1457200400/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Multi-Modal AI Researcher",
+        "date": "2026-12-09",
+        "id": "successfactors:1457221300",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Multi-Modal-AI-Researcher-MA-02420/1457221300/",
         "location": "Lexington, MA"
       }
     ],
@@ -152525,7 +152622,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8893687002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8893687002",
-        "location": "Bogot\u00e1, COL"
+        "location": "Bogot\u00e1, COL",
+        "closed": "2026-12-09"
       },
       {
         "title": "People Business Partner - Product and Engineering",
@@ -155349,7 +155447,8 @@
         "date": "2026-12-01",
         "id": "gem:am9icG9zdDrMyLhzs59vqC98XMfyDWhV",
         "url": "https://jobs.gem.com/ultra/am9icG9zdDrMyLhzs59vqC98XMfyDWhV",
-        "location": "Brooklyn"
+        "location": "Brooklyn",
+        "closed": "2026-12-09"
       },
       {
         "title": "Head of Marketing",
@@ -155613,14 +155712,16 @@
         "date": "2026-12-01",
         "id": "greenhouse:8209830",
         "url": "https://www.hubspot.com/careers/jobs/8209830?gh_jid=8209830",
-        "location": "Flex - Toronto, Canada"
+        "location": "Flex - Toronto, Canada",
+        "closed": "2026-12-09"
       },
       {
         "title": "BDR - Canada & University Graduates (AH-P) (P)",
         "date": "2026-12-01",
         "id": "greenhouse:8174449",
         "url": "https://www.hubspot.com/careers/jobs/8174449?gh_jid=8174449",
-        "location": "Remote - Ontario, Canada"
+        "location": "Remote - Ontario, Canada",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u30a4\u30f3\u30b5\u30a4\u30c9\u30bb\u30fc\u30eb\u30b9 / Business Development Rep (BDR)",
@@ -156554,10 +156655,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Unity": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Samsung": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -156566,13 +156663,9 @@
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Draper": {
+    "Razer": {
       "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
