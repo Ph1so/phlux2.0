@@ -9364,7 +9364,8 @@
         "date": "N/A",
         "id": "greenhouse:4297363009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4297363009",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Senior Autonomy Software Engineer, Mapping",
@@ -21370,6 +21371,13 @@
         "date": "2026-12-08",
         "id": "greenhouse:5290872007",
         "url": "https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007",
+        "location": "Southfield, MI"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, Supply Chain - Summer 2027",
+        "date": "2026-12-08",
+        "id": "greenhouse:5320727007",
+        "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007",
         "location": "Southfield, MI"
       }
     ],
@@ -54629,8 +54637,7 @@
         "date": "2026-11-17",
         "id": "google:137021523775890118",
         "url": "https://www.google.com/about/careers/applications/jobs/results/137021523775890118",
-        "location": "Mountain View, CA",
-        "closed": "2026-12-08"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Research Engineer, Gemini Agent Safety Post Training, DeepMind",
@@ -99386,6 +99393,13 @@
         "id": "ashby:033f4305-b6ba-4827-9463-46f736ebfb66",
         "url": "https://jobs.ashbyhq.com/openai/033f4305-b6ba-4827-9463-46f736ebfb66",
         "location": "San Francisco"
+      },
+      {
+        "title": "Partner Director, Capgemini AMER",
+        "date": "2026-12-08",
+        "id": "ashby:0f589a54-2a20-48ee-90ac-e89cd39606f4",
+        "url": "https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4",
+        "location": "San Francisco +1"
       }
     ],
     "John Deere": [
@@ -112247,6 +112261,13 @@
         "id": "greenhouse:5420994008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008",
         "location": "San Francisco, CA | New York City, NY; Seattle, WA"
+      },
+      {
+        "title": "Finance & Strategy, GTM AMER Sales",
+        "date": "2026-12-08",
+        "id": "greenhouse:5505693008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -134539,6 +134560,13 @@
         "id": "jibe:11689",
         "url": "https://careers.sig.com/jobs/11689",
         "location": "Bala Cynwyd (Greater Philadelphia), PA"
+      },
+      {
+        "title": "Trading Infrastructure Engineer",
+        "date": "2026-12-08",
+        "id": "jibe:11635",
+        "url": "https://careers.sig.com/jobs/11635",
+        "location": "Sydney, Australia"
       }
     ],
     "Adobe": [
@@ -156020,26 +156048,6 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Mosaic": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Bank of America": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
     "Snap": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -156047,10 +156055,6 @@
     "Rockwell Automation": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
     },
     "Unity": {
       "since": "2026-12-08",
@@ -156060,10 +156064,6 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
     },
-    "Visa": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
     "Sony": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
@@ -156072,13 +156072,9 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Zillow": {
+    "T-Mobile": {
       "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     }
   },
   "closures_untracked": {
