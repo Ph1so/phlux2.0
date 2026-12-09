@@ -648,7 +648,8 @@
         "date": "2026-11-24",
         "id": "workday:JR2029531",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
-        "location": "US, CA, Santa Clara"
+        "location": "US, CA, Santa Clara",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f AI and Quant DevTech Engineering Intern \u2013 Summer 2027",
@@ -1024,7 +1025,8 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -1588,8 +1590,7 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079448",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-08"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f UX Research: Intern Opportunities for University Students",
@@ -3146,7 +3147,8 @@
         "date": "2026-11-19",
         "id": "amazon:10502826",
         "url": "https://www.amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-09"
       },
       {
         "title": "Software Development Engineer, Emerging Markets Outbound Tech",
@@ -10312,7 +10314,8 @@
         "title": "\u2b50\ufe0f MS0254: Internship - Decentralized Data Assimilation for Large Scale Systems",
         "date": "N/A",
         "id": "html:https://www.merl.com/employment/internship-openings#MS0254",
-        "url": "https://www.merl.com/employment/internship-openings#MS0254"
+        "url": "https://www.merl.com/employment/internship-openings#MS0254",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f MS0326: Internship - Scalable Numerical Solvers for Systems of Learned Dynamical Components",
@@ -10451,7 +10454,8 @@
         "title": "\u2b50\ufe0f SA0340: Internship - Audio data collection and acoustic measurement",
         "date": "2026-10-23",
         "id": "html:https://www.merl.com/employment/internship-openings#SA0340",
-        "url": "https://www.merl.com/employment/internship-openings#SA0340"
+        "url": "https://www.merl.com/employment/internship-openings#SA0340",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f CV0333: Internship - Anomaly Localization for Industrial Inspection",
@@ -10578,7 +10582,8 @@
         "title": "\u2b50\ufe0f OR0362: Internship - Robot Learning",
         "date": "2026-11-20",
         "id": "html:https://www.merl.com/employment/internship-openings#OR0362",
-        "url": "https://www.merl.com/employment/internship-openings#OR0362"
+        "url": "https://www.merl.com/employment/internship-openings#OR0362",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f OR0364: Internship - Vision-Language-Action Policies for Real-World Robotic Manipulation",
@@ -14053,6 +14058,13 @@
         "id": "greyorange:1212705",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-engineer-rdc-bengaluru-2026120213594234",
         "location": "Gurugram, Haryana, India"
+      },
+      {
+        "title": "Staff Engineer/Principal Engineer",
+        "date": "2026-12-09",
+        "id": "greyorange:1197607",
+        "url": "https://careers.greyorange.com/greyorange/jobview/staff-engineer-gurugram-hq-2026110215073980",
+        "location": "Gurugram - HQ"
       }
     ],
     "General Motors": [
@@ -32567,7 +32579,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:6222326004",
         "url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/6222326004?gh_jid=6222326004",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Robotics Automation Engineer",
@@ -32630,7 +32643,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:6272438004",
         "url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/6272438004?gh_jid=6272438004",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-09"
       },
       {
         "title": "Forward Deployed Robotics Application Engineer",
@@ -42313,7 +42327,8 @@
         "date": "N/A",
         "id": "ashby:b7a02d6d-5a79-4423-b9ca-ae779433688c",
         "url": "https://jobs.ashbyhq.com/shield/b7a02d6d-5a79-4423-b9ca-ae779433688c",
-        "location": "Bangalore, India"
+        "location": "Bangalore, India",
+        "closed": "2026-12-09"
       },
       {
         "title": "Associate Systems Administrator",
@@ -47880,14 +47895,16 @@
         "date": "N/A",
         "id": "ashby:d71792af-63bd-49d9-a52a-d3500847b332",
         "url": "https://jobs.ashbyhq.com/applied/d71792af-63bd-49d9-a52a-d3500847b332",
-        "location": "Seoul"
+        "location": "Seoul",
+        "closed": "2026-12-09"
       },
       {
         "title": "Software Engineer - Multi-Agent UAV Autonomy (Defense)",
         "date": "N/A",
         "id": "ashby:ba0f8faa-3d34-4839-b26a-7937842f4621",
         "url": "https://jobs.ashbyhq.com/applied/ba0f8faa-3d34-4839-b26a-7937842f4621",
-        "location": "Seoul"
+        "location": "Seoul",
+        "closed": "2026-12-09"
       },
       {
         "title": "Software Engineer - Physical AI",
@@ -48737,8 +48754,7 @@
         "date": "N/A",
         "id": "ashby:4cee3e2f-3fec-42fd-a700-d570798d815a",
         "url": "https://jobs.ashbyhq.com/applied/4cee3e2f-3fec-42fd-a700-d570798d815a",
-        "location": "Bangalore",
-        "closed": "2026-12-08"
+        "location": "Bangalore"
       },
       {
         "title": "Firmware Validation Engineer",
@@ -49710,7 +49726,8 @@
         "date": "2026-10-23",
         "id": "ashby:83e5108e-049d-4c3d-81fa-a1e67cb475d0",
         "url": "https://jobs.ashbyhq.com/applied/83e5108e-049d-4c3d-81fa-a1e67cb475d0",
-        "location": "Tokyo"
+        "location": "Tokyo",
+        "closed": "2026-12-09"
       },
       {
         "title": "Sr. People Operations Generalist",
@@ -49738,7 +49755,8 @@
         "date": "2026-10-27",
         "id": "ashby:20ca8365-8984-4816-afdf-c5a7dde1a7f7",
         "url": "https://jobs.ashbyhq.com/applied/20ca8365-8984-4816-afdf-c5a7dde1a7f7",
-        "location": "Tokyo"
+        "location": "Tokyo",
+        "closed": "2026-12-09"
       },
       {
         "title": "Software Integration Engineer - Middle East",
@@ -55011,6 +55029,27 @@
         "id": "google:140949601006822086",
         "url": "https://www.google.com/about/careers/applications/jobs/results/140949601006822086",
         "location": "New York, NY +2"
+      },
+      {
+        "title": "Senior Developer Relations Engineer, DeepMind",
+        "date": "2026-12-09",
+        "id": "google:131680099509379782",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/131680099509379782",
+        "location": "Mountain View, CA +1"
+      },
+      {
+        "title": "Senior Staff Software Engineering Manager, Threat Intelligence, DeepMind",
+        "date": "2026-12-09",
+        "id": "google:80858473050317510",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/80858473050317510",
+        "location": "Mountain View, CA +1"
+      },
+      {
+        "title": "Marketing Manager II, DeepMind",
+        "date": "2026-12-09",
+        "id": "google:75998631655547590",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/75998631655547590",
+        "location": "New York, NY +1"
       }
     ],
     "Wing": [
@@ -90336,7 +90375,8 @@
         "date": "2026-12-02",
         "id": "workday:R10262873",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873",
-        "location": "United States-California-San Diego"
+        "location": "United States-California-San Diego",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Test Engineer Intern - Sykesville MD",
@@ -90374,7 +90414,8 @@
         "date": "2026-12-04",
         "id": "workday:R10263069",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-PC-Network-Support-Tech-Intern---Roy-UT_R10263069",
-        "location": "United States-Utah-Roy"
+        "location": "United States-Utah-Roy",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Test Engineer Intern - Rolling Meadows IL",
@@ -99408,6 +99449,13 @@
         "id": "ashby:0f589a54-2a20-48ee-90ac-e89cd39606f4",
         "url": "https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Research Recruiter",
+        "date": "2026-12-09",
+        "id": "ashby:dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
+        "url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -100042,11 +100090,13 @@
       },
       {
         "title": "Reinforcement Learning Researcher | Learned-Policy Group",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-09"
       },
       {
         "title": "Reinforcement Learning Researcher | Learned-Policy Group",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior AI Algorithm Engineer - Vision Localization Group",
@@ -100445,8 +100495,7 @@
         "date": "2026-10-22",
         "id": "lever:2a817378-710e-43df-929b-a53ce94f1daa",
         "url": "https://jobs.eu.lever.co/mobileye/2a817378-710e-43df-929b-a53ce94f1daa",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-11-25"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "C++ Software Engineer - Tools Team",
@@ -100534,7 +100583,8 @@
         "date": "2026-10-22",
         "id": "lever:b571e504-4e18-4de1-a12f-eaac1392bf8f",
         "url": "https://jobs.eu.lever.co/mobileye/b571e504-4e18-4de1-a12f-eaac1392bf8f",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-09"
       },
       {
         "title": "Python Data Solutions Specialist-Temporary Position",
@@ -100712,7 +100762,8 @@
         "date": "2026-10-22",
         "id": "lever:80b92ef7-f2ba-4f92-a029-0731987e95ba",
         "url": "https://jobs.eu.lever.co/mobileye/80b92ef7-f2ba-4f92-a029-0731987e95ba",
-        "location": "Shanghai, China"
+        "location": "Shanghai, China",
+        "closed": "2026-12-09"
       },
       {
         "title": "System Engineer",
@@ -100809,8 +100860,7 @@
         "date": "2026-10-25",
         "id": "lever:0d17f0b5-29db-4e7e-8688-08f69d91ad0f",
         "url": "https://jobs.eu.lever.co/mobileye/0d17f0b5-29db-4e7e-8688-08f69d91ad0f",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-11-29"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "Senior Release Manager",
@@ -101043,7 +101093,8 @@
         "date": "2026-11-02",
         "id": "lever:fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
         "url": "https://jobs.eu.lever.co/mobileye/fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-09"
       },
       {
         "title": "Deep Learning Algorithm Developer - Ground Truth",
@@ -101326,8 +101377,7 @@
         "date": "2026-11-15",
         "id": "lever:d1b15808-b89c-4b61-b329-438963133015",
         "url": "https://jobs.eu.lever.co/mobileye/d1b15808-b89c-4b61-b329-438963133015",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-11-29"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "System Integration and Testing Expert (m/w/d)",
@@ -101509,8 +101559,7 @@
         "date": "2026-11-22",
         "id": "lever:d32309a5-c166-4289-ba2b-1a23c07f1b9c",
         "url": "https://jobs.eu.lever.co/mobileye/d32309a5-c166-4289-ba2b-1a23c07f1b9c",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-12-06"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "Technical Product Manager - AI & Algorithms",
@@ -101630,7 +101679,8 @@
         "date": "2026-11-29",
         "id": "lever:11c86fe6-fadd-4511-a7bd-3d71c5ef317a",
         "url": "https://jobs.eu.lever.co/mobileye/11c86fe6-fadd-4511-a7bd-3d71c5ef317a",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-09"
       },
       {
         "title": "Experienced Python Infrastructure Developer - Farm Infrastructure",
@@ -101712,8 +101762,7 @@
         "date": "2026-12-02",
         "id": "lever:06289ebe-d521-4dcd-81a8-a1b388367ecd",
         "url": "https://jobs.eu.lever.co/mobileye/06289ebe-d521-4dcd-81a8-a1b388367ecd",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-12-06"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "Linux System Administrator",
@@ -101802,6 +101851,20 @@
         "id": "lever:fec448b2-aa0a-47c3-ab5d-69f039d5839c",
         "url": "https://jobs.eu.lever.co/mobileye/fec448b2-aa0a-47c3-ab5d-69f039d5839c",
         "location": "Haifa, Israel"
+      },
+      {
+        "title": "Reinforcement Learning Researcher (RL)",
+        "date": "2026-12-09",
+        "id": "lever:c980d794-a1c8-41c3-ae2c-730e1260831e",
+        "url": "https://jobs.eu.lever.co/mobileye/c980d794-a1c8-41c3-ae2c-730e1260831e",
+        "location": "Ramat Gan, Israel"
+      },
+      {
+        "title": "Senior Information Systems Engineer",
+        "date": "2026-12-09",
+        "id": "lever:77fd426c-ce10-4ac5-a2ad-7c8714d1e70e",
+        "url": "https://jobs.eu.lever.co/mobileye/77fd426c-ce10-4ac5-a2ad-7c8714d1e70e",
+        "location": "Tel-Aviv, Israel"
       }
     ],
     "Dusty Robotics": [
@@ -103528,7 +103591,8 @@
         "date": "2026-11-23",
         "id": "eightfold:996477890799",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477890799",
-        "location": "Owego, NY"
+        "location": "Owego, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Post Grad Student - Technical Intern",
@@ -103566,7 +103630,8 @@
         "date": "2026-11-23",
         "id": "eightfold:996477675469",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477675469",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Digital Signal Processing Spring Internship",
@@ -119768,7 +119833,8 @@
         "date": "2026-12-08",
         "id": "workday:JR0288879",
         "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-12-09"
       }
     ],
     "LinkedIn": [
@@ -122152,14 +122218,16 @@
         "date": "2026-11-24",
         "id": "ibm:142035",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=142035",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-09"
       },
       {
         "title": "IT Lab Technician Apprentice - Power Card",
         "date": "2026-11-27",
         "id": "ibm:146299",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=146299",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Software Developer Intern (IBM Enterprise AI & Infrastructure) - Poughkeepsie - 2027",
@@ -123248,7 +123316,8 @@
         "date": "N/A",
         "id": "phenom:2024804",
         "url": "https://careers.cisco.com/global/en/job/2024804/Strategy-and-Planning-Manager-MBA-Intern-United-States",
-        "location": "San Francisco, CA +4"
+        "location": "San Francisco, CA +4",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Amplify Marketing Specialist I (Intern) - United States",
@@ -123586,7 +123655,8 @@
         "date": "2026-12-03",
         "id": "workday:JR-0110237",
         "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Ireland-Dublin/Business-Development-Representative--South-African-Market_JR-0110237",
-        "location": "Ireland, Dublin"
+        "location": "Ireland, Dublin",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Workday Intern Cohort 2026 (US)",
@@ -123595,6 +123665,20 @@
         "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Workday-Intern-Cohort-2026--US-_JR-0109200",
         "location": "2 Locations",
         "closed": "2026-12-06"
+      },
+      {
+        "title": "\u2b50\ufe0f Functional Analyst Intern",
+        "date": "2026-12-09",
+        "id": "workday:JR-0111919",
+        "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Functional-Analyst-Intern_JR-0111919",
+        "location": "USA, CA, Pleasanton"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Analyst Intern",
+        "date": "2026-12-09",
+        "id": "workday:JR-0111918",
+        "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Technical-Analyst-Intern_JR-0111918",
+        "location": "USA, CA, Pleasanton"
       }
     ],
     "Stripe": [
@@ -124878,6 +124962,13 @@
         "id": "ashby:9635da1d-2fb1-4738-818c-89d4d472dd15",
         "url": "https://jobs.ashbyhq.com/cohere/9635da1d-2fb1-4738-818c-89d4d472dd15",
         "location": "Toronto +2"
+      },
+      {
+        "title": "Account Executive",
+        "date": "2026-12-09",
+        "id": "ashby:675d8ff0-f43d-46b1-8494-4387f7fbe193",
+        "url": "https://jobs.ashbyhq.com/cohere/675d8ff0-f43d-46b1-8494-4387f7fbe193",
+        "location": "Singapore"
       }
     ],
     "Ramp": [
@@ -125762,7 +125853,8 @@
         "date": "N/A",
         "id": "bytedance:7667934169444485429",
         "url": "https://lifeattiktok.com/search/7667934169444485429",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f AI Infrastructure Engineer Intern (Algorithm Infrastructure) - 2027 Start (PhD)",
@@ -128725,7 +128817,8 @@
         "date": "2026-11-13",
         "id": "bytedance:7703925583541979445",
         "url": "https://lifeattiktok.com/search/7703925583541979445",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Client Security & Data Foundation Machine Learning Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)",
@@ -132480,7 +132573,8 @@
         "date": "N/A",
         "id": "jibe:11678",
         "url": "https://careers.sig.com/jobs/11678",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-12-09"
       },
       {
         "title": "Stock Loan / Equity Finance Operations Analyst",
@@ -134591,6 +134685,13 @@
         "id": "jibe:11635",
         "url": "https://careers.sig.com/jobs/11635",
         "location": "Sydney, Australia"
+      },
+      {
+        "title": "Technical Program Management Lead",
+        "date": "2026-12-09",
+        "id": "jibe:15347",
+        "url": "https://careers.sig.com/jobs/15347",
+        "location": "Dublin, Ireland"
       }
     ],
     "Adobe": [
@@ -136182,14 +136283,16 @@
         "date": "2026-12-04",
         "id": "eightfold:563602814053047",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602814053047",
-        "location": "Maple Grove, MN"
+        "location": "Maple Grove, MN",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern",
         "date": "2026-12-08",
         "id": "eightfold:563602813542891",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2026-12-09"
       }
     ],
     "Cloudflare": [
@@ -137239,21 +137342,24 @@
         "date": "2026-12-01",
         "id": "workday:REF091147W-1",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/AML---Transaction-Monitoring--MBA-Intern---Summer-2027_REF091147W-1",
-        "location": "US - Foster City, CA"
+        "location": "US - Foster City, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Corporate Strategy MBA Intern - Summer 2027",
         "date": "2026-12-01",
         "id": "workday:REF091130W-1",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W-1",
-        "location": "US - San Francisco, CA"
+        "location": "US - San Francisco, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Finance MBA Intern - Summer 2027",
         "date": "2026-12-01",
         "id": "workday:REF090972W-1",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/San-Francisco-CA/Finance-MBA-Intern---Summer-2027_REF090972W-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Cryptocurrency Compliance, MBA Intern - Summer 2027",
@@ -137268,7 +137374,8 @@
         "date": "2026-12-01",
         "id": "workday:REF091143W-1",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Visa Implementation Services Summer Intern",
@@ -138537,7 +138644,8 @@
         "date": "2026-12-02",
         "id": "workday:R-1104467",
         "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Washington-District-of-Columbia/Verizon-Public-Policy--FCBA-Summer-2027-Internship_R-1104467",
-        "location": "Washington, District of Columbia"
+        "location": "Washington, District of Columbia",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Verizon Legal: 1L Legal Summer 2027 Internship",
@@ -140258,8 +140366,7 @@
         "date": "2026-11-16",
         "id": "workday:JR2026008030",
         "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Shenzhen/Software-Testing-Intern_JR2026008030",
-        "location": "Shenzhen",
-        "closed": "2026-12-02"
+        "location": "Shenzhen"
       },
       {
         "title": "\u2b50\ufe0f Manual Software Testing Intern",
@@ -140366,6 +140473,13 @@
         "id": "workday:JR2026008143",
         "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Shah-Alam/Business-Product-Intern_JR2026008143",
         "location": "Shah Alam"
+      },
+      {
+        "title": "\u2b50\ufe0f Business Development Intern",
+        "date": "2026-12-09",
+        "id": "workday:JR2026008059",
+        "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Shenzhen/Business-Development-Intern_JR2026008059",
+        "location": "Shenzhen"
       }
     ],
     "Docusign": [
@@ -142607,7 +142721,8 @@
         "date": "2026-12-01",
         "id": "talentbrew:104054159632",
         "url": "https://jobs.boeing.com/job/ottawa/engineering-intern/185/104054159632",
-        "location": "Ottawa, Canada"
+        "location": "Ottawa, Canada",
+        "closed": "2026-12-09"
       }
     ],
     "Mosaic": [
@@ -144247,6 +144362,13 @@
         "id": "jpmc:210812061",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210812061",
         "location": "Columbus, OH"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Quantitative Research \u2013 Markets \u2013 Summer Internship - Analyst \u2013 United States",
+        "date": "2026-12-09",
+        "id": "jpmc:210774038",
+        "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210774038",
+        "location": "New York, NY"
       }
     ],
     "Blue River Technology": [
@@ -145457,7 +145579,8 @@
         "date": "N/A",
         "id": "pinpoint:604530",
         "url": "https://impulsespace.pinpointhq.com/en/postings/bd865ecf-a264-4fff-812d-65a9abc86a96",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Manager, Composites Manufacturing",
@@ -155703,8 +155826,8 @@
       "message_id": "<179674148584.2542.14037052581308489969@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-08",
-      "message_id": "<179673100365.2303.9911009911389367519@phlux>"
+      "date": "2026-12-09",
+      "message_id": "<179681595441.2310.9720529404695209565@phlux>"
     }
   },
   "pending_closures": {
@@ -155725,322 +155848,332 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Spotify": {
+      "since": "2026-12-09T06:13-05:00",
+      "keys": [
+        "lever:2fa4af32-a782-4a77-b510-206ccf12f8b1",
+        "lever:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+        "lever:a7434f24-4a92-4771-9a5e-82d3f73da02f",
+        "lever:c71bde83-3569-4602-95ef-8bd438f24e56",
+        "lever:e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304"
+      ]
     }
   },
   "checked": {
-    "Google": "2026-12-08",
-    "Meta": "2026-12-08",
-    "Nvidia": "2026-12-08",
+    "Google": "2026-12-09",
+    "Meta": "2026-12-09",
+    "Nvidia": "2026-12-09",
     "AWS": "2026-12-02",
-    "Amazon": "2026-12-08",
-    "Netflix": "2026-12-08",
-    "Autodesk": "2026-12-08",
-    "Apple": "2026-12-08",
-    "Optiver": "2026-12-08",
+    "Amazon": "2026-12-09",
+    "Netflix": "2026-12-09",
+    "Autodesk": "2026-12-09",
+    "Apple": "2026-12-09",
+    "Optiver": "2026-12-09",
     "Citadel": "2026-11-12",
-    "Blue Origin": "2026-12-08",
-    "Hudson River Trading": "2026-12-08",
-    "Riot Games": "2026-12-08",
-    "DE Shaws": "2026-12-08",
-    "Doordash": "2026-12-08",
+    "Blue Origin": "2026-12-09",
+    "Hudson River Trading": "2026-12-09",
+    "Riot Games": "2026-12-09",
+    "DE Shaws": "2026-12-09",
+    "Doordash": "2026-12-09",
     "Amazon Robotics": "2026-12-02",
-    "Rivian": "2026-12-08",
-    "Roblox": "2026-12-08",
-    "Jane Street": "2026-12-08",
-    "SpaceX": "2026-12-08",
-    "Neuralink": "2026-12-08",
-    "Zipline": "2026-12-08",
-    "Boston Dynamics": "2026-12-08",
-    "Scale AI": "2026-12-08",
-    "Relativity": "2026-12-08",
-    "Palantir": "2026-12-08",
-    "Skydio": "2026-12-08",
-    "Kodiak Robotics": "2026-12-08",
-    "XPENG": "2026-12-08",
-    "C3": "2026-12-08",
-    "Toyota Research Insitute": "2026-12-08",
-    "Qualcomm": "2026-12-08",
-    "Mitsubishi Electric Research Laboratories": "2026-12-08",
-    "Mujin": "2026-12-08",
-    "Microsoft": "2026-12-08",
-    "Intuitive Surgical": "2026-12-08",
-    "Onward Robotics": "2026-12-08",
-    "Agility Robotics": "2026-12-08",
-    "iRobot": "2026-12-08",
-    "Honda Research Insitute": "2026-12-08",
-    "Brightpick": "2026-12-08",
-    "Locus Robotics": "2026-12-08",
-    "Path Robotics": "2026-12-08",
-    "GrayMatter Robotics": "2026-12-08",
-    "Chef Robotics": "2026-12-08",
-    "Cobot": "2026-12-08",
-    "Ambi Robotics": "2026-12-08",
-    "Apptronik": "2026-12-08",
-    "Figure AI": "2026-12-08",
-    "1x": "2026-12-08",
-    "Sanctuary AI": "2026-12-08",
-    "Motional": "2026-12-08",
-    "Lucid Motors": "2026-12-08",
-    "Titan Robotics": "2026-12-08",
-    "Near Earth Autonomy": "2026-12-08",
-    "Skild AI": "2026-12-08",
-    "Aurora Innovation": "2026-12-08",
-    "Tensor Auto": "2026-12-08",
-    "Avride": "2026-12-08",
-    "May Mobility": "2026-12-08",
-    "Beep": "2026-12-08",
-    "Zoox": "2026-12-08",
-    "Pony.ai": "2026-12-08",
-    "Nuro": "2026-12-08",
-    "Lila Sciences": "2026-12-08",
-    "Serve Robotics": "2026-12-08",
-    "Bosch": "2026-12-08",
-    "Anduril": "2026-12-08",
-    "Aeva": "2026-12-08",
-    "Forterra": "2026-12-08",
-    "Intrinsic": "2026-12-08",
-    "Gecko Robotics": "2026-12-08",
-    "Robotics and AI Insitute": "2026-12-08",
-    "Sunday": "2026-12-08",
-    "Machina Labs": "2026-12-08",
-    "Matic Robots": "2026-12-08",
-    "GreyOrange": "2026-12-08",
-    "ScoutAI": "2026-12-08",
-    "AeroVect": "2026-12-08",
-    "Gather AI": "2026-12-08",
-    "Carbon Robotics": "2026-12-08",
-    "Pickle Robot": "2026-12-08",
-    "Scythe Robotics": "2026-12-08",
-    "Futurewei Technologies": "2026-12-08",
-    "Diligent Robotics": "2026-12-08",
-    "Phantom AI": "2026-12-08",
-    "Neros Technologies": "2026-12-08",
-    "Swarm Aero": "2026-12-08",
-    "Wayve": "2026-12-08",
-    "Shield AI": "2026-12-08",
-    "DeepMind": "2026-12-08",
-    "Waymo": "2026-12-08",
-    "Bedrock Robotics": "2026-12-08",
-    "Applied Intuition": "2026-12-08",
-    "FieldAI": "2026-12-08",
-    "Humanoid": "2026-12-08",
-    "World Labs": "2026-12-08",
+    "Rivian": "2026-12-09",
+    "Roblox": "2026-12-09",
+    "Jane Street": "2026-12-09",
+    "SpaceX": "2026-12-09",
+    "Neuralink": "2026-12-09",
+    "Zipline": "2026-12-09",
+    "Boston Dynamics": "2026-12-09",
+    "Scale AI": "2026-12-09",
+    "Relativity": "2026-12-09",
+    "Palantir": "2026-12-09",
+    "Skydio": "2026-12-09",
+    "Kodiak Robotics": "2026-12-09",
+    "XPENG": "2026-12-09",
+    "C3": "2026-12-09",
+    "Toyota Research Insitute": "2026-12-09",
+    "Qualcomm": "2026-12-09",
+    "Mitsubishi Electric Research Laboratories": "2026-12-09",
+    "Mujin": "2026-12-09",
+    "Microsoft": "2026-12-09",
+    "Intuitive Surgical": "2026-12-09",
+    "Onward Robotics": "2026-12-09",
+    "Agility Robotics": "2026-12-09",
+    "iRobot": "2026-12-09",
+    "Honda Research Insitute": "2026-12-09",
+    "Brightpick": "2026-12-09",
+    "Locus Robotics": "2026-12-09",
+    "Path Robotics": "2026-12-09",
+    "GrayMatter Robotics": "2026-12-09",
+    "Chef Robotics": "2026-12-09",
+    "Cobot": "2026-12-09",
+    "Ambi Robotics": "2026-12-09",
+    "Apptronik": "2026-12-09",
+    "Figure AI": "2026-12-09",
+    "1x": "2026-12-09",
+    "Sanctuary AI": "2026-12-09",
+    "Motional": "2026-12-09",
+    "Lucid Motors": "2026-12-09",
+    "Titan Robotics": "2026-12-09",
+    "Near Earth Autonomy": "2026-12-09",
+    "Skild AI": "2026-12-09",
+    "Aurora Innovation": "2026-12-09",
+    "Tensor Auto": "2026-12-09",
+    "Avride": "2026-12-09",
+    "May Mobility": "2026-12-09",
+    "Beep": "2026-12-09",
+    "Zoox": "2026-12-09",
+    "Pony.ai": "2026-12-09",
+    "Nuro": "2026-12-09",
+    "Lila Sciences": "2026-12-09",
+    "Serve Robotics": "2026-12-09",
+    "Bosch": "2026-12-09",
+    "Anduril": "2026-12-09",
+    "Aeva": "2026-12-09",
+    "Forterra": "2026-12-09",
+    "Intrinsic": "2026-12-09",
+    "Gecko Robotics": "2026-12-09",
+    "Robotics and AI Insitute": "2026-12-09",
+    "Sunday": "2026-12-09",
+    "Machina Labs": "2026-12-09",
+    "Matic Robots": "2026-12-09",
+    "GreyOrange": "2026-12-09",
+    "ScoutAI": "2026-12-09",
+    "AeroVect": "2026-12-09",
+    "Gather AI": "2026-12-09",
+    "Carbon Robotics": "2026-12-09",
+    "Pickle Robot": "2026-12-09",
+    "Scythe Robotics": "2026-12-09",
+    "Futurewei Technologies": "2026-12-09",
+    "Diligent Robotics": "2026-12-09",
+    "Phantom AI": "2026-12-09",
+    "Neros Technologies": "2026-12-09",
+    "Swarm Aero": "2026-12-09",
+    "Wayve": "2026-12-09",
+    "Shield AI": "2026-12-09",
+    "DeepMind": "2026-12-09",
+    "Waymo": "2026-12-09",
+    "Bedrock Robotics": "2026-12-09",
+    "Applied Intuition": "2026-12-09",
+    "FieldAI": "2026-12-09",
+    "Humanoid": "2026-12-09",
+    "World Labs": "2026-12-09",
     "General Motors": "2026-12-08",
-    "Niantic Spatial": "2026-12-08",
-    "Wing": "2026-12-08",
-    "Physical Intelligence": "2026-12-08",
-    "The Bot Company": "2026-12-08",
-    "Dyna Robotics": "2026-12-08",
-    "Nimble Robotics": "2026-12-08",
-    "Standard Bots": "2026-12-08",
-    "Dexterity": "2026-12-08",
-    "Formic": "2026-12-08",
-    "Bright Machines": "2026-12-08",
-    "Stack AV": "2026-12-08",
-    "Torc Robotics": "2026-12-08",
-    "Saronic": "2026-12-08",
-    "Reliable Robotics": "2026-12-08",
-    "Built Robotics": "2026-12-08",
-    "Coco Robotics": "2026-12-08",
-    "Mytra": "2026-12-08",
-    "Waabi": "2026-12-08",
-    "Overland AI": "2026-12-08",
-    "Plus One Robotics": "2026-12-08",
-    "Persona AI": "2026-12-08",
-    "Ghost Robotics": "2026-12-08",
-    "PlusAI": "2026-12-08",
-    "Miso Robotics": "2026-12-08",
-    "Gatik": "2026-12-08",
-    "Humble Robotics": "2026-12-08",
-    "Rhoda AI": "2026-12-08",
-    "Walden Robotics": "2026-12-08",
-    "Symbotic": "2026-12-08",
-    "Generalist AI": "2026-12-08",
-    "Genesis AI": "2026-12-08",
-    "Mind Robotics": "2026-12-08",
-    "Woven by Toyota": "2026-12-08",
-    "OpenAI": "2026-12-08",
-    "Ocado": "2026-12-08",
-    "Caterpillar": "2026-12-08",
-    "Joby Aviation": "2026-12-08",
-    "Mobileye": "2026-12-08",
-    "Neura Robotics": "2026-12-08",
-    "Dusty Robotics": "2026-12-08",
-    "Vecna Robotics": "2026-12-08",
-    "Realtime Robotics": "2026-12-08",
-    "John Deere": "2026-12-08",
-    "Anthropic": "2026-12-08",
-    "Thinking Machines Lab": "2026-12-08",
-    "Bot Auto": "2026-12-08",
-    "Slate Auto": "2026-12-08",
-    "Ford": "2026-12-08",
-    "Mundane": "2026-12-08",
-    "Uber": "2026-12-08",
+    "Niantic Spatial": "2026-12-09",
+    "Wing": "2026-12-09",
+    "Physical Intelligence": "2026-12-09",
+    "The Bot Company": "2026-12-09",
+    "Dyna Robotics": "2026-12-09",
+    "Nimble Robotics": "2026-12-09",
+    "Standard Bots": "2026-12-09",
+    "Dexterity": "2026-12-09",
+    "Formic": "2026-12-09",
+    "Bright Machines": "2026-12-09",
+    "Stack AV": "2026-12-09",
+    "Torc Robotics": "2026-12-09",
+    "Saronic": "2026-12-09",
+    "Reliable Robotics": "2026-12-09",
+    "Built Robotics": "2026-12-09",
+    "Coco Robotics": "2026-12-09",
+    "Mytra": "2026-12-09",
+    "Waabi": "2026-12-09",
+    "Overland AI": "2026-12-09",
+    "Plus One Robotics": "2026-12-09",
+    "Persona AI": "2026-12-09",
+    "Ghost Robotics": "2026-12-09",
+    "PlusAI": "2026-12-09",
+    "Miso Robotics": "2026-12-09",
+    "Gatik": "2026-12-09",
+    "Humble Robotics": "2026-12-09",
+    "Rhoda AI": "2026-12-09",
+    "Walden Robotics": "2026-12-09",
+    "Symbotic": "2026-12-09",
+    "Generalist AI": "2026-12-09",
+    "Genesis AI": "2026-12-09",
+    "Mind Robotics": "2026-12-09",
+    "Woven by Toyota": "2026-12-09",
+    "OpenAI": "2026-12-09",
+    "Ocado": "2026-12-09",
+    "Caterpillar": "2026-12-09",
+    "Joby Aviation": "2026-12-09",
+    "Mobileye": "2026-12-09",
+    "Neura Robotics": "2026-12-09",
+    "Dusty Robotics": "2026-12-09",
+    "Vecna Robotics": "2026-12-09",
+    "Realtime Robotics": "2026-12-09",
+    "John Deere": "2026-12-09",
+    "Anthropic": "2026-12-09",
+    "Thinking Machines Lab": "2026-12-09",
+    "Bot Auto": "2026-12-09",
+    "Slate Auto": "2026-12-09",
+    "Ford": "2026-12-09",
+    "Mundane": "2026-12-09",
+    "Uber": "2026-12-09",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-08",
-    "Beyond Reach Labs": "2026-12-08",
-    "Relling": "2026-12-08",
-    "Icarus": "2026-12-08",
-    "Pyka": "2026-12-08",
-    "Tuesday Labs": "2026-12-08",
-    "Weave Robotics": "2026-12-08",
-    "Boost Robotics": "2026-12-08",
-    "Oshkosh": "2026-12-08",
-    "General Robotics": "2026-12-08",
-    "Eka Robotics": "2026-12-08",
-    "Bonsai Robotics": "2026-12-08",
-    "Welch's": "2026-12-08",
-    "ispace": "2026-12-08",
-    "Pinterest": "2026-12-08",
-    "Intel": "2026-12-08",
+    "Tesla": "2026-12-09",
+    "Beyond Reach Labs": "2026-12-09",
+    "Relling": "2026-12-09",
+    "Icarus": "2026-12-09",
+    "Pyka": "2026-12-09",
+    "Tuesday Labs": "2026-12-09",
+    "Weave Robotics": "2026-12-09",
+    "Boost Robotics": "2026-12-09",
+    "Oshkosh": "2026-12-09",
+    "General Robotics": "2026-12-09",
+    "Eka Robotics": "2026-12-09",
+    "Bonsai Robotics": "2026-12-09",
+    "Welch's": "2026-12-09",
+    "ispace": "2026-12-09",
+    "Pinterest": "2026-12-09",
+    "Intel": "2026-12-09",
     "LinkedIn": "2026-12-08",
-    "Liberty Mutual": "2026-12-08",
-    "Salesforce": "2026-12-08",
-    "PayPal": "2026-12-08",
-    "IBM": "2026-12-08",
-    "Bank of America": "2026-12-08",
-    "Airbnb": "2026-12-08",
-    "Spotify": "2026-12-08",
-    "Morgan Stanley": "2026-12-08",
-    "Cisco": "2026-12-08",
-    "TwoSigma": "2026-12-08",
-    "Snap": "2026-12-08",
-    "Workday": "2026-12-08",
-    "Stripe": "2026-12-08",
-    "Cohere": "2026-12-08",
-    "Ramp": "2026-12-08",
-    "Slack": "2026-12-08",
-    "Datadog": "2026-12-08",
-    "Atlassian": "2026-12-08",
-    "Splunk": "2026-12-08",
-    "TikTok": "2026-12-08",
-    "MongoDB": "2026-12-08",
-    "Robinhood": "2026-12-08",
-    "Intuit": "2026-12-08",
-    "Nokia": "2026-12-08",
-    "Expedia": "2026-12-08",
-    "EA": "2026-12-08",
-    "Dassault Systems": "2026-12-08",
-    "Asana": "2026-12-08",
-    "Grammarly": "2026-12-08",
-    "ByteDance": "2026-12-08",
-    "Oracle": "2026-12-08",
-    "Susquehanna": "2026-12-08",
-    "Adobe": "2026-12-08",
-    "Databricks": "2026-12-08",
-    "Rockwell Automation": "2026-12-08",
-    "Siemens": "2026-12-08",
-    "TSMC": "2026-12-08",
-    "Boston Scientific": "2026-12-08",
-    "Cloudflare": "2026-12-08",
-    "Scheider Electric": "2026-12-08",
-    "Roku": "2026-12-08",
-    "Deloitte": "2026-12-08",
-    "Verkada": "2026-12-08",
-    "RedHat": "2026-12-08",
-    "Capital One": "2026-12-08",
-    "Twitch": "2026-12-08",
-    "Visa": "2026-12-08",
-    "Replit": "2026-12-08",
-    "Github": "2026-12-08",
-    "Epic Games": "2026-12-08",
-    "Vercel": "2026-12-08",
-    "Notion": "2026-12-08",
-    "Hugging Face": "2026-12-08",
-    "Genesis Therapeutics": "2026-12-08",
-    "Verizon": "2026-12-08",
-    "Coinbase": "2026-12-08",
-    "Disney": "2026-12-08",
-    "Goldman Sachs": "2026-12-08",
-    "Beli": "2026-12-08",
-    "Duolingo": "2026-12-08",
-    "Leidos": "2026-12-08",
-    "Radix Trading": "2026-12-08",
-    "Razer": "2026-12-08",
-    "Docusign": "2026-12-08",
-    "Sentry": "2026-12-08",
-    "Tencent": "2026-12-08",
-    "Point72": "2026-12-08",
-    "Sony": "2026-12-08",
-    "Comcast": "2026-12-08",
-    "HP": "2026-12-08",
-    "UKG": "2026-12-08",
-    "Target": "2026-12-08",
-    "DRW": "2026-12-08",
-    "Amentum": "2026-12-08",
-    "Mercedes Benz": "2026-12-08",
-    "Boeing": "2026-12-08",
-    "Mosaic": "2026-12-08",
+    "Liberty Mutual": "2026-12-09",
+    "Salesforce": "2026-12-09",
+    "PayPal": "2026-12-09",
+    "IBM": "2026-12-09",
+    "Bank of America": "2026-12-09",
+    "Airbnb": "2026-12-09",
+    "Spotify": "2026-12-09",
+    "Morgan Stanley": "2026-12-09",
+    "Cisco": "2026-12-09",
+    "TwoSigma": "2026-12-09",
+    "Snap": "2026-12-09",
+    "Workday": "2026-12-09",
+    "Stripe": "2026-12-09",
+    "Cohere": "2026-12-09",
+    "Ramp": "2026-12-09",
+    "Slack": "2026-12-09",
+    "Datadog": "2026-12-09",
+    "Atlassian": "2026-12-09",
+    "Splunk": "2026-12-09",
+    "TikTok": "2026-12-09",
+    "MongoDB": "2026-12-09",
+    "Robinhood": "2026-12-09",
+    "Intuit": "2026-12-09",
+    "Nokia": "2026-12-09",
+    "Expedia": "2026-12-09",
+    "EA": "2026-12-09",
+    "Dassault Systems": "2026-12-09",
+    "Asana": "2026-12-09",
+    "Grammarly": "2026-12-09",
+    "ByteDance": "2026-12-09",
+    "Oracle": "2026-12-09",
+    "Susquehanna": "2026-12-09",
+    "Adobe": "2026-12-09",
+    "Databricks": "2026-12-09",
+    "Rockwell Automation": "2026-12-09",
+    "Siemens": "2026-12-09",
+    "TSMC": "2026-12-09",
+    "Boston Scientific": "2026-12-09",
+    "Cloudflare": "2026-12-09",
+    "Scheider Electric": "2026-12-09",
+    "Roku": "2026-12-09",
+    "Deloitte": "2026-12-09",
+    "Verkada": "2026-12-09",
+    "RedHat": "2026-12-09",
+    "Capital One": "2026-12-09",
+    "Twitch": "2026-12-09",
+    "Visa": "2026-12-09",
+    "Replit": "2026-12-09",
+    "Github": "2026-12-09",
+    "Epic Games": "2026-12-09",
+    "Vercel": "2026-12-09",
+    "Notion": "2026-12-09",
+    "Hugging Face": "2026-12-09",
+    "Genesis Therapeutics": "2026-12-09",
+    "Verizon": "2026-12-09",
+    "Coinbase": "2026-12-09",
+    "Disney": "2026-12-09",
+    "Goldman Sachs": "2026-12-09",
+    "Beli": "2026-12-09",
+    "Duolingo": "2026-12-09",
+    "Leidos": "2026-12-09",
+    "Radix Trading": "2026-12-09",
+    "Razer": "2026-12-09",
+    "Docusign": "2026-12-09",
+    "Sentry": "2026-12-09",
+    "Tencent": "2026-12-09",
+    "Point72": "2026-12-09",
+    "Sony": "2026-12-09",
+    "Comcast": "2026-12-09",
+    "HP": "2026-12-09",
+    "UKG": "2026-12-09",
+    "Target": "2026-12-09",
+    "DRW": "2026-12-09",
+    "Amentum": "2026-12-09",
+    "Mercedes Benz": "2026-12-09",
+    "Boeing": "2026-12-09",
+    "Mosaic": "2026-12-09",
     "Samsung": "2026-12-08",
-    "Medtronic": "2026-12-08",
-    "T-Mobile": "2026-12-08",
-    "Akuna Capital": "2026-12-08",
-    "Bose": "2026-12-08",
-    "Stoke Space": "2026-12-08",
-    "RocketLab": "2026-12-08",
-    "Northwood Space": "2026-12-08",
-    "Zillow": "2026-12-08",
-    "Mitre": "2026-12-08",
-    "Draper": "2026-12-08",
-    "Lyft": "2026-12-08",
-    "Glydways": "2026-12-08",
-    "JP Morgan Chase": "2026-12-08",
-    "Blue River Technology": "2026-12-08",
-    "Lodestar": "2026-12-08",
-    "Morsecorp": "2026-12-08",
-    "Outrider": "2026-12-08",
-    "Viam": "2026-12-08",
-    "ANYbotics": "2026-12-08",
-    "Foxglove": "2026-12-08",
-    "Impulse Space": "2026-12-08",
-    "Hadrian": "2026-12-08",
-    "Saildrone": "2026-12-08",
-    "Johnson & Johnson": "2026-12-08",
-    "Stryker": "2026-12-08",
-    "PROCEPT BioRobotics": "2026-12-08",
-    "Berkshire Grey": "2026-12-08",
-    "Teradyne": "2026-12-08",
-    "KUKA": "2026-12-08",
-    "Zimmer Biomet": "2026-12-08",
-    "Intuitive Machines": "2026-12-08",
-    "Voyager Technologies": "2026-12-08",
-    "FANUC America": "2026-12-08",
-    "Starship Technologies": "2026-12-08",
-    "Shure": "2026-12-08",
-    "Northrop Grumman": "2026-12-08",
+    "Medtronic": "2026-12-09",
+    "T-Mobile": "2026-12-09",
+    "Akuna Capital": "2026-12-09",
+    "Bose": "2026-12-09",
+    "Stoke Space": "2026-12-09",
+    "RocketLab": "2026-12-09",
+    "Northwood Space": "2026-12-09",
+    "Zillow": "2026-12-09",
+    "Mitre": "2026-12-09",
+    "Draper": "2026-12-09",
+    "Lyft": "2026-12-09",
+    "Glydways": "2026-12-09",
+    "JP Morgan Chase": "2026-12-09",
+    "Blue River Technology": "2026-12-09",
+    "Lodestar": "2026-12-09",
+    "Morsecorp": "2026-12-09",
+    "Outrider": "2026-12-09",
+    "Viam": "2026-12-09",
+    "ANYbotics": "2026-12-09",
+    "Foxglove": "2026-12-09",
+    "Impulse Space": "2026-12-09",
+    "Hadrian": "2026-12-09",
+    "Saildrone": "2026-12-09",
+    "Johnson & Johnson": "2026-12-09",
+    "Stryker": "2026-12-09",
+    "PROCEPT BioRobotics": "2026-12-09",
+    "Berkshire Grey": "2026-12-09",
+    "Teradyne": "2026-12-09",
+    "KUKA": "2026-12-09",
+    "Zimmer Biomet": "2026-12-09",
+    "Intuitive Machines": "2026-12-09",
+    "Voyager Technologies": "2026-12-09",
+    "FANUC America": "2026-12-09",
+    "Starship Technologies": "2026-12-09",
+    "Shure": "2026-12-09",
+    "Northrop Grumman": "2026-12-09",
     "ABB": "2026-12-08",
-    "Exotec": "2026-12-08",
-    "Lockheed Martin": "2026-12-08",
-    "Simbe Robotics": "2026-12-08",
-    "Medra": "2026-12-08",
-    "RoboForce": "2026-12-08",
-    "OpenMind": "2026-12-08",
-    "Lightwheel": "2026-12-08",
-    "Tutor Intelligence": "2026-12-08",
-    "AMD": "2026-12-08",
-    "Unity": "2026-12-08",
-    "Konrad": "2026-12-08",
-    "MIT Lincoln Laboratory": "2026-12-08",
-    "General Intuition": "2026-12-08",
-    "AMI Labs": "2026-12-08",
-    "Odyssey": "2026-12-08",
-    "Zeromatter": "2026-12-08",
-    "Veeda": "2026-12-08",
-    "Antioch": "2026-12-08",
-    "MicroAGI": "2026-12-08",
-    "SE3": "2026-12-08",
-    "Moonlake": "2026-12-08",
-    "XDOF": "2026-12-08",
-    "Atoms": "2026-12-08",
-    "Embo": "2026-12-08",
-    "Pronto": "2026-12-08",
-    "Ixian Robotics": "2026-12-08",
-    "Mecka": "2026-12-08",
-    "Maven Robotics": "2026-12-08",
-    "Sunrise Robotics": "2026-12-08",
-    "Perplexity": "2026-12-08",
-    "Ultra": "2026-12-08",
-    "HubSpot": "2026-12-08"
+    "Exotec": "2026-12-09",
+    "Lockheed Martin": "2026-12-09",
+    "Simbe Robotics": "2026-12-09",
+    "Medra": "2026-12-09",
+    "RoboForce": "2026-12-09",
+    "OpenMind": "2026-12-09",
+    "Lightwheel": "2026-12-09",
+    "Tutor Intelligence": "2026-12-09",
+    "AMD": "2026-12-09",
+    "Unity": "2026-12-09",
+    "Konrad": "2026-12-09",
+    "MIT Lincoln Laboratory": "2026-12-09",
+    "General Intuition": "2026-12-09",
+    "AMI Labs": "2026-12-09",
+    "Odyssey": "2026-12-09",
+    "Zeromatter": "2026-12-09",
+    "Veeda": "2026-12-09",
+    "Antioch": "2026-12-09",
+    "MicroAGI": "2026-12-09",
+    "SE3": "2026-12-09",
+    "Moonlake": "2026-12-09",
+    "XDOF": "2026-12-09",
+    "Atoms": "2026-12-09",
+    "Embo": "2026-12-09",
+    "Pronto": "2026-12-09",
+    "Ixian Robotics": "2026-12-09",
+    "Mecka": "2026-12-09",
+    "Maven Robotics": "2026-12-09",
+    "Sunrise Robotics": "2026-12-09",
+    "Perplexity": "2026-12-09",
+    "Ultra": "2026-12-09",
+    "HubSpot": "2026-12-09"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -156067,25 +156200,9 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Razer": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     }
   },
   "closures_untracked": {
