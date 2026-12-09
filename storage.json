@@ -1588,7 +1588,8 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079448",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
-        "location": "United States, California, Mountain View"
+        "location": "United States, California, Mountain View",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f UX Research: Intern Opportunities for University Students",
@@ -50110,6 +50111,13 @@
         "date": "2026-12-08",
         "id": "ashby:c652370c-fb9a-4ce0-a730-1d0195ac62f5",
         "url": "https://jobs.ashbyhq.com/applied/c652370c-fb9a-4ce0-a730-1d0195ac62f5",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "Network Security Engineer",
+        "date": "2026-12-08",
+        "id": "ashby:fa47dbfb-9c03-4446-a1cc-bdbe2a30d655",
+        "url": "https://jobs.ashbyhq.com/applied/fa47dbfb-9c03-4446-a1cc-bdbe2a30d655",
         "location": "Sunnyvale"
       }
     ],
@@ -132103,6 +132111,22 @@
         "id": "bytedance:7714139341548554501",
         "url": "https://joinbytedance.com/search/7714139341548554501",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start",
+        "date": "2026-12-08",
+        "id": "bytedance:7717152533458979125",
+        "url": "https://joinbytedance.com/search/7717152533458979125",
+        "location": "San Jose, CA",
+        "early": "Please state your availability and graduation date clearly in your resume."
+      },
+      {
+        "title": "Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start",
+        "date": "2026-12-08",
+        "id": "bytedance:7717151597931776309",
+        "url": "https://joinbytedance.com/search/7717151597931776309",
+        "location": "Seattle, WA",
+        "early": "Please state your availability and graduation date clearly in your resume."
       }
     ],
     "Oracle": [
@@ -150432,6 +150456,13 @@
         "id": "ashby:b1b14f9e-8764-4f9e-9796-374ffdbac72b",
         "url": "https://jobs.ashbyhq.com/odysseyml/b1b14f9e-8764-4f9e-9796-374ffdbac72b",
         "location": "Zurich +2"
+      },
+      {
+        "title": "Director of Technical Operations, Simulation & Robotics",
+        "date": "2026-12-08",
+        "id": "ashby:3902a25e-0e01-4d53-9885-8e7d99f62162",
+        "url": "https://jobs.ashbyhq.com/odysseyml/3902a25e-0e01-4d53-9885-8e7d99f62162",
+        "location": "Palo Alto"
       }
     ],
     "Zeromatter": [
@@ -156052,29 +156083,9 @@
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-08",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     }
   },
   "closures_untracked": {
