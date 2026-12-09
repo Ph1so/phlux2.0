@@ -1031,8 +1031,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-08"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1212,8 +1211,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1",
-        "closed": "2026-12-08"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
@@ -1541,8 +1539,7 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-08"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
@@ -3291,6 +3288,13 @@
         "id": "amazon:10623850",
         "url": "https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027",
         "location": "Seattle, WA +4"
+      },
+      {
+        "title": "\u2b50\ufe0f Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test, Vehicle Design & Test, Prime Air-Dev",
+        "date": "2026-12-08",
+        "id": "amazon:10623992",
+        "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+        "location": "Seattle, WA"
       }
     ],
     "Meta": [
@@ -11545,7 +11549,8 @@
         "date": "2026-10-13",
         "id": "tesla:285084",
         "url": "https://www.tesla.com/careers/search/job/internship-embedded-software-engineer-silicon-development-winter-spring-2027-285084",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Internship, SI Software Engineer, Core Infrastructure (Winter/Spring 2027)",
@@ -21352,6 +21357,20 @@
         "id": "greenhouse:5290776007",
         "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
         "location": "Newark, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, Supplier Industrialization Engineer, Summer 2027",
+        "date": "2026-12-08",
+        "id": "greenhouse:5321001007",
+        "url": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
+        "location": "Southfield, MI"
+      },
+      {
+        "title": "\u2b50\ufe0f Supply Chain Intern - Business Operations, Summer 2027",
+        "date": "2026-12-08",
+        "id": "greenhouse:5290872007",
+        "url": "https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007",
+        "location": "Southfield, MI"
       }
     ],
     "Avride": [
@@ -48678,7 +48697,8 @@
         "date": "N/A",
         "id": "ashby:01dba94d-34b9-4d30-a7d3-82344bab609c",
         "url": "https://jobs.ashbyhq.com/applied/01dba94d-34b9-4d30-a7d3-82344bab609c",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-08"
       },
       {
         "title": "Embedded Security Engineer",
@@ -48747,7 +48767,8 @@
         "id": "ashby:567062a4-578e-4d05-a175-4fff84dd07b5",
         "url": "https://jobs.ashbyhq.com/applied/567062a4-578e-4d05-a175-4fff84dd07b5",
         "location": "Sunnyvale",
-        "early": "This role is ideal for early-career engineers who enjoy hands-on work with automotive hardware, embedded systems, and software testing, and who want to grow into automotive OTA domain experts."
+        "early": "This role is ideal for early-career engineers who enjoy hands-on work with automotive hardware, embedded systems, and software testing, and who want to grow into automotive OTA domain experts.",
+        "closed": "2026-12-08"
       },
       {
         "title": "Product Manager - Developer Tooling",
@@ -48960,7 +48981,8 @@
         "date": "N/A",
         "id": "ashby:644c5c52-f88e-49d9-aa4d-445fcbb8bb1f",
         "url": "https://jobs.ashbyhq.com/applied/644c5c52-f88e-49d9-aa4d-445fcbb8bb1f",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-08"
       },
       {
         "title": "Simulation Engineer - Vehiclesim",
@@ -50069,6 +50091,13 @@
         "date": "2026-12-08",
         "id": "ashby:f46c6e5f-d54c-4ebc-8bc1-8b8f2e21defd",
         "url": "https://jobs.ashbyhq.com/applied/f46c6e5f-d54c-4ebc-8bc1-8b8f2e21defd",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "Head of Platform",
+        "date": "2026-12-08",
+        "id": "ashby:c652370c-fb9a-4ce0-a730-1d0195ac62f5",
+        "url": "https://jobs.ashbyhq.com/applied/c652370c-fb9a-4ce0-a730-1d0195ac62f5",
         "location": "Sunnyvale"
       }
     ],
@@ -64063,7 +64092,8 @@
         "date": "N/A",
         "id": "ashby:1a80cdcc-22b4-4dd8-aecc-a4ba5d62f390",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/1a80cdcc-22b4-4dd8-aecc-a4ba5d62f390",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "R&D Applications Engineer, Sheet Metal",
@@ -67226,8 +67256,7 @@
         "date": "2026-12-03",
         "id": "workday:R572842",
         "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-        "location": "Tempe, Arizona",
-        "closed": "2026-12-07"
+        "location": "Tempe, Arizona"
       }
     ],
     "Persona AI": [
@@ -82104,7 +82133,8 @@
         "date": "N/A",
         "id": "greenhouse:4420389009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4420389009",
-        "location": "Folsom, CA"
+        "location": "Folsom, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Chemical Engineering Technician",
@@ -97969,7 +97999,8 @@
         "date": "2026-11-17",
         "id": "ashby:2928f960-8f97-4bb6-aafd-3ffbe70d5ea8",
         "url": "https://jobs.ashbyhq.com/openai/2928f960-8f97-4bb6-aafd-3ffbe70d5ea8",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-08"
       },
       {
         "title": "Cyber AI Partner Director, Americas",
@@ -108847,7 +108878,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5286348008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5286348008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-08"
       },
       {
         "title": "Social Escalations Manager",
@@ -112116,6 +112148,20 @@
         "id": "greenhouse:5505796008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505796008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Hardware Systems Engineer, Signal Integrity",
+        "date": "2026-12-08",
+        "id": "greenhouse:5505954008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Research Engineer / Scientist, Pre-training Alignment",
+        "date": "2026-12-08",
+        "id": "greenhouse:5506000008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+        "location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA"
       }
     ],
     "xAI": [
@@ -121756,7 +121802,8 @@
         "date": "N/A",
         "id": "ibm:129114",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129114",
-        "location": "Monroe"
+        "location": "Monroe",
+        "closed": "2026-12-08"
       },
       {
         "title": "Technical Support - Hardware and Software Products ELH - 2027",
@@ -129379,7 +129426,8 @@
         "date": "2026-11-19",
         "id": "workday:R-110545-1",
         "url": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545-1",
-        "location": "UK - London"
+        "location": "UK - London",
+        "closed": "2026-12-08"
       },
       {
         "title": "\u2b50\ufe0f Applied Science Intern - PhD - 2027 - Austin, San Jose, Seattle",
@@ -141857,8 +141905,7 @@
         "date": "N/A",
         "id": "workday:R0000448417",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/2800-Dublin-Blvd-DublinCA-94568-4589/Store-Executive-Intern--Store-Leadership-Intern----Bay-Area--CA--Starting-Summer-2027-_R0000448417",
-        "location": "33 Locations",
-        "closed": "2026-11-12"
+        "location": "33 Locations"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 Tucson, AZ (Starting Summer 2027)",
@@ -142284,6 +142331,10 @@
       {
         "title": "\u2b50\ufe0f Controls and Instrumentation Engineer Intern",
         "date": "2026-12-07"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Digital & Logic Design Engineer Spring Intern",
+        "date": "2026-12-08"
       }
     ],
     "Mercedes Benz": [],
@@ -155861,6 +155912,34 @@
     "ABB": {
       "since": "2026-12-08",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-08",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
