@@ -18577,7 +18577,8 @@
         "date": "N/A",
         "id": "greenhouse:7714425003",
         "url": "https://motional.com/open-positions/?gh_jid=7714425003#/7714425003",
-        "location": "Singapore, Central, Singapore"
+        "location": "Singapore, Central, Singapore",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Full Stack Engineer, Data Mining",
@@ -52507,7 +52508,8 @@
         "date": "2026-10-12",
         "id": "ashby:a6925005-037b-4d39-8323-071ca3c61c7b",
         "url": "https://jobs.ashbyhq.com/humanoid/a6925005-037b-4d39-8323-071ca3c61c7b",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-09"
       },
       {
         "title": "Business Development Specialist - UK",
@@ -54957,7 +54959,8 @@
         "date": "2026-12-03",
         "id": "google:101874890490946246",
         "url": "https://www.google.com/about/careers/applications/jobs/results/101874890490946246",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Staff Technical Program Manager, Compute and Capacity Planning, DeepMind",
@@ -62680,7 +62683,8 @@
         "date": "2026-10-14",
         "id": "lever:53462ccd-2b76-4cd5-b8c5-32c329e3c05d",
         "url": "https://jobs.lever.co/anybotics/53462ccd-2b76-4cd5-b8c5-32c329e3c05d",
-        "location": "Zurich, Switzerland"
+        "location": "Zurich, Switzerland",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Electrical Engineer",
@@ -101748,8 +101752,7 @@
         "date": "2026-11-25",
         "id": "lever:603cb801-760e-4155-be2c-f7f8951d75dc",
         "url": "https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-12-02"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "SW Testing Engineer",
@@ -101841,16 +101844,14 @@
         "date": "2026-12-02",
         "id": "lever:a72f52ff-0e16-48dc-893b-a45e62c4a443",
         "url": "https://jobs.eu.lever.co/mobileye/a72f52ff-0e16-48dc-893b-a45e62c4a443",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-12-06"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "IT Procurement and Budget Coordinator",
         "date": "2026-12-02",
         "id": "lever:ead24f46-ca30-46ff-bd04-2f19489cd7fd",
         "url": "https://jobs.eu.lever.co/mobileye/ead24f46-ca30-46ff-bd04-2f19489cd7fd",
-        "location": "Tel-Aviv, Israel",
-        "closed": "2026-12-06"
+        "location": "Tel-Aviv, Israel"
       },
       {
         "title": "Senior Deep Learning Algorithm Engineer \u2013 Sensing Group",
@@ -101959,7 +101960,8 @@
         "date": "2026-12-08",
         "id": "lever:81fb47f0-20eb-4195-be9d-c311dad5ddfa",
         "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-09"
       },
       {
         "title": "Experienced C++ Software Developer",
@@ -122689,35 +122691,40 @@
         "date": "2026-12-04",
         "id": "lever:a7434f24-4a92-4771-9a5e-82d3f73da02f",
         "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
-        "location": "London"
+        "location": "London",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
         "date": "2026-12-04",
         "id": "lever:c71bde83-3569-4602-95ef-8bd438f24e56",
         "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
         "date": "2026-12-04",
         "id": "lever:e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
         "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
-        "location": "London"
+        "location": "London",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
         "date": "2026-12-04",
         "id": "lever:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
         "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm)",
         "date": "2026-12-04",
         "id": "lever:2fa4af32-a782-4a77-b510-206ccf12f8b1",
         "url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1",
-        "location": "Stockholm"
+        "location": "Stockholm",
+        "closed": "2026-12-09"
       }
     ],
     "Morgan Stanley": [
@@ -129901,7 +129908,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -129938,7 +129946,8 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-09"
       }
     ],
     "AMD": [
@@ -155978,16 +155987,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Spotify": {
-      "since": "2026-12-09T06:13-05:00",
-      "keys": [
-        "lever:2fa4af32-a782-4a77-b510-206ccf12f8b1",
-        "lever:47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-        "lever:a7434f24-4a92-4771-9a5e-82d3f73da02f",
-        "lever:c71bde83-3569-4602-95ef-8bd438f24e56",
-        "lever:e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304"
-      ]
     }
   },
   "checked": {
@@ -156321,6 +156320,70 @@
     "Amazon Robotics": {
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
+    },
+    "Nvidia": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
