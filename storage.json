@@ -1013,7 +1013,8 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -17499,6 +17500,13 @@
         "date": "2026-12-08",
         "id": "greenhouse:8976823002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8976823002?gh_jid=8976823002",
+        "location": "Columbus, OH"
+      },
+      {
+        "title": "Process Assistant, Epsilon Data Manipulation",
+        "date": "2026-12-09",
+        "id": "greenhouse:8978207002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8978207002?gh_jid=8978207002",
         "location": "Columbus, OH"
       }
     ],
@@ -35573,7 +35581,8 @@
         "date": "N/A",
         "id": "ashby:d05135a5-2796-4c68-b4a5-f991cedffb1d",
         "url": "https://jobs.ashbyhq.com/AeroVect/d05135a5-2796-4c68-b4a5-f991cedffb1d",
-        "location": "Atlanta - Hybrid +4"
+        "location": "Atlanta - Hybrid +4",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Technical Program Manager",
@@ -51884,7 +51893,8 @@
         "date": "N/A",
         "id": "ashby:c3ced2cd-db68-440e-8a66-fb204051efe2",
         "url": "https://jobs.ashbyhq.com/humanoid/c3ced2cd-db68-440e-8a66-fb204051efe2",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-09"
       },
       {
         "title": "Technical Program Manager (Hardware)",
@@ -53541,7 +53551,8 @@
         "date": "N/A",
         "id": "google:95102721618518726",
         "url": "https://www.google.com/about/careers/applications/jobs/results/95102721618518726",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Research Software Engineer, DeepMind",
@@ -55052,6 +55063,13 @@
         "id": "google:75998631655547590",
         "url": "https://www.google.com/about/careers/applications/jobs/results/75998631655547590",
         "location": "New York, NY +1"
+      },
+      {
+        "title": "Group Product Manager, DeepMind",
+        "date": "2026-12-09",
+        "id": "google:105842675768271558",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/105842675768271558",
+        "location": "Mountain View, CA +1"
       }
     ],
     "Wing": [
@@ -91768,8 +91786,7 @@
         "date": "2026-10-22",
         "id": "ashby:2d54a2c3-3fc5-4492-bfe3-724357977379",
         "url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
-        "location": "Washington, DC +1",
-        "closed": "2026-12-02"
+        "location": "Washington, DC +1"
       },
       {
         "title": "Analytics Engineer, GTM",
@@ -93976,7 +93993,8 @@
         "date": "2026-10-22",
         "id": "ashby:7fac113c-618d-4464-91b0-01307bf79cb6",
         "url": "https://jobs.ashbyhq.com/openai/7fac113c-618d-4464-91b0-01307bf79cb6",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-09"
       },
       {
         "title": "Compensation Business Partner, GTM",
@@ -109552,7 +109570,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5073998008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5073998008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-09"
       },
       {
         "title": "Staff+ Software Engineer, Cybersecurity Products",
@@ -129908,8 +129927,7 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA",
-        "closed": "2026-12-09"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -129946,8 +129964,7 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI",
-        "closed": "2026-12-09"
+        "location": "Johnston, RI"
       }
     ],
     "AMD": [
@@ -134830,6 +134847,20 @@
         "id": "jibe:15347",
         "url": "https://careers.sig.com/jobs/15347",
         "location": "Dublin, Ireland"
+      },
+      {
+        "title": "EMEA Tax Manager",
+        "date": "2026-12-09",
+        "id": "jibe:14093",
+        "url": "https://careers.sig.com/jobs/14093",
+        "location": "Dublin, Ireland"
+      },
+      {
+        "title": "Tax Accountant",
+        "date": "2026-12-09",
+        "id": "jibe:14522",
+        "url": "https://careers.sig.com/jobs/14522",
+        "location": "London, United Kingdom"
       }
     ],
     "Adobe": [
@@ -137023,6 +137054,13 @@
         "id": "jibe:142432",
         "url": "https://careers.se.com/global/jobs/142432",
         "location": "Andover, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Firmware/Software Engineer Intern",
+        "date": "2026-12-09",
+        "id": "jibe:145214",
+        "url": "https://careers.se.com/global/jobs/145214",
+        "location": "Cedar Rapids, IA"
       }
     ],
     "Roku": [
@@ -144329,7 +144367,8 @@
         "date": "2026-12-04",
         "id": "workday:JR003212",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Systems Integration & Test Intern (Summer 2027)",
@@ -156321,29 +156360,13 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Nvidia": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Unity": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Boston Dynamics": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
     },
     "Razer": {
       "since": "2026-12-09",
@@ -156365,10 +156388,6 @@
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Draper": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "ABB": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
@@ -156384,6 +156403,30 @@
     "Oshkosh": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
