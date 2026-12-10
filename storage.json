@@ -27910,6 +27910,13 @@
         "id": "lever:81acae8d-80ac-42ae-a60b-15a9efadd002",
         "url": "https://jobs.lever.co/zoox/81acae8d-80ac-42ae-a60b-15a9efadd002",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Employment Counsel",
+        "date": "2026-12-09",
+        "id": "lever:052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
+        "url": "https://jobs.lever.co/zoox/052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -45415,6 +45422,20 @@
         "id": "ashby:bbe0c887-7b40-4335-84c4-b497257ce188",
         "url": "https://jobs.ashbyhq.com/shield/bbe0c887-7b40-4335-84c4-b497257ce188",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Staff Battery Reliability Engineer",
+        "date": "2026-12-09",
+        "id": "ashby:3167edda-8c9d-4734-85ad-6ca4e3ebf1ff",
+        "url": "https://jobs.ashbyhq.com/shield/3167edda-8c9d-4734-85ad-6ca4e3ebf1ff",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Staff Battery Reliability Engineer",
+        "date": "2026-12-09",
+        "id": "ashby:b7189a38-549d-463b-a60d-a7b8d5d9ec42",
+        "url": "https://jobs.ashbyhq.com/shield/b7189a38-549d-463b-a60d-a7b8d5d9ec42",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -47835,7 +47856,8 @@
         "date": "N/A",
         "id": "ashby:cb799797-61bd-4b34-9f21-67721920e854",
         "url": "https://jobs.ashbyhq.com/applied/cb799797-61bd-4b34-9f21-67721920e854",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-09"
       },
       {
         "title": "Technical Business Development - Automotive",
@@ -79547,7 +79569,8 @@
         "date": "N/A",
         "id": "successfactors:1436365100",
         "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Software-Engineer-%28Teradyne%2C-Oregon%29-OR/1436365100/",
-        "location": "Tualatin, OR"
+        "location": "Tualatin, OR",
+        "closed": "2026-12-09"
       },
       {
         "title": "Hardware Verification Engineer (Defense & Aerospace, North Reading, MA)",
@@ -87394,14 +87417,16 @@
         "date": "2026-10-22",
         "id": "lever:4bbfac27-53bb-45bf-b113-a684388a9526",
         "url": "https://jobs.lever.co/woven-by-toyota/4bbfac27-53bb-45bf-b113-a684388a9526",
-        "location": "Tokyo"
+        "location": "Tokyo",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u90e8\u9580\u30aa\u30da\u30ec\u30fc\u30b7\u30e7\u30f3\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30de\u30cd\u30b8\u30e3\u30fc\u30fbInventor Acceleration and Service",
         "date": "2026-10-22",
         "id": "lever:be057601-acfe-4b1b-a291-562363fe49a9",
         "url": "https://jobs.lever.co/woven-by-toyota/be057601-acfe-4b1b-a291-562363fe49a9",
-        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a",
+        "closed": "2026-12-09"
       },
       {
         "title": "EHS Operations, Assistant Manager, Test Course Operations",
@@ -100366,7 +100391,8 @@
         "date": "2026-10-22",
         "id": "icims:4850",
         "url": "https://careers-jobyaviation.icims.com/jobs/4850/certification-project-engineer%2c-international/job",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineer - Intern (Summer 2027)",
@@ -136028,7 +136054,8 @@
         "date": "2026-11-26",
         "id": "phenom:R172470",
         "url": "https://careers.adobe.com/us/en/job/R172470/2027-Intern-Finance",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - Digital Strategy Analyst",
@@ -144416,6 +144443,13 @@
         "id": "workday:REQ385251",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Tampa-Florida/Summer-2027-RF-Engineering-Internship_REQ385251",
         "location": "Tampa, Florida"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 RF Engineer Internship",
+        "date": "2026-12-09",
+        "id": "workday:REQ385182",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/Summer-2027-RF-Engineer-Internship_REQ385182",
+        "location": "New York, New York"
       }
     ],
     "Akuna Capital": [
@@ -157054,6 +157088,19 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "General Intuition": {
+      "since": "2026-12-09T21:11-05:00",
+      "keys": [
+        "ashby:0ade443e-eb25-493f-9036-601e47e710a0",
+        "ashby:40e78343-99e3-48c6-9169-89573ddb1f81",
+        "ashby:43e68b1b-0b9a-4f3d-a21c-32bd462f2865",
+        "ashby:614954ad-e2e8-4484-9fe6-235a3336d9a8",
+        "ashby:6d362a43-84f6-49b4-af68-e467878462b1",
+        "ashby:a4a89229-ad7b-450f-8c8a-5ffac898c879",
+        "ashby:c55e2b49-62a0-4144-8e8d-f4013df9d34f",
+        "ashby:f23aeed1-b633-4643-ac3e-3defb5a26875"
+      ]
     }
   },
   "checked": {
@@ -157420,25 +157467,9 @@
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
-    "Target": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Stryker": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
