@@ -1081,11 +1081,13 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393556983221",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
-        "date": "2026-10-13"
+        "date": "2026-10-13",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Security Research Group, Microsoft Research Redmond",
@@ -1448,7 +1450,8 @@
         "date": "2026-11-06",
         "id": "eightfold:1970393557056017",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557056017",
-        "location": "United States, NY +1"
+        "location": "United States, NY +1",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Next-Generation AI Agents",
@@ -1507,14 +1510,16 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6"
+        "location": "United States, Washington, Redmond +6",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
         "date": "2026-11-17",
         "id": "eightfold:1970393557075140",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
@@ -12079,8 +12084,7 @@
         "date": "2026-12-03",
         "id": "tesla:291830",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-robotaxi-summer-2027-291830",
-        "location": "Austin, TX",
-        "closed": "2026-12-09"
+        "location": "Austin, TX"
       },
       {
         "title": "\u2b50\ufe0f Internship, Drive Systems Engineering, Fault Response (Summer 2027)",
@@ -14711,7 +14715,8 @@
         "date": "2026-09-30",
         "id": "workday:JR-202618529",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529",
-        "location": "Sunnyvale, California, United States of America"
+        "location": "Sunnyvale, California, United States of America",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Intern - Computational Design Intern",
@@ -18587,14 +18592,16 @@
         "date": "N/A",
         "id": "greenhouse:6581329003",
         "url": "https://motional.com/open-positions/?gh_jid=6581329003#/6581329003",
-        "location": "Boston, Massachusetts, United States; Remote U.S."
+        "location": "Boston, Massachusetts, United States; Remote U.S.",
+        "closed": "2026-12-10"
       },
       {
         "title": "Principal Engineer Team Lead, Prediction & ML Planner",
         "date": "N/A",
         "id": "greenhouse:6354724003",
         "url": "https://motional.com/open-positions/?gh_jid=6354724003#/6354724003",
-        "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States; Remote U.S."
+        "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States; Remote U.S.",
+        "closed": "2026-12-10"
       },
       {
         "title": "Principal Engineer Team Lead, Safety & Targets",
@@ -36294,6 +36301,13 @@
         "id": "ashby:a39fec6a-db8b-458e-b9b2-05a708390556",
         "url": "https://jobs.ashbyhq.com/carbon-robotics/a39fec6a-db8b-458e-b9b2-05a708390556",
         "location": "Richland, WA"
+      },
+      {
+        "title": "Technical Customer Success Manager",
+        "date": "2026-12-10",
+        "id": "ashby:24550501-2987-4154-adc4-c01e71b11c0f",
+        "url": "https://jobs.ashbyhq.com/carbon-robotics/24550501-2987-4154-adc4-c01e71b11c0f",
+        "location": "Bad Neustadt an der Saale, Germany"
       }
     ],
     "Anywhere Robotics": [
@@ -39433,7 +39447,8 @@
         "date": "2026-11-20",
         "id": "greenhouse:8957556002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8957556002?gh_jid=8957556002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Account Manager, Lyft Ads",
@@ -45114,14 +45129,16 @@
         "date": "2026-12-03",
         "id": "ashby:359534e7-4507-46ef-9555-3bf0f275ef63",
         "url": "https://jobs.ashbyhq.com/shield/359534e7-4507-46ef-9555-3bf0f275ef63",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Staff Engineer, Production Test Lead",
         "date": "2026-12-03",
         "id": "ashby:41951b82-b6cd-4242-98d1-534e41415b45",
         "url": "https://jobs.ashbyhq.com/shield/41951b82-b6cd-4242-98d1-534e41415b45",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Engineer, PCB Design",
@@ -45149,7 +45166,8 @@
         "date": "2026-12-03",
         "id": "ashby:4b1edd00-3e8f-4916-a81a-a1c317d41270",
         "url": "https://jobs.ashbyhq.com/shield/4b1edd00-3e8f-4916-a81a-a1c317d41270",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-10"
       },
       {
         "title": "Staff Electrical Engineer",
@@ -45496,6 +45514,13 @@
         "id": "ashby:d18a250e-5deb-4f72-a805-ad6aea14b705",
         "url": "https://jobs.ashbyhq.com/shield/d18a250e-5deb-4f72-a805-ad6aea14b705",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Engineer, C++ Software Integration (R5424)",
+        "date": "2026-12-10",
+        "id": "ashby:9bc41a76-4696-4de3-a856-4cbc8e5c7a70",
+        "url": "https://jobs.ashbyhq.com/shield/9bc41a76-4696-4de3-a856-4cbc8e5c7a70",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -66221,7 +66246,8 @@
         "date": "2026-10-14",
         "id": "rippling:33da86b8-b865-4305-8e74-eb47c3890e63",
         "url": "https://ats.rippling.com/overland-ai/jobs/33da86b8-b865-4305-8e74-eb47c3890e63",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Manufacturing Engineer, NPI (New Production Introduction)",
@@ -70415,7 +70441,8 @@
         "date": "2026-10-22",
         "id": "workday:R8318",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Manager--Lab-Engineering_R8318",
-        "location": "USA Wilmington, MA - ITC"
+        "location": "USA Wilmington, MA - ITC",
+        "closed": "2026-12-10"
       },
       {
         "title": "Staff Software Engineer",
@@ -71169,7 +71196,8 @@
         "date": "2026-11-11",
         "id": "workday:R8492",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Project-Scheduler_R8492",
-        "location": "USA Remote & Travel"
+        "location": "USA Remote & Travel",
+        "closed": "2026-12-10"
       },
       {
         "title": "New Grad- Robotics Software Engineer",
@@ -71465,7 +71493,8 @@
         "date": "2026-12-09",
         "id": "workday:R8733",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Service-Upgrade-Specialist_R8733",
-        "location": "USA Remote & Travel"
+        "location": "USA Remote & Travel",
+        "closed": "2026-12-10"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -78624,8 +78653,7 @@
         "date": "2026-10-18",
         "id": "successfactors:1422132400",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Senior-Business-Analyst-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1422132400/",
-        "location": "San Jose, CA",
-        "closed": "2026-12-04"
+        "location": "San Jose, CA"
       },
       {
         "title": "Sr. Analog Design Engineer (TERADYNE, Agoura Hills, CA)",
@@ -84558,7 +84586,8 @@
         "date": "2026-10-14",
         "id": "adp:5001224354500",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001224354500",
-        "location": "Rochester Hills, MI"
+        "location": "Rochester Hills, MI",
+        "closed": "2026-12-10"
       },
       {
         "title": "Manager - Manufacturing",
@@ -88264,6 +88293,13 @@
         "id": "lever:10029111-229b-442d-973c-7cc762d2ff7b",
         "url": "https://jobs.lever.co/woven-by-toyota/10029111-229b-442d-973c-7cc762d2ff7b",
         "location": "Ann Arbor, MI"
+      },
+      {
+        "title": "Technical Analyst II",
+        "date": "2026-12-10",
+        "id": "lever:6f762f36-fd14-4b8d-bd90-9b2d1352e7f1",
+        "url": "https://jobs.lever.co/woven-by-toyota/6f762f36-fd14-4b8d-bd90-9b2d1352e7f1",
+        "location": "Ann Arbor, MI"
       }
     ],
     "Generalist AI": [
@@ -90452,8 +90488,7 @@
         "date": "2026-10-22",
         "id": "workday:R10249196",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Tampa/XMLNAME-2027-Cyber-Systems-Engineer-Intern-Tampa-FL_R10249196",
-        "location": "United States-Florida-Tampa",
-        "closed": "2026-12-05"
+        "location": "United States-Florida-Tampa"
       },
       {
         "title": "\u2b50\ufe0f 2027 Subsystems Design Modeling Internship - Linthicum MD",
@@ -100567,6 +100602,13 @@
         "id": "ashby:588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
         "url": "https://jobs.ashbyhq.com/openai/588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
         "location": "San Francisco"
+      },
+      {
+        "title": "Engineering Manager, Infrastructure - Core Experimentation",
+        "date": "2026-12-10",
+        "id": "ashby:ffabb49d-c6cd-42c0-829f-d058ff314d47",
+        "url": "https://jobs.ashbyhq.com/openai/ffabb49d-c6cd-42c0-829f-d058ff314d47",
+        "location": "Seattle"
       }
     ],
     "John Deere": [
@@ -107502,7 +107544,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5375371008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375371008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-10"
       },
       {
         "title": "Data Center Energy Lead, EMEA",
@@ -107535,7 +107578,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5375376008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375376008",
-        "location": "Remote-Friendly, United States"
+        "location": "Remote-Friendly, United States",
+        "closed": "2026-12-10"
       },
       {
         "title": "Data Center Operations Lead - Partner Site Operations",
@@ -113682,6 +113726,20 @@
         "id": "greenhouse:5506389008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506389008",
         "location": "London, UK"
+      },
+      {
+        "title": "Manager, Account Executive - Startups",
+        "date": "2026-12-10",
+        "id": "greenhouse:5502443008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502443008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Mechanical Engineer",
+        "date": "2026-12-10",
+        "id": "greenhouse:5447795008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008",
+        "location": "Austin, TX"
       }
     ],
     "xAI": [
@@ -121445,6 +121503,13 @@
         "id": "workday:JR366377-1",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1",
         "location": "Indiana - Indianapolis"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Intern - DevOps Engineer - Security & Government",
+        "date": "2026-12-10",
+        "id": "workday:JR364927-2",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+        "location": "2 Locations"
       }
     ],
     "PayPal": [
@@ -121983,7 +122048,8 @@
         "date": "N/A",
         "id": "ibm:134058",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=134058",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f SAP Supply Chain Intern 2027",
@@ -123278,7 +123344,8 @@
         "date": "N/A",
         "id": "ibm:139662",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=139662",
-        "location": "Armonk"
+        "location": "Armonk",
+        "closed": "2026-12-10"
       },
       {
         "title": "SW Developer | AI Center of Excellence - Austin, TX - 2027",
@@ -123421,8 +123488,7 @@
         "date": "2026-11-12",
         "id": "ibm:129927",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129927",
-        "location": "Poughkeepsie",
-        "closed": "2026-11-23"
+        "location": "Poughkeepsie"
       },
       {
         "title": "Printed Circuit Board Technician Apprentice",
@@ -123451,8 +123517,7 @@
         "date": "2026-11-13",
         "id": "ibm:132703",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132703",
-        "location": "Multiple Cities",
-        "closed": "2026-11-20"
+        "location": "Multiple Cities"
       },
       {
         "title": "Entry Level Analog Circuit Design Engineer 2027 -Rochester, MN",
@@ -129159,8 +129224,7 @@
         "date": "N/A",
         "id": "bytedance:7680761598014015797",
         "url": "https://lifeattiktok.com/search/7680761598014015797",
-        "location": "San Jose, CA",
-        "closed": "2026-12-03"
+        "location": "San Jose, CA"
       },
       {
         "title": "Agency Partner Manager Graduate (Scaled Growth) - 2027 Start",
@@ -137430,6 +137494,20 @@
         "url": "https://jobs.sw.siemens.com/st-louis-mo/strategic-student-program-global-learning-services-intern-gscs-summer-27/6AE2EB521CB547509D8C9262EB7AE174/job/",
         "location": "St. Louis, MO",
         "closed": "2026-12-09"
+      },
+      {
+        "title": "\u2b50\ufe0f Strategic Student Program: Software Development Intern (LCS, Summer 2027)",
+        "date": "2026-12-10",
+        "id": "directemployers:54A9EF5C3CF549B6A306594311D9F988",
+        "url": "https://jobs.sw.siemens.com/livonia-mi/strategic-student-program-software-development-intern-lcs-summer-2027/54A9EF5C3CF549B6A306594311D9F988/job/",
+        "location": "Livonia, MI"
+      },
+      {
+        "title": "\u2b50\ufe0f Strategic Student Program: Software Development Intern (LCS, Summer 2027)",
+        "date": "2026-12-10",
+        "id": "directemployers:3D30B96280204973AFE2EE4EBABE3F28",
+        "url": "https://jobs.sw.siemens.com/troy-mi/strategic-student-program-software-development-intern-lcs-summer-2027/3D30B96280204973AFE2EE4EBABE3F28/job/",
+        "location": "Troy, MI"
       }
     ],
     "X": [
@@ -141428,7 +141506,8 @@
         "date": "N/A",
         "id": "workday:R-00196159",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Migration-Execution-Intern_R-00196159",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Power Delivery Engineering Intern",
@@ -141480,7 +141559,8 @@
         "date": "N/A",
         "id": "workday:R-00194152",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Systems--Integration-and-Software-Engineer-Intern_R-00194152",
-        "location": "Atlantic City, NJ"
+        "location": "Atlantic City, NJ",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
@@ -141756,7 +141836,8 @@
         "date": "2026-12-10",
         "id": "workday:R-00198750",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/FGPA-Engineer-Intern_R-00198750",
-        "location": "Arlington, VA"
+        "location": "Arlington, VA",
+        "closed": "2026-12-10"
       }
     ],
     "Radix Trading": [
@@ -145788,7 +145869,8 @@
         "date": "2026-12-04",
         "id": "workday:JR003204",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/FP-A-Intern--Summer-2027-_JR003204",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Machine Intelligence Intern (Summer 2027)",
@@ -145810,6 +145892,13 @@
         "date": "2026-12-08",
         "id": "workday:JR003219",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
+        "location": "Cambridge, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Intern (Summer 2027)",
+        "date": "2026-12-10",
+        "id": "workday:JR003218-1",
+        "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
         "location": "Cambridge, MA"
       }
     ],
@@ -157703,7 +157792,7 @@
     "FieldAI": "2026-12-10",
     "Humanoid": "2026-12-10",
     "World Labs": "2026-12-10",
-    "General Motors": "2026-12-09",
+    "General Motors": "2026-12-10",
     "Niantic Spatial": "2026-12-10",
     "Wing": "2026-12-10",
     "Physical Intelligence": "2026-12-10",
@@ -157941,10 +158030,6 @@
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "General Motors": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
     "Samsung": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -157953,13 +158038,17 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Zillow": {
+    "Snap": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Draper": {
+    "Unity": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
