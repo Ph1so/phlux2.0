@@ -31311,7 +31311,8 @@
         "date": "2026-10-02",
         "id": "smartrecruiters:744000153203866",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153203866",
-        "location": "Plymouth, MI"
+        "location": "Plymouth, MI",
+        "closed": "2026-12-10"
       },
       {
         "title": "HVAC Lab Technician (HVAC required - 2nd shift - 1:45 PM - 10:15pm)",
@@ -66879,6 +66880,13 @@
         "id": "bamboohr:804",
         "url": "https://berkshiregrey.bamboohr.com/careers/804",
         "location": "Bedford, MA"
+      },
+      {
+        "title": "Commodity Manager",
+        "date": "2026-12-10",
+        "id": "bamboohr:805",
+        "url": "https://berkshiregrey.bamboohr.com/careers/805",
+        "location": "Bedford, MA"
       }
     ],
     "Plus One Robotics": [
@@ -91070,8 +91078,7 @@
         "date": "2026-11-24",
         "id": "workday:R10262072",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Human-Resources-Intern---Linthicum-MD_R10262072",
-        "location": "United States-Maryland-Linthicum",
-        "closed": "2026-12-01"
+        "location": "United States-Maryland-Linthicum"
       },
       {
         "title": "\u2b50\ufe0f 2027 Human Resource Intern - Rolling Meadows IL",
@@ -91086,8 +91093,7 @@
         "date": "2026-11-24",
         "id": "workday:R10262069",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Human-Resource-Intern---Linthicum-MD_R10262069",
-        "location": "United States-Maryland-Linthicum",
-        "closed": "2026-12-01"
+        "location": "United States-Maryland-Linthicum"
       },
       {
         "title": "\u2b50\ufe0f 2027 Configuration Management Data Analyst Intern - Falls Church VA",
@@ -102830,8 +102836,7 @@
         "date": "2026-12-08",
         "id": "lever:81fb47f0-20eb-4195-be9d-c311dad5ddfa",
         "url": "https://jobs.eu.lever.co/mobileye/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-12-09"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "Experienced C++ Software Developer",
@@ -102880,6 +102885,20 @@
         "date": "2026-12-10",
         "id": "lever:7195c18e-befd-4bad-a615-d819554664e3",
         "url": "https://jobs.eu.lever.co/mobileye/7195c18e-befd-4bad-a615-d819554664e3",
+        "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Algorithm Validation Software Engineer",
+        "date": "2026-12-10",
+        "id": "lever:a74942f9-c906-4a98-84ed-7ddb35b8acab",
+        "url": "https://jobs.eu.lever.co/mobileye/a74942f9-c906-4a98-84ed-7ddb35b8acab",
+        "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Data Engineering Developer",
+        "date": "2026-12-10",
+        "id": "lever:07c5bebe-b37c-4ae9-bcd3-bbe727b75a6c",
+        "url": "https://jobs.eu.lever.co/mobileye/07c5bebe-b37c-4ae9-bcd3-bbe727b75a6c",
         "location": "Jerusalem, Israel"
       }
     ],
@@ -105464,7 +105483,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4467398009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4467398009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Director, Enterprise Account Management, Life Sciences",
@@ -131034,8 +131054,7 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA",
-        "closed": "2026-12-09"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -131072,8 +131091,7 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI",
-        "closed": "2026-12-09"
+        "location": "Johnston, RI"
       }
     ],
     "AMD": [
@@ -157705,17 +157723,9 @@
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
     },
     "Boston Dynamics": {
       "since": "2026-12-10",
@@ -157733,21 +157743,9 @@
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Mosaic": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
     "T-Mobile": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     },
     "Draper": {
       "since": "2026-12-10",
@@ -157768,6 +157766,34 @@
     "Oshkosh": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-10",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Nvidia": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Hugging Face": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Bose": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
     }
   },
   "closures_untracked": {
