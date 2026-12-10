@@ -36512,7 +36512,8 @@
         "id": "greenhouse:8017179003",
         "url": "https://job-boards.greenhouse.io/diligentrobotics/jobs/8017179003",
         "location": "Los Angeles, California, United States",
-        "early": "This is a part-time, entry-level role at Diligent Robotics and will average 2-3 8-hour shifts per week."
+        "early": "This is a part-time, entry-level role at Diligent Robotics and will average 2-3 8-hour shifts per week.",
+        "closed": "2026-12-10"
       },
       {
         "title": "Lead Clinical Robot Associate - Memphis, TN (On-Site)",
@@ -45473,6 +45474,13 @@
         "date": "2026-12-09",
         "id": "ashby:b7189a38-549d-463b-a60d-a7b8d5d9ec42",
         "url": "https://jobs.ashbyhq.com/shield/b7189a38-549d-463b-a60d-a7b8d5d9ec42",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Electrical Engineer, Test Equipment Design",
+        "date": "2026-12-10",
+        "id": "ashby:d18a250e-5deb-4f72-a805-ad6aea14b705",
+        "url": "https://jobs.ashbyhq.com/shield/d18a250e-5deb-4f72-a805-ad6aea14b705",
         "location": "Seattle, WA, US"
       }
     ],
@@ -57063,7 +57071,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:5218366008",
         "url": "https://job-boards.greenhouse.io/outrider/jobs/5218366008",
-        "location": "Henderson, CO"
+        "location": "Henderson, CO",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Manager, Customer Operations",
@@ -62059,7 +62068,8 @@
         "date": "2026-11-19",
         "id": "ashby:4bbe46ec-e990-49e0-a774-6be667bcba63",
         "url": "https://jobs.ashbyhq.com/saronic/4bbe46ec-e990-49e0-a774-6be667bcba63",
-        "location": "Austin, TX +1"
+        "location": "Austin, TX +1",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Growth Strategy & Operations Analyst",
@@ -70529,7 +70539,8 @@
         "date": "2026-10-22",
         "id": "workday:R8111",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Fullstack Engineer (NodeJS, ReactJS)",
@@ -71819,6 +71830,13 @@
         "id": "workday:2026-R365",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/District-of-Columbia/Territory-Development-Representative---Multiple-Locations_2026-R365",
         "location": "10 Locations"
+      },
+      {
+        "title": "Clinical Specialist - Dallas, TX",
+        "date": "2026-12-10",
+        "id": "workday:2026-R364",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Texas/Clinical-Specialist----Dallas--TX_2026-R364",
+        "location": "Texas"
       }
     ],
     "Miso Robotics": [
@@ -83014,7 +83032,8 @@
         "date": "N/A",
         "id": "greenhouse:4390576009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4390576009",
-        "location": "Penrose, CO"
+        "location": "Penrose, CO",
+        "closed": "2026-12-10"
       },
       {
         "title": "Automation Engineer",
@@ -113519,6 +113538,13 @@
         "id": "greenhouse:5507447008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008",
         "location": "Tokyo, Japan"
+      },
+      {
+        "title": "Account Executive, Beneficial Deployments - India",
+        "date": "2026-12-10",
+        "id": "greenhouse:5505190008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505190008",
+        "location": "Bangalore, India; Delhi, India"
       }
     ],
     "xAI": [
@@ -118452,7 +118478,8 @@
         "date": "2026-12-02",
         "id": "workday:JR101715",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Manufacturing-Site/Plant-Vehicle-Engineering-Technician--Electrical-Systems---Harness-Support_JR101715",
-        "location": "Warsaw Manufacturing Site"
+        "location": "Warsaw Manufacturing Site",
+        "closed": "2026-12-10"
       },
       {
         "title": "SI&OP Analyst",
@@ -121255,6 +121282,20 @@
         "id": "workday:JR369852-1",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1",
         "location": "California - San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Intern - Demand & Delivery",
+        "date": "2026-12-10",
+        "id": "workday:JR370170-1",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1",
+        "location": "Indiana - Indianapolis"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Intern - Q2C Innovation",
+        "date": "2026-12-10",
+        "id": "workday:JR366377-1",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Q2C-Innovation_JR366377-1",
+        "location": "Indiana - Indianapolis"
       }
     ],
     "PayPal": [
@@ -123497,8 +123538,7 @@
         "date": "2026-12-02",
         "id": "ibm:146407",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=146407",
-        "location": "Austin",
-        "closed": "2026-12-07"
+        "location": "Austin"
       },
       {
         "title": "\u2b50\ufe0f Power Firmware Developer Intern - Rochester, MN & Austin, TX - 2027",
@@ -125309,7 +125349,8 @@
         "date": "N/A",
         "id": "ashby:a3a69960-3c85-4b11-b9b7-d4056d406c2e",
         "url": "https://jobs.ashbyhq.com/cohere/a3a69960-3c85-4b11-b9b7-d4056d406c2e",
-        "location": "New York +2"
+        "location": "New York +2",
+        "closed": "2026-12-10"
       },
       {
         "title": "Forward Deployed Engineer, Agentic Platform",
@@ -131054,7 +131095,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -131091,7 +131133,8 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-10"
       }
     ],
     "AMD": [
@@ -151736,6 +151779,13 @@
         "id": "successfactors:1457370900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Security-Systems-Analyst-MA-02420/1457370900/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Circuit Layout Designer",
+        "date": "2026-12-10",
+        "id": "successfactors:1457539200",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Circuit-Layout-Designer-MA-02420/1457539200/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -153126,7 +153176,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8620295002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8620295002",
-        "location": "Bogot\u00e1, COL"
+        "location": "Bogot\u00e1, COL",
+        "closed": "2026-12-10"
       },
       {
         "title": "AI Researcher - New Grad (BS/MS)",
@@ -157715,10 +157766,6 @@
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Autodesk": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Snap": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -157759,41 +157806,41 @@
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Caterpillar": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-10",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
     "Nvidia": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Hugging Face": {
+    "Rockwell Automation": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
-    "Bose": {
+    "Visa": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
     },
-    "Pony.ai": {
+    "Sony": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
     },
-    "Symbotic": {
+    "Samsung": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Realtime Robotics": {
+    "Medtronic": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
