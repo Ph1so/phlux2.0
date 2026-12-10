@@ -1478,8 +1478,7 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-09"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -10041,7 +10040,8 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740636",
         "url": "https://careers.qualcomm.com/careers/job/446720740636",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Modular Engineering Internship \u2013 Summer 2027",
@@ -32828,7 +32828,8 @@
         "date": "2026-10-15",
         "id": "greenhouse:6015988004",
         "url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/6015988004?gh_jid=6015988004",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior Automation and Controls Engineer",
@@ -80222,8 +80223,7 @@
         "date": "N/A",
         "id": "successfactors:1401907100",
         "url": "https://jobs.teradyne.com/LitePoint/job/San-Jose-Senior-Optical-Global-Account-Manager-%28Product-Test-Group%2C-San-Jose%2C-CA%29-CA-95101/1401907100/",
-        "location": "San Jose, CA",
-        "closed": "2026-12-09"
+        "location": "San Jose, CA"
       },
       {
         "title": "Calibration Engineer (Compute Test, Agoura Hills, CA)",
@@ -90232,6 +90232,13 @@
         "id": "greenhouse:5058233101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5058233101&gh_jid=5058233101",
         "location": "Monroe, Ohio, United States"
+      },
+      {
+        "title": "Partner Success & Growth Director",
+        "date": "2026-12-09",
+        "id": "greenhouse:5055495101",
+        "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5055495101&gh_jid=5055495101",
+        "location": "Remote, United States of America"
       }
     ],
     "Northrop Grumman": [
@@ -110874,8 +110881,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5432995008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432995008",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-09"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Supplier Security & Assurance, Security GRC",
@@ -130821,7 +130827,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -130858,7 +130865,8 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-09"
       }
     ],
     "AMD": [
@@ -131500,8 +131508,7 @@
         "date": "N/A",
         "id": "bytedance:7668650945276168453",
         "url": "https://joinbytedance.com/search/7668650945276168453",
-        "location": "San Jose, CA",
-        "closed": "2026-12-09"
+        "location": "San Jose, CA"
       },
       {
         "title": "\u2b50\ufe0f ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer",
@@ -151509,7 +151516,8 @@
         "date": "2026-11-27",
         "id": "ashby:614954ad-e2e8-4484-9fe6-235a3336d9a8",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/614954ad-e2e8-4484-9fe6-235a3336d9a8",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "General Application",
@@ -151523,7 +151531,8 @@
         "date": "2026-11-27",
         "id": "ashby:40e78343-99e3-48c6-9169-89573ddb1f81",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/40e78343-99e3-48c6-9169-89573ddb1f81",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "Global Controller",
@@ -151553,14 +151562,16 @@
         "date": "2026-11-27",
         "id": "ashby:a4a89229-ad7b-450f-8c8a-5ffac898c879",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/a4a89229-ad7b-450f-8c8a-5ffac898c879",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "Data Scientist \u2013 Business & Product",
         "date": "2026-11-27",
         "id": "ashby:0ade443e-eb25-493f-9036-601e47e710a0",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/0ade443e-eb25-493f-9036-601e47e710a0",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "Data Security Engineer",
@@ -151588,14 +151599,16 @@
         "date": "2026-11-27",
         "id": "ashby:6d362a43-84f6-49b4-af68-e467878462b1",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/6d362a43-84f6-49b4-af68-e467878462b1",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "Senior/Staff Software Engineer \u2013 Site Reliability & Infrastructure",
         "date": "2026-11-27",
         "id": "ashby:c55e2b49-62a0-4144-8e8d-f4013df9d34f",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/c55e2b49-62a0-4144-8e8d-f4013df9d34f",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "Member of Technical Staff \u2013 Simulation",
@@ -151609,7 +151622,8 @@
         "date": "2026-11-27",
         "id": "ashby:f23aeed1-b633-4643-ac3e-3defb5a26875",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/f23aeed1-b633-4643-ac3e-3defb5a26875",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       },
       {
         "title": "Operations Manager",
@@ -151632,7 +151646,8 @@
         "date": "2026-12-02",
         "id": "ashby:43e68b1b-0b9a-4f3d-a21c-32bd462f2865",
         "url": "https://jobs.ashbyhq.com/generalintuition-medal/43e68b1b-0b9a-4f3d-a21c-32bd462f2865",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-09"
       }
     ],
     "AMI Labs": [
@@ -157114,27 +157129,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "General Intuition": {
-      "since": "2026-12-09T21:11-05:00",
-      "keys": [
-        "ashby:0ade443e-eb25-493f-9036-601e47e710a0",
-        "ashby:40e78343-99e3-48c6-9169-89573ddb1f81",
-        "ashby:43e68b1b-0b9a-4f3d-a21c-32bd462f2865",
-        "ashby:614954ad-e2e8-4484-9fe6-235a3336d9a8",
-        "ashby:6d362a43-84f6-49b4-af68-e467878462b1",
-        "ashby:a4a89229-ad7b-450f-8c8a-5ffac898c879",
-        "ashby:c55e2b49-62a0-4144-8e8d-f4013df9d34f",
-        "ashby:f23aeed1-b633-4643-ac3e-3defb5a26875"
-      ]
-    },
-    "EA": {
-      "since": "2026-12-09T22:01-05:00",
-      "keys": [
-        "avature:216186",
-        "avature:216510",
-        "avature:216515"
-      ]
     }
   },
   "checked": {
@@ -157477,13 +157471,13 @@
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "General Motors": {
+    "Nvidia": {
       "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Unity": {
+    "Samsung": {
       "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
