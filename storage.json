@@ -1705,6 +1705,13 @@
         "id": "eightfold:1970393557132052",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
         "location": "United States, Washington, Redmond"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern - Quantum Error Correction",
+        "date": "2026-12-09",
+        "id": "eightfold:1970393557132215",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+        "location": "United States, Washington, Redmond"
       }
     ],
     "Amazon": [
@@ -27048,7 +27055,8 @@
         "date": "N/A",
         "id": "lever:1d0b857f-cd93-4ba3-a9d2-a23721c4c97c",
         "url": "https://jobs.lever.co/zoox/1d0b857f-cd93-4ba3-a9d2-a23721c4c97c",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Systems Integration Engineer",
@@ -37593,8 +37601,7 @@
         "date": "2026-12-07",
         "id": "greenhouse:5318768007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5318768007",
-        "location": "Torrance, California, United States",
-        "closed": "2026-12-07"
+        "location": "Torrance, California, United States"
       },
       {
         "title": "Taiwan Country Manager, Growth",
@@ -65950,6 +65957,13 @@
         "date": "2026-12-09",
         "id": "rippling:763ba56a-2715-4577-b1d7-484da07473b1",
         "url": "https://ats.rippling.com/mytra/jobs/763ba56a-2715-4577-b1d7-484da07473b1",
+        "location": "Brisbane, CA"
+      },
+      {
+        "title": "Senior Solutions Simulation Engineer",
+        "date": "2026-12-09",
+        "id": "rippling:86a83548-2c41-4b21-95a4-0ebb463e4022",
+        "url": "https://ats.rippling.com/mytra/jobs/86a83548-2c41-4b21-95a4-0ebb463e4022",
         "location": "Brisbane, CA"
       }
     ],
@@ -96682,7 +96696,8 @@
         "date": "2026-10-22",
         "id": "ashby:310bba8b-1fb6-4e38-bd0b-9d83b712d240",
         "url": "https://jobs.ashbyhq.com/openai/310bba8b-1fb6-4e38-bd0b-9d83b712d240",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-09"
       },
       {
         "title": "Dedicated Support Engineer - San Francisco",
@@ -108138,7 +108153,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5382744008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5382744008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "Internal Communications, GTM",
@@ -108753,7 +108769,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5257689008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257689008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Podcast Media Manager",
@@ -109594,8 +109611,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5410006008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5410006008",
-        "location": "San Francisco, CA | New York City, NY | Washington, DC",
-        "closed": "2026-11-19"
+        "location": "San Francisco, CA | New York City, NY | Washington, DC"
       },
       {
         "title": "Safeguards Enforcement Analyst, Cyber Harm",
@@ -113233,6 +113249,20 @@
         "id": "greenhouse:5506885008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008",
         "location": "London, UK"
+      },
+      {
+        "title": "Chip Design Verification Engineer",
+        "date": "2026-12-09",
+        "id": "greenhouse:5506994008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506994008",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Corporate Philanthropy Lead, Public Benefit",
+        "date": "2026-12-09",
+        "id": "greenhouse:5480623008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -124433,6 +124463,20 @@
         "url": "https://careers.cisco.com/global/en/job/2033078/Financial-Analyst-Intern-United-States-Finance-BEF-ETR",
         "location": "Research Triangle Park, NC",
         "closed": "2026-12-07"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer Data & AI I (Intern) \u2013 United States",
+        "date": "2026-12-09",
+        "id": "phenom:2033704",
+        "url": "https://careers.cisco.com/global/en/job/2033704/Software-Engineer-Data-AI-I-Intern-United-States",
+        "location": "Fulton, MD"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer Full Stack Backend I (Intern) \u2013 United States",
+        "date": "2026-12-09",
+        "id": "phenom:2033710",
+        "url": "https://careers.cisco.com/global/en/job/2033710/Software-Engineer-Full-Stack-Backend-I-Intern-United-States",
+        "location": "Fulton, MD +1"
       }
     ],
     "TwoSigma": [
@@ -130740,8 +130784,7 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA",
-        "closed": "2026-12-09"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -130778,8 +130821,7 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI",
-        "closed": "2026-12-09"
+        "location": "Johnston, RI"
       }
     ],
     "AMD": [
@@ -142222,7 +142264,8 @@
         "date": "N/A",
         "id": "talentbrew:100700683792",
         "url": "https://jobs.comcast.com/job/chennai/intern/45483/100700683792",
-        "location": "Chennai, Tamil Nadu"
+        "location": "Chennai, Tamil Nadu",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Spring Events Intern",
@@ -147718,6 +147761,13 @@
         "date": "2026-12-09",
         "id": "pinpoint:634809",
         "url": "https://impulsespace.pinpointhq.com/en/postings/bc3c503b-f4cd-4d21-85c3-8e46cdb8d3c2",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Kick-Stage Integration Engineer (All Levels)",
+        "date": "2026-12-09",
+        "id": "pinpoint:534199",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/d88e5800-2bd0-468d-ae3e-30e735275179",
         "location": "Redondo Beach, CA"
       }
     ],
@@ -157353,6 +157403,42 @@
     "General Motors": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Target": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
