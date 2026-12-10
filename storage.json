@@ -635,7 +635,8 @@
         "date": "2026-11-24",
         "id": "workday:JR2030178",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
-        "location": "US, CA, Santa Clara"
+        "location": "US, CA, Santa Clara",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Influencer Marketing MBA Intern - Summer 2027",
@@ -1477,7 +1478,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -27917,6 +27919,13 @@
         "id": "lever:052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
         "url": "https://jobs.lever.co/zoox/052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Manager, Market Operations",
+        "date": "2026-12-09",
+        "id": "lever:7c0ef41e-d323-499a-b8a4-980c92b00425",
+        "url": "https://jobs.lever.co/zoox/7c0ef41e-d323-499a-b8a4-980c92b00425",
+        "location": "San Francisco, CA"
       }
     ],
     "Pony.ai": [
@@ -80213,7 +80222,8 @@
         "date": "N/A",
         "id": "successfactors:1401907100",
         "url": "https://jobs.teradyne.com/LitePoint/job/San-Jose-Senior-Optical-Global-Account-Manager-%28Product-Test-Group%2C-San-Jose%2C-CA%29-CA-95101/1401907100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Calibration Engineer (Compute Test, Agoura Hills, CA)",
@@ -123910,7 +123920,8 @@
         "date": "N/A",
         "id": "morganstanley:21260",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21260",
-        "location": "Mexico City, Mexico"
+        "location": "Mexico City, Mexico",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-Cycle Internship - Real Estate Investing (Milan)",
@@ -131489,7 +131500,8 @@
         "date": "N/A",
         "id": "bytedance:7668650945276168453",
         "url": "https://joinbytedance.com/search/7668650945276168453",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-09"
       },
       {
         "title": "\u2b50\ufe0f ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer",
@@ -133258,6 +133270,20 @@
         "url": "https://joinbytedance.com/search/7717151597931776309",
         "location": "Seattle, WA",
         "early": "Please state your availability and graduation date clearly in your resume."
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern (GPU Resource Efficiency) - 2027 Start (PhD)",
+        "date": "2026-12-09",
+        "id": "bytedance:7717151149572540725",
+        "url": "https://joinbytedance.com/search/7717151149572540725",
+        "location": "Seattle, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern (GPU Resource Efficiency) - 2027 Start (PhD)",
+        "date": "2026-12-09",
+        "id": "bytedance:7717149832154614069",
+        "url": "https://joinbytedance.com/search/7717149832154614069",
+        "location": "San Jose, CA"
       }
     ],
     "Oracle": [
@@ -157101,6 +157127,14 @@
         "ashby:c55e2b49-62a0-4144-8e8d-f4013df9d34f",
         "ashby:f23aeed1-b633-4643-ac3e-3defb5a26875"
       ]
+    },
+    "EA": {
+      "since": "2026-12-09T22:01-05:00",
+      "keys": [
+        "avature:216186",
+        "avature:216510",
+        "avature:216515"
+      ]
     }
   },
   "checked": {
@@ -157435,10 +157469,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Samsung": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "ABB": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
@@ -157451,25 +157481,9 @@
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Unity": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-09",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
