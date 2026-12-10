@@ -27895,6 +27895,13 @@
         "id": "lever:a799dc16-3204-48e5-a2ab-98c8a94e8486",
         "url": "https://jobs.lever.co/zoox/a799dc16-3204-48e5-a2ab-98c8a94e8486",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior/Staff Wireless Systems Engineer",
+        "date": "2026-12-09",
+        "id": "lever:81acae8d-80ac-42ae-a60b-15a9efadd002",
+        "url": "https://jobs.lever.co/zoox/81acae8d-80ac-42ae-a60b-15a9efadd002",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -39534,6 +39541,13 @@
         "id": "greenhouse:8977479002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002",
         "location": "Nashville, TN"
+      },
+      {
+        "title": "Group Product Manager, Loyalty & Memberships",
+        "date": "2026-12-09",
+        "id": "greenhouse:8979058002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8979058002?gh_jid=8979058002",
+        "location": "Toronto, Canada"
       }
     ],
     "Glydways": [
@@ -46196,7 +46210,8 @@
         "date": "N/A",
         "id": "ashby:1a2571b5-5fae-4aa8-9e32-e01fb5ef8e13",
         "url": "https://jobs.ashbyhq.com/wayve/1a2571b5-5fae-4aa8-9e32-e01fb5ef8e13",
-        "location": "Sunnyvale, California USA"
+        "location": "Sunnyvale, California USA",
+        "closed": "2026-12-09"
       },
       {
         "title": "Global Head of AV Driver Training",
@@ -47957,7 +47972,8 @@
         "date": "N/A",
         "id": "ashby:3ff4c0ee-c118-45e9-9669-8cf5b100f907",
         "url": "https://jobs.ashbyhq.com/applied/3ff4c0ee-c118-45e9-9669-8cf5b100f907",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-09"
       },
       {
         "title": "Technical Program Manager",
@@ -48860,7 +48876,8 @@
         "date": "N/A",
         "id": "ashby:6cce20b1-2250-4350-9952-9691f58fb074",
         "url": "https://jobs.ashbyhq.com/applied/6cce20b1-2250-4350-9952-9691f58fb074",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-09"
       },
       {
         "title": "Software Engineer (SDS Core - Evaluation)",
@@ -49015,11 +49032,13 @@
         "date": "N/A",
         "id": "ashby:fed30048-08c1-413b-83e4-130e99be7d99",
         "url": "https://jobs.ashbyhq.com/applied/fed30048-08c1-413b-83e4-130e99be7d99",
-        "location": "Ann Arbor"
+        "location": "Ann Arbor",
+        "closed": "2026-12-09"
       },
       {
         "title": "Customer Technical Program Manager, Vehicle OS",
-        "date": "N/A"
+        "date": "N/A",
+        "closed": "2026-12-09"
       },
       {
         "title": "Electrical Engineer",
@@ -49300,14 +49319,16 @@
         "date": "N/A",
         "id": "ashby:76126018-847f-4b0e-9447-3f12fe06d3fb",
         "url": "https://jobs.ashbyhq.com/applied/76126018-847f-4b0e-9447-3f12fe06d3fb",
-        "location": "Stuttgart"
+        "location": "Stuttgart",
+        "closed": "2026-12-09"
       },
       {
         "title": "System Safety Engineer, Mining/Industrial",
         "date": "N/A",
         "id": "ashby:12fc5adf-1827-45d4-83d9-3856064dd25e",
         "url": "https://jobs.ashbyhq.com/applied/12fc5adf-1827-45d4-83d9-3856064dd25e",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-09"
       },
       {
         "title": "Systems Architect - POSIX",
@@ -49335,7 +49356,8 @@
         "date": "N/A",
         "id": "ashby:7102a672-b9aa-4f19-9b0f-81b6d2fb2e06",
         "url": "https://jobs.ashbyhq.com/applied/7102a672-b9aa-4f19-9b0f-81b6d2fb2e06",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-09"
       },
       {
         "title": "Technical Program Manager - Vehicle OS",
@@ -49393,7 +49415,8 @@
         "date": "2026-09-28",
         "id": "ashby:cd8e8c4e-134c-4627-83d3-20c98b0751ce",
         "url": "https://jobs.ashbyhq.com/applied/cd8e8c4e-134c-4627-83d3-20c98b0751ce",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-09"
       },
       {
         "title": "Safety Programs Lead",
@@ -56328,6 +56351,13 @@
         "date": "2026-12-07",
         "id": "ashby:dd51d144-f0fa-466b-a083-ac8633bc4583",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Senior Legal Counsel",
+        "date": "2026-12-09",
+        "id": "ashby:314e412e-c67e-49f3-9789-094ed26bc3cc",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/314e412e-c67e-49f3-9789-094ed26bc3cc",
         "location": "Redwood City, CA"
       }
     ],
@@ -65913,6 +65943,13 @@
         "date": "2026-12-04",
         "id": "rippling:9c5ba687-8fd5-4fbc-9297-86dbd5dc91f5",
         "url": "https://ats.rippling.com/mytra/jobs/9c5ba687-8fd5-4fbc-9297-86dbd5dc91f5",
+        "location": "Brisbane, CA"
+      },
+      {
+        "title": "Senior Solutions Engineer",
+        "date": "2026-12-09",
+        "id": "rippling:763ba56a-2715-4577-b1d7-484da07473b1",
+        "url": "https://ats.rippling.com/mytra/jobs/763ba56a-2715-4577-b1d7-484da07473b1",
         "location": "Brisbane, CA"
       }
     ],
@@ -91178,6 +91215,20 @@
         "id": "workday:R10263252",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252",
         "location": "United States-Maryland-Baltimore"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Quality Engineering Intern - Apopka FL",
+        "date": "2026-12-09",
+        "id": "workday:R10263621",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Quality-Engineering-Intern---Apopka-FL_R10263621",
+        "location": "United States-Florida-Apopka"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Supplier Quality Engineering Intern - San Diego CA",
+        "date": "2026-12-09",
+        "id": "workday:R10263613",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Supplier-Quality-Engineering-Intern---San-Diego-CA_R10263613",
+        "location": "United States-California-San Diego"
       }
     ],
     "OpenAI": [
@@ -107476,7 +107527,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5411267008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5411267008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-09"
       },
       {
         "title": "Engineering Manager, Search",
@@ -121262,8 +121314,7 @@
         "date": "N/A",
         "id": "ibm:133503",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133503",
-        "location": "Yorktown Heights",
-        "closed": "2026-11-30"
+        "location": "Yorktown Heights"
       },
       {
         "title": "\u2b50\ufe0f Applied Scientist \u2013 R&D Internship \u2013 2027",
@@ -122898,8 +122949,7 @@
         "date": "2026-11-13",
         "id": "ibm:141710",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=141710",
-        "location": "Austin",
-        "closed": "2026-11-28"
+        "location": "Austin"
       },
       {
         "title": "\u2b50\ufe0f Applied AI Research Intern - R&D Internship \u2013 2027 - YORKTOWN HEIGHTS",
@@ -123295,7 +123345,8 @@
         "date": "2026-12-07",
         "id": "ibm:132571",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132571",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-09"
       },
       {
         "title": "Entry Level H/w Performance Engineer (QE) & Lab Admin",
@@ -123333,6 +123384,20 @@
         "id": "ibm:129906",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129906",
         "location": "Multiple Cities"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Developer Intern 2027 SVL",
+        "date": "2026-12-09",
+        "id": "ibm:133139",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139",
+        "location": "San Jose"
+      },
+      {
+        "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
+        "date": "2026-12-09",
+        "id": "ibm:148101",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=148101",
+        "location": "Bellevue"
       }
     ],
     "Bank of America": [
@@ -143554,6 +143619,10 @@
       {
         "title": "\u2b50\ufe0f Intern - Digital & Logic Design Engineer Spring Intern",
         "date": "2026-12-08"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Maintenance Technician II - Intern",
+        "date": "2026-12-09"
       }
     ],
     "Mercedes Benz": [],
@@ -147642,6 +147711,13 @@
         "date": "2026-12-09",
         "id": "pinpoint:634668",
         "url": "https://impulsespace.pinpointhq.com/en/postings/f1cf570e-7bc7-473b-9184-89da44bcde1d",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Additive Technician",
+        "date": "2026-12-09",
+        "id": "pinpoint:634809",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/bc3c503b-f4cd-4d21-85c3-8e46cdb8d3c2",
         "location": "Redondo Beach, CA"
       }
     ],
@@ -153686,8 +153762,7 @@
         "date": "2026-11-27",
         "id": "greenhouse:8885760002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8885760002",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-07"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Structural Engineer",
@@ -156381,7 +156456,8 @@
         "id": "greenhouse:8354521",
         "url": "https://www.hubspot.com/careers/jobs/8354521?gh_jid=8354521",
         "location": "Sydney, Australia",
-        "early": "Whether you're completing your final year of university or have recently graduated, this is your opportunity to kickstart a career in tech sales at a global technology company."
+        "early": "Whether you're completing your final year of university or have recently graduated, this is your opportunity to kickstart a career in tech sales at a global technology company.",
+        "closed": "2026-12-09"
       },
       {
         "title": "Graduate Opportunity: Sales & Business Development Representative",
@@ -156389,7 +156465,8 @@
         "id": "greenhouse:8223364",
         "url": "https://www.hubspot.com/careers/jobs/8223364?gh_jid=8223364",
         "location": "Sydney, Australia",
-        "early": "Whether you're completing your final year of university or have recently graduated, this is your opportunity to kickstart a career in tech sales at a global technology company."
+        "early": "Whether you're completing your final year of university or have recently graduated, this is your opportunity to kickstart a career in tech sales at a global technology company.",
+        "closed": "2026-12-09"
       },
       {
         "title": "Lead Account Executive, Corporate - Benelux",
@@ -156524,21 +156601,24 @@
         "date": "2026-12-01",
         "id": "greenhouse:8040674",
         "url": "https://www.hubspot.com/careers/jobs/8040674?gh_jid=8040674",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-09"
       },
       {
         "title": "Outbound Business Development Representative - ANZ",
         "date": "2026-12-01",
         "id": "greenhouse:8034906",
         "url": "https://www.hubspot.com/careers/jobs/8034906?gh_jid=8034906",
-        "location": "Flex - Sydney, Australia"
+        "location": "Flex - Sydney, Australia",
+        "closed": "2026-12-09"
       },
       {
         "title": "Outbound Business Development Representative - ANZ",
         "date": "2026-12-01",
         "id": "greenhouse:8333090",
         "url": "https://www.hubspot.com/careers/jobs/8333090?gh_jid=8333090",
-        "location": "Remote - Australia"
+        "location": "Remote - Australia",
+        "closed": "2026-12-09"
       },
       {
         "title": "Outbound Business Development Representative (BDR)",
@@ -157265,6 +157345,14 @@
     "ABB": {
       "since": "2026-12-09",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-09",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
