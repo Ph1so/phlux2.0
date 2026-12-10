@@ -14215,6 +14215,13 @@
         "id": "greyorange:1215744",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-incident-command-center-operations-gurugram-hq-202612021154389",
         "location": "Gurugram - HQ"
+      },
+      {
+        "title": "Engineer \u2013 Validation Team:",
+        "date": "2026-12-10",
+        "id": "greyorange:1215686",
+        "url": "https://careers.greyorange.com/greyorange/jobview/engineer-validation-team--gurugram-hq-2026120211560530",
+        "location": "Gurugram - HQ"
       }
     ],
     "General Motors": [
@@ -55539,6 +55546,13 @@
         "id": "google:74795078739993286",
         "url": "https://www.google.com/about/careers/applications/jobs/results/74795078739993286",
         "location": "Mountain View, CA +3"
+      },
+      {
+        "title": "Post-training Agentic Research Scientist, DeepMind",
+        "date": "2026-12-10",
+        "id": "google:86035111232840390",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/86035111232840390",
+        "location": "Mountain View, CA +1"
       }
     ],
     "Wing": [
@@ -102758,16 +102772,14 @@
         "date": "2026-12-02",
         "id": "lever:41982764-a50f-4bf3-8edf-b4c97b989f42",
         "url": "https://jobs.eu.lever.co/mobileye/41982764-a50f-4bf3-8edf-b4c97b989f42",
-        "location": "Haifa, Israel",
-        "closed": "2026-12-06"
+        "location": "Haifa, Israel"
       },
       {
         "title": "Talent Sourcer",
         "date": "2026-12-02",
         "id": "lever:6eee8461-c4ee-4bef-bdba-d5126a7241d6",
         "url": "https://jobs.eu.lever.co/mobileye/6eee8461-c4ee-4bef-bdba-d5126a7241d6",
-        "location": "Petah Tikva, Israel",
-        "closed": "2026-12-06"
+        "location": "Petah Tikva, Israel"
       },
       {
         "title": "AV Project Validation Engineer",
@@ -102861,6 +102873,13 @@
         "date": "2026-12-10",
         "id": "lever:2be0574b-0014-42fb-9402-83fc79c9dfd8",
         "url": "https://jobs.eu.lever.co/mobileye/2be0574b-0014-42fb-9402-83fc79c9dfd8",
+        "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Senior Technical Project Manager \u2013 Tools & Automation",
+        "date": "2026-12-10",
+        "id": "lever:7195c18e-befd-4bad-a615-d819554664e3",
+        "url": "https://jobs.eu.lever.co/mobileye/7195c18e-befd-4bad-a615-d819554664e3",
         "location": "Jerusalem, Israel"
       }
     ],
@@ -124677,7 +124696,8 @@
         "date": "2026-12-03",
         "id": "phenom:2031436",
         "url": "https://careers.cisco.com/global/en/job/2031436/Mechanical-Engineer-II-Intern-United-States",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Financial Analyst (Intern)- United States Finance/BEF ETR",
@@ -157503,7 +157523,7 @@
     "ispace": "2026-12-10",
     "Pinterest": "2026-12-10",
     "Intel": "2026-12-10",
-    "LinkedIn": "2026-12-09",
+    "LinkedIn": "2026-12-10",
     "Liberty Mutual": "2026-12-10",
     "Salesforce": "2026-12-10",
     "PayPal": "2026-12-10",
@@ -157676,6 +157696,78 @@
     "General Motors": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
