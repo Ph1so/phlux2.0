@@ -1069,8 +1069,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1134,16 +1133,14 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -1252,8 +1249,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1",
-        "closed": "2026-12-11"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
@@ -1553,56 +1549,49 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075136",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Center and AI Networking",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-11"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075490",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075490",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Software Systems",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075527",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Deep Learning Group",
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
         "date": "2026-11-19",
         "id": "eightfold:1970393557076159",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Applications",
@@ -1709,7 +1698,8 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -1751,8 +1741,7 @@
         "date": "2026-12-09",
         "id": "eightfold:1970393557132215",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Compiler and Runtime Optimization of LLM Inference",
@@ -4920,7 +4909,8 @@
         "date": "2026-12-07",
         "id": "meta:1788979895518004",
         "url": "https://www.metacareers.com/profile/job_details/1788979895518004/",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Eye Tracking and Health (PhD)",
@@ -7455,7 +7445,8 @@
         "date": "2026-10-13",
         "id": "jibe:33832",
         "url": "https://careers.rivian.com/careers-home/jobs/33832",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op",
@@ -16233,7 +16224,8 @@
         "date": "N/A",
         "id": "greenhouse:6193254004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6193254004",
-        "location": "Hybrid- Fremont, CA"
+        "location": "Hybrid- Fremont, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Staff Systems Validation Engineer",
@@ -28267,6 +28259,34 @@
         "id": "lever:a51588ec-48ef-4e12-8966-5dd37a808762",
         "url": "https://jobs.lever.co/zoox/a51588ec-48ef-4e12-8966-5dd37a808762",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Team Lead, Readiness & Response (1st Shift)",
+        "date": "2026-12-11",
+        "id": "lever:1d0b1e72-53a7-40a6-bd13-804fb5bcfdeb",
+        "url": "https://jobs.lever.co/zoox/1d0b1e72-53a7-40a6-bd13-804fb5bcfdeb",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+        "date": "2026-12-11",
+        "id": "lever:631d12c7-b8fb-403d-9f5b-c2690a1c6a01",
+        "url": "https://jobs.lever.co/zoox/631d12c7-b8fb-403d-9f5b-c2690a1c6a01",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Team Lead, Vehicle Operations (2nd Shift)",
+        "date": "2026-12-11",
+        "id": "lever:363b7594-9506-40e9-9606-2b5fa1ca9970",
+        "url": "https://jobs.lever.co/zoox/363b7594-9506-40e9-9606-2b5fa1ca9970",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "Team Lead, Vehicle Operations (3rd Shift)",
+        "date": "2026-12-11",
+        "id": "lever:480a59de-7db7-47df-834b-240ea8833cca",
+        "url": "https://jobs.lever.co/zoox/480a59de-7db7-47df-834b-240ea8833cca",
+        "location": "Houston, TX"
       }
     ],
     "Pony.ai": [
@@ -39979,6 +39999,13 @@
         "id": "greenhouse:8982342002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002",
         "location": "Toronto, Canada"
+      },
+      {
+        "title": "Data Scientist, Causal Inference - Offerings",
+        "date": "2026-12-11",
+        "id": "greenhouse:8982327002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002",
+        "location": "Toronto, Canada"
       }
     ],
     "Glydways": [
@@ -45956,6 +45983,34 @@
         "id": "ashby:88de9526-0743-4e0d-aac8-65e81d1700cd",
         "url": "https://jobs.ashbyhq.com/shield/88de9526-0743-4e0d-aac8-65e81d1700cd",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Lead Procurement Operations Specialist",
+        "date": "2026-12-11",
+        "id": "ashby:286a04bb-3409-4510-938d-98b183864d55",
+        "url": "https://jobs.ashbyhq.com/shield/286a04bb-3409-4510-938d-98b183864d55",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Procurement Analyst",
+        "date": "2026-12-11",
+        "id": "ashby:8cb686a5-5105-486c-975b-d499aa051921",
+        "url": "https://jobs.ashbyhq.com/shield/8cb686a5-5105-486c-975b-d499aa051921",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Staff Facility Security Officer",
+        "date": "2026-12-11",
+        "id": "ashby:83c0b49b-38e2-4510-a8ed-2e532b643ee2",
+        "url": "https://jobs.ashbyhq.com/shield/83c0b49b-38e2-4510-a8ed-2e532b643ee2",
+        "location": "San Mateo, CA, US"
+      },
+      {
+        "title": "Procurement Operations Manager",
+        "date": "2026-12-11",
+        "id": "ashby:a158bce8-8e94-4b1a-95f2-ec88b51b761c",
+        "url": "https://jobs.ashbyhq.com/shield/a158bce8-8e94-4b1a-95f2-ec88b51b761c",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -57770,7 +57825,8 @@
         "date": "2026-10-14",
         "id": "ashby:53160303-08dc-4ff6-a6c3-30e0c3c2bd3d",
         "url": "https://jobs.ashbyhq.com/standardbots/53160303-08dc-4ff6-a6c3-30e0c3c2bd3d",
-        "location": "Glen Cove, NY"
+        "location": "Glen Cove, NY",
+        "closed": "2026-12-11"
       },
       {
         "title": "Electronics Manufacturing Engineer",
@@ -77775,7 +77831,8 @@
         "date": "2026-11-23",
         "id": "workday:JR00054479",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-MV-SWGR-Production-Scheduler-2nd-shift_JR00054479",
-        "location": "USA, NC, Mebane"
+        "location": "USA, NC, Mebane",
+        "closed": "2026-12-11"
       },
       {
         "title": "ELDS Maintenance Specialist 2nd shift",
@@ -85060,7 +85117,8 @@
         "date": "2026-11-19",
         "id": "greenhouse:4506071009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4506071009",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Supplier Quality Engineer III",
@@ -98035,7 +98093,8 @@
         "date": "2026-10-22",
         "id": "ashby:362a91cc-8e64-4922-a650-68161de60daa",
         "url": "https://jobs.ashbyhq.com/openai/362a91cc-8e64-4922-a650-68161de60daa",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2026-12-11"
       },
       {
         "title": "Support Operations Lead",
@@ -101722,6 +101781,13 @@
         "id": "ashby:5b9d3824-12a3-4574-9d85-932b690ad43f",
         "url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
         "location": "Mountain View +1"
+      },
+      {
+        "title": "Security Engineer, Host Assurance",
+        "date": "2026-12-11",
+        "id": "ashby:c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
+        "url": "https://jobs.ashbyhq.com/openai/c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -115010,6 +115076,20 @@
         "id": "greenhouse:5507727008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
         "location": "New York City, NY; San Francisco, CA; Washington, DC"
+      },
+      {
+        "title": "Manager, Applied AI Engineer Specialists",
+        "date": "2026-12-11",
+        "id": "greenhouse:5390774008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008",
+        "location": "London, UK"
+      },
+      {
+        "title": "Program Manager, Corporate Accounting",
+        "date": "2026-12-11",
+        "id": "greenhouse:5508322008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -138083,6 +138163,13 @@
         "id": "phenom:R173616",
         "url": "https://careers.adobe.com/us/en/job/R173616/2027-Intern-Design-Engineer",
         "location": "San Jose, CA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 MBA Intern - Enterprise FP&A",
+        "date": "2026-12-11",
+        "id": "phenom:R173406",
+        "url": "https://careers.adobe.com/us/en/job/R173406/2027-MBA-Intern-Enterprise-FP-A",
+        "location": "San Jose, CA"
       }
     ],
     "Databricks": [
@@ -159847,6 +159934,10 @@
     "Lightwheel": {
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
+    },
+    "Bank of America": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
     }
   },
   "closures_untracked": {
