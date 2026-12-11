@@ -1605,8 +1605,7 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079448",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-10"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f UX Research: Intern Opportunities for University Students",
@@ -3436,8 +3435,7 @@
         "date": "2026-10-12",
         "id": "meta:945520495299801",
         "url": "https://www.metacareers.com/profile/job_details/945520495299801/",
-        "location": "Sunnyvale, CA +6",
-        "closed": "2026-12-07"
+        "location": "Sunnyvale, CA +6"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern, Machine Learning (PhD)",
@@ -7785,6 +7783,13 @@
         "id": "greenhouse:8386080",
         "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
         "location": "Vancouver, British Columbia, Canada"
+      },
+      {
+        "title": "[2027] Data Scientist - PhD Early Career - Economy",
+        "date": "2026-12-10",
+        "id": "greenhouse:8379556",
+        "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+        "location": "San Mateo, CA, United States"
       }
     ],
     "SpaceX": [
@@ -20758,7 +20763,8 @@
         "date": "2026-11-03",
         "id": "greenhouse:5471524008",
         "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5471524008",
-        "location": "San Mateo, CA"
+        "location": "San Mateo, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Robotics Systems Engineer",
@@ -27599,7 +27605,8 @@
         "date": "2026-11-06",
         "id": "lever:affbfa7d-30c5-4639-aa56-2ba138200bd8",
         "url": "https://jobs.lever.co/zoox/affbfa7d-30c5-4639-aa56-2ba138200bd8",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Safety Reporting & Benchmarking Intern [Summer 2027]",
@@ -81473,6 +81480,13 @@
         "id": "successfactors:1457377100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457377100/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "Hardware Engineer (Compute Test, Tualatin, OR)",
+        "date": "2026-12-10",
+        "id": "successfactors:1457825400",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Hardware-Engineer-%28Compute-Test%2C-Tualatin%2C-OR%29-OR/1457825400/",
+        "location": "Tualatin, OR"
       }
     ],
     "KUKA": [
@@ -101094,6 +101108,34 @@
         "id": "ashby:1d8af58f-db81-4d3b-966d-bb5a49282db0",
         "url": "https://jobs.ashbyhq.com/openai/1d8af58f-db81-4d3b-966d-bb5a49282db0",
         "location": "Sydney, Australia"
+      },
+      {
+        "title": "Account Director, Large Enterprise (Malaysia)",
+        "date": "2026-12-10",
+        "id": "ashby:87ff0e5a-efd2-41a6-bf23-775c87730a6c",
+        "url": "https://jobs.ashbyhq.com/openai/87ff0e5a-efd2-41a6-bf23-775c87730a6c",
+        "location": "Singapore"
+      },
+      {
+        "title": "Account Director, Large Enterprise (Indonesia)",
+        "date": "2026-12-10",
+        "id": "ashby:ae81cdc5-29dc-4dce-ba23-6cd112fc2008",
+        "url": "https://jobs.ashbyhq.com/openai/ae81cdc5-29dc-4dce-ba23-6cd112fc2008",
+        "location": "Singapore"
+      },
+      {
+        "title": "Account Director, Large Enterprise (Philippines)",
+        "date": "2026-12-10",
+        "id": "ashby:d85faf51-0cdc-4538-8664-c0d215788b8c",
+        "url": "https://jobs.ashbyhq.com/openai/d85faf51-0cdc-4538-8664-c0d215788b8c",
+        "location": "Singapore"
+      },
+      {
+        "title": "Account Director, Large Enterprise (Vietnam)",
+        "date": "2026-12-10",
+        "id": "ashby:9b921356-80ea-4513-a6ff-0227fec5f5b3",
+        "url": "https://jobs.ashbyhq.com/openai/9b921356-80ea-4513-a6ff-0227fec5f5b3",
+        "location": "Singapore"
       }
     ],
     "John Deere": [
@@ -131892,8 +131934,7 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA",
-        "closed": "2026-12-10"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -131930,8 +131971,7 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI",
-        "closed": "2026-12-10"
+        "location": "Johnston, RI"
       }
     ],
     "AMD": [
@@ -158766,6 +158806,22 @@
     "ABB": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
