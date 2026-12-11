@@ -3233,7 +3233,8 @@
         "date": "2026-11-23",
         "id": "amazon:10606968",
         "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
-        "location": "Sunnyvale, CA +3"
+        "location": "Sunnyvale, CA +3",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Human Resources Partner Intern, (Nationwide) - Summer 2027",
@@ -7275,7 +7276,8 @@
         "date": "2026-10-13",
         "id": "jibe:33705",
         "url": "https://careers.rivian.com/careers-home/jobs/33705",
-        "location": "Irvine, CA"
+        "location": "Irvine, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern - Electronics Design (Spring 2027 Co-Op)",
@@ -17840,7 +17842,8 @@
         "date": "2026-12-09",
         "id": "greenhouse:8978207002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8978207002?gh_jid=8978207002",
-        "location": "Columbus, OH"
+        "location": "Columbus, OH",
+        "closed": "2026-12-11"
       },
       {
         "title": "Head of Manufacturing - HYPR",
@@ -39129,7 +39132,8 @@
         "date": "2026-10-15",
         "id": "greenhouse:8888739002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8888739002?gh_jid=8888739002",
-        "location": "Sacramento, CA"
+        "location": "Sacramento, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Repair Coordinator",
@@ -53461,7 +53465,8 @@
         "date": "2026-11-10",
         "id": "ashby:c75ec107-096f-4b77-8c7a-7a8763915819",
         "url": "https://jobs.ashbyhq.com/humanoid/c75ec107-096f-4b77-8c7a-7a8763915819",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-11"
       },
       {
         "title": "P2P Buyer",
@@ -71644,7 +71649,8 @@
         "date": "2026-11-13",
         "id": "workday:R6128",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Senior-Mechanical-Engineer_R6128",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-11"
       },
       {
         "title": "Software Engineer, Core Systems & Platform Services",
@@ -76209,8 +76215,7 @@
         "date": "N/A",
         "id": "workday:JR00032155",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OH-Cleveland/Senior-Systems-Project-Engineer_JR00032155",
-        "location": "USA, OH, Cleveland",
-        "closed": "2026-11-20"
+        "location": "USA, OH, Cleveland"
       },
       {
         "title": "Applications Technologist",
@@ -81687,6 +81692,27 @@
         "id": "successfactors:1457825400",
         "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Hardware-Engineer-%28Compute-Test%2C-Tualatin%2C-OR%29-OR/1457825400/",
         "location": "Tualatin, OR"
+      },
+      {
+        "title": "Applications Engineer - Rotational Development Program, New College Graduate (North Reading, MA)",
+        "date": "2026-12-11",
+        "id": "successfactors:1457950500",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Applications-Engineer-Rotational-Development-Program%2C-New-College-Graduate-%28North-Reading%2C-MA%29-MA/1457950500/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "Software Machine Learning Engineer (Teradyne, North Reading, MA)",
+        "date": "2026-12-11",
+        "id": "successfactors:1457946100",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Machine-Learning-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457946100/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)",
+        "date": "2026-12-11",
+        "id": "successfactors:1457942600",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Digital-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457942600/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -91056,6 +91082,13 @@
         "id": "greenhouse:5055495101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5055495101&gh_jid=5055495101",
         "location": "Remote, United States of America"
+      },
+      {
+        "title": "Data Scientist (DS2)",
+        "date": "2026-12-11",
+        "id": "greenhouse:5073414101",
+        "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5073414101&gh_jid=5073414101",
+        "location": "Krakow, Poland; Wroclaw, Poland"
       }
     ],
     "Northrop Grumman": [
@@ -106424,7 +106457,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4465077009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465077009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Co-op, Mechatronics Engineer",
@@ -107361,7 +107395,8 @@
         "date": "2026-11-16",
         "id": "greenhouse:4467396009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4467396009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Machine Learning Research Scientist, Open-Endedness",
@@ -107858,7 +107893,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5454650008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454650008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-11"
       },
       {
         "title": "Applied AI Engineer, Startups (Physical AI)",
@@ -109046,7 +109082,8 @@
         "title": "Finance & Strategy, Datacenter Strategic Initiatives",
         "date": "2026-10-27",
         "id": "greenhouse:5107489008",
-        "closed": "N/A"
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5107489008",
+        "location": "San Francisco, CA | New York City, NY"
       },
       {
         "title": "Finance & Strategy, Deal Strategy",
@@ -114639,6 +114676,13 @@
         "id": "greenhouse:5507935008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
         "location": "Bangalore, India"
+      },
+      {
+        "title": "Accounts Receivable Lead, EMEA",
+        "date": "2026-12-11",
+        "id": "greenhouse:5474624008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474624008",
+        "location": "Dublin, IE"
       }
     ],
     "xAI": [
@@ -118978,7 +119022,8 @@
         "date": "2026-10-27",
         "id": "workday:JR100752",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Plant-IT-Service-Desk-Supervisor_JR100752",
-        "location": "Warsaw, Indiana"
+        "location": "Warsaw, Indiana",
+        "closed": "2026-12-11"
       },
       {
         "title": "Maintenance Technician",
@@ -127464,6 +127509,20 @@
         "id": "ashby:0bc4957d-5504-417f-89d3-65cd3c843ac1",
         "url": "https://jobs.ashbyhq.com/cohere/0bc4957d-5504-417f-89d3-65cd3c843ac1",
         "location": "Toronto +1"
+      },
+      {
+        "title": "Sr. Counsel, Public Sector Contracting",
+        "date": "2026-12-11",
+        "id": "ashby:192ca4e9-bab0-4dc3-bee0-672797ba78d4",
+        "url": "https://jobs.ashbyhq.com/cohere/192ca4e9-bab0-4dc3-bee0-672797ba78d4",
+        "location": "Canada +1"
+      },
+      {
+        "title": "Revenue Operations Analyst, Reporting & Insights",
+        "date": "2026-12-11",
+        "id": "ashby:f483b800-eff5-4f3f-a4e2-3d344b972a29",
+        "url": "https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29",
+        "location": "Toronto +2"
       }
     ],
     "Ramp": [
@@ -131861,7 +131920,8 @@
         "date": "N/A",
         "id": "talentbrew:23135",
         "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-strategy-and-transformation-intern-mid-market/27595/101313096112",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027: MBA Marketing Intern, Out-Market Investment Diagnostic (NTTF)",
@@ -132138,6 +132198,13 @@
         "date": "2026-12-11",
         "id": "oraclehcm:42065",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
+        "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Mobile Network System Intern",
+        "date": "2026-12-11",
+        "id": "oraclehcm:42689",
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
         "location": "United States"
       }
     ],
@@ -135297,7 +135364,8 @@
         "date": "N/A",
         "id": "jibe:11625",
         "url": "https://careers.sig.com/jobs/11625",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Business Analytics AI Co-op with Drexel University",
@@ -142880,7 +142948,8 @@
         "date": "2026-11-24",
         "id": "workday:R-00195265",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265",
-        "location": "Huntsville, AL"
+        "location": "Huntsville, AL",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Signal Processing Intern",
@@ -155297,7 +155366,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8831807002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8831807002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Compensation Business Partner",
