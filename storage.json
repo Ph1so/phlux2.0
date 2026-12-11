@@ -3587,7 +3587,8 @@
         "date": "2026-10-14",
         "id": "meta:2773227806411499",
         "url": "https://www.metacareers.com/profile/job_details/2773227806411499/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f ASIC Engineering Intern, Design Verification (Silicon Engineering)",
@@ -4943,6 +4944,13 @@
         "id": "meta:1510227117690776",
         "url": "https://www.metacareers.com/profile/job_details/1510227117690776/",
         "location": "Redmond, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, Machine Perception for Input and Interaction (PhD)",
+        "date": "2026-12-11",
+        "id": "meta:1129574636745960",
+        "url": "https://www.metacareers.com/profile/job_details/1129574636745960/",
+        "location": "Menlo Park, CA +1"
       }
     ],
     "Apple": [
@@ -7233,7 +7241,8 @@
         "date": "2026-10-12",
         "id": "jibe:34239",
         "url": "https://careers.rivian.com/careers-home/jobs/34239",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f UIUC Research Park Intern - Low Voltage Electronics",
@@ -7397,14 +7406,16 @@
         "date": "2026-10-13",
         "id": "jibe:33725",
         "url": "https://careers.rivian.com/careers-home/jobs/33725",
-        "location": "Torrance, CA"
+        "location": "Torrance, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Technical Program Management Intern - Program Validation (Spring 2027 Co-Op)",
         "date": "2026-10-13",
         "id": "jibe:33671",
         "url": "https://careers.rivian.com/careers-home/jobs/33671",
-        "location": "Irvine, CA"
+        "location": "Irvine, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - Embedded Software (Spring 2027 Co-op)",
@@ -7495,7 +7506,8 @@
         "date": "2026-10-13",
         "id": "jibe:33672",
         "url": "https://careers.rivian.com/careers-home/jobs/33672",
-        "location": "Irvine, CA"
+        "location": "Irvine, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Early Career - Occupant Safety Engineer",
@@ -17835,7 +17847,8 @@
         "date": "2026-12-08",
         "id": "greenhouse:8976823002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8976823002?gh_jid=8976823002",
-        "location": "Columbus, OH"
+        "location": "Columbus, OH",
+        "closed": "2026-12-11"
       },
       {
         "title": "Process Assistant, Epsilon Data Manipulation",
@@ -18277,8 +18290,7 @@
         "date": "N/A",
         "id": "greenhouse:7989722003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989722003",
-        "location": "Littleton, CO",
-        "closed": "2026-12-03"
+        "location": "Littleton, CO"
       },
       {
         "title": "\u2b50\ufe0f HITL Engineering Intern Summer 2027",
@@ -54195,7 +54207,8 @@
         "date": "2026-10-12",
         "id": "google:82189795068912326",
         "url": "https://www.google.com/about/careers/applications/jobs/results/82189795068912326",
-        "location": "New York, NY +1"
+        "location": "New York, NY +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "Health Expert Lead, Gemini Data, DeepMind",
@@ -55913,6 +55926,13 @@
         "id": "google:113586450263352006",
         "url": "https://www.google.com/about/careers/applications/jobs/results/113586450263352006",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Research Scientist, DeepMind (Fixed-Term Contract)",
+        "date": "2026-12-11",
+        "id": "google:111216796547064518",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/111216796547064518",
+        "location": "London, UK +1"
       }
     ],
     "Wing": [
@@ -68792,7 +68812,8 @@
         "date": "2026-12-08",
         "id": "ashby:5a49f4ba-8526-45f5-afa5-529a9a472e80",
         "url": "https://jobs.ashbyhq.com/persona.ai/5a49f4ba-8526-45f5-afa5-529a9a472e80",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, Mechanical",
@@ -68800,7 +68821,8 @@
         "id": "ashby:5ad088da-529b-48b3-9508-b95fd4372cc9",
         "url": "https://jobs.ashbyhq.com/persona.ai/5ad088da-529b-48b3-9508-b95fd4372cc9",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer II, Machine Learning",
@@ -68837,7 +68859,8 @@
         "id": "ashby:7f0852d2-2906-420f-946c-d37fe49e2b93",
         "url": "https://jobs.ashbyhq.com/persona.ai/7f0852d2-2906-420f-946c-d37fe49e2b93",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer I, DevOps",
@@ -70143,7 +70166,8 @@
         "date": "2026-12-09",
         "id": "workday:R-108433",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Toronto-Ontario-Canada/Evidence-Generation-Centre-Intern_R-108433",
-        "location": "Toronto, Ontario, Canada"
+        "location": "Toronto, Ontario, Canada",
+        "closed": "2026-12-11"
       },
       {
         "title": "District Manager - Solid Tumours, Coimbatore",
@@ -74900,8 +74924,7 @@
         "date": "N/A",
         "id": "workday:JR00046431",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Digital-Engineer---Process-Performance-Optimization_JR00046431",
-        "location": "2 Locations",
-        "closed": "2026-12-01"
+        "location": "2 Locations"
       },
       {
         "title": "\u2b50\ufe0f Physical AI Robotics Simulation Intern- Fall 2026",
@@ -76274,8 +76297,7 @@
         "date": "N/A",
         "id": "workday:JR00039399",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Senior-Technical-Business-Developer---Grid-Automation_JR00039399",
-        "location": "183 Locations",
-        "closed": "2026-11-20"
+        "location": "183 Locations"
       },
       {
         "title": "Senior Technical Business Developer \u2013 Sub-transmission Products",
@@ -78745,6 +78767,13 @@
         "id": "workday:JR00056362",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OK-Westville/Prod-Opr-2-Stator-Sub_JR00056362",
         "location": "USA, OK, Westville"
+      },
+      {
+        "title": "Advanced Leak Detection Sales Specialist - Western Region",
+        "date": "2026-12-11",
+        "id": "workday:JR00054666",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Arizona-United-States-of-America/Advanced-Leak-Detection-Sales-Specialist---Western-Region_JR00054666",
+        "location": "5 Locations"
       }
     ],
     "Teradyne": [
@@ -85681,7 +85710,8 @@
         "date": "2026-12-08",
         "id": "adp:5001240899206",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001240899206",
-        "location": "Rochester Hills, MI"
+        "location": "Rochester Hills, MI",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Financial Analyst",
@@ -86250,7 +86280,8 @@
         "date": "2026-10-23",
         "id": "greenhouse:4722733006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4722733006?gh_jid=4722733006",
-        "location": "Phoenix, AZ"
+        "location": "Phoenix, AZ",
+        "closed": "2026-12-11"
       },
       {
         "title": "Field Service Technician",
@@ -95809,7 +95840,8 @@
         "date": "2026-10-22",
         "id": "ashby:6e9ac42a-c42a-46e0-98fe-ba00c9cb5455",
         "url": "https://jobs.ashbyhq.com/openai/6e9ac42a-c42a-46e0-98fe-ba00c9cb5455",
-        "location": "New York City +1"
+        "location": "New York City +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "Business Development Lead, Life Sciences",
@@ -101427,6 +101459,20 @@
         "id": "ashby:e90ef6c6-f010-431b-85f4-398cc49459e2",
         "url": "https://jobs.ashbyhq.com/openai/e90ef6c6-f010-431b-85f4-398cc49459e2",
         "location": "Singapore"
+      },
+      {
+        "title": "GTM Strategy & Operations, Technical Success",
+        "date": "2026-12-11",
+        "id": "ashby:95e2b31d-8b07-4b66-8e17-8204743447f2",
+        "url": "https://jobs.ashbyhq.com/openai/95e2b31d-8b07-4b66-8e17-8204743447f2",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Manager, Government Enablement",
+        "date": "2026-12-11",
+        "id": "ashby:42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
+        "url": "https://jobs.ashbyhq.com/openai/42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
+        "location": "Washington, DC"
       }
     ],
     "John Deere": [
@@ -108396,8 +108442,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5375371008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375371008",
-        "location": "London, UK",
-        "closed": "2026-12-10"
+        "location": "London, UK"
       },
       {
         "title": "Data Center Energy Lead, EMEA",
@@ -108430,8 +108475,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5375376008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5375376008",
-        "location": "Remote-Friendly, United States",
-        "closed": "2026-12-10"
+        "location": "Remote-Friendly, United States"
       },
       {
         "title": "Data Center Operations Lead - Partner Site Operations",
@@ -109053,7 +109097,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5444773008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5444773008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-11"
       },
       {
         "title": "Field Marketing Lead, Public Sector",
@@ -122764,7 +122809,8 @@
         "date": "N/A",
         "id": "ibm:131592",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131592",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research AI Engineer Intern 2027",
@@ -124412,7 +124458,8 @@
         "date": "2026-11-12",
         "id": "ibm:137694",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=137694",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-11"
       },
       {
         "title": "Talent Management Professional",
@@ -127523,6 +127570,13 @@
         "id": "ashby:f483b800-eff5-4f3f-a4e2-3d344b972a29",
         "url": "https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29",
         "location": "Toronto +2"
+      },
+      {
+        "title": "Counsel, Commercial Technology",
+        "date": "2026-12-11",
+        "id": "ashby:fcafe9b8-f83a-4412-8b37-f687d74461e5",
+        "url": "https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5",
+        "location": "United Kingdom +5"
       }
     ],
     "Ramp": [
@@ -132205,6 +132259,13 @@
         "date": "2026-12-11",
         "id": "oraclehcm:42689",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689",
+        "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Optical Sensing Hardware Dev Co-Op",
+        "date": "2026-12-11",
+        "id": "oraclehcm:42217",
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
         "location": "United States"
       }
     ],
@@ -138621,7 +138682,8 @@
         "date": "2026-12-02",
         "id": "directemployers:D3E8F1C481204693811A3D370F832A78",
         "url": "https://jobs.sw.siemens.com/costa-mesa-ca/strategic-student-program-simulation-engineering-internship-spring-2027-sim/D3E8F1C481204693811A3D370F832A78/job/",
-        "location": "Costa Mesa, CA"
+        "location": "Costa Mesa, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Strategic Student Program: Global Learning Services Intern (GSCS, Summer 27)",
@@ -139048,6 +139110,20 @@
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
         "location": "Arden Hills, MN",
         "closed": "2026-12-09"
+      },
+      {
+        "title": "\u2b50\ufe0f Electrophysiology R&D Engineering Intern",
+        "date": "2026-12-11",
+        "id": "eightfold:563602813639456",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602813639456",
+        "location": "Arden Hills, MN"
+      },
+      {
+        "title": "\u2b50\ufe0f Electrophysiology R&D Engineering Intern",
+        "date": "2026-12-11",
+        "id": "eightfold:563602813686577",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602813686577",
+        "location": "Arden Hills, MN"
       }
     ],
     "Cloudflare": [
@@ -142038,7 +142114,8 @@
         "date": "N/A",
         "id": "oraclehcm:170710",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/170710",
-        "location": "Dallas, TX"
+        "location": "Dallas, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Dallas Metro Area | Corporate and Workplace Solutions | Summer Analyst",
@@ -144956,7 +145033,8 @@
         "date": "N/A",
         "id": "workday:R0000450167",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/42-Commerce-Pkwy-West-JeffersonOH-43162-9419/Operations-Manager-Intern--Starting-Summer-2027--Food-Distribution-Center--West-Jefferson--OH_R0000450167",
-        "location": "42 Commerce Pkwy, West Jefferson,OH 43162-9419"
+        "location": "42 Commerce Pkwy, West Jefferson,OH 43162-9419",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Operations Manager Intern (Starting Summer 2027) Regional Distribution Center, Amsterdam, NY",
@@ -152016,7 +152094,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1451570300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Senior-BusinessSystems-Analyst-MA-02420/1451570300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Associate Staff 3/4 - Electronics, Circuits & Test Engineer",
@@ -155918,6 +155997,13 @@
         "id": "greenhouse:8972576002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8972576002",
         "location": "Bogot\u00e1, COL"
+      },
+      {
+        "title": "Technical Program Manager",
+        "date": "2026-12-11",
+        "id": "greenhouse:8959610002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8959610002",
+        "location": "San Francisco, CA"
       }
     ],
     "Embo": [
