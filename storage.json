@@ -1663,8 +1663,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557109739",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-10"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI-Assisted Hardware Design and Security",
@@ -41098,7 +41097,8 @@
         "date": "N/A",
         "id": "ashby:4ec85fd4-502c-46d8-8635-48934339598a",
         "url": "https://jobs.ashbyhq.com/shield/4ec85fd4-502c-46d8-8635-48934339598a",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Engineer, Manufacturing",
@@ -84653,7 +84653,8 @@
         "date": "2026-11-19",
         "id": "greenhouse:4506051009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4506051009",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Designer, Brand",
@@ -108858,8 +108859,7 @@
         "date": "2026-10-27",
         "id": "greenhouse:5443875008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443875008",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-08"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Finance & Strategy, Datacenter Strategic Initiatives",
@@ -132086,8 +132086,7 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA",
-        "closed": "2026-12-10"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -132124,8 +132123,7 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI",
-        "closed": "2026-12-10"
+        "location": "Johnston, RI"
       }
     ],
     "AMD": [
@@ -137064,6 +137062,13 @@
         "id": "jibe:10955",
         "url": "https://careers.sig.com/jobs/10955",
         "location": "Sydney, Australia"
+      },
+      {
+        "title": "Accounts Payable Officer",
+        "date": "2026-12-10",
+        "id": "jibe:15611",
+        "url": "https://careers.sig.com/jobs/15611",
+        "location": "Hong Kong"
       }
     ],
     "Adobe": [
@@ -158968,9 +158973,17 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Tesla": {
+    "Razer": {
       "since": "2026-12-10",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
