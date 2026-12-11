@@ -1698,8 +1698,7 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -2475,16 +2474,14 @@
         "date": "2026-11-02",
         "id": "amazon:10594714",
         "url": "https://www.amazon.jobs/en/jobs/10594714/associate-engagement-manager-intern-national-security-aws-professional-services",
-        "location": "Arlington, VA",
-        "closed": "2026-12-10"
+        "location": "Arlington, VA"
       },
       {
         "title": "\u2b50\ufe0f Associate Engagement Manager Intern, AWS Professional Services",
         "date": "2026-11-02",
         "id": "amazon:10594713",
         "url": "https://www.amazon.jobs/en/jobs/10594713/associate-engagement-manager-intern-aws-professional-services",
-        "location": "Arlington, VA +1",
-        "closed": "2026-12-10"
+        "location": "Arlington, VA +1"
       },
       {
         "title": "Amazon Finance Rotational Program (AFRP) - Operations Finance, Early Career - 2027",
@@ -3413,6 +3410,20 @@
         "id": "amazon:10532796",
         "url": "https://www.amazon.jobs/en/jobs/10532796/design-verification-engineer-annapurna-labs",
         "location": "Cupertino, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Creative Assistant Intern, Prime Video & Amazon MGM Studios \u2013 Summer 2027",
+        "date": "2026-12-11",
+        "id": "amazon:10627301",
+        "url": "https://www.amazon.jobs/en/jobs/10627301/creative-assistant-intern-prime-video-amazon-mgm-studios-summer-2027",
+        "location": "Culver City, CA"
+      },
+      {
+        "title": "Systems Development Engineer, Early Career \u2013 2027 (US)",
+        "date": "2026-12-11",
+        "id": "amazon:10627336",
+        "url": "https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+        "location": "Seattle, WA +1"
       }
     ],
     "Meta": [
@@ -7340,8 +7351,7 @@
         "date": "2026-10-13",
         "id": "jibe:33804",
         "url": "https://careers.rivian.com/careers-home/jobs/33804",
-        "location": "Plymouth, MI",
-        "closed": "2026-12-10"
+        "location": "Plymouth, MI"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern - Motor Development (Spring 2027 Co-op)",
@@ -7502,7 +7512,8 @@
         "date": "2026-10-13",
         "id": "jibe:33745",
         "url": "https://careers.rivian.com/careers-home/jobs/33745",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern - Powertrain Testing (Spring 2027 Co-Op)",
@@ -26089,7 +26100,8 @@
         "date": "N/A",
         "id": "lever:a90cfd71-9434-4013-adf1-85111e5ce65f",
         "url": "https://jobs.lever.co/zoox/a90cfd71-9434-4013-adf1-85111e5ce65f",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Head of Executive Recruiting",
@@ -28614,7 +28626,8 @@
         "date": "2026-10-16",
         "id": "ashby:21562248-e084-4a58-bf2b-bbd5d6210a47",
         "url": "https://jobs.ashbyhq.com/serverobotics/21562248-e084-4a58-bf2b-bbd5d6210a47",
-        "location": "USA (remote)"
+        "location": "USA (remote)",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Software Engineer, Operations Tools & Al Enablement",
@@ -71641,7 +71654,8 @@
         "date": "2026-10-28",
         "id": "workday:R8352",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/MX-Silao-Guanajuato/Commissioning-Services-Team-Lead_R8352",
-        "location": "MX Silao, Guanajuato"
+        "location": "MX Silao, Guanajuato",
+        "closed": "2026-12-11"
       },
       {
         "title": "Buyer - Direct Materials",
@@ -73227,8 +73241,7 @@
         "date": "2026-10-15",
         "id": "workday:JR00049449",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Dallas-Texas-United-States-of-America/Industrial-Growth-Leader_JR00049449",
-        "location": "3 Locations",
-        "closed": "2026-11-12"
+        "location": "3 Locations"
       },
       {
         "title": "Shipping Team Lead_2nd Shift",
@@ -79624,7 +79637,8 @@
         "date": "2026-10-19",
         "id": "successfactors:1441473300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Strategic-Business-Development-Manager-%28Defense-&-Aerospace%2C-North-Reading%29-MA/1441473300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Optical Systems Engineer",
@@ -92297,8 +92311,7 @@
         "date": "2026-12-02",
         "id": "workday:R10245255",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255",
-        "location": "United States-Florida-Melbourne",
-        "closed": "2026-12-04"
+        "location": "United States-Florida-Melbourne"
       },
       {
         "title": "\u2b50\ufe0f R10262860 2027 Global Supply Chain Intern - Linthicum MD",
@@ -101787,6 +101800,13 @@
         "date": "2026-12-11",
         "id": "ashby:c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
         "url": "https://jobs.ashbyhq.com/openai/c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Compensation Strategy Lead, Total Rewards",
+        "date": "2026-12-11",
+        "id": "ashby:285e9354-964d-4fb0-b186-43c13fa5f47a",
+        "url": "https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a",
         "location": "San Francisco"
       }
     ],
@@ -137808,6 +137828,13 @@
         "id": "jibe:15710",
         "url": "https://careers.sig.com/jobs/15710",
         "location": "Bala Cynwyd (Greater Philadelphia), PA"
+      },
+      {
+        "title": "QA Engineer | Regulatory Reporting | Experienced Hire",
+        "date": "2026-12-11",
+        "id": "jibe:9792",
+        "url": "https://careers.sig.com/jobs/9792",
+        "location": "Bala Cynwyd (Greater Philadelphia), PA"
       }
     ],
     "Adobe": [
@@ -142167,8 +142194,7 @@
         "date": "N/A",
         "id": "talentbrew:103127364272",
         "url": "https://www.disneycareers.com/en/job/glendale/product-management-intern-summer-2027/391/103127364272",
-        "location": "Glendale, CA +1",
-        "closed": "2026-11-18"
+        "location": "Glendale, CA +1"
       },
       {
         "title": "\u2b50\ufe0f Network Engineering Intern, Summer 2027",
@@ -142396,7 +142422,8 @@
         "date": "N/A",
         "id": "oraclehcm:164002",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/164002",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Salt Lake City | Controllers | Summer Analyst",
@@ -150395,7 +150422,8 @@
         "date": "N/A",
         "id": "icims:4982",
         "url": "https://careersus-shure.icims.com/jobs/4982/data-engineering-intern/job",
-        "location": "Niles, IL"
+        "location": "Niles, IL",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Data Driven Sustainability Intern",
@@ -151683,6 +151711,13 @@
         "date": "2026-12-09",
         "id": "ashby:54affc99-f62a-4263-b440-9e675ccb6960",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/54affc99-f62a-4263-b440-9e675ccb6960",
+        "location": "Watertown, MA"
+      },
+      {
+        "title": "Member of Technical Staff, Agentic Hardware Design",
+        "date": "2026-12-11",
+        "id": "ashby:8653184b-6d2c-4494-94d2-bef36767c7cd",
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/8653184b-6d2c-4494-94d2-bef36767c7cd",
         "location": "Watertown, MA"
       }
     ],
@@ -155849,7 +155884,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8769769002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8769769002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Autonomous Vehicle Service Technician",
@@ -156466,6 +156502,13 @@
         "date": "2026-12-11",
         "id": "greenhouse:8980432002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8980432002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Safety Validation Lead - Scenarios",
+        "date": "2026-12-11",
+        "id": "greenhouse:8980533002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8980533002",
         "location": "San Francisco, CA"
       }
     ],
@@ -159935,9 +159978,9 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Bank of America": {
+    "Tesla": {
       "since": "2026-12-11",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
