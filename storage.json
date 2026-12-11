@@ -1684,8 +1684,7 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -13428,6 +13427,13 @@
         "url": "https://careers.irobot.com/job/bedford/principal-workday-hcm-analyst-temp-to-perm/42682/103998739584",
         "location": "Bedford, MA",
         "closed": "2026-12-04"
+      },
+      {
+        "title": "Senior Business Systems Analyst (FP&A & EBS)",
+        "date": "2026-12-11",
+        "id": "talentbrew:104471903120",
+        "url": "https://careers.irobot.com/job/las-rozas-de-madrid/senior-business-systems-analyst-fp-and-a-and-ebs/42682/104471903120",
+        "location": "Las Rozas de Madrid, Madrid; Guangdong, CN"
       }
     ],
     "Mujin": [
@@ -48515,7 +48521,8 @@
         "date": "N/A",
         "id": "ashby:7a6cae81-64fe-432f-8af8-7449d916f0db",
         "url": "https://jobs.ashbyhq.com/applied/7a6cae81-64fe-432f-8af8-7449d916f0db",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-11"
       },
       {
         "title": "Product Manager - Drone Stack",
@@ -50545,7 +50552,8 @@
         "date": "2026-10-27",
         "id": "ashby:bb2789bc-822d-4bfb-b4ea-f0d5940d62ec",
         "url": "https://jobs.ashbyhq.com/applied/bb2789bc-822d-4bfb-b4ea-f0d5940d62ec",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-11"
       },
       {
         "title": "Perception Engineer, Autonomy (Air Domain)",
@@ -57897,7 +57905,8 @@
         "date": "2026-12-02",
         "id": "ashby:ac970483-5eb1-4f34-848c-29bc5e6de78d",
         "url": "https://jobs.ashbyhq.com/StandardBots/ac970483-5eb1-4f34-848c-29bc5e6de78d",
-        "location": "Glen Cove, NY"
+        "location": "Glen Cove, NY",
+        "closed": "2026-12-11"
       },
       {
         "title": "Electrical Engineering Manager (Hybrid)",
@@ -71881,8 +71890,7 @@
         "date": "2026-12-09",
         "id": "workday:R8733",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Service-Upgrade-Specialist_R8733",
-        "location": "USA Remote & Travel",
-        "closed": "2026-12-10"
+        "location": "USA Remote & Travel"
       },
       {
         "title": "Senior Robotics Controls Engineer",
@@ -85624,7 +85632,8 @@
         "date": "2026-12-08",
         "id": "adp:5001241351006",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001241351006",
-        "location": "Rochester Hills, MI"
+        "location": "Rochester Hills, MI",
+        "closed": "2026-12-11"
       }
     ],
     "Starship Technologies": [
@@ -92079,6 +92088,13 @@
         "id": "workday:R10263128-1",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-Systems-Engineering-Intern---Apopka-FL_R10263128-1",
         "location": "United States-Florida-Apopka"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Software Engineer Intern - Chantilly VA",
+        "date": "2026-12-11",
+        "id": "workday:R10263870",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870",
+        "location": "United States-Virginia-Chantilly"
       }
     ],
     "OpenAI": [
@@ -111116,7 +111132,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5440427008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440427008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Software Engineer, Staff: Applied AI, Science & Engineering",
@@ -114563,6 +114580,27 @@
         "date": "2026-12-11",
         "id": "greenhouse:5508581008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508581008",
+        "location": "Bangalore, India"
+      },
+      {
+        "title": "Applied AI Architect,Cybersecurity",
+        "date": "2026-12-11",
+        "id": "greenhouse:5507949008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+        "location": "Sydney, Australia"
+      },
+      {
+        "title": "Applied AI Architect,Cybersecurity",
+        "date": "2026-12-11",
+        "id": "greenhouse:5507943008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+        "location": "Singapore"
+      },
+      {
+        "title": "Applied AI Architect, Cybersecurity",
+        "date": "2026-12-11",
+        "id": "greenhouse:5507935008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
         "location": "Bangalore, India"
       }
     ],
@@ -124805,7 +124843,8 @@
         "date": "2026-12-10",
         "id": "ibm:131023",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131023",
-        "location": "Tucson"
+        "location": "Tucson",
+        "closed": "2026-12-11"
       }
     ],
     "Bank of America": [
@@ -132220,8 +132259,7 @@
         "date": "N/A",
         "id": "dassault:550213",
         "url": "https://www.3ds.com/careers/jobs/internship-cfd-qa-software-engineer-550213",
-        "location": "Waltham, MA",
-        "closed": "2026-12-11"
+        "location": "Waltham, MA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: Quality Engineer Dec 2026",
@@ -132236,8 +132274,7 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA",
-        "closed": "2026-12-11"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -132267,16 +132304,14 @@
         "date": "2026-12-07",
         "id": "dassault:550946",
         "url": "https://www.3ds.com/careers/jobs/internship-solidworks-tools-and-automation-550946",
-        "location": "Waltham, MA",
-        "closed": "2026-12-11"
+        "location": "Waltham, MA"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: Structures Software Engineer",
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI",
-        "closed": "2026-12-11"
+        "location": "Johnston, RI"
       }
     ],
     "AMD": [
@@ -158325,21 +158360,24 @@
         "date": "2026-12-01",
         "id": "greenhouse:5986215",
         "url": "https://www.hubspot.com/careers/jobs/5986215?gh_jid=5986215",
-        "location": "Flex - Paris, France"
+        "location": "Flex - Paris, France",
+        "closed": "2026-12-11"
       },
       {
         "title": "Lead Corporate Account Executive - France",
         "date": "2026-12-01",
         "id": "greenhouse:5986216",
         "url": "https://www.hubspot.com/careers/jobs/5986216?gh_jid=5986216",
-        "location": "Remote - France"
+        "location": "Remote - France",
+        "closed": "2026-12-11"
       },
       {
         "title": "Lead Corporate Account Executive - France",
         "date": "2026-12-01",
         "id": "greenhouse:5986217",
         "url": "https://www.hubspot.com/careers/jobs/5986217?gh_jid=5986217",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-11"
       },
       {
         "title": "Lead PreSales Engineer - German Speaking",
@@ -159089,7 +159127,7 @@
     "Duolingo": "2026-12-11",
     "Leidos": "2026-12-11",
     "Radix Trading": "2026-12-11",
-    "Razer": "2026-12-10",
+    "Razer": "2026-12-11",
     "Docusign": "2026-12-11",
     "Sentry": "2026-12-11",
     "Tencent": "2026-12-11",
@@ -159196,10 +159234,6 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Razer": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -159215,6 +159249,10 @@
     "Oshkosh": {
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     }
   },
   "closures_untracked": {
