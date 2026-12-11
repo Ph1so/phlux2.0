@@ -10509,6 +10509,13 @@
         "id": "lever:9c48b236-e6ad-4b97-9380-c675e5432415",
         "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415",
         "location": "Los Altos, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Human-Centered AI Research Intern, Human Computer Interaction",
+        "date": "2026-12-11",
+        "id": "lever:84e8a9b2-9835-4e89-ab1a-f7915341237e",
+        "url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
+        "location": "Los Altos, CA"
       }
     ],
     "Mitsubishi Electric Research Laboratories": [
@@ -32472,7 +32479,8 @@
         "date": "2026-10-22",
         "id": "smartrecruiters:744000148575999",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148575999",
-        "location": "Farmington Hills, MI"
+        "location": "Farmington Hills, MI",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Sales Intern",
@@ -43200,7 +43208,8 @@
         "date": "N/A",
         "id": "ashby:a5ac115c-77fb-4c1d-ad91-a60c13d1e0c4",
         "url": "https://jobs.ashbyhq.com/shield/a5ac115c-77fb-4c1d-ad91-a60c13d1e0c4",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-11"
       },
       {
         "title": "Staff Electrical Engineer (R5988)",
@@ -43903,7 +43912,8 @@
         "date": "N/A",
         "id": "ashby:bbe1b07a-8820-4503-ab63-5a6e04dc6dbb",
         "url": "https://jobs.ashbyhq.com/shield/bbe1b07a-8820-4503-ab63-5a6e04dc6dbb",
-        "location": "Seattle, WA, US +2"
+        "location": "Seattle, WA, US +2",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Staff Engineer, Communications Systems (R5623)",
@@ -44442,7 +44452,8 @@
         "date": "N/A",
         "id": "ashby:46fb0982-be5d-4682-a0b1-29912be4e039",
         "url": "https://jobs.ashbyhq.com/shield/46fb0982-be5d-4682-a0b1-29912be4e039",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer, Production Test (R6513)",
@@ -54411,7 +54422,8 @@
         "date": "N/A",
         "id": "google:116354125309846214",
         "url": "https://www.google.com/about/careers/applications/jobs/results/116354125309846214",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-11"
       },
       {
         "title": "Silicon Engineer, Power Analysis, DeepMind",
@@ -73012,7 +73024,9 @@
       {
         "title": "Prod Opr 1 Assembly Finishing",
         "date": "2026-10-16",
-        "closed": "N/A"
+        "id": "workday:JR00056365",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OK-Westville/Prod-Opr-1-Assembly-Finishing_JR00056365",
+        "location": "USA, OK, Westville"
       },
       {
         "title": "Plastics Procurement Specialist",
@@ -73230,7 +73244,9 @@
       {
         "title": "Prod Opr 2 Connect",
         "date": "2026-10-19",
-        "closed": "N/A"
+        "id": "workday:JR00056356",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OK-Westville/Prod-Opr-2-Connect_JR00056356",
+        "location": "USA, OK, Westville"
       },
       {
         "title": "MV Team Lead 2nd Shift",
@@ -73296,7 +73312,8 @@
         "date": "2026-10-20",
         "id": "workday:JR00048198",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Electrification-Sales-Internship---Summer-2027_JR00048198",
-        "location": "Houston, Texas, United States of America"
+        "location": "Houston, Texas, United States of America",
+        "closed": "2026-12-11"
       },
       {
         "title": "Global Category Manager for EMS, Motion Drive Products (multiple locations)",
@@ -73565,7 +73582,8 @@
         "date": "2026-10-21",
         "id": "workday:JR00047437",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Power-BI-Intern--Summer-2027_JR00047437",
-        "location": "USA, NC, Cary"
+        "location": "USA, NC, Cary",
+        "closed": "2026-12-11"
       },
       {
         "title": "Electrical Quality Specialist (Engineer)",
@@ -74120,7 +74138,8 @@
         "date": "N/A",
         "id": "workday:JR00050411",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MI-Auburn-Hills/Senior-Financial-Analyst--US-Robotics_JR00050411",
-        "location": "USA, MI, Auburn Hills"
+        "location": "USA, MI, Auburn Hills",
+        "closed": "2026-12-11"
       },
       {
         "title": "Events / Customer Experience Specialist",
@@ -74343,7 +74362,8 @@
         "date": "N/A",
         "id": "workday:JR00052776",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Quality-Inspector-MV-SWGR-2nd-shift_JR00052776",
-        "location": "USA, NC, Mebane"
+        "location": "USA, NC, Mebane",
+        "closed": "2026-12-11"
       },
       {
         "title": "MV Final - Production Operator - HCEP Casting - 2nd shift",
@@ -74419,7 +74439,8 @@
         "date": "N/A",
         "id": "workday:JR00052345",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/Winder_JR00052345",
-        "location": "USA, MS, Columbus, Home Office"
+        "location": "USA, MS, Columbus, Home Office",
+        "closed": "2026-12-11"
       },
       {
         "title": "Winding - Brazer",
@@ -74536,7 +74557,8 @@
         "date": "N/A",
         "id": "workday:JR00052343",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/Winder_JR00052343",
-        "location": "USA, MS, Columbus, Home Office"
+        "location": "USA, MS, Columbus, Home Office",
+        "closed": "2026-12-11"
       },
       {
         "title": "Quality Specialist (New Product Focus)",
@@ -74956,8 +74978,7 @@
         "date": "N/A",
         "id": "workday:JR00050777",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Pennsylvania-United-States-of-America/QCS-Field-Service-Technician--Spring-Grove-PA_JR00050777",
-        "location": "Remote, Pennsylvania, United States of America",
-        "closed": "2026-11-26"
+        "location": "Remote, Pennsylvania, United States of America"
       },
       {
         "title": "Sales Development Leader - South Texas",
@@ -76367,7 +76388,8 @@
         "date": "N/A",
         "id": "workday:JR00051257",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Quality-Technician_JR00051257",
-        "location": "USA, MS, Senatobia"
+        "location": "USA, MS, Senatobia",
+        "closed": "2026-12-11"
       },
       {
         "title": "Assembler",
@@ -76597,15 +76619,15 @@
         "date": "2026-11-12",
         "id": "workday:JR00039556",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Senior-Lead-Electrical-Engineer_JR00039556",
-        "location": "Houston, Texas, United States of America"
+        "location": "Houston, Texas, United States of America",
+        "closed": "2026-12-11"
       },
       {
         "title": "Sales Specialist \u2013 Continuous Gas Analyzer / CEMS",
         "date": "2026-11-12",
         "id": "workday:JR00052814",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Texas-USA/Sales-Specialist---Continuous-Gas-Analyzer---CEMS_JR00052814",
-        "location": "5 Locations",
-        "closed": "2026-12-10"
+        "location": "5 Locations"
       },
       {
         "title": "Environment Specialist",
@@ -76717,21 +76739,24 @@
         "date": "2026-11-12",
         "id": "workday:JR00053421",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-GA-Athens/CNC-Machine-Operator--2nd-Shift-3pm--11pm-_JR00053421",
-        "location": "USA, GA, Athens"
+        "location": "USA, GA, Athens",
+        "closed": "2026-12-11"
       },
       {
         "title": "CNC Machine Operator (3rd Shift @ 11pm-7am)",
         "date": "2026-11-12",
         "id": "workday:JR00053422",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-GA-Athens/CNC-Machine-Operator--3rd-Shift---11pm-7am-_JR00053422",
-        "location": "USA, GA, Athens"
+        "location": "USA, GA, Athens",
+        "closed": "2026-12-11"
       },
       {
         "title": "Brazer",
         "date": "2026-11-12",
         "id": "workday:JR00053433-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/Brazer_JR00053433-1",
-        "location": "USA, MS, Columbus, Home Office"
+        "location": "USA, MS, Columbus, Home Office",
+        "closed": "2026-12-11"
       },
       {
         "title": "Robotics Technical Support Specialist",
@@ -76844,14 +76869,16 @@
         "date": "2026-11-13",
         "id": "workday:JR00044849",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Oregon-United-States-of-America/Sr-Field-Service-Technician---Western-US_JR00044849",
-        "location": "Remote, Oregon, United States of America"
+        "location": "Remote, Oregon, United States of America",
+        "closed": "2026-12-11"
       },
       {
         "title": "Marketing Specialist",
         "date": "2026-11-13",
         "id": "workday:JR00053205",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-United-States-of-America/Marketing-Specialist_JR00053205",
-        "location": "Remote, North Carolina, United States of America"
+        "location": "Remote, North Carolina, United States of America",
+        "closed": "2026-12-11"
       },
       {
         "title": "R&D Chapter Lead - USA",
@@ -77024,7 +77051,8 @@
         "date": "2026-11-16",
         "id": "workday:JR00043953",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-GA-Flowery-Branch/Armature-Mfg-Frame-Mfg--2nd-Shift_JR00043953",
-        "location": "USA, GA, Flowery Branch"
+        "location": "USA, GA, Flowery Branch",
+        "closed": "2026-12-11"
       },
       {
         "title": "Assembly-Line Load",
@@ -77070,7 +77098,8 @@
         "date": "2026-11-17",
         "id": "workday:JR00048202",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Finance--Intern-Ormond-Beach---Summer-2027_JR00048202",
-        "location": "Ormond Beach, Florida, United States of America"
+        "location": "Ormond Beach, Florida, United States of America",
+        "closed": "2026-12-11"
       },
       {
         "title": "Sales Support Manager",
@@ -77419,7 +77448,8 @@
         "date": "2026-11-20",
         "id": "workday:JR00053557-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Operations-Systems-Specialist_JR00053557-1",
-        "location": "Fort Smith, Arkansas, United States of America"
+        "location": "Fort Smith, Arkansas, United States of America",
+        "closed": "2026-12-11"
       },
       {
         "title": "ABB Conversion - Material Handler",
@@ -77734,8 +77764,7 @@
         "date": "2026-11-26",
         "id": "workday:JR00045794",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Texas-United-States-of-America/Regional-Technical-Advisor_JR00045794",
-        "location": "2 Locations",
-        "closed": "2026-12-10"
+        "location": "2 Locations"
       },
       {
         "title": "Technical Sales Specialist - Material Handling",
@@ -78704,6 +78733,13 @@
         "id": "workday:JR00054342-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Raleigh/Director-of-Advanced-Technology---MONM_JR00054342-1",
         "location": "3 Locations"
+      },
+      {
+        "title": "Prod Opr 2 Stator Sub",
+        "date": "2026-12-11",
+        "id": "workday:JR00056362",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OK-Westville/Prod-Opr-2-Stator-Sub_JR00056362",
+        "location": "USA, OK, Westville"
       }
     ],
     "Teradyne": [
@@ -80890,7 +80926,8 @@
         "date": "N/A",
         "id": "successfactors:1422941000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Manager-Global-Desktop-and-End-User-Support-%28BPIT%2C-North-Reading%29-MA/1422941000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Principal Cloud Data Engineer (Teradyne, North Reading, MA)",
@@ -119286,7 +119323,8 @@
         "date": "2026-10-27",
         "id": "workday:JR101199",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Program-Manager--Cost-Reduction_JR101199",
-        "location": "Troy, Michigan"
+        "location": "Troy, Michigan",
+        "closed": "2026-12-11"
       },
       {
         "title": "Service Parts Buyer",
@@ -120896,8 +120934,7 @@
         "date": "2026-11-02",
         "id": "workday:R49472",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orrville-Ohio-United-States/Test---Development-Engineering-Intern_R49472",
-        "location": "Orrville, Ohio, United States",
-        "closed": "2026-11-10"
+        "location": "Orrville, Ohio, United States"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern",
@@ -127420,6 +127457,13 @@
         "id": "ashby:1dfe3a84-7870-4f3c-a342-f921847288c8",
         "url": "https://jobs.ashbyhq.com/cohere/1dfe3a84-7870-4f3c-a342-f921847288c8",
         "location": "Toronto +2"
+      },
+      {
+        "title": "Senior Counsel, Product and Technology",
+        "date": "2026-12-11",
+        "id": "ashby:0bc4957d-5504-417f-89d3-65cd3c843ac1",
+        "url": "https://jobs.ashbyhq.com/cohere/0bc4957d-5504-417f-89d3-65cd3c843ac1",
+        "location": "Toronto +1"
       }
     ],
     "Ramp": [
@@ -136560,7 +136604,8 @@
         "date": "N/A",
         "id": "jibe:9407",
         "url": "https://careers.sig.com/jobs/9407",
-        "location": "Bala Cynwyd (Philadelphia Area), PA"
+        "location": "Bala Cynwyd (Philadelphia Area), PA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Compliance Officer - Fixed Income",
@@ -137257,6 +137302,13 @@
         "id": "jibe:15611",
         "url": "https://careers.sig.com/jobs/15611",
         "location": "Hong Kong"
+      },
+      {
+        "title": "Associate Linux/Windows Engineer | Platform Services | Experienced Hire",
+        "date": "2026-12-11",
+        "id": "jibe:15710",
+        "url": "https://careers.sig.com/jobs/15710",
+        "location": "Bala Cynwyd (Greater Philadelphia), PA"
       }
     ],
     "Adobe": [
@@ -153191,6 +153243,20 @@
         "id": "successfactors:1457882700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Project-Controls-Specialist-MA-02420/1457882700/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Principal Enterprise Systems Engineer",
+        "date": "2026-12-11",
+        "id": "successfactors:1457924200",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Principal-Enterprise-Systems-Engineer-MA-02420/1457924200/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Plumber",
+        "date": "2026-12-11",
+        "id": "successfactors:1457933300",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Plumber-MA-02420/1457933300/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -158055,7 +158121,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5990250",
         "url": "https://www.hubspot.com/careers/jobs/5990250?gh_jid=5990250",
-        "location": "Remote - USA"
+        "location": "Remote - USA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Account Executive, Enterprise - North Asia",
@@ -158106,7 +158173,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:5990166",
         "url": "https://www.hubspot.com/careers/jobs/5990166?gh_jid=5990166",
-        "location": "Remote - USA"
+        "location": "Remote - USA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Account Executive - Small Business",
@@ -158996,7 +159064,7 @@
     "FieldAI": "2026-12-11",
     "Humanoid": "2026-12-11",
     "World Labs": "2026-12-11",
-    "General Motors": "2026-12-10",
+    "General Motors": "2026-12-11",
     "Niantic Spatial": "2026-12-11",
     "Wing": "2026-12-11",
     "Physical Intelligence": "2026-12-11",
@@ -159142,7 +159210,7 @@
     "Mercedes Benz": "2026-12-11",
     "Boeing": "2026-12-11",
     "Mosaic": "2026-12-11",
-    "Samsung": "2026-12-10",
+    "Samsung": "2026-12-11",
     "Medtronic": "2026-12-11",
     "T-Mobile": "2026-12-11",
     "Akuna Capital": "2026-12-11",
@@ -159179,7 +159247,7 @@
     "Starship Technologies": "2026-12-11",
     "Shure": "2026-12-11",
     "Northrop Grumman": "2026-12-11",
-    "ABB": "2026-12-10",
+    "ABB": "2026-12-11",
     "Exotec": "2026-12-11",
     "Lockheed Martin": "2026-12-11",
     "Simbe Robotics": "2026-12-11",
@@ -159233,26 +159301,6 @@
     "Lightwheel": {
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
-    },
-    "General Motors": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     }
   },
   "closures_untracked": {
