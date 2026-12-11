@@ -1207,8 +1207,7 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-10"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1578,8 +1577,7 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-10"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -1607,7 +1605,8 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079448",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
-        "location": "United States, California, Mountain View"
+        "location": "United States, California, Mountain View",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f UX Research: Intern Opportunities for University Students",
@@ -21692,6 +21691,13 @@
         "id": "greenhouse:5290774007",
         "url": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
         "location": "Newark, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+        "date": "2026-12-10",
+        "id": "greenhouse:5290782007",
+        "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+        "location": "Newark, CA"
       }
     ],
     "Avride": [
@@ -39753,6 +39759,13 @@
         "id": "greenhouse:8979058002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8979058002?gh_jid=8979058002",
         "location": "Toronto, Canada"
+      },
+      {
+        "title": "Data Engineer, Safety & Customer Care",
+        "date": "2026-12-10",
+        "id": "greenhouse:8979257002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
+        "location": "Mexico City, Mexico"
       }
     ],
     "Glydways": [
@@ -50476,7 +50489,8 @@
         "date": "2026-10-28",
         "id": "ashby:2f3f027d-9f9e-4469-955b-229b04db1141",
         "url": "https://jobs.ashbyhq.com/applied/2f3f027d-9f9e-4469-955b-229b04db1141",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-10"
       },
       {
         "title": "Systems Engineer, Insights and Analytics (SDS Trucking)",
@@ -88454,7 +88468,8 @@
         "date": "2026-11-20",
         "id": "lever:4e4a9515-5470-4219-9ae5-45a79ba92b49",
         "url": "https://jobs.lever.co/woven-by-toyota/4e4a9515-5470-4219-9ae5-45a79ba92b49",
-        "location": "Ann Arbor, MI"
+        "location": "Ann Arbor, MI",
+        "closed": "2026-12-10"
       },
       {
         "title": "Integration Software Engineer II, Arene Applied Engineering",
@@ -88715,7 +88730,8 @@
         "date": "2026-12-09",
         "id": "lever:10029111-229b-442d-973c-7cc762d2ff7b",
         "url": "https://jobs.lever.co/woven-by-toyota/10029111-229b-442d-973c-7cc762d2ff7b",
-        "location": "Ann Arbor, MI"
+        "location": "Ann Arbor, MI",
+        "closed": "2026-12-10"
       },
       {
         "title": "Technical Analyst II",
@@ -101071,6 +101087,13 @@
         "id": "ashby:7200090e-a3fe-49f4-8e02-f2df58d46d1a",
         "url": "https://jobs.ashbyhq.com/openai/7200090e-a3fe-49f4-8e02-f2df58d46d1a",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Account Associate, Sydney",
+        "date": "2026-12-10",
+        "id": "ashby:1d8af58f-db81-4d3b-966d-bb5a49282db0",
+        "url": "https://jobs.ashbyhq.com/openai/1d8af58f-db81-4d3b-966d-bb5a49282db0",
+        "location": "Sydney, Australia"
       }
     ],
     "John Deere": [
@@ -120311,7 +120334,8 @@
         "date": "2026-11-02",
         "id": "workday:R51145",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Clearwater-Florida-United-States/Engineer-Intern---Mechanical--Year-Round-_R51145",
-        "location": "Clearwater, Florida, United States"
+        "location": "Clearwater, Florida, United States",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f International Finance Intern (Year Round)",
@@ -122501,8 +122525,7 @@
         "date": "N/A",
         "id": "ibm:132430",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132430",
-        "location": "Multiple Cities",
-        "closed": "2026-12-10"
+        "location": "Multiple Cities"
       },
       {
         "title": "\u2b50\ufe0f Intern Supply Chain Specialist - 2027",
@@ -124457,8 +124480,7 @@
         "date": "2026-12-09",
         "id": "ibm:133139",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139",
-        "location": "San Jose",
-        "closed": "2026-12-10"
+        "location": "San Jose"
       },
       {
         "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
@@ -131413,7 +131435,8 @@
         "date": "N/A",
         "id": "talentbrew:22874",
         "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027: MBA Strategy & Transformation Intern, Mid Market",
@@ -137905,6 +137928,13 @@
         "date": "2026-12-10",
         "id": "workday:R26-9443",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
+        "location": "Waterloo, Ontario, Canada"
+      },
+      {
+        "title": "\u2b50\ufe0f Co-op, Robotics Research \u2013 Computer Vision (Summer 2027)",
+        "date": "2026-12-10",
+        "id": "workday:R26-9111",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
         "location": "Waterloo, Ontario, Canada"
       }
     ],
@@ -149015,6 +149045,27 @@
         "id": "pinpoint:534199",
         "url": "https://impulsespace.pinpointhq.com/en/postings/d88e5800-2bd0-468d-ae3e-30e735275179",
         "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Senior Materials Engineer (Lab)",
+        "date": "2026-12-10",
+        "id": "pinpoint:635499",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/36a83999-2bf4-4d83-8e20-e6ae9b8c40f2",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Lead Avionics Manufacturing Engineer (Electromechanical assemblies)",
+        "date": "2026-12-10",
+        "id": "pinpoint:635536",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/f5fbc4b2-34be-4d61-badf-1c6c5e087469",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Lead Spacecraft Software Test Engineer",
+        "date": "2026-12-10",
+        "id": "pinpoint:635563",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/e6462a31-aab5-427c-93aa-606916c31bc8",
+        "location": "Redondo Beach, CA"
       }
     ],
     "Shure": [
@@ -157415,6 +157466,13 @@
         "id": "ashby:9c47f4ce-0928-419f-b1c2-169a8e399a81",
         "url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81",
         "location": "London"
+      },
+      {
+        "title": "Commercial Account Manager",
+        "date": "2026-12-10",
+        "id": "ashby:69a251e2-25be-48d1-b38a-f7282ca034aa",
+        "url": "https://jobs.ashbyhq.com/Perplexity/69a251e2-25be-48d1-b38a-f7282ca034aa",
+        "location": "San Francisco +2"
       }
     ],
     "Ultra": [
@@ -158708,26 +158766,6 @@
     "ABB": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
