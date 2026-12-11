@@ -751,6 +751,13 @@
         "id": "workday:JR2031238-1",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Segment-Sales-Intern--NVIDIA-Cloud-Partner---Summer-2027_JR2031238-1",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern, AI Agent Evaluation and Generation - Summer 2027",
+        "date": "2026-12-10",
+        "id": "workday:JR2030956",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -3376,6 +3383,13 @@
         "id": "amazon:10597127",
         "url": "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
         "location": "Seattle, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+        "date": "2026-12-10",
+        "id": "amazon:10626600",
+        "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+        "location": "Redmond, WA +3"
       }
     ],
     "Meta": [
@@ -4323,7 +4337,8 @@
         "date": "2026-10-29",
         "id": "meta:1105933535765181",
         "url": "https://www.metacareers.com/profile/job_details/1105933535765181/",
-        "location": "Bellevue, WA +1"
+        "location": "Bellevue, WA +1",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, AI Infra (PhD)",
@@ -23982,6 +23997,13 @@
         "id": "ashby:d601f4cc-02dc-4ef0-9190-65992f7ec227",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/d601f4cc-02dc-4ef0-9190-65992f7ec227",
         "location": "Mountain View, CA +3"
+      },
+      {
+        "title": "Senior Security Engineer, Enterprise Security",
+        "date": "2026-12-10",
+        "id": "ashby:f018add0-acb1-42cc-ab24-ec058250a7cd",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/f018add0-acb1-42cc-ab24-ec058250a7cd",
+        "location": "Mountain View, CA +5"
       }
     ],
     "Zoox": [
@@ -101136,6 +101158,27 @@
         "id": "ashby:9b921356-80ea-4513-a6ff-0227fec5f5b3",
         "url": "https://jobs.ashbyhq.com/openai/9b921356-80ea-4513-a6ff-0227fec5f5b3",
         "location": "Singapore"
+      },
+      {
+        "title": "Senior Counsel, Employment (APAC)",
+        "date": "2026-12-10",
+        "id": "ashby:28b365a3-e350-4d19-a273-3a692ea01f2f",
+        "url": "https://jobs.ashbyhq.com/openai/28b365a3-e350-4d19-a273-3a692ea01f2f",
+        "location": "Singapore"
+      },
+      {
+        "title": "Manager, Strategic Enablement Leads",
+        "date": "2026-12-10",
+        "id": "ashby:651b99ff-75d5-4a4b-b58a-335dca20f5e0",
+        "url": "https://jobs.ashbyhq.com/openai/651b99ff-75d5-4a4b-b58a-335dca20f5e0",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Strategic Enablement Lead",
+        "date": "2026-12-10",
+        "id": "ashby:db1aa8c9-0d5a-4584-9b14-29532c5d39d1",
+        "url": "https://jobs.ashbyhq.com/openai/db1aa8c9-0d5a-4584-9b14-29532c5d39d1",
+        "location": "San Francisco +2"
       }
     ],
     "John Deere": [
@@ -110458,7 +110501,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5391199008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391199008",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-10"
       },
       {
         "title": "Risk & Insurance Specialist",
@@ -114317,6 +114361,20 @@
         "id": "greenhouse:5482209008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482209008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Grants Manager, Corporate Philanthropy",
+        "date": "2026-12-10",
+        "id": "greenhouse:5507497008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507497008",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Policy Development, Competition",
+        "date": "2026-12-10",
+        "id": "greenhouse:5508116008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008",
+        "location": "New York City, NY; San Francisco, CA; Washington, DC"
       }
     ],
     "xAI": [
@@ -125365,6 +125423,34 @@
         "id": "morganstanley:21762",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21762",
         "location": "Paris, France"
+      },
+      {
+        "title": "\u2b50\ufe0f Parametric - 2027 Investment Operations Intern - (Seattle)",
+        "date": "2026-12-10",
+        "id": "morganstanley:21940",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21940",
+        "location": "Seattle, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Parametric - 2027 Investment Operations Intern - ( Boston)",
+        "date": "2026-12-10",
+        "id": "morganstanley:21935",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21935",
+        "location": "Boston, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Parametric - 2027 Investment Operations Intern - Parametric (Alpharetta, GA)",
+        "date": "2026-12-10",
+        "id": "morganstanley:21934",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21934",
+        "location": "Alpharetta, GA"
+      },
+      {
+        "title": "\u2b50\ufe0f Parametric - 2027 Investment Operations Intern - ( Minneapolis)",
+        "date": "2026-12-10",
+        "id": "morganstanley:22502",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22502",
+        "location": "Minneapolis, MN"
       }
     ],
     "Cisco": [
@@ -131051,6 +131137,13 @@
         "date": "2026-12-08",
         "id": "bytedance:7714184011961010437",
         "url": "https://lifeattiktok.com/search/7714184011961010437",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start",
+        "date": "2026-12-10",
+        "id": "bytedance:7717552744619428101",
+        "url": "https://lifeattiktok.com/search/7717552744619428101",
         "location": "San Jose, CA"
       }
     ],
@@ -139210,6 +139303,14 @@
         "id": "greenhouse:8188704",
         "url": "https://www.weareroku.com/jobs/8188704?gh_jid=8188704",
         "location": "San Jose, California"
+      },
+      {
+        "title": "AI Software Engineer, Early Careers",
+        "date": "2026-12-10",
+        "id": "greenhouse:8475677",
+        "url": "https://www.weareroku.com/jobs/8475677?gh_jid=8475677",
+        "location": "San Jose, California",
+        "early": "Project Ahsoka This role sits inside Project Ahsoka, our program for early career engineers building agentic systems."
       }
     ],
     "Deloitte": [
@@ -158791,10 +158892,6 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Razer": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -158807,21 +158904,41 @@
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Snap": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Draper": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "Johnson & Johnson": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Target": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
