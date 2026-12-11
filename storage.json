@@ -1207,7 +1207,8 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1577,7 +1578,8 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -7237,7 +7239,8 @@
         "date": "2026-10-13",
         "id": "jibe:33748",
         "url": "https://careers.rivian.com/careers-home/jobs/33748",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering - Summer 2027 Internships",
@@ -7273,7 +7276,8 @@
         "date": "2026-10-13",
         "id": "jibe:33798",
         "url": "https://careers.rivian.com/careers-home/jobs/33798",
-        "location": "Torrance, CA"
+        "location": "Torrance, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern - Software Test (Spring 2027 Co-Op)",
@@ -7412,7 +7416,8 @@
         "date": "2026-10-13",
         "id": "jibe:33984",
         "url": "https://careers.rivian.com/careers-home/jobs/33984",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern - Design-for-Test (Spring 2027 Co-Op)",
@@ -10113,8 +10118,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446721246663",
         "url": "https://careers.qualcomm.com/careers/job/446721246663",
-        "location": "Los Altos, CA",
-        "closed": "2026-12-10"
+        "location": "Los Altos, CA"
       },
       {
         "title": "\u2b50\ufe0f Wireless Systems Engineering Internship - Summer 2027",
@@ -16833,6 +16837,13 @@
         "id": "ashby:6c31fb6f-7330-4bc2-981c-e926fdf79bfa",
         "url": "https://jobs.ashbyhq.com/cobot/6c31fb6f-7330-4bc2-981c-e926fdf79bfa",
         "location": "Santa Clara"
+      },
+      {
+        "title": "Director, Manufacturing & Quality Operations",
+        "date": "2026-12-10",
+        "id": "ashby:1324d495-cb6f-46c8-9d3e-5776953bbd41",
+        "url": "https://jobs.ashbyhq.com/cobot/1324d495-cb6f-46c8-9d3e-5776953bbd41",
+        "location": "Santa Clara"
       }
     ],
     "Brightpick": [
@@ -20220,6 +20231,13 @@
         "id": "greenhouse:6281228004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6281228004?gh_jid=6281228004",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Software Engineer, ML (MLOps)",
+        "date": "2026-12-10",
+        "id": "greenhouse:6288624004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6288624004?gh_jid=6288624004",
+        "location": "Sunnyvale, CA"
       }
     ],
     "Titan Robotics": [
@@ -42830,7 +42848,8 @@
         "date": "N/A",
         "id": "ashby:c3218330-d653-4ef8-acb4-adf40afb41f7",
         "url": "https://jobs.ashbyhq.com/shield/c3218330-d653-4ef8-acb4-adf40afb41f7",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Manager, Supplier Quality (R6220)",
@@ -45665,6 +45684,13 @@
         "id": "ashby:1e587c13-dfdc-4f65-9100-91b7ad03854d",
         "url": "https://jobs.ashbyhq.com/shield/1e587c13-dfdc-4f65-9100-91b7ad03854d",
         "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Staff Technical Program Manager \u2013 Enterprise Applications & GTM Systems",
+        "date": "2026-12-10",
+        "id": "ashby:7b0fa989-5ee6-4281-a028-f1ae2706c801",
+        "url": "https://jobs.ashbyhq.com/shield/7b0fa989-5ee6-4281-a028-f1ae2706c801",
+        "location": "San Diego, CA, US"
       }
     ],
     "Swarm Aero": [
@@ -56865,7 +56891,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:4265271009",
         "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4265271009",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Software Engineer, Robotics Fleet Optimization",
@@ -62629,6 +62656,13 @@
         "id": "ashby:eeb8036f-5324-4da8-9ca0-45ed1107f354",
         "url": "https://jobs.ashbyhq.com/saronic/eeb8036f-5324-4da8-9ca0-45ed1107f354",
         "location": "Arlington, VA +1"
+      },
+      {
+        "title": "Strategic Partnerships Manager",
+        "date": "2026-12-10",
+        "id": "ashby:bd48a870-ef42-4903-b69e-40b4980a9863",
+        "url": "https://jobs.ashbyhq.com/saronic/bd48a870-ef42-4903-b69e-40b4980a9863",
+        "location": "Arlington, VA"
       }
     ],
     "Built Robotics": [
@@ -84664,7 +84698,8 @@
         "date": "2026-11-24",
         "id": "greenhouse:4506233009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4506233009",
-        "location": "Folsom, CA"
+        "location": "Folsom, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Product Marketing Lead, Advanced Technologies",
@@ -93621,7 +93656,8 @@
         "date": "2026-10-22",
         "id": "ashby:80f0deef-7c66-4545-91eb-f43a1481f997",
         "url": "https://jobs.ashbyhq.com/openai/80f0deef-7c66-4545-91eb-f43a1481f997",
-        "location": "Washington, DC +1"
+        "location": "Washington, DC +1",
+        "closed": "2026-12-10"
       },
       {
         "title": "Analytics Manager, Global Affairs",
@@ -100788,7 +100824,8 @@
         "date": "2026-12-07",
         "id": "ashby:2eb52315-a00b-4322-a3c8-dc722f08f8ad",
         "url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior Labor Relations Partner",
@@ -123150,7 +123187,8 @@
         "date": "N/A",
         "id": "ibm:133667",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133667",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f SW Developer Intern | Enterprise Platform-as-a-Service - Durham, NC - 2027",
@@ -125635,7 +125673,8 @@
         "date": "N/A",
         "id": "workday:JR-0110629",
         "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Costa-Rica/Technical-Support-Delivery-Intern_JR-0110629",
-        "location": "Costa Rica"
+        "location": "Costa Rica",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Sales Development Intern",
@@ -131155,6 +131194,13 @@
         "id": "greenhouse:8412429",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
         "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Crypto Partnership Intern (Summer 2027)",
+        "date": "2026-12-10",
+        "id": "greenhouse:8193710",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710",
+        "location": "New York, NY"
       }
     ],
     "Intuit": [
@@ -131823,7 +131869,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -131860,7 +131907,8 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-10"
       }
     ],
     "AMD": [
@@ -139569,7 +139617,8 @@
         "date": "N/A",
         "id": "ashby:0170f630-f7c9-4471-8d2f-8c55fb184206",
         "url": "https://jobs.ashbyhq.com/replit/0170f630-f7c9-4471-8d2f-8c55fb184206",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Senior/Product Marketing Manager",
@@ -139612,7 +139661,8 @@
         "date": "N/A",
         "id": "ashby:7e48291b-6188-46d7-bc21-1d66a512ffcb",
         "url": "https://jobs.ashbyhq.com/replit/7e48291b-6188-46d7-bc21-1d66a512ffcb",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "Software Engineer, Enterprise Platform",
@@ -158658,6 +158708,26 @@
     "ABB": {
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-10",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
