@@ -1433,8 +1433,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
@@ -10104,7 +10103,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741716",
         "url": "https://careers.qualcomm.com/careers/job/446720741716",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Finance & Accounting Internship - Summer 2027",
@@ -10161,7 +10161,8 @@
         "date": "2026-10-14",
         "id": "eightfold:446720740525",
         "url": "https://careers.qualcomm.com/careers/job/446720740525",
-        "location": "San Diego, CA +6"
+        "location": "San Diego, CA +6",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Embedded Engineering Internship - Summer 2027",
@@ -114548,6 +114549,13 @@
         "id": "greenhouse:5508116008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008",
         "location": "New York City, NY; San Francisco, CA; Washington, DC"
+      },
+      {
+        "title": "Enterprise Account Executive, Cybersecurity",
+        "date": "2026-12-11",
+        "id": "greenhouse:5508581008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508581008",
+        "location": "Bangalore, India"
       }
     ],
     "xAI": [
@@ -132203,7 +132211,8 @@
         "date": "N/A",
         "id": "dassault:550213",
         "url": "https://www.3ds.com/careers/jobs/internship-cfd-qa-software-engineer-550213",
-        "location": "Waltham, MA"
+        "location": "Waltham, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: Quality Engineer Dec 2026",
@@ -132218,7 +132227,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -132248,14 +132258,16 @@
         "date": "2026-12-07",
         "id": "dassault:550946",
         "url": "https://www.3ds.com/careers/jobs/internship-solidworks-tools-and-automation-550946",
-        "location": "Waltham, MA"
+        "location": "Waltham, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: Structures Software Engineer",
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-11"
       }
     ],
     "AMD": [
@@ -138199,8 +138211,7 @@
         "date": "2026-11-26",
         "id": "workday:R26-8756-1",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Seoul-South-Korea/Engineer-in-Training_R26-8756-1",
-        "location": "2 Locations",
-        "closed": "2026-12-08"
+        "location": "2 Locations"
       },
       {
         "title": "Engineer in Training \u2013 Field Service (Perth, WA)",
@@ -141609,7 +141620,8 @@
         "date": "2026-12-02",
         "id": "talentbrew:104094607184",
         "url": "https://www.disneycareers.com/en/job/burbank/hulu-originals-documentary-development-intern-spring-2027/391/104094607184",
-        "location": "Burbank, CA"
+        "location": "Burbank, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Finance Intern, Summer 2027",
@@ -141637,7 +141649,8 @@
         "date": "2026-12-04",
         "id": "talentbrew:104184101392",
         "url": "https://www.disneycareers.com/en/job/burbank/hulu-and-walt-disney-alternative-studio-unscripted-production-and-post-production-intern-spring-2027/391/104184101392",
-        "location": "Burbank, CA"
+        "location": "Burbank, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Finance Intern, Spring 2027",
@@ -159079,7 +159092,7 @@
     "Stoke Space": "2026-12-11",
     "RocketLab": "2026-12-11",
     "Northwood Space": "2026-12-11",
-    "Zillow": "2026-12-10",
+    "Zillow": "2026-12-11",
     "Mitre": "2026-12-11",
     "Draper": "2026-12-11",
     "Lyft": "2026-12-11",
@@ -159118,7 +159131,7 @@
     "Lightwheel": "2026-12-10",
     "Tutor Intelligence": "2026-12-11",
     "AMD": "2026-12-11",
-    "Unity": "2026-12-10",
+    "Unity": "2026-12-11",
     "Konrad": "2026-12-11",
     "MIT Lincoln Laboratory": "2026-12-11",
     "General Intuition": "2026-12-11",
@@ -159175,17 +159188,17 @@
       "since": "2026-12-10",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Unity": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Samsung": {
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Zillow": {
+    "Draper": {
       "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
