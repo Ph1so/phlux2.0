@@ -8838,7 +8838,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:7978791003",
         "url": "https://www.zipline.com/open-roles/7978791003?gh_jid=7978791003",
-        "location": "South San Francisco, California, USA"
+        "location": "South San Francisco, California, USA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Strategic Finance Intern (Summer 2027)",
@@ -16500,7 +16501,8 @@
         "date": "2026-10-21",
         "id": "greenhouse:6229755004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6229755004",
-        "location": "Onsite- Salem, OR"
+        "location": "Onsite- Salem, OR",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Manager, Marketing Programs",
@@ -24069,6 +24071,13 @@
         "id": "ashby:f018add0-acb1-42cc-ab24-ec058250a7cd",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/f018add0-acb1-42cc-ab24-ec058250a7cd",
         "location": "Mountain View, CA +5"
+      },
+      {
+        "title": "Warehouse Lead",
+        "date": "2026-12-11",
+        "id": "ashby:de60f01d-f5b1-404f-bfea-6762d93a6b2e",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/de60f01d-f5b1-404f-bfea-6762d93a6b2e",
+        "location": "Bozeman, MT"
       }
     ],
     "Zoox": [
@@ -28178,6 +28187,20 @@
         "id": "lever:986356fb-ae25-4ddc-bdb5-c72f08f9b505",
         "url": "https://jobs.lever.co/zoox/986356fb-ae25-4ddc-bdb5-c72f08f9b505",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Brake Performance Engineer",
+        "date": "2026-12-11",
+        "id": "lever:8da03765-1087-49e7-922b-09c69c436633",
+        "url": "https://jobs.lever.co/zoox/8da03765-1087-49e7-922b-09c69c436633",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Sustainability Program Manager",
+        "date": "2026-12-11",
+        "id": "lever:878b7756-0d92-40e5-8f49-f46b075944b1",
+        "url": "https://jobs.lever.co/zoox/878b7756-0d92-40e5-8f49-f46b075944b1",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -28468,7 +28491,9 @@
         "title": "Service Technician I",
         "date": "2026-10-07",
         "id": "ashby:a8db470d-840e-4050-94e3-4da7530bf507",
-        "closed": "N/A"
+        "url": "https://jobs.ashbyhq.com/serverobotics/625a72ac-d670-4d4c-8c26-58e103761eb1",
+        "location": "Downtown Los Angeles",
+        "early": "This role is designed for early-career technicians who bring foundational technical experience and are building proficiency within Serve\u2019s systems and standards."
       },
       {
         "title": "Operations Associate (Midtown, Atlanta)",
@@ -38449,7 +38474,8 @@
         "date": "N/A",
         "id": "greenhouse:8840187002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8840187002?gh_jid=8840187002",
-        "location": "Nashville, TN"
+        "location": "Nashville, TN",
+        "closed": "2026-12-11"
       },
       {
         "title": "Partenaire d\u2019affaires RH, Lyft Solutions Urbaines",
@@ -39863,6 +39889,20 @@
         "id": "greenhouse:8979257002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
         "location": "Mexico City, Mexico"
+      },
+      {
+        "title": "Analytics Lead, Rider",
+        "date": "2026-12-11",
+        "id": "greenhouse:8982329002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8982329002?gh_jid=8982329002",
+        "location": "Toronto, Canada"
+      },
+      {
+        "title": "Senior Software Engineer, iOS",
+        "date": "2026-12-11",
+        "id": "greenhouse:8982342002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002",
+        "location": "Toronto, Canada"
       }
     ],
     "Glydways": [
@@ -45805,6 +45845,20 @@
         "id": "ashby:7b0fa989-5ee6-4281-a028-f1ae2706c801",
         "url": "https://jobs.ashbyhq.com/shield/7b0fa989-5ee6-4281-a028-f1ae2706c801",
         "location": "San Diego, CA, US"
+      },
+      {
+        "title": "Flight Sciences Engineering Manager, Aero-Performance (254)",
+        "date": "2026-12-11",
+        "id": "ashby:d1eb6423-e896-492a-9c7d-6d50e391d744",
+        "url": "https://jobs.ashbyhq.com/shield/d1eb6423-e896-492a-9c7d-6d50e391d744",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Flight Sciences Engineer II, Aero-Performance (252)",
+        "date": "2026-12-11",
+        "id": "ashby:f2d97d32-890b-4bb5-9cbc-831fafaae633",
+        "url": "https://jobs.ashbyhq.com/shield/f2d97d32-890b-4bb5-9cbc-831fafaae633",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -54396,7 +54450,8 @@
         "date": "N/A",
         "id": "google:103014476579513030",
         "url": "https://www.google.com/about/careers/applications/jobs/results/103014476579513030",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Group Product Manager, Frontier Model Protection, DeepMind",
@@ -54411,7 +54466,8 @@
         "date": "N/A",
         "id": "google:143208154925015750",
         "url": "https://www.google.com/about/careers/applications/jobs/results/143208154925015750",
-        "location": "Mountain View, CA +1"
+        "location": "Mountain View, CA +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "Software Engineer, Gemini Everywhere, DeepMind",
@@ -54515,7 +54571,8 @@
         "date": "N/A",
         "id": "google:72320887935640262",
         "url": "https://www.google.com/about/careers/applications/jobs/results/72320887935640262",
-        "location": "London, UK +1"
+        "location": "London, UK +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "Research Engineer, Polaris, DeepMind",
@@ -54863,7 +54920,8 @@
         "date": "N/A",
         "id": "google:84832883583132358",
         "url": "https://www.google.com/about/careers/applications/jobs/results/84832883583132358",
-        "location": "London, UK +2"
+        "location": "London, UK +2",
+        "closed": "2026-12-11"
       },
       {
         "title": "Research Engineer, Responsibility, DeepMind",
@@ -65523,7 +65581,8 @@
         "date": "2026-12-04",
         "id": "ashby:90fa85c4-5363-423c-9ee2-b8f996500cf2",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/90fa85c4-5363-423c-9ee2-b8f996500cf2",
-        "location": "San Francisco Bay Area, CA +1"
+        "location": "San Francisco Bay Area, CA +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "M&A People Strategy Manager",
@@ -68723,7 +68782,8 @@
         "date": "2026-12-08",
         "id": "ashby:dd6e18f3-aa39-414d-b69e-ddb3bd728e7f",
         "url": "https://jobs.ashbyhq.com/persona.ai/dd6e18f3-aa39-414d-b69e-ddb3bd728e7f",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, Robot Software",
@@ -68731,14 +68791,16 @@
         "id": "ashby:ee6a2445-6a20-49c5-bf26-15395707fc72",
         "url": "https://jobs.ashbyhq.com/persona.ai/ee6a2445-6a20-49c5-bf26-15395707fc72",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer I, SW Infrastructure",
         "date": "2026-12-08",
         "id": "ashby:a80bc0b7-7367-4b76-ab3f-b00bd288246f",
         "url": "https://jobs.ashbyhq.com/persona.ai/a80bc0b7-7367-4b76-ab3f-b00bd288246f",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, SW Infrastructure",
@@ -68746,7 +68808,8 @@
         "id": "ashby:6dfbf2fb-1154-445b-8fde-258f513be83a",
         "url": "https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Field Operations Specialist I, Robotics",
@@ -68760,14 +68823,16 @@
         "date": "2026-12-08",
         "id": "ashby:f7eb4bd0-f1f9-496f-930e-a5516cbfd758",
         "url": "https://jobs.ashbyhq.com/persona.ai/f7eb4bd0-f1f9-496f-930e-a5516cbfd758",
-        "location": "Houston, TX +1"
+        "location": "Houston, TX +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer I, Manipulation",
         "date": "2026-12-08",
         "id": "ashby:48988a10-96f9-4d5b-baed-a07cae9c196c",
         "url": "https://jobs.ashbyhq.com/persona.ai/48988a10-96f9-4d5b-baed-a07cae9c196c",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, Simulation",
@@ -68775,14 +68840,16 @@
         "id": "ashby:124e0004-b2a9-47f0-9811-bbfe56b79f0e",
         "url": "https://jobs.ashbyhq.com/persona.ai/124e0004-b2a9-47f0-9811-bbfe56b79f0e",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer I, Simulation",
         "date": "2026-12-08",
         "id": "ashby:a3ac209b-b38d-46ce-8eb2-0ce891699891",
         "url": "https://jobs.ashbyhq.com/persona.ai/a3ac209b-b38d-46ce-8eb2-0ce891699891",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, DevOps",
@@ -68790,14 +68857,16 @@
         "id": "ashby:ded9b440-0dbf-4cd8-948c-d85120dea6d0",
         "url": "https://jobs.ashbyhq.com/persona.ai/ded9b440-0dbf-4cd8-948c-d85120dea6d0",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer I, Machine Learning",
         "date": "2026-12-08",
         "id": "ashby:e1a477fd-8d3d-45f0-a070-103953ef03f0",
         "url": "https://jobs.ashbyhq.com/persona.ai/e1a477fd-8d3d-45f0-a070-103953ef03f0",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, Machine Learning",
@@ -68805,7 +68874,8 @@
         "id": "ashby:1835440e-bd08-4c06-a0f5-4865017c7376",
         "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Engineer I, Hand Hardware - Mechanical",
@@ -68851,7 +68921,8 @@
         "id": "ashby:ee745d62-994c-4e13-9428-6a6b151f1dd7",
         "url": "https://jobs.ashbyhq.com/persona.ai/ee745d62-994c-4e13-9428-6a6b151f1dd7",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, Hand Hardware - Mechanical",
@@ -68867,7 +68938,8 @@
         "date": "2026-12-08",
         "id": "ashby:543158fc-6557-4ad7-b275-fb694816d9f7",
         "url": "https://jobs.ashbyhq.com/persona.ai/543158fc-6557-4ad7-b275-fb694816d9f7",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer I, Manipulation",
@@ -68875,7 +68947,8 @@
         "id": "ashby:5b0476bd-1dbc-4280-8d1d-e991111ccaaa",
         "url": "https://jobs.ashbyhq.com/persona.ai/5b0476bd-1dbc-4280-8d1d-e991111ccaaa",
         "location": "Houston, TX",
-        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams.",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Intern, Mechanical Engineer",
@@ -71947,6 +72020,13 @@
         "id": "workday:R8714",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Director-Logistics_R8714",
         "location": "USA Remote & Travel"
+      },
+      {
+        "title": "Senior Machinist, Fixtures & Prototypes",
+        "date": "2026-12-11",
+        "id": "workday:R8712",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Senior-Machinist--Fixtures---Prototypes_R8712",
+        "location": "USA Wilmington, MA - ITC"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -76751,7 +76831,8 @@
         "date": "2026-11-12",
         "id": "workday:JR00052700",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Senior-Project-Electrical-Engineer_JR00052700",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-11"
       },
       {
         "title": "Associate Project Engineer - Electrical",
@@ -78774,6 +78855,13 @@
         "id": "workday:JR00054666",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Arizona-United-States-of-America/Advanced-Leak-Detection-Sales-Specialist---Western-Region_JR00054666",
         "location": "5 Locations"
+      },
+      {
+        "title": "Machine Operator - SHIFT A",
+        "date": "2026-12-11",
+        "id": "workday:JR00056395",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Machine-Operator---SHIFT-A_JR00056395",
+        "location": "USA, MS, Senatobia"
       }
     ],
     "Teradyne": [
@@ -80424,7 +80512,8 @@
         "date": "N/A",
         "id": "successfactors:1435847100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Marketing-Analyst-%28Memory-Test%2C-San-Jose%2C-CA%29-CA-95101/1435847100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Director, Software Engineering (Power Test, Deer Park)",
@@ -89895,6 +89984,20 @@
         "id": "ashby:e1c4dcea-4c49-44cf-8594-3103289c2638",
         "url": "https://jobs.ashbyhq.com/genesis/e1c4dcea-4c49-44cf-8594-3103289c2638",
         "location": "London"
+      },
+      {
+        "title": "Design Program Lead, Hardware & Software",
+        "date": "2026-12-11",
+        "id": "ashby:2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
+        "url": "https://jobs.ashbyhq.com/genesis/2dbb456a-c9a3-4d3c-b08e-99033d5dc0fa",
+        "location": "San Carlos, CA"
+      },
+      {
+        "title": "Senior Industrial Designer",
+        "date": "2026-12-11",
+        "id": "ashby:377e6fc5-1324-41f5-acb9-283448ccdc0c",
+        "url": "https://jobs.ashbyhq.com/genesis/377e6fc5-1324-41f5-acb9-283448ccdc0c",
+        "location": "San Carlos, CA"
       }
     ],
     "Mind Robotics": [
@@ -96714,7 +96817,8 @@
         "date": "2026-10-22",
         "id": "ashby:5a265d2b-683f-4cea-9b69-8e137e704ab3",
         "url": "https://jobs.ashbyhq.com/openai/5a265d2b-683f-4cea-9b69-8e137e704ab3",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-11"
       },
       {
         "title": "Physical Network & Structured Cabling Engineer",
@@ -99695,7 +99799,8 @@
         "date": "2026-11-16",
         "id": "ashby:2d1901e0-e5ad-4c2e-88f8-dd9d21257f62",
         "url": "https://jobs.ashbyhq.com/openai/2d1901e0-e5ad-4c2e-88f8-dd9d21257f62",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-11"
       },
       {
         "title": "Deal Operations, AMER",
@@ -101473,6 +101578,13 @@
         "id": "ashby:42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
         "url": "https://jobs.ashbyhq.com/openai/42adb9a6-d2c0-4cf6-b493-44adf04cbf73",
         "location": "Washington, DC"
+      },
+      {
+        "title": "Product Manager | ChatGPT Mobile & Ecosystem",
+        "date": "2026-12-11",
+        "id": "ashby:cbda9e12-7087-4829-aa4a-41c8550e9564",
+        "url": "https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
+        "location": "Seattle"
       }
     ],
     "John Deere": [
@@ -107777,7 +107889,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5439830008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439830008",
-        "location": "San Francisco, CA | New York City, NY | Washington, DC"
+        "location": "San Francisco, CA | New York City, NY | Washington, DC",
+        "closed": "2026-12-11"
       },
       {
         "title": "Applied AI Architect, Partnerships",
@@ -114728,6 +114841,13 @@
         "id": "greenhouse:5474624008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5474624008",
         "location": "Dublin, IE"
+      },
+      {
+        "title": "Vendor Operations Specialist",
+        "date": "2026-12-11",
+        "id": "greenhouse:5505998008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505998008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -124974,6 +125094,13 @@
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131023",
         "location": "Tucson",
         "closed": "2026-12-11"
+      },
+      {
+        "title": "\u2b50\ufe0f Data Science and AI Intern - Austin 2027",
+        "date": "2026-12-11",
+        "id": "ibm:149123",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149123",
+        "location": "Austin"
       }
     ],
     "Bank of America": [
@@ -131556,7 +131683,8 @@
         "date": "N/A",
         "id": "greenhouse:8258279",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279",
-        "location": "Dublin"
+        "location": "Dublin",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f 2027 - Summer Software Engineer Intern, Dublin",
@@ -146316,6 +146444,34 @@
         "id": "workday:REQ385174",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Charlotte-North-Carolina/Summer-2027-RF-Deployment-Internship_REQ385174",
         "location": "Charlotte, North Carolina"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Site Reliability Engineering Intern",
+        "date": "2026-12-11",
+        "id": "workday:REQ383621",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621",
+        "location": "Atlanta, Georgia"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 FinTech Platforms Software Engineer Internship",
+        "date": "2026-12-11",
+        "id": "workday:REQ383594",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
+        "location": "Frisco, Texas"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Project Manager, Development Internship",
+        "date": "2026-12-11",
+        "id": "workday:REQ385506",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Norton-Massachusetts/Summer-2027-Project-Manager--Development-Internship_REQ385506",
+        "location": "Norton, Massachusetts"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Network Build Standards & Vendor Management Internship",
+        "date": "2026-12-11",
+        "id": "workday:REQ385246",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Network-Build-Standards---Vendor-Management-Internship_REQ385246",
+        "location": "2 Locations"
       }
     ],
     "Akuna Capital": [
@@ -149539,7 +149695,8 @@
         "date": "2026-11-30",
         "id": "pinpoint:628471",
         "url": "https://impulsespace.pinpointhq.com/en/postings/1acd26dc-dad0-4575-899f-233f26be688a",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Avionics Test Engineering Intern (Summer 2027)",
@@ -153404,7 +153561,8 @@
         "date": "2026-12-11",
         "id": "successfactors:1457933300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Plumber-MA-02420/1457933300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-11"
       }
     ],
     "General Intuition": [
@@ -156004,6 +156162,13 @@
         "id": "greenhouse:8959610002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8959610002",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Director, Technical Accounting",
+        "date": "2026-12-11",
+        "id": "greenhouse:8739788002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8739788002",
+        "location": "San Francisco or Los Angeles"
       }
     ],
     "Embo": [
@@ -159288,7 +159453,7 @@
     "ispace": "2026-12-11",
     "Pinterest": "2026-12-11",
     "Intel": "2026-12-11",
-    "LinkedIn": "2026-12-10",
+    "LinkedIn": "2026-12-11",
     "Liberty Mutual": "2026-12-11",
     "Salesforce": "2026-12-11",
     "PayPal": "2026-12-11",
