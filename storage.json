@@ -1684,7 +1684,8 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -10103,8 +10104,7 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741716",
         "url": "https://careers.qualcomm.com/careers/job/446720741716",
-        "location": "San Diego, CA",
-        "closed": "2026-12-11"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f Finance & Accounting Internship - Summer 2027",
@@ -10161,8 +10161,7 @@
         "date": "2026-10-14",
         "id": "eightfold:446720740525",
         "url": "https://careers.qualcomm.com/careers/job/446720740525",
-        "location": "San Diego, CA +6",
-        "closed": "2026-12-11"
+        "location": "San Diego, CA +6"
       },
       {
         "title": "\u2b50\ufe0f Embedded Engineering Internship - Summer 2027",
@@ -12336,6 +12335,13 @@
         "id": "tesla:292627",
         "url": "https://www.tesla.com/careers/search/job/internship-thermal-r-d-thermal-engineering-summer-2027-292627",
         "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Engineering & Operations, Robotaxi (Summer 2027)",
+        "date": "2026-12-11",
+        "id": "tesla:292795",
+        "url": "https://www.tesla.com/careers/search/job/internship-engineering-operations-robotaxi-summer-2027-292795",
+        "location": "Palo Alto, CA"
       }
     ],
     "Gecko Robotics": [
@@ -78778,7 +78784,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1439485900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer-%28Integrated-System-Test%2C-North-Reading%29-MA/1439485900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Software Engineer (Memory Test, San Jose, CA)",
@@ -101052,7 +101059,8 @@
         "date": "2026-12-08",
         "id": "ashby:033f4305-b6ba-4827-9463-46f736ebfb66",
         "url": "https://jobs.ashbyhq.com/openai/033f4305-b6ba-4827-9463-46f736ebfb66",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-11"
       },
       {
         "title": "Partner Director, Capgemini AMER",
@@ -126337,7 +126345,8 @@
         "date": "N/A",
         "id": "ashby:859e2e47-02fb-4afe-bb8a-e83bf4d8c265",
         "url": "https://jobs.ashbyhq.com/cohere/859e2e47-02fb-4afe-bb8a-e83bf4d8c265",
-        "location": "Toronto +5"
+        "location": "Toronto +5",
+        "closed": "2026-12-11"
       },
       {
         "title": "Member of Technical Staff, Integration/RL Team (Research Engineer)",
@@ -138211,7 +138220,8 @@
         "date": "2026-11-26",
         "id": "workday:R26-8756-1",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Seoul-South-Korea/Engineer-in-Training_R26-8756-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-11"
       },
       {
         "title": "Engineer in Training \u2013 Field Service (Perth, WA)",
@@ -141141,14 +141151,16 @@
         "date": "2026-11-20",
         "id": "workable:08E488BFBA",
         "url": "https://apply.workable.com/huggingface/j/08E488BFBA/",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Software/Data Engineer, Bot Detection - US Remote",
         "date": "2026-11-20",
         "id": "workable:D6D882F48F",
         "url": "https://apply.workable.com/huggingface/j/D6D882F48F/",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-11"
       }
     ],
     "Genesis Therapeutics": [
@@ -152224,7 +152236,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1450252900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Project-Coordinator-SPMO-MA-02420/1450252900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Information Systems Security Manager",
@@ -153135,6 +153148,13 @@
         "date": "2026-12-10",
         "id": "successfactors:1457539200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Circuit-Layout-Designer-MA-02420/1457539200/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Project Controls Specialist",
+        "date": "2026-12-11",
+        "id": "successfactors:1457882700",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Project-Controls-Specialist-MA-02420/1457882700/",
         "location": "Lexington, MA"
       }
     ],
@@ -159192,13 +159212,9 @@
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Draper": {
+    "Oshkosh": {
       "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
