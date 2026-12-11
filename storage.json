@@ -1663,7 +1663,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557109739",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI-Assisted Hardware Design and Security",
@@ -57387,6 +57388,34 @@
         "id": "greenhouse:5504696008",
         "url": "https://job-boards.greenhouse.io/outrider/jobs/5504696008",
         "location": "Waco, Texas"
+      },
+      {
+        "title": "Autonomous Vehicle Site Lead: Day A CDL-A (6-MO Temporary)",
+        "date": "2026-12-10",
+        "id": "greenhouse:5508505008",
+        "url": "https://job-boards.greenhouse.io/outrider/jobs/5508505008",
+        "location": "Waco, Texas"
+      },
+      {
+        "title": "Autonomous Vehicle Site Lead: Day B CDL-A (6-MO Temporary)",
+        "date": "2026-12-10",
+        "id": "greenhouse:5508507008",
+        "url": "https://job-boards.greenhouse.io/outrider/jobs/5508507008",
+        "location": "Waco, Texas"
+      },
+      {
+        "title": "Autonomous Vehicle Site Lead: Night A CDL-A (6-MO Temporary)",
+        "date": "2026-12-10",
+        "id": "greenhouse:5508510008",
+        "url": "https://job-boards.greenhouse.io/outrider/jobs/5508510008",
+        "location": "Waco, Texas"
+      },
+      {
+        "title": "Autonomous Vehicle Site Lead: Night B CDL-A (6-MO Temporary)",
+        "date": "2026-12-10",
+        "id": "greenhouse:5508515008",
+        "url": "https://job-boards.greenhouse.io/outrider/jobs/5508515008",
+        "location": "Waco, Texas"
       }
     ],
     "Standard Bots": [
@@ -64389,7 +64418,8 @@
       },
       {
         "title": "Manufacturing Engineer, Capabilities",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-10"
       },
       {
         "title": "Manufacturing Engineer, CNC",
@@ -65442,6 +65472,14 @@
         "id": "ashby:2baf33e9-a489-415d-a543-a9063cd48f72",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/2baf33e9-a489-415d-a543-a9063cd48f72",
         "location": "Los Angeles, CA +1"
+      },
+      {
+        "title": "Manufacturing Engineer, Capabilities, Tube & Pipe",
+        "date": "2026-12-10",
+        "id": "ashby:7971f41e-f536-43d6-83ce-73337cae009f",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/7971f41e-f536-43d6-83ce-73337cae009f",
+        "location": "Los Angeles, CA +1",
+        "early": "We\u2019re looking for an early-career Manufacturing Engineer to join our Factories as a Service team\u2014an initiative focused on building, modernizing, and scaling advanced manufacturing systems across aerospace, defense, and\u2026"
       }
     ],
     "Saildrone": [
@@ -78566,6 +78604,20 @@
         "id": "workday:JR00055935",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-GA-Athens/Winding-Tech-C--2nd-Shift---Flanigan-_JR00055935",
         "location": "USA, GA, Athens"
+      },
+      {
+        "title": "2027 Discovery Business Excellence Rotational Program",
+        "date": "2026-12-10",
+        "id": "workday:JR00054682",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/XMLNAME-2027-Discovery-Business-Excellence-Rotational-Program_JR00054682",
+        "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "Director of Advanced Technology - MONM",
+        "date": "2026-12-10",
+        "id": "workday:JR00054342-1",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Raleigh/Director-of-Advanced-Technology---MONM_JR00054342-1",
+        "location": "3 Locations"
       }
     ],
     "Teradyne": [
@@ -131145,6 +131197,13 @@
         "id": "bytedance:7717552744619428101",
         "url": "https://lifeattiktok.com/search/7717552744619428101",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD)",
+        "date": "2026-12-10",
+        "id": "bytedance:7717553051272661253",
+        "url": "https://lifeattiktok.com/search/7717553051272661253",
+        "location": "San Jose, CA"
       }
     ],
     "MongoDB": [
@@ -132027,7 +132086,8 @@
         "date": "N/A",
         "id": "dassault:550124",
         "url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP - SOLIDWORKS RELOPS",
@@ -132064,7 +132124,8 @@
         "date": "2026-12-09",
         "id": "dassault:551145",
         "url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145",
-        "location": "Johnston, RI"
+        "location": "Johnston, RI",
+        "closed": "2026-12-10"
       }
     ],
     "AMD": [
@@ -137344,6 +137405,20 @@
         "url": "https://careers.adobe.com/us/en/job/R173408/2027-Intern-Product-Manager-Adobe-com-AI-Acquisition-Growth",
         "location": "San Jose, CA +1",
         "closed": "2026-12-04"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern - Design Program Manager",
+        "date": "2026-12-10",
+        "id": "phenom:R173614",
+        "url": "https://careers.adobe.com/us/en/job/R173614/2027-Intern-Design-Program-Manager",
+        "location": "San Jose, CA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern - Design Engineer",
+        "date": "2026-12-10",
+        "id": "phenom:R173616",
+        "url": "https://careers.adobe.com/us/en/job/R173616/2027-Intern-Design-Engineer",
+        "location": "San Jose, CA +1"
       }
     ],
     "Databricks": [
@@ -145160,7 +145235,8 @@
         "date": "2026-11-26",
         "id": "talentbrew:100464598128",
         "url": "https://jobs.boeing.com/job/gosport/supply-chain-management-intern-vertical-lift-12-month-placement/185/100464598128",
-        "location": "Gosport, United Kingdom"
+        "location": "Gosport, United Kingdom",
+        "closed": "2026-12-10"
       },
       {
         "title": "\u2b50\ufe0f Intern Software Engineer",
@@ -158892,53 +158968,9 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Samsung": {
+    "Tesla": {
       "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
