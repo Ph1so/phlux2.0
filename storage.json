@@ -1249,14 +1249,16 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1"
+        "location": "United States, NY +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
         "date": "2026-10-16",
         "id": "eightfold:1970393557042156",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms Group: Generative Modeling",
@@ -1447,14 +1449,16 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
         "date": "2026-11-02",
         "id": "eightfold:1970393557053024",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer, Teamwork Experiences Internship Opportunities",
@@ -1684,7 +1688,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113289",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Crypto Agility for Hardware Root of Trust",
@@ -8929,8 +8934,7 @@
         "date": "2026-10-13",
         "id": "greenhouse:7891328003",
         "url": "https://www.zipline.com/open-roles/7891328003?gh_jid=7891328003",
-        "location": "South San Francisco, California, USA",
-        "closed": "2026-12-03"
+        "location": "South San Francisco, California, USA"
       },
       {
         "title": "\u2b50\ufe0f System Test Automation Intern (Spring 2027)",
@@ -54817,7 +54821,8 @@
         "date": "N/A",
         "id": "google:141936281964683974",
         "url": "https://www.google.com/about/careers/applications/jobs/results/141936281964683974",
-        "location": "Mountain View, CA +2"
+        "location": "Mountain View, CA +2",
+        "closed": "2026-12-11"
       },
       {
         "title": "Lean Theorem Proving Engineer, Verified Code Generation, DeepMind",
@@ -55981,7 +55986,8 @@
         "date": "2026-11-25",
         "id": "google:105085306604004038",
         "url": "https://www.google.com/about/careers/applications/jobs/results/105085306604004038",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-11"
       },
       {
         "title": "Senior Staff Technical Program Manager, Agentic Trust, Safety, Security, and Privacy, DeepMind",
@@ -98908,7 +98914,8 @@
         "date": "2026-10-30",
         "id": "ashby:687d42ab-42dd-4ab7-9675-2468896746e9",
         "url": "https://jobs.ashbyhq.com/openai/687d42ab-42dd-4ab7-9675-2468896746e9",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-11"
       },
       {
         "title": "Product Growth",
@@ -154391,6 +154398,13 @@
         "id": "ashby:3902a25e-0e01-4d53-9885-8e7d99f62162",
         "url": "https://jobs.ashbyhq.com/odysseyml/3902a25e-0e01-4d53-9885-8e7d99f62162",
         "location": "Palo Alto"
+      },
+      {
+        "title": "CFO",
+        "date": "2026-12-11",
+        "id": "ashby:73afb5fc-3cbc-4682-a9b2-76c9a95a15af",
+        "url": "https://jobs.ashbyhq.com/odysseyml/73afb5fc-3cbc-4682-a9b2-76c9a95a15af",
+        "location": "Palo Alto"
       }
     ],
     "Zeromatter": [
@@ -160161,6 +160175,10 @@
     "Lightwheel": {
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
+    },
+    "Shure": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://careershub-shure.icims.com/jobs/search?ss=1&searchPositionType=8710&needsRedirect=false&mobile=false&in_iframe=1&pr=1"
     }
   },
   "closures_untracked": {
