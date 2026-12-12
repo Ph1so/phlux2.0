@@ -1102,8 +1102,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -47498,6 +47497,13 @@
         "id": "ashby:235cf33e-48ae-45f2-b0a8-7580912d329a",
         "url": "https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a",
         "location": "Sunnyvale, California USA +1"
+      },
+      {
+        "title": "Senior Software Engineer, Embedded Automotive Platforms",
+        "date": "2026-12-11",
+        "id": "ashby:e5138d04-38ed-41df-95fc-d3774d212419",
+        "url": "https://jobs.ashbyhq.com/wayve/e5138d04-38ed-41df-95fc-d3774d212419",
+        "location": "Sunnyvale, California USA"
       }
     ],
     "Bedrock Robotics": [
@@ -50304,7 +50310,8 @@
         "id": "ashby:250080bd-10a8-4e5f-82b8-506029292d19",
         "url": "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19",
         "location": "Sunnyvale",
-        "early": "BS or MS in Computer Science, Computer Engineering, Electrical Engineering, Mechatronics, Mechanical Engineering, or a related field graduating by December 2026 or Summer 2027"
+        "early": "BS or MS in Computer Science, Computer Engineering, Electrical Engineering, Mechatronics, Mechanical Engineering, or a related field graduating by December 2026 or Summer 2027",
+        "closed": "2026-12-11"
       },
       {
         "title": "UX Test Engineer - New Grad (2027)",
@@ -61418,7 +61425,8 @@
         "date": "2026-10-14",
         "id": "ashby:b25f3085-57cb-41e2-9e52-9d75c3dd4d43",
         "url": "https://jobs.ashbyhq.com/saronic/b25f3085-57cb-41e2-9e52-9d75c3dd4d43",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Mission Operations Engineer (Program)",
@@ -63142,6 +63150,13 @@
         "id": "ashby:bd48a870-ef42-4903-b69e-40b4980a9863",
         "url": "https://jobs.ashbyhq.com/saronic/bd48a870-ef42-4903-b69e-40b4980a9863",
         "location": "Arlington, VA"
+      },
+      {
+        "title": "Mission Operations Engineer (Performance Ops)",
+        "date": "2026-12-11",
+        "id": "ashby:1450e6a3-5784-4acf-b8f0-292c2dc0764e",
+        "url": "https://jobs.ashbyhq.com/saronic/1450e6a3-5784-4acf-b8f0-292c2dc0764e",
+        "location": "Virginia Beach, VA"
       }
     ],
     "Built Robotics": [
@@ -115212,6 +115227,13 @@
         "id": "greenhouse:5508322008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "EHS Lead: LifeScience R&D Labs",
+        "date": "2026-12-11",
+        "id": "greenhouse:5508906008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -160139,14 +160161,6 @@
     "Lightwheel": {
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
-    },
-    "Samsung": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
