@@ -1447,8 +1447,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
@@ -46087,7 +46086,8 @@
         "date": "2026-12-11",
         "id": "ashby:b20f8f0b-4707-4af4-978c-923420bf5261",
         "url": "https://jobs.ashbyhq.com/shield/b20f8f0b-4707-4af4-978c-923420bf5261",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-11"
       }
     ],
     "Swarm Aero": [
@@ -56867,7 +56867,8 @@
         "date": "2026-10-14",
         "id": "ashby:9f1fb776-9d59-4725-9749-6a529cbdfada",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/9f1fb776-9d59-4725-9749-6a529cbdfada",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "Hardware Support Engineer II",
@@ -57144,6 +57145,20 @@
         "date": "2026-12-09",
         "id": "ashby:314e412e-c67e-49f3-9789-094ed26bc3cc",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/314e412e-c67e-49f3-9789-094ed26bc3cc",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Senior Mechatronics Engineer",
+        "date": "2026-12-11",
+        "id": "ashby:8fd3c601-011b-46f8-8a57-33e877e95615",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/8fd3c601-011b-46f8-8a57-33e877e95615",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Forward Deployed Engineer, Robotics Software",
+        "date": "2026-12-11",
+        "id": "ashby:1c66aa32-f782-45fa-b0d6-7d246959b4d2",
+        "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
         "location": "Redwood City, CA"
       }
     ],
@@ -115242,6 +115257,13 @@
         "id": "greenhouse:5506867008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008",
         "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      {
+        "title": "Policy Design Lead, Health",
+        "date": "2026-12-11",
+        "id": "greenhouse:5506847008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008",
+        "location": "New York City, NY; San Francisco, CA; Washington, DC"
       }
     ],
     "xAI": [
@@ -160187,14 +160209,6 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Bank of America": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Honda Research Insitute": {
-      "since": "2026-12-11",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='usa.honda-ri.com', port=443): Max retries exceeded with url: /intern-positions (Caused by ConnectTimeoutError(<HTTPSConnection(host='usa.honda-ri.com', port=4"
-    },
     "FANUC America": {
       "since": "2026-12-11",
       "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://my.adp.com/myadp_prefix/mycareer/public/staffing/v1/job-requisitions/apply-custom-filters?%24select=reqId%2CjobTitle%2CpublishedJobT"
@@ -160203,25 +160217,9 @@
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Blue Origin": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
     "Snap": {
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
     },
     "Unity": {
       "since": "2026-12-11",
@@ -160235,25 +160233,9 @@
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
     },
-    "Leidos": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
     "Target": {
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
     },
     "T-Mobile": {
       "since": "2026-12-11",
@@ -160271,29 +160253,13 @@
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Draper": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
     "ABB": {
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Caterpillar": {
+    "Autodesk": {
       "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
     }
   },
   "closures_untracked": {
