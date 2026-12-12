@@ -1249,16 +1249,14 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1",
-        "closed": "2026-12-11"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
         "date": "2026-10-16",
         "id": "eightfold:1970393557042156",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms Group: Generative Modeling",
@@ -1457,8 +1455,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053024",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer, Teamwork Experiences Internship Opportunities",
@@ -1688,8 +1685,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113289",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-11"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Crypto Agility for Hardware Root of Trust",
@@ -54821,8 +54817,7 @@
         "date": "N/A",
         "id": "google:141936281964683974",
         "url": "https://www.google.com/about/careers/applications/jobs/results/141936281964683974",
-        "location": "Mountain View, CA +2",
-        "closed": "2026-12-11"
+        "location": "Mountain View, CA +2"
       },
       {
         "title": "Lean Theorem Proving Engineer, Verified Code Generation, DeepMind",
@@ -55986,8 +55981,7 @@
         "date": "2026-11-25",
         "id": "google:105085306604004038",
         "url": "https://www.google.com/about/careers/applications/jobs/results/105085306604004038",
-        "location": "London, UK",
-        "closed": "2026-12-11"
+        "location": "London, UK"
       },
       {
         "title": "Senior Staff Technical Program Manager, Agentic Trust, Safety, Security, and Privacy, DeepMind",
@@ -115241,6 +115235,13 @@
         "id": "greenhouse:5508906008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Safeguards Enforcement Analyst, Geo Operations",
+        "date": "2026-12-11",
+        "id": "greenhouse:5506867008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
       }
     ],
     "xAI": [
@@ -144279,7 +144280,8 @@
         "date": "N/A",
         "id": "tencent:2102462978543763456",
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-11"
       },
       {
         "title": "\u2b50\ufe0f Cyber Security Engineer Intern 108141",
@@ -144336,7 +144338,8 @@
         "date": "2026-12-04",
         "id": "tencent:2129007905511489536",
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-11"
       }
     ],
     "Point72": [
@@ -151002,6 +151005,13 @@
         "id": "ashby:b82e3301-0bd8-4208-9498-fdc542d9e0b9",
         "url": "https://jobs.ashbyhq.com/medraai/b82e3301-0bd8-4208-9498-fdc542d9e0b9",
         "location": "San Francisco"
+      },
+      {
+        "title": "Foundry Operations",
+        "date": "2026-12-11",
+        "id": "ashby:fd3030e2-5cc4-4b11-931c-133311e3c2a4",
+        "url": "https://jobs.ashbyhq.com/medraai/fd3030e2-5cc4-4b11-931c-133311e3c2a4",
+        "location": "San Francisco"
       }
     ],
     "RoboForce": [
@@ -154404,7 +154414,8 @@
         "date": "2026-12-11",
         "id": "ashby:73afb5fc-3cbc-4682-a9b2-76c9a95a15af",
         "url": "https://jobs.ashbyhq.com/odysseyml/73afb5fc-3cbc-4682-a9b2-76c9a95a15af",
-        "location": "Palo Alto"
+        "location": "Palo Alto",
+        "closed": "2026-12-11"
       }
     ],
     "Zeromatter": [
@@ -160176,9 +160187,113 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Shure": {
+    "Bank of America": {
       "since": "2026-12-11",
-      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://careershub-shure.icims.com/jobs/search?ss=1&searchPositionType=8710&needsRedirect=false&mobile=false&in_iframe=1&pr=1"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Honda Research Insitute": {
+      "since": "2026-12-11",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='usa.honda-ri.com', port=443): Max retries exceeded with url: /intern-positions (Caused by ConnectTimeoutError(<HTTPSConnection(host='usa.honda-ri.com', port=4"
+    },
+    "FANUC America": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://my.adp.com/myadp_prefix/mycareer/public/staffing/v1/job-requisitions/apply-custom-filters?%24select=reqId%2CjobTitle%2CpublishedJobT"
+    },
+    "Nvidia": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-11",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
