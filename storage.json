@@ -10163,16 +10163,14 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2",
-        "closed": "2026-12-12"
+        "location": "San Diego, CA +2"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
         "date": "2026-10-09",
         "id": "eightfold:446720741706",
         "url": "https://careers.qualcomm.com/careers/job/446720741706",
-        "location": "San Diego, CA",
-        "closed": "2026-12-12"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f Information Technology (IT) Internship \u2013 Summer 2027",
@@ -10208,8 +10206,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740636",
         "url": "https://careers.qualcomm.com/careers/job/446720740636",
-        "location": "San Diego, CA",
-        "closed": "2026-12-12"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f Modular Engineering Internship \u2013 Summer 2027",
@@ -128155,6 +128152,13 @@
         "id": "ashby:fcafe9b8-f83a-4412-8b37-f687d74461e5",
         "url": "https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5",
         "location": "United Kingdom +5"
+      },
+      {
+        "title": "Senior Account Executive - Public Sector (Defence & Intelligence)",
+        "date": "2026-12-12",
+        "id": "ashby:04bc8710-3c77-4190-b757-d5e04d4f601a",
+        "url": "https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a",
+        "location": "Ottawa +1"
       }
     ],
     "Ramp": [
@@ -159934,7 +159938,7 @@
   "checked": {
     "Google": "2026-12-12",
     "Meta": "2026-12-12",
-    "Nvidia": "2026-12-11",
+    "Nvidia": "2026-12-12",
     "AWS": "2026-12-02",
     "Amazon": "2026-12-12",
     "Netflix": "2026-12-12",
@@ -159954,7 +159958,7 @@
     "SpaceX": "2026-12-12",
     "Neuralink": "2026-12-12",
     "Zipline": "2026-12-12",
-    "Boston Dynamics": "2026-12-11",
+    "Boston Dynamics": "2026-12-12",
     "Scale AI": "2026-12-12",
     "Relativity": "2026-12-12",
     "Palantir": "2026-12-12",
@@ -160089,7 +160093,7 @@
     "Tuesday Labs": "2026-12-12",
     "Weave Robotics": "2026-12-12",
     "Boost Robotics": "2026-12-12",
-    "Oshkosh": "2026-12-11",
+    "Oshkosh": "2026-12-12",
     "General Robotics": "2026-12-12",
     "Eka Robotics": "2026-12-12",
     "Bonsai Robotics": "2026-12-12",
@@ -160132,7 +160136,7 @@
     "Susquehanna": "2026-12-12",
     "Adobe": "2026-12-12",
     "Databricks": "2026-12-12",
-    "Rockwell Automation": "2026-12-11",
+    "Rockwell Automation": "2026-12-12",
     "Siemens": "2026-12-12",
     "TSMC": "2026-12-12",
     "Boston Scientific": "2026-12-12",
@@ -160141,7 +160145,7 @@
     "Roku": "2026-12-12",
     "Deloitte": "2026-12-12",
     "Verkada": "2026-12-12",
-    "RedHat": "2026-12-11",
+    "RedHat": "2026-12-12",
     "Capital One": "2026-12-12",
     "Twitch": "2026-12-12",
     "Visa": "2026-12-12",
@@ -160160,7 +160164,7 @@
     "Duolingo": "2026-12-12",
     "Leidos": "2026-12-12",
     "Radix Trading": "2026-12-12",
-    "Razer": "2026-12-11",
+    "Razer": "2026-12-12",
     "Docusign": "2026-12-12",
     "Sentry": "2026-12-12",
     "Tencent": "2026-12-12",
@@ -160169,13 +160173,13 @@
     "Comcast": "2026-12-12",
     "HP": "2026-12-12",
     "UKG": "2026-12-12",
-    "Target": "2026-12-11",
+    "Target": "2026-12-12",
     "DRW": "2026-12-12",
     "Amentum": "2026-12-12",
     "Mercedes Benz": "2026-12-12",
     "Boeing": "2026-12-12",
     "Mosaic": "2026-12-12",
-    "Samsung": "2026-12-11",
+    "Samsung": "2026-12-12",
     "Medtronic": "2026-12-12",
     "T-Mobile": "2026-12-12",
     "Akuna Capital": "2026-12-12",
@@ -160183,7 +160187,7 @@
     "Stoke Space": "2026-12-12",
     "RocketLab": "2026-12-12",
     "Northwood Space": "2026-12-12",
-    "Zillow": "2026-12-11",
+    "Zillow": "2026-12-12",
     "Mitre": "2026-12-12",
     "Draper": "2026-12-12",
     "Lyft": "2026-12-12",
@@ -160222,7 +160226,7 @@
     "Lightwheel": "2026-12-10",
     "Tutor Intelligence": "2026-12-12",
     "AMD": "2026-12-12",
-    "Unity": "2026-12-11",
+    "Unity": "2026-12-12",
     "Konrad": "2026-12-12",
     "MIT Lincoln Laboratory": "2026-12-12",
     "General Intuition": "2026-12-12",
@@ -160267,26 +160271,6 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Nvidia": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-11",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -160295,25 +160279,9 @@
       "since": "2026-12-11",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "RedHat": {
+    "Draper": {
       "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
