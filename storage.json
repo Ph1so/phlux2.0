@@ -1469,7 +1469,8 @@
         "date": "2026-11-04",
         "id": "eightfold:1970393557054069",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI & Human Systems",
@@ -1556,7 +1557,8 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
@@ -160012,7 +160014,7 @@
   "checked": {
     "Google": "2026-12-13",
     "Meta": "2026-12-13",
-    "Nvidia": "2026-12-12",
+    "Nvidia": "2026-12-13",
     "AWS": "2026-12-02",
     "Amazon": "2026-12-13",
     "Netflix": "2026-12-13",
@@ -160187,7 +160189,7 @@
     "Cisco": "2026-12-13",
     "TwoSigma": "2026-12-13",
     "Snap": "2026-12-12",
-    "Workday": "2026-12-12",
+    "Workday": "2026-12-13",
     "Stripe": "2026-12-13",
     "Cohere": "2026-12-13",
     "Ramp": "2026-12-13",
@@ -160236,7 +160238,7 @@
     "Goldman Sachs": "2026-12-13",
     "Beli": "2026-12-13",
     "Duolingo": "2026-12-13",
-    "Leidos": "2026-12-12",
+    "Leidos": "2026-12-13",
     "Radix Trading": "2026-12-13",
     "Razer": "2026-12-13",
     "Docusign": "2026-12-13",
@@ -160247,12 +160249,12 @@
     "Comcast": "2026-12-13",
     "HP": "2026-12-13",
     "UKG": "2026-12-13",
-    "Target": "2026-12-12",
+    "Target": "2026-12-13",
     "DRW": "2026-12-13",
     "Amentum": "2026-12-13",
     "Mercedes Benz": "2026-12-13",
     "Boeing": "2026-12-13",
-    "Mosaic": "2026-12-12",
+    "Mosaic": "2026-12-13",
     "Samsung": "2026-12-12",
     "Medtronic": "2026-12-13",
     "T-Mobile": "2026-12-13",
@@ -160300,7 +160302,7 @@
     "Lightwheel": "2026-12-10",
     "Tutor Intelligence": "2026-12-13",
     "AMD": "2026-12-13",
-    "Unity": "2026-12-12",
+    "Unity": "2026-12-13",
     "Konrad": "2026-12-13",
     "MIT Lincoln Laboratory": "2026-12-13",
     "General Intuition": "2026-12-13",
@@ -160357,45 +160359,13 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Unity": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Snap": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-13",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Stryker": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
