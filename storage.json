@@ -1535,8 +1535,7 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6",
-        "closed": "2026-12-13"
+        "location": "United States, Washington, Redmond +6"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
@@ -102944,7 +102943,8 @@
         "date": "2026-10-22",
         "id": "lever:d623a866-9435-4b6d-aab8-17b835a64509",
         "url": "https://jobs.eu.lever.co/mobileye/d623a866-9435-4b6d-aab8-17b835a64509",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior HW Board Design Engineer",
@@ -102958,7 +102958,8 @@
         "date": "2026-10-22",
         "id": "lever:b7c55f83-ff0c-47ca-aaad-8acea30083a6",
         "url": "https://jobs.eu.lever.co/mobileye/b7c55f83-ff0c-47ca-aaad-8acea30083a6",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior System Hardware Architect",
@@ -103681,7 +103682,8 @@
         "date": "2026-11-04",
         "id": "lever:9094ef44-cd99-4b42-ad8d-eb5f99beb5b1",
         "url": "https://jobs.eu.lever.co/mobileye/9094ef44-cd99-4b42-ad8d-eb5f99beb5b1",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-13"
       },
       {
         "title": "Experienced Technical Project Manager",
@@ -103882,14 +103884,16 @@
         "date": "2026-11-11",
         "id": "lever:0f1300dc-6177-4b40-a0c3-4678149293da",
         "url": "https://jobs.eu.lever.co/mobileye/0f1300dc-6177-4b40-a0c3-4678149293da",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-13"
       },
       {
         "title": "Integration and Validation Architect",
         "date": "2026-11-11",
         "id": "lever:7bbe8e79-e693-44df-a183-9f875f176d88",
         "url": "https://jobs.eu.lever.co/mobileye/7bbe8e79-e693-44df-a183-9f875f176d88",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-13"
       },
       {
         "title": "Algorithm Developer - Vision Algorithms",
@@ -160358,9 +160362,9 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Razer": {
+    "Snap": {
       "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     }
   },
   "closures_untracked": {
