@@ -79347,14 +79347,16 @@
         "date": "2026-10-14",
         "id": "successfactors:1419555600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Product-Support-Engineer-%28IST-North-Reading%2C-MA%29-MA/1419555600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Factory Applications Engineer (Silicon Photonics; North Reading, MA)",
         "date": "2026-10-14",
         "id": "successfactors:1392212800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28Silicon-Photonics-North-Reading%2C-MA%29-MA/1392212800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Software Architect (Compute Test, Austin)",
@@ -80003,7 +80005,8 @@
         "date": "N/A",
         "id": "successfactors:1410993000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1410993000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior FPGA Design Engineer (MTD, San Jose, CA)",
@@ -80053,28 +80056,32 @@
         "date": "N/A",
         "id": "successfactors:1419375500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Systems-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1419375500/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Field Application Engineer (SEG, Irvine)",
         "date": "N/A",
         "id": "successfactors:1419545500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Application-Engineer-%28SEG%2C-Irvine%29-CA-92602/1419545500/",
-        "location": "Irvine, CA"
+        "location": "Irvine, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Sr. Product Manager - Optical Instrumentation & Automation (Prod. Test, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1419834200",
         "url": "https://jobs.teradyne.com/QuantifiPhotonics/job/San-Jose-Sr_-Product-Manager-Optical-Instrumentation-&-Automation-%28Prod_-Test%2C-San-Jose%2C-CA%29-CA-95101/1419834200/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Software Engineering Manager (Memory Test, San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1400570200",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Software-Engineering-Manager-%28Memory-Test%2C-San-Jose%2C-CA%29-CA-95101/1400570200/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Director of Engineering, Optical Test Solutions (Compute Test, North Reading)",
@@ -80089,49 +80096,56 @@
         "date": "N/A",
         "id": "successfactors:1429230900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-VP-Technology-Strategy-and-Transactions-MA/1429230900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Technical Project Manager (IST; North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1428926500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Technical-Project-Manager-%28IST-North-Reading%2C-MA%29-MA/1428926500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Director, M&A Integration and Deal Execution (Teradyne)",
         "date": "N/A",
         "id": "successfactors:1429229600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Director%2C-M&A-Integration-and-Deal-Execution-%28Teradyne%29-MA/1429229600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Engineering Project Manager (Semi, Agoura Hills, CA)",
         "date": "N/A",
         "id": "successfactors:1429051900",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Engineering-Project-Manager-%28Semi%2C-Agoura-Hills%2C-CA%29-CA-91301/1429051900/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Release Technical Lead - IGXL (Compute Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1429168100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Release-Technical-Lead-IGXL-%28Compute-Test%2C-North-Reading%29-MA/1429168100/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "NPI Materials Planner (Teradyne, Agoura Hills, CA",
         "date": "N/A",
         "id": "successfactors:1438905900",
         "url": "https://jobs.teradyne.com/Universal-Robots/job/Agoura-Hills-NPI-Materials-Planner-%28Teradyne%2C-Agoura-Hills%2C-CA-CA-91301/1438905900/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Factory Applications Engineer (TestInsight; San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1419062800",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Factory-Applications-Engineer-%28TestInsight-San-Jose%2C-CA%29-CA-95101/1419062800/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Calibration Engineer (Memory Test, Tualatin, OR)",
@@ -80145,14 +80159,16 @@
         "date": "N/A",
         "id": "successfactors:1383873400",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Software-Engineer-%28Teradyne%2C-San-Jose%29-CA-95101/1383873400/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior RTL Digital Design Engineer (TERADYNE, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1428945300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-RTL-Digital-Design-Engineer-%28TERADYNE%2C-North-Reading%2C-MA%29-MA/1428945300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Manufacturing Engineer (Teradyne, North Reading, MA)",
@@ -80994,7 +81010,8 @@
         "date": "N/A",
         "id": "successfactors:1434675200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Sr_-Software-Engineer-%28Compute-Test%2C-North-Reading%29-MA/1434675200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Field Application Engineer (SEG; North Reading, MA)",
@@ -81052,7 +81069,8 @@
         "date": "N/A",
         "id": "successfactors:1434533400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Product-Manager%2C-Test-Cell-%28Teradyne%2C-MA%2C-CA%2C-OR%29-MA/1434533400/",
-        "location": "North Reading, MA +4"
+        "location": "North Reading, MA +4",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senor Mixed-Signal System Design Engineer (Compute Test Division: N. Reading, MA))",
@@ -81066,7 +81084,8 @@
         "date": "N/A",
         "id": "successfactors:1397000400",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Senior-Hardware-Engineer-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1397000400/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Sr. Staff Hardware Engineer (Teradyne, San Jose, CA)",
@@ -81109,21 +81128,24 @@
         "date": "N/A",
         "id": "successfactors:1444242500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Applications-Engineer-Rotational-Development-Program%2C-New-College-Graduate%2C-%28North-Reading%2C-MA%29-MA/1444242500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Thermal Mechanical Engineer (Teradyne, Agoura Hills, CA)",
         "date": "N/A",
         "id": "successfactors:1414530000",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Thermal-Mechanical-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1414530000/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Factory Applications Engineer (NEXTEST; San Jose, CA)",
         "date": "N/A",
         "id": "successfactors:1396215100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Factory-Applications-Engineer-%28NEXTEST-San-Jose%2C-CA%29-CA-95101/1396215100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Quality Applications Engineering Co-Op, Spring 2026, (Teradyne, North Reading, MA)",
@@ -81138,42 +81160,48 @@
         "date": "N/A",
         "id": "successfactors:1443907300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Manager-High-Speed-Digital-&-Optical-Solutions-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443907300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Hardware Engineer (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1443853200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Hardware-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443853200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Principal Hardware Engineer (Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1443869600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Principal-Hardware-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1443869600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Customer Production Support Manager (Global Customer Service) - Austin, TX",
         "date": "N/A",
         "id": "successfactors:1443884300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Customer-Production-Support-Manager-%28Global-Customer-Service%29-Austin%2C-TX-TX-73301/1443884300/",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Director, Strategic Planning & Corporate Development (Teradyne)",
         "date": "N/A",
         "id": "successfactors:1434153900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Director%2C-Strategic-Planning-&-Corporate-Development-%28Teradyne%29-MA/1434153900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Facilities Electrical Engineer (Teradyne, N. Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1354734600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Facilities-Electrical-Engineer-%28Teradyne%2C-N_-Reading%2C-MA%29-MA/1354734600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Applications Engineering Manager- Optical (LitePoint; San Jose, CA)",
@@ -81209,21 +81237,24 @@
         "date": "N/A",
         "id": "successfactors:1424251900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-ASIC-and-Logic-Design-Engineering-Manager-%28Compute-Test%2C-North-Reading%29-MA/1424251900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior DC Systems Engineer (Compute Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1424255500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-DC-Systems-Engineer-%28Compute-Test%2C-North-Reading%29-MA/1424255500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Field Application Engineer (Defense & Aerospace; Arizona- Remote)",
         "date": "N/A",
         "id": "successfactors:1424371300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Paradise-Valley-Field-Application-Engineer-%28Defense-&-Aerospace-Arizona-Remote%29-AZ/1424371300/",
-        "location": "Paradise Valley, AZ +1"
+        "location": "Paradise Valley, AZ +1",
+        "closed": "2026-12-13"
       },
       {
         "title": "Hardware Engineer / PCB (Teradyne, North Reading, MA)",
@@ -81709,28 +81740,32 @@
         "date": "2026-11-24",
         "id": "successfactors:1453430500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Strategic-Account-Manager-%28Semi-Sales%2C-San-Jose%2C-CA%29-CA-94085/1453430500/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Digital Verification Engineer (MTD, San Jose, Ca)",
         "date": "2026-11-24",
         "id": "successfactors:1453442100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Digital-Verification-Engineer-%28MTD%2C-San-Jose%2C-Ca%29-CA-95101/1453442100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Sr. Manager / Director Materials (Teradyne, San Jose, CA)",
         "date": "2026-11-24",
         "id": "successfactors:1453496700",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Sr_-Manager-Director-Materials-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1453496700/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Operations Project Manager (Teradyne, San Jose, CA)",
         "date": "2026-11-24",
         "id": "successfactors:1453499100",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Operations-Project-Manager-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1453499100/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Global Account Manager (IST, San Jose, CA)",
@@ -81745,21 +81780,24 @@
         "date": "2026-11-24",
         "id": "successfactors:1453536800",
         "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Quality-Engineer-%28Teradyne%2C-Deer-Park%2C-IL%29-IL/1453536800/",
-        "location": "Deer Park, IL"
+        "location": "Deer Park, IL",
+        "closed": "2026-12-13"
       },
       {
         "title": "Equipment Engineer (IST; North Reading, MA)",
         "date": "2026-11-25",
         "id": "successfactors:1453772200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Equipment-Engineer-%28IST-North-Reading%2C-MA%29-MA/1453772200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Engineering Project Manager (Memory Test Division, San Jose, CA)",
         "date": "2026-11-25",
         "id": "successfactors:1453960300",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Engineering-Project-Manager-%28Memory-Test-Division%2C-San-Jose%2C-CA%29-CA-95101/1453960300/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Thermal Design Engineer (Teradyne, North Reading, MA)",
@@ -82057,14 +82095,16 @@
         "date": "2026-12-08",
         "id": "successfactors:1456754300",
         "url": "https://jobs.teradyne.com/Universal-Robots/job/Albany-Legal-Counsel-%28Teradyne-Robotics%2C-NY-Remote%29-NY-12201/1456754300/",
-        "location": "Albany, NY"
+        "location": "Albany, NY",
+        "closed": "2026-12-13"
       },
       {
         "title": "Factory Applications Engineer- Digital (CTD; San Jose, CA)",
         "date": "2026-12-08",
         "id": "successfactors:1456804200",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Factory-Applications-Engineer-Digital-%28CTD-San-Jose%2C-CA%29-CA-95101/1456804200/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)",
@@ -82095,42 +82135,48 @@
         "date": "2026-12-08",
         "id": "successfactors:1456986300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Sr_-Electrical-Design-Engineer-%28Deer-Park%2C-IL%29-IL/1456986300/",
-        "location": "Deer Park, IL"
+        "location": "Deer Park, IL",
+        "closed": "2026-12-13"
       },
       {
         "title": "Embedded Software Engineer (North Reading)",
         "date": "2026-12-09",
         "id": "successfactors:1457173400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Embedded-Software-Engineer-%28North-Reading%29-MA/1457173400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Test Engineer (Teradyne, No. Reading, MA)",
         "date": "2026-12-09",
         "id": "successfactors:1457324600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineer-%28Teradyne%2C-No_-Reading%2C-MA%29-MA/1457324600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Sr. Quality Assurance Engineer - Systems & Automation (Teradyne, N. Reading MA)",
         "date": "2026-12-09",
         "id": "successfactors:1457341900",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Sr_-Quality-Assurance-Engineer-Systems-&-Automation-%28Teradyne%2C-N_-Reading-MA%29-CA-94085/1457341900/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Factory Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
         "date": "2026-12-09",
         "id": "successfactors:1457375200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457375200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Factory Applications Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
         "date": "2026-12-09",
         "id": "successfactors:1457377100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457377100/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Hardware Engineer (Compute Test, Tualatin, OR)",
@@ -159986,6 +160032,17 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Dexterity": {
+      "since": "2026-12-13T00:05-05:00",
+      "keys": [
+        "lever:0630d2f1-586c-4819-a111-a6188462af3b",
+        "lever:148937b2-b606-4634-b19e-6656936dece4",
+        "lever:44985c0b-59f6-4898-8d76-8ebd02ba5f39",
+        "lever:5005c9a7-4014-4ccb-8d13-c109951f9097",
+        "lever:a787f07c-7be3-4026-97f7-6fbbc59a4914",
+        "lever:ec448f6c-ccd3-4d56-8613-419ad5c28bbd"
+      ]
     }
   },
   "checked": {
@@ -159995,7 +160052,7 @@
     "AWS": "2026-12-02",
     "Amazon": "2026-12-12",
     "Netflix": "2026-12-12",
-    "Autodesk": "2026-12-12",
+    "Autodesk": "2026-12-13",
     "Apple": "2026-12-12",
     "Optiver": "2026-12-12",
     "Citadel": "2026-11-12",
@@ -160016,140 +160073,140 @@
     "Relativity": "2026-12-12",
     "Palantir": "2026-12-12",
     "Skydio": "2026-12-12",
-    "Kodiak Robotics": "2026-12-12",
-    "XPENG": "2026-12-12",
-    "C3": "2026-12-12",
-    "Toyota Research Insitute": "2026-12-12",
+    "Kodiak Robotics": "2026-12-13",
+    "XPENG": "2026-12-13",
+    "C3": "2026-12-13",
+    "Toyota Research Insitute": "2026-12-13",
     "Qualcomm": "2026-12-12",
-    "Mitsubishi Electric Research Laboratories": "2026-12-12",
-    "Mujin": "2026-12-12",
+    "Mitsubishi Electric Research Laboratories": "2026-12-13",
+    "Mujin": "2026-12-13",
     "Microsoft": "2026-12-12",
-    "Intuitive Surgical": "2026-12-12",
-    "Onward Robotics": "2026-12-12",
-    "Agility Robotics": "2026-12-12",
-    "iRobot": "2026-12-12",
-    "Honda Research Insitute": "2026-12-12",
-    "Brightpick": "2026-12-12",
-    "Locus Robotics": "2026-12-12",
-    "Path Robotics": "2026-12-12",
-    "GrayMatter Robotics": "2026-12-12",
-    "Chef Robotics": "2026-12-12",
-    "Cobot": "2026-12-12",
-    "Ambi Robotics": "2026-12-12",
-    "Apptronik": "2026-12-12",
-    "Figure AI": "2026-12-12",
-    "1x": "2026-12-12",
-    "Sanctuary AI": "2026-12-12",
-    "Motional": "2026-12-12",
-    "Lucid Motors": "2026-12-12",
-    "Titan Robotics": "2026-12-12",
-    "Near Earth Autonomy": "2026-12-12",
-    "Skild AI": "2026-12-12",
-    "Aurora Innovation": "2026-12-12",
-    "Tensor Auto": "2026-12-12",
-    "Avride": "2026-12-12",
-    "May Mobility": "2026-12-12",
-    "Beep": "2026-12-12",
-    "Zoox": "2026-12-12",
-    "Pony.ai": "2026-12-12",
-    "Nuro": "2026-12-12",
-    "Lila Sciences": "2026-12-12",
-    "Serve Robotics": "2026-12-12",
-    "Bosch": "2026-12-12",
-    "Anduril": "2026-12-12",
-    "Aeva": "2026-12-12",
-    "Forterra": "2026-12-12",
-    "Intrinsic": "2026-12-12",
-    "Gecko Robotics": "2026-12-12",
-    "Robotics and AI Insitute": "2026-12-12",
-    "Sunday": "2026-12-12",
-    "Machina Labs": "2026-12-12",
-    "Matic Robots": "2026-12-12",
-    "GreyOrange": "2026-12-12",
-    "ScoutAI": "2026-12-12",
-    "AeroVect": "2026-12-12",
-    "Gather AI": "2026-12-12",
-    "Carbon Robotics": "2026-12-12",
-    "Pickle Robot": "2026-12-12",
-    "Scythe Robotics": "2026-12-12",
-    "Futurewei Technologies": "2026-12-12",
-    "Diligent Robotics": "2026-12-12",
-    "Phantom AI": "2026-12-12",
-    "Neros Technologies": "2026-12-12",
-    "Swarm Aero": "2026-12-12",
-    "Wayve": "2026-12-12",
-    "Shield AI": "2026-12-12",
-    "DeepMind": "2026-12-12",
-    "Waymo": "2026-12-12",
-    "Bedrock Robotics": "2026-12-12",
-    "Applied Intuition": "2026-12-12",
-    "FieldAI": "2026-12-12",
-    "Humanoid": "2026-12-12",
-    "World Labs": "2026-12-12",
+    "Intuitive Surgical": "2026-12-13",
+    "Onward Robotics": "2026-12-13",
+    "Agility Robotics": "2026-12-13",
+    "iRobot": "2026-12-13",
+    "Honda Research Insitute": "2026-12-13",
+    "Brightpick": "2026-12-13",
+    "Locus Robotics": "2026-12-13",
+    "Path Robotics": "2026-12-13",
+    "GrayMatter Robotics": "2026-12-13",
+    "Chef Robotics": "2026-12-13",
+    "Cobot": "2026-12-13",
+    "Ambi Robotics": "2026-12-13",
+    "Apptronik": "2026-12-13",
+    "Figure AI": "2026-12-13",
+    "1x": "2026-12-13",
+    "Sanctuary AI": "2026-12-13",
+    "Motional": "2026-12-13",
+    "Lucid Motors": "2026-12-13",
+    "Titan Robotics": "2026-12-13",
+    "Near Earth Autonomy": "2026-12-13",
+    "Skild AI": "2026-12-13",
+    "Aurora Innovation": "2026-12-13",
+    "Tensor Auto": "2026-12-13",
+    "Avride": "2026-12-13",
+    "May Mobility": "2026-12-13",
+    "Beep": "2026-12-13",
+    "Zoox": "2026-12-13",
+    "Pony.ai": "2026-12-13",
+    "Nuro": "2026-12-13",
+    "Lila Sciences": "2026-12-13",
+    "Serve Robotics": "2026-12-13",
+    "Bosch": "2026-12-13",
+    "Anduril": "2026-12-13",
+    "Aeva": "2026-12-13",
+    "Forterra": "2026-12-13",
+    "Intrinsic": "2026-12-13",
+    "Gecko Robotics": "2026-12-13",
+    "Robotics and AI Insitute": "2026-12-13",
+    "Sunday": "2026-12-13",
+    "Machina Labs": "2026-12-13",
+    "Matic Robots": "2026-12-13",
+    "GreyOrange": "2026-12-13",
+    "ScoutAI": "2026-12-13",
+    "AeroVect": "2026-12-13",
+    "Gather AI": "2026-12-13",
+    "Carbon Robotics": "2026-12-13",
+    "Pickle Robot": "2026-12-13",
+    "Scythe Robotics": "2026-12-13",
+    "Futurewei Technologies": "2026-12-13",
+    "Diligent Robotics": "2026-12-13",
+    "Phantom AI": "2026-12-13",
+    "Neros Technologies": "2026-12-13",
+    "Swarm Aero": "2026-12-13",
+    "Wayve": "2026-12-13",
+    "Shield AI": "2026-12-13",
+    "DeepMind": "2026-12-13",
+    "Waymo": "2026-12-13",
+    "Bedrock Robotics": "2026-12-13",
+    "Applied Intuition": "2026-12-13",
+    "FieldAI": "2026-12-13",
+    "Humanoid": "2026-12-13",
+    "World Labs": "2026-12-13",
     "General Motors": "2026-12-12",
-    "Niantic Spatial": "2026-12-12",
-    "Wing": "2026-12-12",
-    "Physical Intelligence": "2026-12-12",
-    "The Bot Company": "2026-12-12",
-    "Dyna Robotics": "2026-12-12",
-    "Nimble Robotics": "2026-12-12",
-    "Standard Bots": "2026-12-12",
-    "Dexterity": "2026-12-12",
-    "Formic": "2026-12-12",
-    "Bright Machines": "2026-12-12",
-    "Stack AV": "2026-12-12",
-    "Torc Robotics": "2026-12-12",
-    "Saronic": "2026-12-12",
-    "Reliable Robotics": "2026-12-12",
-    "Built Robotics": "2026-12-12",
-    "Coco Robotics": "2026-12-12",
-    "Mytra": "2026-12-12",
-    "Waabi": "2026-12-12",
-    "Overland AI": "2026-12-12",
-    "Plus One Robotics": "2026-12-12",
-    "Persona AI": "2026-12-12",
-    "Ghost Robotics": "2026-12-12",
-    "PlusAI": "2026-12-12",
-    "Miso Robotics": "2026-12-12",
-    "Gatik": "2026-12-12",
-    "Humble Robotics": "2026-12-12",
-    "Rhoda AI": "2026-12-12",
-    "Walden Robotics": "2026-12-12",
-    "Symbotic": "2026-12-12",
-    "Generalist AI": "2026-12-12",
-    "Genesis AI": "2026-12-12",
-    "Mind Robotics": "2026-12-12",
-    "Woven by Toyota": "2026-12-12",
-    "OpenAI": "2026-12-12",
-    "Ocado": "2026-12-12",
+    "Niantic Spatial": "2026-12-13",
+    "Wing": "2026-12-13",
+    "Physical Intelligence": "2026-12-13",
+    "The Bot Company": "2026-12-13",
+    "Dyna Robotics": "2026-12-13",
+    "Nimble Robotics": "2026-12-13",
+    "Standard Bots": "2026-12-13",
+    "Dexterity": "2026-12-13",
+    "Formic": "2026-12-13",
+    "Bright Machines": "2026-12-13",
+    "Stack AV": "2026-12-13",
+    "Torc Robotics": "2026-12-13",
+    "Saronic": "2026-12-13",
+    "Reliable Robotics": "2026-12-13",
+    "Built Robotics": "2026-12-13",
+    "Coco Robotics": "2026-12-13",
+    "Mytra": "2026-12-13",
+    "Waabi": "2026-12-13",
+    "Overland AI": "2026-12-13",
+    "Plus One Robotics": "2026-12-13",
+    "Persona AI": "2026-12-13",
+    "Ghost Robotics": "2026-12-13",
+    "PlusAI": "2026-12-13",
+    "Miso Robotics": "2026-12-13",
+    "Gatik": "2026-12-13",
+    "Humble Robotics": "2026-12-13",
+    "Rhoda AI": "2026-12-13",
+    "Walden Robotics": "2026-12-13",
+    "Symbotic": "2026-12-13",
+    "Generalist AI": "2026-12-13",
+    "Genesis AI": "2026-12-13",
+    "Mind Robotics": "2026-12-13",
+    "Woven by Toyota": "2026-12-13",
+    "OpenAI": "2026-12-13",
+    "Ocado": "2026-12-13",
     "Caterpillar": "2026-12-12",
-    "Joby Aviation": "2026-12-12",
-    "Mobileye": "2026-12-12",
-    "Neura Robotics": "2026-12-12",
-    "Dusty Robotics": "2026-12-12",
-    "Vecna Robotics": "2026-12-12",
-    "Realtime Robotics": "2026-12-12",
-    "John Deere": "2026-12-12",
-    "Anthropic": "2026-12-12",
-    "Thinking Machines Lab": "2026-12-12",
-    "Bot Auto": "2026-12-12",
-    "Slate Auto": "2026-12-12",
+    "Joby Aviation": "2026-12-13",
+    "Mobileye": "2026-12-13",
+    "Neura Robotics": "2026-12-13",
+    "Dusty Robotics": "2026-12-13",
+    "Vecna Robotics": "2026-12-13",
+    "Realtime Robotics": "2026-12-13",
+    "John Deere": "2026-12-13",
+    "Anthropic": "2026-12-13",
+    "Thinking Machines Lab": "2026-12-13",
+    "Bot Auto": "2026-12-13",
+    "Slate Auto": "2026-12-13",
     "Ford": "2026-12-12",
-    "Mundane": "2026-12-12",
+    "Mundane": "2026-12-13",
     "Uber": "2026-12-12",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-12",
-    "Beyond Reach Labs": "2026-12-12",
-    "Relling": "2026-12-12",
-    "Icarus": "2026-12-12",
-    "Pyka": "2026-12-12",
-    "Tuesday Labs": "2026-12-12",
-    "Weave Robotics": "2026-12-12",
-    "Boost Robotics": "2026-12-12",
+    "Tesla": "2026-12-13",
+    "Beyond Reach Labs": "2026-12-13",
+    "Relling": "2026-12-13",
+    "Icarus": "2026-12-13",
+    "Pyka": "2026-12-13",
+    "Tuesday Labs": "2026-12-13",
+    "Weave Robotics": "2026-12-13",
+    "Boost Robotics": "2026-12-13",
     "Oshkosh": "2026-12-12",
-    "General Robotics": "2026-12-12",
-    "Eka Robotics": "2026-12-12",
-    "Bonsai Robotics": "2026-12-12",
+    "General Robotics": "2026-12-13",
+    "Eka Robotics": "2026-12-13",
+    "Bonsai Robotics": "2026-12-13",
     "Welch's": "2026-12-12",
     "ispace": "2026-12-12",
     "Pinterest": "2026-12-12",
@@ -160225,83 +160282,83 @@
     "Sony": "2026-12-12",
     "Comcast": "2026-12-12",
     "HP": "2026-12-12",
-    "UKG": "2026-12-12",
+    "UKG": "2026-12-13",
     "Target": "2026-12-12",
-    "DRW": "2026-12-12",
-    "Amentum": "2026-12-12",
-    "Mercedes Benz": "2026-12-12",
-    "Boeing": "2026-12-12",
+    "DRW": "2026-12-13",
+    "Amentum": "2026-12-13",
+    "Mercedes Benz": "2026-12-13",
+    "Boeing": "2026-12-13",
     "Mosaic": "2026-12-12",
     "Samsung": "2026-12-12",
     "Medtronic": "2026-12-12",
     "T-Mobile": "2026-12-12",
-    "Akuna Capital": "2026-12-12",
-    "Bose": "2026-12-12",
-    "Stoke Space": "2026-12-12",
-    "RocketLab": "2026-12-12",
-    "Northwood Space": "2026-12-12",
-    "Zillow": "2026-12-12",
-    "Mitre": "2026-12-12",
+    "Akuna Capital": "2026-12-13",
+    "Bose": "2026-12-13",
+    "Stoke Space": "2026-12-13",
+    "RocketLab": "2026-12-13",
+    "Northwood Space": "2026-12-13",
+    "Zillow": "2026-12-13",
+    "Mitre": "2026-12-13",
     "Draper": "2026-12-12",
-    "Lyft": "2026-12-12",
-    "Glydways": "2026-12-12",
+    "Lyft": "2026-12-13",
+    "Glydways": "2026-12-13",
     "JP Morgan Chase": "2026-12-12",
-    "Blue River Technology": "2026-12-12",
-    "Lodestar": "2026-12-12",
-    "Morsecorp": "2026-12-12",
-    "Outrider": "2026-12-12",
-    "Viam": "2026-12-12",
-    "ANYbotics": "2026-12-12",
-    "Foxglove": "2026-12-12",
-    "Impulse Space": "2026-12-12",
-    "Hadrian": "2026-12-12",
-    "Saildrone": "2026-12-12",
+    "Blue River Technology": "2026-12-13",
+    "Lodestar": "2026-12-13",
+    "Morsecorp": "2026-12-13",
+    "Outrider": "2026-12-13",
+    "Viam": "2026-12-13",
+    "ANYbotics": "2026-12-13",
+    "Foxglove": "2026-12-13",
+    "Impulse Space": "2026-12-13",
+    "Hadrian": "2026-12-13",
+    "Saildrone": "2026-12-13",
     "Johnson & Johnson": "2026-12-12",
-    "Stryker": "2026-12-12",
-    "PROCEPT BioRobotics": "2026-12-12",
-    "Berkshire Grey": "2026-12-12",
-    "Teradyne": "2026-12-12",
-    "KUKA": "2026-12-12",
-    "Zimmer Biomet": "2026-12-12",
-    "Intuitive Machines": "2026-12-12",
-    "Voyager Technologies": "2026-12-12",
-    "FANUC America": "2026-12-12",
-    "Starship Technologies": "2026-12-12",
-    "Shure": "2026-12-12",
+    "Stryker": "2026-12-13",
+    "PROCEPT BioRobotics": "2026-12-13",
+    "Berkshire Grey": "2026-12-13",
+    "Teradyne": "2026-12-13",
+    "KUKA": "2026-12-13",
+    "Zimmer Biomet": "2026-12-13",
+    "Intuitive Machines": "2026-12-13",
+    "Voyager Technologies": "2026-12-13",
+    "FANUC America": "2026-12-13",
+    "Starship Technologies": "2026-12-13",
+    "Shure": "2026-12-13",
     "Northrop Grumman": "2026-12-12",
     "ABB": "2026-12-12",
-    "Exotec": "2026-12-12",
-    "Lockheed Martin": "2026-12-12",
-    "Simbe Robotics": "2026-12-12",
-    "Medra": "2026-12-12",
-    "RoboForce": "2026-12-12",
-    "OpenMind": "2026-12-12",
+    "Exotec": "2026-12-13",
+    "Lockheed Martin": "2026-12-13",
+    "Simbe Robotics": "2026-12-13",
+    "Medra": "2026-12-13",
+    "RoboForce": "2026-12-13",
+    "OpenMind": "2026-12-13",
     "Lightwheel": "2026-12-10",
-    "Tutor Intelligence": "2026-12-12",
+    "Tutor Intelligence": "2026-12-13",
     "AMD": "2026-12-12",
     "Unity": "2026-12-12",
     "Konrad": "2026-12-12",
-    "MIT Lincoln Laboratory": "2026-12-12",
-    "General Intuition": "2026-12-12",
-    "AMI Labs": "2026-12-12",
-    "Odyssey": "2026-12-12",
-    "Zeromatter": "2026-12-12",
-    "Veeda": "2026-12-12",
-    "Antioch": "2026-12-12",
-    "MicroAGI": "2026-12-12",
-    "SE3": "2026-12-12",
-    "Moonlake": "2026-12-12",
-    "XDOF": "2026-12-12",
-    "Atoms": "2026-12-12",
-    "Embo": "2026-12-12",
-    "Pronto": "2026-12-12",
-    "Ixian Robotics": "2026-12-12",
-    "Mecka": "2026-12-12",
-    "Maven Robotics": "2026-12-12",
-    "Sunrise Robotics": "2026-12-12",
-    "Perplexity": "2026-12-12",
-    "Ultra": "2026-12-12",
-    "HubSpot": "2026-12-12"
+    "MIT Lincoln Laboratory": "2026-12-13",
+    "General Intuition": "2026-12-13",
+    "AMI Labs": "2026-12-13",
+    "Odyssey": "2026-12-13",
+    "Zeromatter": "2026-12-13",
+    "Veeda": "2026-12-13",
+    "Antioch": "2026-12-13",
+    "MicroAGI": "2026-12-13",
+    "SE3": "2026-12-13",
+    "Moonlake": "2026-12-13",
+    "XDOF": "2026-12-13",
+    "Atoms": "2026-12-13",
+    "Embo": "2026-12-13",
+    "Pronto": "2026-12-13",
+    "Ixian Robotics": "2026-12-13",
+    "Mecka": "2026-12-13",
+    "Maven Robotics": "2026-12-13",
+    "Sunrise Robotics": "2026-12-13",
+    "Perplexity": "2026-12-13",
+    "Ultra": "2026-12-13",
+    "HubSpot": "2026-12-13"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -160347,6 +160404,78 @@
     "Oshkosh": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Ford": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://efds.fa.em5.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLoca"
+    },
+    "Nvidia": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
