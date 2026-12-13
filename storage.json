@@ -46100,6 +46100,13 @@
         "url": "https://jobs.ashbyhq.com/shield/b20f8f0b-4707-4af4-978c-923420bf5261",
         "location": "San Diego, CA, US",
         "closed": "2026-12-11"
+      },
+      {
+        "title": "Staff Field Solutions Engineer (SD/TX)",
+        "date": "2026-12-13",
+        "id": "ashby:90f63b07-c70a-45a2-b647-24d73bef5768",
+        "url": "https://jobs.ashbyhq.com/shield/90f63b07-c70a-45a2-b647-24d73bef5768",
+        "location": "Dallas, TX, US +1"
       }
     ],
     "Swarm Aero": [
@@ -68814,21 +68821,24 @@
         "date": "2026-10-14",
         "id": "ashby:a68c0823-0b61-4741-9fbc-a1f6d701e4ed",
         "url": "https://jobs.ashbyhq.com/persona.ai/a68c0823-0b61-4741-9fbc-a1f6d701e4ed",
-        "location": "Pensacola, FL or Houston, TX"
+        "location": "Pensacola, FL or Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Internship, Manipulation",
         "date": "2026-10-14",
         "id": "ashby:ed9a7425-9798-471e-b46a-fefd59570630",
         "url": "https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Robotics Software Internship, Manipulation",
         "date": "2026-10-14",
         "id": "ashby:1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
         "url": "https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "Deep Learning - Robot Manipulation Engineer",
@@ -69003,7 +69013,8 @@
         "date": "2026-11-09",
         "id": "ashby:8a866ae6-613e-4d46-af2d-7dc13eb926bb",
         "url": "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb",
-        "location": "Pensacola, FL or Houston, TX"
+        "location": "Pensacola, FL or Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Robotics Software Engineer, Autonomy",
@@ -69045,7 +69056,8 @@
         "date": "2026-11-30",
         "id": "ashby:c90ced37-6823-406b-9dc3-f255075d1661",
         "url": "https://jobs.ashbyhq.com/persona.ai/c90ced37-6823-406b-9dc3-f255075d1661",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Field Operations Specialist, Robotics",
@@ -69261,28 +69273,47 @@
         "date": "2026-12-09",
         "id": "ashby:c371a67f-7d0e-4249-9ed0-4beb47088369",
         "url": "https://jobs.ashbyhq.com/persona.ai/c371a67f-7d0e-4249-9ed0-4beb47088369",
-        "location": "Pensacola, FL or Houston, TX"
+        "location": "Pensacola, FL or Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Intern, Reinforcement Learning Engineer",
         "date": "2026-12-09",
         "id": "ashby:2a136483-0d0c-4de3-a433-d4878b75dfcb",
         "url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb",
-        "location": "Pensacola, FL or Houston, TX"
+        "location": "Pensacola, FL or Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Intern, Perception Engineer",
         "date": "2026-12-09",
         "id": "ashby:6ba25521-d9d2-481a-bb68-5385f1939f38",
         "url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38",
-        "location": "Pensacola, FL or Houston, TX"
+        "location": "Pensacola, FL or Houston, TX",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Intern, Data Collection Engineer",
         "date": "2026-12-09",
         "id": "ashby:bc92ddf0-dbdf-4a4f-af0b-6f321005eff5",
         "url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5",
+        "location": "Houston, TX",
+        "closed": "2026-12-13"
+      },
+      {
+        "title": "Senior Engineer II, Perception",
+        "date": "2026-12-13",
+        "id": "ashby:8a24b7f2-7aca-4b14-84d8-c95786015e12",
+        "url": "https://jobs.ashbyhq.com/persona.ai/8a24b7f2-7aca-4b14-84d8-c95786015e12",
         "location": "Houston, TX"
+      },
+      {
+        "title": "Engineer I, Perception",
+        "date": "2026-12-13",
+        "id": "ashby:7f823766-f874-4406-b2a4-86bb79d34bf6",
+        "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6",
+        "location": "Houston, TX",
+        "early": "0\u20132 years of experience, including internships, co-ops, research, or project teams."
       }
     ],
     "Johnson & Johnson": [
@@ -160273,7 +160304,7 @@
     "Mercedes Benz": "2026-12-13",
     "Boeing": "2026-12-13",
     "Mosaic": "2026-12-13",
-    "Samsung": "2026-12-12",
+    "Samsung": "2026-12-13",
     "Medtronic": "2026-12-13",
     "T-Mobile": "2026-12-13",
     "Akuna Capital": "2026-12-13",
@@ -160373,21 +160404,17 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Snap": {
+    "Intel": {
       "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
-    "Unity": {
+    "Autodesk": {
       "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
     },
-    "Nvidia": {
+    "Johnson & Johnson": {
       "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
