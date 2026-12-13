@@ -1228,8 +1228,7 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-12"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1470,7 +1469,8 @@
         "date": "2026-11-04",
         "id": "eightfold:1970393557054069",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-12"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI & Human Systems",
@@ -13801,24 +13801,21 @@
         "date": "N/A",
         "id": "greyorange:887438",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-product-manager-gurugram-hq-2025122218531958",
-        "location": "Gurugram, Haryana, India",
-        "closed": "2026-12-12"
+        "location": "Gurugram, Haryana, India"
       },
       {
         "title": "Principal Architect",
         "date": "N/A",
         "id": "greyorange:887467",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-architect-redwood-city-2025122218564914",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Assistant Manager - Implementation Excellence",
         "date": "N/A",
         "id": "greyorange:887481",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-hardware-support-atlanta-2025122218582973",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Solution Architect",
@@ -13831,8 +13828,7 @@
         "date": "N/A",
         "id": "greyorange:887860",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-projects-atlanta-2026012209204415",
-        "location": "Mexico City, Mexico",
-        "closed": "2026-12-12"
+        "location": "Mexico City, Mexico"
       },
       {
         "title": "Senior Engineer - Quality Assurance",
@@ -13849,8 +13845,7 @@
         "date": "N/A",
         "id": "greyorange:888051",
         "url": "https://careers.greyorange.com/greyorange/jobview/manager-proposals-gurugram-hq-2026012719553132",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Senior Manager - UI/UX Designer",
@@ -13871,8 +13866,7 @@
         "date": "2026-09-28",
         "id": "greyorange:890029",
         "url": "https://careers.greyorange.com/greyorange/jobview/engineer-solutions-gurugram-hq-2026021213110674",
-        "location": "Gurugram, Haryana, India",
-        "closed": "2026-12-12"
+        "location": "Gurugram, Haryana, India"
       },
       {
         "title": "Manager - Supplier Quality Assurance",
@@ -13885,48 +13879,42 @@
         "date": "N/A",
         "id": "greyorange:893522",
         "url": "https://careers.greyorange.com/greyorange/jobview/solution-architect-ii-london-2026022419485029",
-        "location": "London",
-        "closed": "2026-12-12"
+        "location": "London"
       },
       {
         "title": "Principal Engineer",
         "date": "N/A",
         "id": "greyorange:895508",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-engineer-redwood-city-2026021204540067",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Technical Manager - Software Implementation",
         "date": "N/A",
         "id": "greyorange:897823",
         "url": "https://careers.greyorange.com/greyorange/jobview/technical-manager-software-implementation-redwood-city-202606250428156",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Senior Solutions Engineer",
         "date": "N/A",
         "id": "greyorange:900105",
         "url": "https://careers.greyorange.com/greyorange/jobview/sr-solution-engineer-atlanta-2026061204071622",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Change & Release Manager II",
         "date": "N/A",
         "id": "greyorange:903292",
         "url": "https://careers.greyorange.com/greyorange/jobview/change-release-manager-ii-gurugram-hq-2026031812091736",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Principal Scientist",
         "date": "N/A",
         "id": "greyorange:905798",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-scientist-redwood-city-2026022721523260",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Senior Solution Implementation Specialist",
@@ -13941,24 +13929,21 @@
         "date": "N/A",
         "id": "greyorange:914003",
         "url": "https://careers.greyorange.com/greyorange/jobview/sdet-iii-gurugram-hq-2026041019225432",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer in Test II",
         "date": "N/A",
         "id": "greyorange:914025",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-engineer-solution-qa-gurugram-hq-2026052710312837",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Assistant Manager- SCM",
         "date": "N/A",
         "id": "greyorange:917295",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-engineer-scm-gurugram-hq-2026042103274772",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Assistant Manager - Software Support",
@@ -13973,40 +13958,35 @@
         "date": "N/A",
         "id": "greyorange:921801",
         "url": "https://careers.greyorange.com/greyorange/jobview/solutions-engineer-atlanta-2026042301040793",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Senior QA Engineer - I",
         "date": "N/A",
         "id": "greyorange:930948",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-qa-engineer-i-gurugram-hq-202604211852234",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Robotics QA Engineer I",
         "date": "N/A",
         "id": "greyorange:933793",
         "url": "https://careers.greyorange.com/greyorange/jobview/robotics-qa-engineer-i-gurugram-hq-202606112244178",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer III",
         "date": "N/A",
         "id": "greyorange:934106",
         "url": "https://careers.greyorange.com/greyorange/jobview/sde-3-gurugram-hq-2026061122451057",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer III",
         "date": "N/A",
         "id": "greyorange:936962",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-iii-redwood-city-2026050522064034",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Business Development Representative",
@@ -14020,8 +14000,7 @@
         "date": "N/A",
         "id": "greyorange:948168",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-software-engineer-iii-gurugram-hq-2026060420152274",
-        "location": "Gurugram, Haryana, India",
-        "closed": "2026-12-12"
+        "location": "Gurugram, Haryana, India"
       },
       {
         "title": "Senior Engineer - Software Support",
@@ -14059,100 +14038,87 @@
         "date": "N/A",
         "id": "greyorange:954306",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-product-manager-simulation-platform-redwood-city-2026061204082582",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Senior/Staff Software Engineer, Simulation Platform",
         "date": "N/A",
         "id": "greyorange:954347",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-staff-software-engineer-simulation-platform-redwood-city-2026061204094290",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Software Development Engineer III, Algorithms",
         "date": "N/A",
         "id": "greyorange:954374",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-iii-algorithms-redwood-city-2026061204103849",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Software Development Engineer III, Algorithms",
         "date": "N/A",
         "id": "greyorange:954376",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-iii-algorithms-redwood-city-2026061204131692",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Principal Engineer",
         "date": "N/A",
         "id": "greyorange:954481",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-engineer-bengaluru-2026061204180370",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Staff Software Engineer",
         "date": "N/A",
         "id": "greyorange:954484",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-software-engineer-bengaluru-2026061204182775",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Staff Engineer",
         "date": "N/A",
         "id": "greyorange:954485",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-software-engineer-bengaluru-2026061204190985",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Software Development Engineer III",
         "date": "N/A",
-        "id": "greyorange:954848",
-        "closed": "2026-12-12"
+        "id": "greyorange:954848"
       },
       {
         "title": "Technical Software Sales Leader",
         "date": "N/A",
         "id": "greyorange:954916",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-demo-leader-atlanta-2026072200403674",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Staff Engineer- Applied AI",
         "date": "N/A",
         "id": "greyorange:954922",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-engineer-tech-lead-applied-ai-bengaluru-2026070114470155",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Principal Engineer",
         "date": "N/A",
-        "id": "greyorange:955541",
-        "closed": "2026-12-12"
+        "id": "greyorange:955541"
       },
       {
         "title": "Senior Training Content developer",
         "date": "N/A",
         "id": "greyorange:956043",
         "url": "https://careers.greyorange.com/greyorange/jobview/training-material-content-creator-warehouse-automation-robotics-gurugram-hq-2026070114473046",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer III",
         "date": "N/A",
         "id": "greyorange:958913",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-iii-redwood-city-2026062322461926",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Manager - SRE",
@@ -14175,32 +14141,28 @@
         "date": "N/A",
         "id": "greyorange:1135627",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-technical-program-manager-gurugram-hq-2026070910392964",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Staff Software - AI/ML Engineer",
         "date": "N/A",
         "id": "greyorange:1143209",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-software-engineer-redwood-city-2026081120143553",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Staff Technical Program Manager",
         "date": "N/A",
         "id": "greyorange:1150100",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-staff-technical-program-manager-gurugram-hq-2026081714205352",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "gStore - Senior Program Manager US",
         "date": "N/A",
         "id": "greyorange:1153457",
         "url": "https://careers.greyorange.com/greyorange/jobview/gstore-senior-program-manager-us-atlanta-2026082100212318",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Graduate Engineer Trainee",
@@ -14215,56 +14177,49 @@
         "date": "N/A",
         "id": "greyorange:1161645",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-engineer-redwood-city-202608180348449",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Software Development Engineer III - Mobile",
         "date": "N/A",
         "id": "greyorange:1165439",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-mobile-application-engineer-redwood-city-2026082820000122",
-        "location": "Redwood City",
-        "closed": "2026-12-12"
+        "location": "Redwood City"
       },
       {
         "title": "Technial Program Manager - III",
         "date": "N/A",
         "id": "greyorange:1165442",
         "url": "https://careers.greyorange.com/greyorange/jobview/technial-program-manager-iii-gurugram-hq-2026082011055595",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Staff \u2014 Rendering & Interactive Performance",
         "date": "N/A",
         "id": "greyorange:1171933",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-rendering-interactive-performance-bengaluru-2026090322153241",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Staff UI Engineer \u2014 Scenario Manager",
         "date": "N/A",
         "id": "greyorange:1172164",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-ui-engineer-scenario-manager-bengaluru-2026090322043998",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Staff Data Engineer\u2014 Platform & Data",
         "date": "N/A",
         "id": "greyorange:1172172",
         "url": "https://careers.greyorange.com/greyorange/jobview/data-engineer-platform-data-bengaluru-2026090413075385",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Software Development Engineer III",
         "date": "N/A",
         "id": "greyorange:1172190",
         "url": "https://careers.greyorange.com/greyorange/jobview/sde-iii-backend-engineer-simulation-des-bengaluru-2026090322011187",
-        "location": "Gurugram, Haryana, India",
-        "closed": "2026-12-12"
+        "location": "Gurugram, Haryana, India"
       },
       {
         "title": "Senior Member Technical Staff",
@@ -14277,24 +14232,21 @@
       {
         "title": "Software Development Engineer III",
         "date": "N/A",
-        "id": "greyorange:1185362",
-        "closed": "2026-12-12"
+        "id": "greyorange:1185362"
       },
       {
         "title": "Senior Staff Engineer - Application Platform",
         "date": "N/A",
         "id": "greyorange:1185397",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-staff-application-platform-gurugram-hq-2026100521535332",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Staff Software Engineer",
         "date": "N/A",
         "id": "greyorange:1185949",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-engineer-gurugram-hq-2026100521484964",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Principal Product Manager",
@@ -14309,40 +14261,35 @@
         "date": "N/A",
         "id": "greyorange:1188409",
         "url": "https://careers.greyorange.com/greyorange/jobview/customer-experience-manager-ii-gurugram-hq-2026100908583180",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Director of Product, GreyMatter Cloud Platform",
         "date": "N/A",
         "id": "greyorange:1190517",
         "url": "https://careers.greyorange.com/greyorange/jobview/greymatter-cloud-platform-atlanta-2026101310374138",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Director - GreyMatter GCC & Customer Experience",
         "date": "N/A",
         "id": "greyorange:1190522",
         "url": "https://careers.greyorange.com/greyorange/jobview/director-greymatter-gcc-customer-experience-atlanta-2026101310372825",
-        "location": "Atlanta",
-        "closed": "2026-12-12"
+        "location": "Atlanta"
       },
       {
         "title": "Assistant Manager- SCM",
         "date": "N/A",
         "id": "greyorange:1190646",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-scm-gurugram-hq-2026100908492679",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer in Test II",
         "date": "N/A",
         "id": "greyorange:1193588",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-in-test-ii-gurugram-hq-2026101414162858",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Senior Product Manager - Task Management",
@@ -14355,224 +14302,196 @@
         "date": "2026-10-26",
         "id": "greyorange:1166403",
         "url": "https://careers.greyorange.com/greyorange/jobview/manager-finance-gurugram-hq-2026082118032981",
-        "location": "Austin, TX",
-        "closed": "2026-12-12"
+        "location": "Austin, TX"
       },
       {
         "title": "Delivery Excellence Consultant",
         "date": "2026-10-28",
         "id": "greyorange:1195296",
         "url": "https://careers.greyorange.com/greyorange/jobview/delivery-excellence-consultant-gurugram-hq-2026102617170844",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "SDE III UI Engineer \u2014 Sizer / Flow Designer",
         "date": "2026-10-29",
         "id": "greyorange:1172186",
         "url": "https://careers.greyorange.com/greyorange/jobview/sde-iii-ui-engineer-sizer-flow-designer-bengaluru-2026090322024861",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "Technical Program Manager III",
         "date": "2026-10-29",
         "id": "greyorange:1191493",
         "url": "https://careers.greyorange.com/greyorange/jobview/developer-advocate-bengaluru-2026101414183094",
-        "location": "Bengaluru",
-        "closed": "2026-12-12"
+        "location": "Bengaluru"
       },
       {
         "title": "DevOps Engineer II",
         "date": "2026-11-02",
         "id": "greyorange:1157706",
         "url": "https://careers.greyorange.com/greyorange/jobview/devops-engineer-iii-gurugram-gfc-2026081217593977",
-        "location": "Gurgaon HQ",
-        "closed": "2026-12-12"
+        "location": "Gurgaon HQ"
       },
       {
         "title": "Senior Accountant - Cost",
         "date": "2026-11-02",
         "id": "greyorange:1175256",
         "url": "https://careers.greyorange.com/greyorange/jobview/manager-cost-accounting-gurugram-hq-2026091510052333",
-        "location": "Austin, TX",
-        "closed": "2026-12-12"
+        "location": "Austin, TX"
       },
       {
         "title": "Senior Systems Engineer",
         "date": "2026-11-03",
         "id": "greyorange:1179837",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-systems-engineer-gurugram-hq-2026110311494092",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "SMTS - Mechanical Design and Reliability",
         "date": "2026-11-03",
         "id": "greyorange:1204184",
         "url": "https://careers.greyorange.com/greyorange/jobview/smts-mechanical-design-and-reliability-gurugram-hq-202611031144355",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Site Reliability Engineer I",
         "date": "2026-11-04",
         "id": "greyorange:1202188",
         "url": "https://careers.greyorange.com/greyorange/jobview/site-reliability-engineer-i-gurugram-hq-2026110215060211",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Technical Manager",
         "date": "2026-11-05",
         "id": "greyorange:1176665",
         "url": "https://careers.greyorange.com/greyorange/jobview/technical-manager-gurugram-hq-2026110514220190",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Senior Engineer - NOC",
         "date": "2026-11-05",
         "id": "greyorange:1202240",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-engineer-noc-gurugram-hq-2026110312175370",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer II",
         "date": "2026-11-06",
         "id": "greyorange:1201507",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-ii-gurugram-hq-2026110514104045",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Technial Program Manager - I",
         "date": "2026-11-06",
         "id": "greyorange:1162896",
         "url": "https://careers.greyorange.com/greyorange/jobview/technial-program-manager-i-gurugram-hq-2026092512355732",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer III - Application Platform",
         "date": "2026-11-13",
         "id": "greyorange:1185360",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-iii-application-platform-gurugram-hq-2026101413581820",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "DevOps Engineer I",
         "date": "2026-11-13",
         "id": "greyorange:1202187",
         "url": "https://careers.greyorange.com/greyorange/jobview/devops-engineer-i-gurugram-hq-2026110514093522",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Senior Infrastructure Engineer",
         "date": "2026-11-13",
         "id": "greyorange:1197001",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-infrastructure-engineer-gurugram-hq-2026110514190085",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Software Development Engineer in Test I",
         "date": "2026-11-16",
         "id": "greyorange:1174424",
         "url": "https://careers.greyorange.com/greyorange/jobview/software-development-engineer-in-test-i-gurugram-hq-2026090419271460",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Associate Product Manager",
         "date": "2026-11-18",
         "id": "greyorange:1209454",
         "url": "https://careers.greyorange.com/greyorange/jobview/associate-product-manager-gurugram-hq-2026111614033997",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Assistant Manager - Treasury",
         "date": "2026-12-01",
         "id": "greyorange:1211198",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-treasury-gurugram-hq-2026120111350977",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Manager- Regional Hardware Commissioning and Support",
         "date": "2026-12-04",
         "id": "greyorange:1212851",
         "url": "https://careers.greyorange.com/greyorange/jobview/manager-regional-hardware-commissioning-and-support-georgia-2026120202445867",
-        "location": "Georgia",
-        "closed": "2026-12-12"
+        "location": "Georgia"
       },
       {
         "title": "Senior Engineer",
         "date": "2026-12-04",
         "id": "greyorange:1212857",
         "url": "https://careers.greyorange.com/greyorange/jobview/senior-engineer-georgia-2026120202451464",
-        "location": "Georgia",
-        "closed": "2026-12-12"
+        "location": "Georgia"
       },
       {
         "title": "Engineer - Software Development",
         "date": "2026-12-04",
         "id": "greyorange:1216891",
         "url": "https://careers.greyorange.com/greyorange/jobview/engineer-software-development-gurugram-hq-2026120211514239",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Site Reliability Engineer III",
         "date": "2026-12-08",
         "id": "greyorange:1194421",
         "url": "https://careers.greyorange.com/greyorange/jobview/site-reliability-engineer-iii-gurugram-hq-2026101413133087",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Principal Engineer - RDC",
         "date": "2026-12-08",
         "id": "greyorange:1212705",
         "url": "https://careers.greyorange.com/greyorange/jobview/principal-engineer-rdc-bengaluru-2026120213594234",
-        "location": "Gurugram, Haryana, India",
-        "closed": "2026-12-12"
+        "location": "Gurugram, Haryana, India"
       },
       {
         "title": "Staff Engineer/Principal Engineer",
         "date": "2026-12-09",
         "id": "greyorange:1197607",
         "url": "https://careers.greyorange.com/greyorange/jobview/staff-engineer-gurugram-hq-2026110215073980",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Assistant Manager - Incident & Command Center Operations",
         "date": "2026-12-10",
         "id": "greyorange:1215744",
         "url": "https://careers.greyorange.com/greyorange/jobview/assistant-manager-incident-command-center-operations-gurugram-hq-202612021154389",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Engineer \u2013 Validation Team:",
         "date": "2026-12-10",
         "id": "greyorange:1215686",
         "url": "https://careers.greyorange.com/greyorange/jobview/engineer-validation-team--gurugram-hq-2026120211560530",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       },
       {
         "title": "Engineer - Problem Management",
         "date": "2026-12-11",
         "id": "greyorange:1216054",
         "url": "https://careers.greyorange.com/greyorange/jobview/engineer-problem-management-gurugram-hq-2026120211540535",
-        "location": "Gurugram - HQ",
-        "closed": "2026-12-12"
+        "location": "Gurugram - HQ"
       }
     ],
     "General Motors": [
@@ -160410,10 +160329,6 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Unity": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Razer": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
@@ -160426,77 +160341,21 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Snap": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
     },
     "Leidos": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
-    "Mosaic": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "Johnson & Johnson": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Draper": {
+    "Sony": {
       "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
     }
   },
   "closures_untracked": {
