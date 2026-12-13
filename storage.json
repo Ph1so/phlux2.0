@@ -1263,8 +1263,7 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043740",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-12"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Extended Perception Interaction Cognition (EPIC)",
@@ -123430,7 +123429,8 @@
         "date": "N/A",
         "id": "ibm:133141",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133141",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-12"
       },
       {
         "title": "\u2b50\ufe0f Quantum System Performance Monitoring Intern 2027",
@@ -123862,7 +123862,8 @@
         "date": "N/A",
         "id": "ibm:132708",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132708",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-12"
       },
       {
         "title": "\u2b50\ufe0f SW Developer Intern | AI Center of Excellence - Austin, TX - 2027",
@@ -160341,10 +160342,6 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Siemens": {
-      "since": "2026-12-12",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=3"
-    },
     "Unity": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
@@ -160356,6 +160353,66 @@
     "Caterpillar": {
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-12",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
