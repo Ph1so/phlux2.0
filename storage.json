@@ -10149,8 +10149,7 @@
         "date": "2026-10-09",
         "id": "eightfold:446720740912",
         "url": "https://careers.qualcomm.com/careers/job/446720740912",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-13"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
@@ -102265,7 +102264,8 @@
         "date": "2026-10-22",
         "id": "lever:f9789d96-131d-4fcb-820c-5ad0f5b53cc2",
         "url": "https://jobs.eu.lever.co/mobileye/f9789d96-131d-4fcb-820c-5ad0f5b53cc2",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-13"
       },
       {
         "title": "Testing & Validation Engineer",
@@ -154871,6 +154871,13 @@
         "id": "ashby:a4e64f38-69be-43bd-8680-e39dbf964f73",
         "url": "https://jobs.ashbyhq.com/veeda-ai/a4e64f38-69be-43bd-8680-e39dbf964f73",
         "location": "Toronto +1"
+      },
+      {
+        "title": "Office Coordinator",
+        "date": "2026-12-13",
+        "id": "ashby:cccc6b8b-1a20-4eb1-a4ea-be714a65dd2c",
+        "url": "https://jobs.ashbyhq.com/veeda-ai/cccc6b8b-1a20-4eb1-a4ea-be714a65dd2c",
+        "location": "Toronto"
       }
     ],
     "Antioch": [
@@ -160374,29 +160381,13 @@
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Hugging Face": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
     "Unity": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Target": {
+    "Nvidia": {
       "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Pony.ai": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Realtime Robotics": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     }
   },
   "closures_untracked": {
