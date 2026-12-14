@@ -95539,7 +95539,8 @@
         "date": "2026-10-22",
         "id": "ashby:d089cc3e-e81e-42b7-be77-23bbc9d02431",
         "url": "https://jobs.ashbyhq.com/openai/d089cc3e-e81e-42b7-be77-23bbc9d02431",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-13"
       },
       {
         "title": "Program Manager, Technology Capital Builds",
@@ -100064,7 +100065,8 @@
         "date": "2026-11-13",
         "id": "ashby:70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b",
         "url": "https://jobs.ashbyhq.com/openai/70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-13"
       },
       {
         "title": "Strategic Delivery Lead, National Security",
@@ -157181,7 +157183,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8584845002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8584845002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Mining Engineer",
@@ -160070,6 +160073,12 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Comcast": {
+      "since": "2026-12-13T20:40-05:00",
+      "keys": [
+        "talentbrew:103732997952"
+      ]
     }
   },
   "checked": {
@@ -160416,17 +160425,9 @@
       "since": "2026-12-12",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Unity": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
     "Samsung": {
       "since": "2026-12-13",
