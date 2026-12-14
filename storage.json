@@ -1224,7 +1224,8 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -1587,8 +1588,7 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -1602,8 +1602,7 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -1675,8 +1674,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557075895",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075895",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Mind Gliders",
@@ -10207,7 +10205,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
@@ -30588,8 +30587,7 @@
         "date": "2026-11-24",
         "id": "greenhouse:7665848",
         "url": "https://nuro.ai/careersitem?gh_jid=7665848",
-        "location": "California - SF",
-        "closed": "2026-12-11"
+        "location": "California - SF"
       },
       {
         "title": "Machine Learning Engineer, Sensor Simulation",
@@ -39778,7 +39776,8 @@
         "date": "N/A",
         "id": "greenhouse:8927244002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8927244002?gh_jid=8927244002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Engineering Manager, Developer Environments",
@@ -83042,6 +83041,13 @@
         "id": "successfactors:1380921255",
         "url": "https://jobs.kuka.com/job/Redditch-Senior-Manager-Software-Delivery-North-EMEA/1380921255/",
         "location": "Redditch, United Kingdom"
+      },
+      {
+        "title": "Project Controller",
+        "date": "2026-12-14",
+        "id": "successfactors:1380025155",
+        "url": "https://jobs.kuka.com/job/Newport-News-Project-Controller-VA-23601/1380025155/",
+        "location": "Newport News, VA"
       }
     ],
     "Intuitive Machines": [
@@ -161719,21 +161725,24 @@
         "date": "2026-12-14",
         "id": "ashby:6b8ef7f1-f465-4b61-991f-31eda6e9e5d1",
         "url": "https://jobs.ashbyhq.com/flowengineering/6b8ef7f1-f465-4b61-991f-31eda6e9e5d1",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Sales Director - Field Sales",
         "date": "2026-12-14",
         "id": "ashby:51b3a34e-9915-450b-aca2-8b1c47a91119",
         "url": "https://jobs.ashbyhq.com/flowengineering/51b3a34e-9915-450b-aca2-8b1c47a91119",
-        "location": "Los Angeles"
+        "location": "Los Angeles",
+        "closed": "2026-12-14"
       },
       {
         "title": "Sales Director - Field Sales",
         "date": "2026-12-14",
         "id": "ashby:8befcfc9-b73d-4840-8ed9-3680b447a007",
         "url": "https://jobs.ashbyhq.com/flowengineering/8befcfc9-b73d-4840-8ed9-3680b447a007",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-14"
       },
       {
         "title": "Tech Lead Manager",
@@ -164860,29 +164869,13 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Target": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Johnson & Johnson": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
     "ABB": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Bank of America": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
     },
     "Navier AI": {
       "since": "2026-12-14",
@@ -164896,9 +164889,17 @@
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
     },
-    "Razer": {
+    "Unity": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
