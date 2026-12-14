@@ -1224,8 +1224,7 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -2731,7 +2730,8 @@
         "date": "N/A",
         "id": "amazon:10564022",
         "url": "https://www.amazon.jobs/en/jobs/10564022/investment-associate-strategy-markets",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-14"
       },
       {
         "title": "Hardware Dev. Engineer I (Electrical), One Materials Handling System (OMHS)",
@@ -9304,7 +9304,8 @@
         "date": "2026-10-23",
         "id": "ashby:d79ccbaa-2901-4303-bd90-675db7802366",
         "url": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366",
-        "location": "San Mateo, California, United States"
+        "location": "San Mateo, California, United States",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
@@ -10205,8 +10206,7 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2",
-        "closed": "2026-12-14"
+        "location": "San Diego, CA +2"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
@@ -51409,6 +51409,13 @@
         "id": "ashby:3ae58e77-49f7-4aef-b703-2bb5bda27b04",
         "url": "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04",
         "location": "Sunnyvale"
+      },
+      {
+        "title": "Copy of Information Security System Officer (ISSO)",
+        "date": "2026-12-14",
+        "id": "ashby:66686272-4d9d-4ee9-933b-4be5cf73d0d2",
+        "url": "https://jobs.ashbyhq.com/applied/66686272-4d9d-4ee9-933b-4be5cf73d0d2",
+        "location": "Irvine, CA"
       }
     ],
     "FieldAI": [
@@ -60152,7 +60159,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8695204002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8695204002",
-        "location": "Remote - U.S, Ann Arbor, MI"
+        "location": "Remote - U.S, Ann Arbor, MI",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior, ML Engineer - Tracking",
@@ -63417,6 +63425,20 @@
         "url": "https://jobs.ashbyhq.com/saronic/0e5dafa5-4c18-4e5b-9802-77f3b2b20d5b",
         "location": "Brownsville, TX",
         "early": "This entry-level role will help maintain a welcoming, clean, and functional workplace for employees and visitors."
+      },
+      {
+        "title": "Senior Change Management Specialist",
+        "date": "2026-12-14",
+        "id": "ashby:910e19e0-beb4-4825-bbbc-c2e0b4719be4",
+        "url": "https://jobs.ashbyhq.com/saronic/910e19e0-beb4-4825-bbbc-c2e0b4719be4",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Senior Leadership Development Specialist",
+        "date": "2026-12-14",
+        "id": "ashby:d79de4fe-fbb5-413b-a715-2e28bced6e8d",
+        "url": "https://jobs.ashbyhq.com/saronic/d79de4fe-fbb5-413b-a715-2e28bced6e8d",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -72143,7 +72165,8 @@
         "date": "2026-10-30",
         "id": "workday:R8234",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-14"
       },
       {
         "title": "New Grad- Manufacturing Engineer",
@@ -72244,7 +72267,8 @@
         "date": "2026-11-09",
         "id": "workday:R8448",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Manager, Strategic Sourcing (Contract Manufacturing)",
@@ -82545,6 +82569,13 @@
         "id": "successfactors:1458418300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Engineering-Intern%2C-%28Teradyne%2C-North-Reading%2C-MA%29%29-MA/1458418300/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "Field Production Support Team Lead (Global Customer Services - Grimes, County, TX",
+        "date": "2026-12-14",
+        "id": "successfactors:1458500300",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Field-Production-Support-Team-Lead-%28Global-Customer-Services-Grimes%2C-County%2C-TX-TX-73301/1458500300/",
+        "location": "Austin, TX"
       }
     ],
     "KUKA": [
@@ -101542,7 +101573,8 @@
         "date": "2026-11-30",
         "id": "ashby:6febb1f2-99dc-4721-9905-2070bad33c09",
         "url": "https://jobs.ashbyhq.com/openai/6febb1f2-99dc-4721-9905-2070bad33c09",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-12-14"
       },
       {
         "title": "Software Engineer, Businesses on ChatGPT",
@@ -144327,32 +144359,28 @@
         "date": "N/A",
         "id": "workday:R-00193769",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193769",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-14"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193327",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193327",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-14"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193767",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193767",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-14"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193770",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
-        "location": "6314 Remote/Teleworker US",
-        "closed": "2026-12-14"
+        "location": "6314 Remote/Teleworker US"
       },
       {
         "title": "\u2b50\ufe0f Junior Software Engineer / Data Scientist Intern",
@@ -156191,6 +156219,13 @@
         "id": "ashby:214b9597-94ae-47eb-8ec4-daacf6a554ed",
         "url": "https://jobs.ashbyhq.com/Moonlake/214b9597-94ae-47eb-8ec4-daacf6a554ed",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Executive Assistant",
+        "date": "2026-12-14",
+        "id": "ashby:a3861d28-1274-4dc2-b7f2-284eb2965b94",
+        "url": "https://jobs.ashbyhq.com/Moonlake/a3861d28-1274-4dc2-b7f2-284eb2965b94",
+        "location": "San Francisco, CA"
       }
     ],
     "XDOF": [
@@ -159885,6 +159920,13 @@
         "id": "ashby:63abf041-c7ba-4bd6-840c-1a4ac7925dee",
         "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
         "location": "San Francisco +5"
+      },
+      {
+        "title": "Program Manager, Onboarding & Learning",
+        "date": "2026-12-14",
+        "id": "ashby:c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
+        "url": "https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
+        "location": "San Francisco"
       }
     ],
     "Ultra": [
@@ -164900,6 +164942,54 @@
     "Samsung": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Tesla": {
+      "since": "2026-12-14",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Snap": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
