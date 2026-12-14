@@ -1229,16 +1229,14 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
@@ -3433,6 +3431,13 @@
         "id": "amazon:10627336",
         "url": "https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
         "location": "Seattle, WA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Marketing Intern - Fauna Robotics, Summer 2027",
+        "date": "2026-12-14",
+        "id": "amazon:10628252",
+        "url": "https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027",
+        "location": "New York, NY"
       }
     ],
     "Meta": [
@@ -10697,7 +10702,8 @@
         "title": "\u2b50\ufe0f EA0237: Internship - Condition Monitoring and Fault Diagnosis",
         "date": "N/A",
         "id": "html:https://www.merl.com/employment/internship-openings#EA0237",
-        "url": "https://www.merl.com/employment/internship-openings#EA0237"
+        "url": "https://www.merl.com/employment/internship-openings#EA0237",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f EA0241: Internship - Process Modeling for Factory Automation",
@@ -10912,7 +10918,8 @@
         "title": "HQ0367: Deputy Director of Operations",
         "date": "2026-12-12",
         "id": "html:https://www.merl.com/employment/internship-openings#HQ0367",
-        "url": "https://www.merl.com/employment/internship-openings#HQ0367"
+        "url": "https://www.merl.com/employment/internship-openings#HQ0367",
+        "closed": "2026-12-14"
       }
     ],
     "Onward Robotics": [
@@ -18818,7 +18825,8 @@
         "date": "2026-10-19",
         "id": "greenhouse:8037717003",
         "url": "https://motional.com/open-positions/?gh_jid=8037717003#/8037717003",
-        "location": "Pittsburgh, Pennsylvania, United States"
+        "location": "Pittsburgh, Pennsylvania, United States",
+        "closed": "2026-12-14"
       },
       {
         "title": "Mission Control Specialist",
@@ -22860,13 +22868,11 @@
         "date": "N/A",
         "id": "greenhouse:8900313002",
         "url": "https://job-boards.greenhouse.io/maymobility/jobs/8900313002",
-        "location": "Atlanta, GA - Onsite",
-        "closed": "2026-11-13"
+        "location": "Atlanta, GA - Onsite"
       },
       {
         "title": "Site Operations Manager II",
-        "date": "N/A",
-        "closed": "2026-11-13"
+        "date": "N/A"
       },
       {
         "title": "Director of Product",
@@ -23016,6 +23022,13 @@
         "id": "greenhouse:8965710002",
         "url": "https://job-boards.greenhouse.io/maymobility/jobs/8965710002",
         "location": "USA - Remote"
+      },
+      {
+        "title": "Manager, Remote Rider Assistance",
+        "date": "2026-12-14",
+        "id": "greenhouse:8981578002",
+        "url": "https://job-boards.greenhouse.io/maymobility/jobs/8981578002",
+        "location": "Ann Arbor, MI - Onsite"
       }
     ],
     "Beep": [
@@ -54601,8 +54614,7 @@
         "date": "2026-10-13",
         "id": "google:73697523738256070",
         "url": "https://www.google.com/about/careers/applications/jobs/results/73697523738256070",
-        "location": "Mountain View, CA",
-        "closed": "2026-12-14"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Radiological Expert, DeepMind",
@@ -56334,6 +56346,13 @@
         "id": "google:133253380389642950",
         "url": "https://www.google.com/about/careers/applications/jobs/results/133253380389642950",
         "location": "Mountain View, CA +1"
+      },
+      {
+        "title": "Hardware Engineer, DeepMind",
+        "date": "2026-12-14",
+        "id": "google:78957297186808518",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/78957297186808518",
+        "location": "London, UK"
       }
     ],
     "Wing": [
@@ -58391,6 +58410,13 @@
         "id": "ashby:1f01f764-f049-425b-8048-49c4bf41ea84",
         "url": "https://jobs.ashbyhq.com/StandardBots/1f01f764-f049-425b-8048-49c4bf41ea84",
         "location": "Glen Cove, NY"
+      },
+      {
+        "title": "Customer Success Manager",
+        "date": "2026-12-14",
+        "id": "ashby:2d6b9736-ce90-4a8b-919c-caec7817987c",
+        "url": "https://jobs.ashbyhq.com/StandardBots/2d6b9736-ce90-4a8b-919c-caec7817987c",
+        "location": "US (Remote)"
       }
     ],
     "Bright Machines": [
@@ -63269,6 +63295,14 @@
         "id": "ashby:1450e6a3-5784-4acf-b8f0-292c2dc0764e",
         "url": "https://jobs.ashbyhq.com/saronic/1450e6a3-5784-4acf-b8f0-292c2dc0764e",
         "location": "Virginia Beach, VA"
+      },
+      {
+        "title": "Workplace Associate (Brownsville, Tx)",
+        "date": "2026-12-14",
+        "id": "ashby:0e5dafa5-4c18-4e5b-9802-77f3b2b20d5b",
+        "url": "https://jobs.ashbyhq.com/saronic/0e5dafa5-4c18-4e5b-9802-77f3b2b20d5b",
+        "location": "Brownsville, TX",
+        "early": "This entry-level role will help maintain a welcoming, clean, and functional workplace for employees and visitors."
       }
     ],
     "Built Robotics": [
@@ -70691,6 +70725,13 @@
         "id": "workday:R-115913",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Suzhou-Jiangsu-China/R-D-Intern-ME_R-115913",
         "location": "Suzhou, Jiangsu, China"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern MST",
+        "date": "2026-12-14",
+        "id": "workday:R-116210-1",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Schaffhausen-Switzerland/Intern-MST_R-116210-1",
+        "location": "Schaffhausen, Switzerland"
       }
     ],
     "PlusAI": [
@@ -72213,7 +72254,8 @@
         "date": "2026-11-18",
         "id": "workday:R8537",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Manager--Field-Learning_R8537",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Financial Analyst",
@@ -74131,7 +74173,8 @@
         "date": "2026-10-21",
         "id": "workday:JR00049272",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-FL-Lake-Mary/Trade---Transportation-Administrator_JR00049272",
-        "location": "USA, FL, Lake Mary"
+        "location": "USA, FL, Lake Mary",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Power BI Intern- Summer 2027",
@@ -74186,7 +74229,8 @@
         "date": "2026-10-21",
         "id": "workday:JR00051226",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Maintenance-A-1st-Shift_JR00051226",
-        "location": "Fort Smith, Arkansas, United States of America"
+        "location": "Fort Smith, Arkansas, United States of America",
+        "closed": "2026-12-14"
       },
       {
         "title": "Technical Project Manager",
@@ -77565,8 +77609,7 @@
         "date": "2026-11-16",
         "id": "workday:JR00053070",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bartlesville-Oklahoma-United-States-of-America/Master-Data-Analyst_JR00053070",
-        "location": "Bartlesville, Oklahoma, United States of America",
-        "closed": "2026-12-14"
+        "location": "Bartlesville, Oklahoma, United States of America"
       },
       {
         "title": "Product Marketing Specialist",
@@ -79360,6 +79403,20 @@
         "id": "workday:JR00056524",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Connector-Connecting-Team--3rd-Shift-_JR00056524",
         "location": "Fort Smith, Arkansas, United States of America"
+      },
+      {
+        "title": "Maintenance A | Skilled Trades Career Opportunity \u2013 1st Shift",
+        "date": "2026-12-14",
+        "id": "workday:JR00056522",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Maintenance-A---Skilled-Trades-Career-Opportunity---1st-Shift_JR00056522",
+        "location": "Fort Smith, Arkansas, United States of America"
+      },
+      {
+        "title": "Digital Automation & Control Engineer",
+        "date": "2026-12-14",
+        "id": "workday:JR00053582",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/West-Sacramento-California-United-States-of-America/Digital-Automation---Control-Engineer_JR00053582",
+        "location": "184 Locations"
       }
     ],
     "Teradyne": [
@@ -80604,7 +80661,8 @@
         "date": "N/A",
         "id": "successfactors:1437393300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Reliability-Design-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1437393300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Lead Financial Analyst, Marketing Investments & Planning (Teradyne, North Reading, MA)",
@@ -82117,7 +82175,8 @@
         "date": "2026-12-02",
         "id": "successfactors:1455289400",
         "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Product-Manager%2C-Software-&-Systems-%28Power-Test%2C-Deer-Park%2C-IL%29-IL/1455289400/",
-        "location": "Deer Park, IL +1"
+        "location": "Deer Park, IL +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "Hardware Engineering Manager, Digital Instrumentation (Compute Test, Arden Hills, MN)",
@@ -84406,7 +84465,8 @@
         "date": "N/A",
         "id": "greenhouse:4423471009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423471009",
-        "location": "Penrose, CO"
+        "location": "Penrose, CO",
+        "closed": "2026-12-14"
       },
       {
         "title": "Chief Engineer V - Team Manager",
@@ -92916,6 +92976,13 @@
         "id": "workday:R10264008",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008",
         "location": "United States-Maryland-Linthicum"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Electrical Engineer Intern -McClellan CA",
+        "date": "2026-12-14",
+        "id": "workday:R10255116",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-McClellan/XMLNAME-2027-Electrical-Engineer-Intern--McClellan-CA_R10255116",
+        "location": "United States-California-McClellan"
       }
     ],
     "OpenAI": [
@@ -98084,7 +98151,8 @@
         "date": "2026-10-22",
         "id": "ashby:ccd3c68b-5860-40b5-9aff-e99da9aa669c",
         "url": "https://jobs.ashbyhq.com/openai/ccd3c68b-5860-40b5-9aff-e99da9aa669c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Head of Finance - Data Centers",
@@ -102275,6 +102343,13 @@
         "date": "2026-12-14",
         "id": "ashby:28b4adae-e920-4de6-accf-78cb978558fa",
         "url": "https://jobs.ashbyhq.com/openai/28b4adae-e920-4de6-accf-78cb978558fa",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Support Systems Architect",
+        "date": "2026-12-14",
+        "id": "ashby:0da7a34f-b2c8-40ec-8dbf-2063842d458b",
+        "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b",
         "location": "San Francisco"
       }
     ],
@@ -106841,6 +106916,13 @@
         "id": "eightfold:996478364883",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364883",
         "location": "Orlando, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f Multifunctional IS Analyst - Intern",
+        "date": "2026-12-14",
+        "id": "eightfold:996477501057",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
+        "location": "Eielson AFB, AK"
       }
     ],
     "Vecna Robotics": [
@@ -114227,7 +114309,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:5422952008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5422952008",
-        "location": "San Francisco, CA | New York City, NY | Washington, DC"
+        "location": "San Francisco, CA | New York City, NY | Washington, DC",
+        "closed": "2026-12-14"
       },
       {
         "title": "Web Strategy Lead",
@@ -123206,6 +123289,13 @@
         "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879",
         "location": "4 Locations",
         "closed": "2026-12-09"
+      },
+      {
+        "title": "Firmware Development Undergraduate Engineer",
+        "date": "2026-12-14",
+        "id": "workday:JR0290066",
+        "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066",
+        "location": "3 Locations"
       }
     ],
     "LinkedIn": [
@@ -144140,8 +144230,7 @@
         "date": "2026-11-24",
         "id": "workday:R-00195265",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265",
-        "location": "Huntsville, AL",
-        "closed": "2026-12-11"
+        "location": "Huntsville, AL"
       },
       {
         "title": "\u2b50\ufe0f Signal Processing Intern",
@@ -145565,7 +145654,8 @@
         "date": "N/A",
         "id": "workday:R0000449107",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Marketing-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000449107",
-        "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542"
+        "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Space & Presentation Business Partner Intern \u2013 Minneapolis, MN (Starting Summer 2027)",
@@ -146379,7 +146469,8 @@
         "date": "2026-11-18",
         "id": "workday:R0000480617",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617",
-        "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542"
+        "location": "1000 Nicollet Mall, Minneapolis,MN 55403-2542",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Operations Manager Intern (Starting Summer 2027) Regional Distribution Center, West Jefferson, OH",
@@ -146582,6 +146673,22 @@
         "url": "https://job-boards.greenhouse.io/drweng/jobs/8474234",
         "location": "Singapore",
         "early": "Participants who excel in the event will be fast-tracked in the interview process for our 2028 internship program Who You Are: Currently pursuing a degree in mathematics, statistics, physics, computer science , or a re\u2026"
+      },
+      {
+        "title": "Discover DRW - London",
+        "date": "2026-12-14",
+        "id": "greenhouse:8485009",
+        "url": "https://job-boards.greenhouse.io/drweng/jobs/8485009",
+        "location": "London",
+        "early": "Who You Are: Currently pursuing a degree in mathematics, statistics, economics , engineering , or a related field Expected graduation between December 202 8 and June 202 9 Passionate about pursuing a career in quantita\u2026"
+      },
+      {
+        "title": "Discover DRW Technology",
+        "date": "2026-12-14",
+        "id": "greenhouse:8470759",
+        "url": "https://job-boards.greenhouse.io/drweng/jobs/8470759",
+        "location": "Chicago",
+        "early": "Who You Are: Currently pursuing a degree in computer science , computer engineering, machine learning, mathematics, statistics, physics, or a related fiel d Expected graduation between December 202 8 and June 202 9 Exh\u2026"
       }
     ],
     "Amentum": [
@@ -160410,8 +160517,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-12",
-      "message_id": "<179707503806.2708.7150583085710450728@phlux>"
+      "date": "2026-12-14",
+      "message_id": "<179726554246.2314.6549373137009283185@phlux>"
     },
     "internship_all": {
       "date": "2026-12-14",
