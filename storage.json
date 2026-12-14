@@ -10156,8 +10156,7 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741668",
         "url": "https://careers.qualcomm.com/careers/job/446720741668",
-        "location": "San Diego, CA",
-        "closed": "2026-12-13"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Internship \u2013 Summer 2027",
@@ -102036,6 +102035,13 @@
         "id": "ashby:4dbef746-0bbc-44b6-bf99-fca3cafb4bd7",
         "url": "https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7",
         "location": "San Francisco"
+      },
+      {
+        "title": "Applied AI Architect, Cyber | Korea",
+        "date": "2026-12-13",
+        "id": "ashby:f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
+        "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
+        "location": "Seoul, South Korea"
       }
     ],
     "John Deere": [
@@ -144186,7 +144192,8 @@
         "date": "2026-12-09",
         "id": "workday:JR2026008059",
         "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Shenzhen/Business-Development-Intern_JR2026008059",
-        "location": "Shenzhen"
+        "location": "Shenzhen",
+        "closed": "2026-12-13"
       }
     ],
     "Docusign": [
@@ -160433,33 +160440,13 @@
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Intel": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
     "Snap": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Razer": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Target": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     },
     "Stryker": {
       "since": "2026-12-13",
@@ -160472,6 +160459,42 @@
     "Oshkosh": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Scheider Electric": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?keywords=internship&sortBy=relevance&country=United+States&tags1=Intern&page=1&limit=100"
+    },
+    "Tesla": {
+      "since": "2026-12-13",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Nvidia": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Hugging Face": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
     }
   },
   "closures_untracked": {
