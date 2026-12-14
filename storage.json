@@ -10156,7 +10156,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741668",
         "url": "https://careers.qualcomm.com/careers/job/446720741668",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Internship \u2013 Summer 2027",
@@ -70589,7 +70590,8 @@
         "date": "2026-12-10",
         "id": "workday:R-115223",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Coimbatore-Tamil-Nadu-India/District-Manager---Solid-Tumours--Coimbatore_R-115223",
-        "location": "Coimbatore, Tamil Nadu, India"
+        "location": "Coimbatore, Tamil Nadu, India",
+        "closed": "2026-12-13"
       },
       {
         "title": "\u2b50\ufe0f JJT Intern",
@@ -107344,7 +107346,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4273850009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4273850009",
-        "location": "Cambridge, MA USA; San Francisco, CA USA"
+        "location": "Cambridge, MA USA; San Francisco, CA USA",
+        "closed": "2026-12-13"
       },
       {
         "title": "Principal Scientist / Associate Director, Soft Materials Experimentation",
@@ -128253,7 +128256,8 @@
         "date": "2026-12-12",
         "id": "ashby:6e49d40c-c789-40cf-9032-9a9db986feeb",
         "url": "https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb",
-        "location": "Ottawa"
+        "location": "Ottawa",
+        "closed": "2026-12-13"
       },
       {
         "title": "Senior Account Executive - Public Sector (Federal Civilian)",
@@ -138144,7 +138148,8 @@
         "date": "2026-12-10",
         "id": "jibe:10955",
         "url": "https://careers.sig.com/jobs/10955",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-13"
       },
       {
         "title": "Accounts Payable Officer",
@@ -144931,7 +144936,8 @@
         "date": "2026-11-24",
         "id": "talentbrew:103732997952",
         "url": "https://jobs.comcast.com/job/philadelphia/spring-2027-accounting-intern/45483/103732997952",
-        "location": "Philadelphia, PA"
+        "location": "Philadelphia, PA",
+        "closed": "2026-12-13"
       }
     ],
     "HP": [
@@ -160073,12 +160079,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Comcast": {
-      "since": "2026-12-13T20:40-05:00",
-      "keys": [
-        "talentbrew:103732997952"
-      ]
     }
   },
   "checked": {
@@ -160432,6 +160432,46 @@
     "Samsung": {
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-13",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
