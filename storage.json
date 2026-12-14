@@ -701,7 +701,8 @@
         "date": "2026-12-03",
         "id": "workday:JR2029604",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Media-and-Entertainment-Product-Marketing-Intern---Summer-2027_JR2029604",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027",
@@ -1096,7 +1097,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027326",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Brain-Computer Interfaces",
@@ -3438,6 +3440,13 @@
         "id": "amazon:10628252",
         "url": "https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027",
         "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Aerospace Manufacturing Engineer Intern - Summer 2027",
+        "date": "2026-12-14",
+        "id": "amazon:10628401",
+        "url": "https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027",
+        "location": "Kirkland, WA +3"
       }
     ],
     "Meta": [
@@ -13066,7 +13075,8 @@
         "date": "2026-12-08",
         "id": "smartrecruiters:744000166016920",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000166016920",
-        "location": "Blacksburg, VA"
+        "location": "Blacksburg, VA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern \u2013 Intuitive Foundation",
@@ -19201,7 +19211,8 @@
         "date": "N/A",
         "id": "greenhouse:8003807003",
         "url": "https://motional.com/open-positions/?gh_jid=8003807003#/8003807003",
-        "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States; Remote U.S."
+        "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States; Remote U.S.",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Software Engineer, Engineering Enablement",
@@ -19512,7 +19523,8 @@
         "date": "2026-11-18",
         "id": "greenhouse:8208688003",
         "url": "https://motional.com/open-positions/?gh_jid=8208688003#/8208688003",
-        "location": "Las Vegas, Nevada, United States"
+        "location": "Las Vegas, Nevada, United States",
+        "closed": "2026-12-14"
       },
       {
         "title": "Principal Engineer - Autonomy Systems Engineering, Vehicle Platform & Control Interfaces",
@@ -19540,7 +19552,8 @@
         "date": "2026-12-02",
         "id": "greenhouse:8222637003",
         "url": "https://motional.com/open-positions/?gh_jid=8222637003#/8222637003",
-        "location": "Las Vegas, Nevada, United States"
+        "location": "Las Vegas, Nevada, United States",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Intern, Perception (End-to-end)",
@@ -41890,7 +41903,8 @@
         "date": "N/A",
         "id": "ashby:7bd7f8d7-287b-4afe-b091-4f9423c76f72",
         "url": "https://jobs.ashbyhq.com/shield/7bd7f8d7-287b-4afe-b091-4f9423c76f72",
-        "location": "Seattle, WA, US +2"
+        "location": "Seattle, WA, US +2",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Staff Software Engineer, Perception (R4985)",
@@ -46156,6 +46170,13 @@
         "id": "ashby:ed8dfac3-5458-4b70-a23b-1a22c9f1b2ef",
         "url": "https://jobs.ashbyhq.com/shield/ed8dfac3-5458-4b70-a23b-1a22c9f1b2ef",
         "location": "Amsterdam, Netherlands"
+      },
+      {
+        "title": "Senior Staff Engineer, Autonomy Capabilities Engineer - Hypersonics",
+        "date": "2026-12-14",
+        "id": "ashby:e48bf8eb-ef3e-4e48-8b1d-1f978085353f",
+        "url": "https://jobs.ashbyhq.com/shield/e48bf8eb-ef3e-4e48-8b1d-1f978085353f",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -48144,6 +48165,20 @@
         "date": "2026-12-11",
         "id": "ashby:8a986be5-2443-4490-96c5-8aeef3eb5cc9",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/8a986be5-2443-4490-96c5-8aeef3eb5cc9",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Operations Safety and Validation Lead",
+        "date": "2026-12-14",
+        "id": "ashby:35215384-ed3e-4ac2-8692-01cae0ca0e33",
+        "url": "https://jobs.ashbyhq.com/bedrock-robotics/35215384-ed3e-4ac2-8692-01cae0ca0e33",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Platform Verification & Validation Lead",
+        "date": "2026-12-14",
+        "id": "ashby:62d3fe79-0118-4c07-ad94-e169893ac378",
+        "url": "https://jobs.ashbyhq.com/bedrock-robotics/62d3fe79-0118-4c07-ad94-e169893ac378",
         "location": "San Francisco, CA"
       }
     ],
@@ -63224,7 +63259,8 @@
         "date": "2026-12-05",
         "id": "ashby:dcddef26-1599-43d8-bd32-8bb4a0baf497",
         "url": "https://jobs.ashbyhq.com/saronic/dcddef26-1599-43d8-bd32-8bb4a0baf497",
-        "location": "Arlington, VA"
+        "location": "Arlington, VA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Data Visualization Engineer",
@@ -66323,7 +66359,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:4413114009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4413114009",
-        "location": "Alameda, California, United States"
+        "location": "Alameda, California, United States",
+        "closed": "2026-12-14"
       },
       {
         "title": "Software Engineer, Cloud",
@@ -67811,7 +67848,8 @@
         "date": "2026-11-23",
         "id": "bamboohr:645",
         "url": "https://berkshiregrey.bamboohr.com/careers/645",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Software Engineer, Applications",
@@ -67893,7 +67931,8 @@
         "date": "2026-11-03",
         "id": "bamboohr:113",
         "url": "https://plusonerobotics.bamboohr.com/careers/113",
-        "location": "San Antonio, TX"
+        "location": "San Antonio, TX",
+        "closed": "2026-12-14"
       }
     ],
     "Ghost Robotics": [
@@ -72816,7 +72855,8 @@
         "date": "2026-11-18",
         "id": "workday:2026-R346",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Utah/Senior-Territory-Manager--Salt-Lake-City--Boise_2026-R346",
-        "location": "Utah"
+        "location": "Utah",
+        "closed": "2026-12-14"
       },
       {
         "title": "Clinical Specialist - Columbus, OH",
@@ -73781,8 +73821,7 @@
         "date": "2026-10-19",
         "id": "workday:JR00049613",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-United-States-of-America/Gas-Insulated-Switchgear-Commissioning-Engineer_JR00049613",
-        "location": "52 Locations",
-        "closed": "2026-12-07"
+        "location": "52 Locations"
       },
       {
         "title": "Category Manager",
@@ -79417,6 +79456,20 @@
         "id": "workday:JR00053582",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/West-Sacramento-California-United-States-of-America/Digital-Automation---Control-Engineer_JR00053582",
         "location": "184 Locations"
+      },
+      {
+        "title": "Sales Specialist (St. Louis, MO)",
+        "date": "2026-12-14",
+        "id": "workday:JR00055901",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Missouri-United-States-of-America/Sales-Specialist--St-Louis--MO-_JR00055901",
+        "location": "Remote, Missouri, United States of America"
+      },
+      {
+        "title": "Sales Specialist (Kansas City, MO)",
+        "date": "2026-12-14",
+        "id": "workday:JR00055900",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Kansas-United-States-of-America/Sales-Specialist--Kansas-City--MO-_JR00055900",
+        "location": "2 Locations"
       }
     ],
     "Teradyne": [
@@ -82545,7 +82598,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1367356455",
         "url": "https://jobs.kuka.com/job/Newport-News-Cyber-Security-Incident-Responder-VA-23601/1367356455/",
-        "location": "Newport News, VA"
+        "location": "Newport News, VA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Resident Site Engineer",
@@ -83976,14 +84030,16 @@
         "date": "N/A",
         "id": "phenom:12665",
         "url": "https://careers.zimmerbiomet.com/us/en/job/12665/2027-Spring-Co-Op-Development-Engineer",
-        "location": "Warsaw, IN"
+        "location": "Warsaw, IN",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f 2027 Spring Co-Op, Development Engineer",
         "date": "N/A",
         "id": "phenom:13405",
         "url": "https://careers.zimmerbiomet.com/us/en/job/13405/2027-Spring-Co-Op-Development-Engineer",
-        "location": "Jacksonville, FL"
+        "location": "Jacksonville, FL",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f 2027 Spring and Summer Co-Op, Packaging Engineering",
@@ -87101,6 +87157,13 @@
         "date": "2026-12-02",
         "id": "greenhouse:4733548006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4733548006?gh_jid=4733548006",
+        "location": "Santa Clara, CA"
+      },
+      {
+        "title": "Senior Counsel, Corporate & Securities",
+        "date": "2026-12-14",
+        "id": "greenhouse:4735552006",
+        "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4735552006?gh_jid=4735552006",
         "location": "Santa Clara, CA"
       }
     ],
@@ -98624,7 +98687,8 @@
         "date": "2026-10-22",
         "id": "ashby:d4084bb6-f9fa-46df-87ef-da6caed88455",
         "url": "https://jobs.ashbyhq.com/openai/d4084bb6-f9fa-46df-87ef-da6caed88455",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Technical Program Manager, Support Delivery",
@@ -100345,7 +100409,8 @@
         "date": "2026-11-13",
         "id": "ashby:fd14915c-7d0f-4ede-a88a-31093211a656",
         "url": "https://jobs.ashbyhq.com/openai/fd14915c-7d0f-4ede-a88a-31093211a656",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-14"
       },
       {
         "title": "Head of Agency, EMEA - Ad Solutions",
@@ -102351,6 +102416,27 @@
         "id": "ashby:0da7a34f-b2c8-40ec-8dbf-2063842d458b",
         "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b",
         "location": "San Francisco"
+      },
+      {
+        "title": "Data Engineer, People Innovation Labs",
+        "date": "2026-12-14",
+        "id": "ashby:6fd4c9f4-2599-4017-aed6-de901c9b1a62",
+        "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+        "date": "2026-12-14",
+        "id": "ashby:d2389bb3-5c37-46cb-b171-855193b7f149",
+        "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
+        "location": "New York City +1"
+      },
+      {
+        "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+        "date": "2026-12-14",
+        "id": "ashby:e0064896-6918-4b6c-8e85-13f13fecbde8",
+        "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
+        "location": "New York City +1"
       }
     ],
     "John Deere": [
@@ -119553,7 +119639,8 @@
         "date": "2026-10-27",
         "id": "workday:JR101148",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Frontend-SDE-II_JR101148",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-14"
       },
       {
         "title": "Industrial Engineer - General Assembly",
@@ -122536,6 +122623,13 @@
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Remote-Indiana-United-States/Sales-Intern---Midwest_R52627",
         "location": "Remote, Indiana, United States",
         "closed": "2026-12-10"
+      },
+      {
+        "title": "\u2b50\ufe0f Finance Intern",
+        "date": "2026-12-14",
+        "id": "workday:R52699",
+        "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Finance-Intern_R52699",
+        "location": "Oshkosh, Wisconsin, United States"
       }
     ],
     "General Robotics": [
@@ -128380,7 +128474,8 @@
         "date": "N/A",
         "id": "ashby:3898333d-fcbe-4d3f-afad-8be721b08319",
         "url": "https://jobs.ashbyhq.com/cohere/3898333d-fcbe-4d3f-afad-8be721b08319",
-        "location": "United States +1"
+        "location": "United States +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "Data Partnerships Coordinator (1-year contract)",
@@ -140552,7 +140647,8 @@
         "date": "N/A",
         "id": "jibe:141359",
         "url": "https://careers.se.com/global/jobs/141359",
-        "location": "Morristown, NJ"
+        "location": "Morristown, NJ",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Digital Services Engineering Intern",
@@ -147690,7 +147786,8 @@
         "date": "N/A",
         "id": "workday:R29372",
         "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372",
-        "location": "US, MA - Framingham"
+        "location": "US, MA - Framingham",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f DSP/ML Research Engineer Intern | Summer 2027",
@@ -147780,7 +147877,8 @@
         "date": "2026-11-18",
         "id": "workday:R29387",
         "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
-        "location": "US, MA - Framingham"
+        "location": "US, MA - Framingham",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Automotive Demand Planning Co-Op",
@@ -160512,6 +160610,13 @@
         "id": "greenhouse:7388510",
         "url": "https://careers.hubspot.com/en/jobs/7388510?gh_jid=7388510",
         "location": "Cambridge, MA, USA"
+      },
+      {
+        "title": "Principal, Corporate Development",
+        "date": "2026-12-14",
+        "id": "greenhouse:8409809",
+        "url": "https://careers.hubspot.com/en/jobs/8409809?gh_jid=8409809",
+        "location": "Remote - USA"
       }
     ]
   },
