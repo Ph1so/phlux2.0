@@ -70481,8 +70481,7 @@
         "date": "2026-11-23",
         "id": "workday:R-096566",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Mumbai-India/CA-Industrial-Trainee_R-096566",
-        "location": "Mumbai, India",
-        "closed": "2026-11-24"
+        "location": "Mumbai, India"
       },
       {
         "title": "\u2b50\ufe0f Intern Trauma R&D",
@@ -70650,6 +70649,27 @@
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/PENJERLA-Telangana-India/JJT-Intern_R-115240",
         "location": "2 Locations",
         "closed": "2026-12-11"
+      },
+      {
+        "title": "\u5f3a\u751f\u773c\u529b\u5065 \u2013 \u5546\u52a1\u8fd0\u8425\u90e8\u5b9e\u4e60\u751f\uff08\u4e0a\u6d77\uff09",
+        "date": "2026-12-14",
+        "id": "workday:R-116140",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/-----_R-116140",
+        "location": "Shanghai, China"
+      },
+      {
+        "title": "\u2b50\ufe0f Digital Developer Intern",
+        "date": "2026-12-14",
+        "id": "workday:R-115671",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/Digital-Developer-Intern_R-115671",
+        "location": "Shanghai, China"
+      },
+      {
+        "title": "\u2b50\ufe0f R&D Intern ME",
+        "date": "2026-12-14",
+        "id": "workday:R-115913",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Suzhou-Jiangsu-China/R-D-Intern-ME_R-115913",
+        "location": "Suzhou, Jiangsu, China"
       }
     ],
     "PlusAI": [
@@ -82739,6 +82759,13 @@
         "id": "successfactors:1380516255",
         "url": "https://jobs.kuka.com/job/Denver-Field-Service-Engineer-%28Resident-Tech%29-Transport-Automation-San-Antonio%2C-Texas%2C-US-NY-12421/1380516255/",
         "location": "Denver"
+      },
+      {
+        "title": "Senior Manager Software Delivery North EMEA",
+        "date": "2026-12-14",
+        "id": "successfactors:1380921255",
+        "url": "https://jobs.kuka.com/job/Redditch-Senior-Manager-Software-Delivery-North-EMEA/1380921255/",
+        "location": "Redditch, United Kingdom"
       }
     ],
     "Intuitive Machines": [
@@ -104057,7 +104084,8 @@
         "date": "2026-11-11",
         "id": "lever:4445a729-d5ec-4ae4-b1f6-5bea979b4dce",
         "url": "https://jobs.eu.lever.co/mobileye/4445a729-d5ec-4ae4-b1f6-5bea979b4dce",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-14"
       },
       {
         "title": "Data Engineering Team Leader",
@@ -115522,6 +115550,20 @@
         "id": "greenhouse:5509643008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
         "location": "Tokyo, Japan"
+      },
+      {
+        "title": "Head of Partnerships - Northern Europe",
+        "date": "2026-12-14",
+        "id": "greenhouse:5509591008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509591008",
+        "location": "London, UK"
+      },
+      {
+        "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
+        "date": "2026-12-14",
+        "id": "greenhouse:5509593008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509593008",
+        "location": "Paris, France"
       }
     ],
     "xAI": [
@@ -127039,7 +127081,8 @@
         "date": "2026-12-02",
         "id": "workday:JR-0112021",
         "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/France-Paris/Associate-Applied-AI-Architect--Entry-level-_JR-0112021",
-        "location": "France, Paris"
+        "location": "France, Paris",
+        "closed": "2026-12-14"
       },
       {
         "title": "Business Development Representative- South African Market",
@@ -144920,6 +144963,13 @@
         "url": "https://boards.greenhouse.io/point72/jobs/8959709002?gh_jid=8959709002",
         "location": "Singapore",
         "closed": "2026-12-03"
+      },
+      {
+        "title": "\u2b50\ufe0f Macro Data Analyst Internship",
+        "date": "2026-12-14",
+        "id": "greenhouse:8985097002",
+        "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002",
+        "location": "London, UK"
       }
     ],
     "Sony": [
@@ -160221,8 +160271,7 @@
         "date": "2026-12-11",
         "id": "greenhouse:7388510",
         "url": "https://careers.hubspot.com/en/jobs/7388510?gh_jid=7388510",
-        "location": "Cambridge, MA, USA",
-        "closed": "2026-12-14"
+        "location": "Cambridge, MA, USA"
       }
     ]
   },
@@ -160508,7 +160557,7 @@
     "Stoke Space": "2026-12-14",
     "RocketLab": "2026-12-14",
     "Northwood Space": "2026-12-14",
-    "Zillow": "2026-12-13",
+    "Zillow": "2026-12-14",
     "Mitre": "2026-12-14",
     "Draper": "2026-12-14",
     "Lyft": "2026-12-14",
@@ -160524,8 +160573,8 @@
     "Impulse Space": "2026-12-14",
     "Hadrian": "2026-12-14",
     "Saildrone": "2026-12-14",
-    "Johnson & Johnson": "2026-12-13",
-    "Stryker": "2026-12-13",
+    "Johnson & Johnson": "2026-12-14",
+    "Stryker": "2026-12-14",
     "PROCEPT BioRobotics": "2026-12-14",
     "Berkshire Grey": "2026-12-14",
     "Teradyne": "2026-12-14",
@@ -160604,17 +160653,17 @@
       "since": "2026-12-13",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Johnson & Johnson": {
-      "since": "2026-12-13",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Zillow": {
+    "Nvidia": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Stryker": {
+    "Unity": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
