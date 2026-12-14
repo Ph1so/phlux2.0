@@ -1587,7 +1587,8 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -1601,7 +1602,8 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -1673,7 +1675,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557075895",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075895",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Mind Gliders",
@@ -1722,8 +1725,7 @@
         "date": "2026-12-07",
         "id": "eightfold:1970393557114189",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114189",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f UX Research INTERN",
@@ -11588,7 +11590,8 @@
         "date": "2026-10-13",
         "id": "tesla:281467",
         "url": "https://www.tesla.com/careers/search/job/internship-backend-engineer-infrastructure-engineering-winter-spring-2027-281467",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Internship, Powertrain & Energy Products, Manufacturing Engineering (Winter/Spring 2027)",
@@ -11874,7 +11877,8 @@
         "date": "2026-10-13",
         "id": "tesla:281462",
         "url": "https://www.tesla.com/careers/search/job/internship-fullstack-engineer-infrastructure-engineering-winter-spring-2027-281462",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Internship, Network Engineer, Infrastructure Engineering (Winter/Spring 2027)",
@@ -60609,7 +60613,8 @@
         "date": "2026-11-18",
         "id": "greenhouse:8944291002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8944291002",
-        "location": "Fort Worth, Texas"
+        "location": "Fort Worth, Texas",
+        "closed": "2026-12-14"
       },
       {
         "title": "Manager, Annotation - Fixed Term",
@@ -119441,7 +119446,8 @@
         "date": "2026-11-05",
         "id": "ashby:fa72912b-78b7-40ae-8a54-c2a524675f2c",
         "url": "https://jobs.ashbyhq.com/thinkingmachines/fa72912b-78b7-40ae-8a54-c2a524675f2c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Product Management Recruiter",
@@ -119534,7 +119540,8 @@
         "date": "2026-12-04",
         "id": "ashby:3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
         "url": "https://jobs.ashbyhq.com/ThinkingMachines/3f5c05df-7dfb-4e29-b337-7e4aa59c4431",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       }
     ],
     "Bot Auto": [
@@ -133123,6 +133130,13 @@
         "id": "greenhouse:8475675",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
         "location": "Menlo Park, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Intern, Android (Summer 2027)",
+        "date": "2026-12-14",
+        "id": "greenhouse:8142961",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+        "location": "Menlo Park, CA; New York, NY"
       }
     ],
     "Intuit": [
@@ -139830,7 +139844,8 @@
         "date": "2026-11-26",
         "id": "workday:R26-8756-1",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Seoul-South-Korea/Engineer-in-Training_R26-8756-1",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-14"
       },
       {
         "title": "Engineer in Training \u2013 Field Service (Perth, WA)",
@@ -139860,7 +139875,8 @@
         "date": "2026-11-30",
         "id": "workday:R26-7489-2",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chennai-India/Leadership-Development-Program---Integrated-Supply-Chain_R26-7489-2",
-        "location": "Chennai, India"
+        "location": "Chennai, India",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering, Intern",
@@ -139882,21 +139898,24 @@
         "date": "2026-12-08",
         "id": "workday:R26-9261",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/India-New-Delhi-Noida/Engineering-Intern_R26-9261",
-        "location": "India New Delhi (Noida)"
+        "location": "India New Delhi (Noida)",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern",
         "date": "2026-12-08",
         "id": "workday:R26-9259",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Bengaluru-India/Engineering-Intern_R26-9259",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Engineering Intern",
         "date": "2026-12-08",
         "id": "workday:R26-9241",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Engineering-Intern_R26-9241",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Co-op, Robotics Integration & Development (May - Aug 2027)",
@@ -144302,28 +144321,32 @@
         "date": "N/A",
         "id": "workday:R-00193769",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193769",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193327",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193327",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193767",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193767",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193770",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Junior Software Engineer / Data Scientist Intern",
@@ -144570,6 +144593,13 @@
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/FGPA-Engineer-Intern_R-00198750",
         "location": "Arlington, VA",
         "closed": "2026-12-10"
+      },
+      {
+        "title": "\u2b50\ufe0f Technician Intern",
+        "date": "2026-12-14",
+        "id": "workday:R-00199153",
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Technician-Intern_R-00199153",
+        "location": "Remote, US"
       }
     ],
     "Radix Trading": [
@@ -147371,6 +147401,13 @@
         "id": "workday:R122374",
         "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374",
         "location": "6555 Excellence Way, Plano, TX, USA"
+      },
+      {
+        "title": "\u2b50\ufe0f Mobile Networks Marketing & Strategy Intern",
+        "date": "2026-12-14",
+        "id": "workday:R122864",
+        "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864",
+        "location": "6625 Excellence Way, Plano, TX, USA"
       }
     ],
     "Medtronic": [
@@ -156420,7 +156457,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8919596002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f AI Research Intern (PhD)",
@@ -160798,7 +160836,3627 @@
         "url": "https://careers.hubspot.com/en/jobs/8409809?gh_jid=8409809",
         "location": "Remote - USA"
       }
-    ]
+    ],
+    "Origin": [
+      {
+        "title": "Lead Engineer - Embedded Hardware, Power & Safety",
+        "date": "2026-12-14",
+        "id": "workable:1C34EC23E7",
+        "url": "https://apply.workable.com/origin-10x/j/1C34EC23E7/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Talent Acquisition Executive",
+        "date": "2026-12-14",
+        "id": "workable:D5C86120DB",
+        "url": "https://apply.workable.com/origin-10x/j/D5C86120DB/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Forward Deployment Engineer",
+        "date": "2026-12-14",
+        "id": "workable:D7AF5CFBD6",
+        "url": "https://apply.workable.com/origin-10x/j/D7AF5CFBD6/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "AI Research Engineer",
+        "date": "2026-12-14",
+        "id": "workable:29D4934B27",
+        "url": "https://apply.workable.com/origin-10x/j/29D4934B27/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "CVAT Annotator",
+        "date": "2026-12-14",
+        "id": "workable:4B8E3A0B33",
+        "url": "https://apply.workable.com/origin-10x/j/4B8E3A0B33/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Stores Executive",
+        "date": "2026-12-14",
+        "id": "workable:9CCD93B333",
+        "url": "https://apply.workable.com/origin-10x/j/9CCD93B333/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Founder's Office, Deployment Associate",
+        "date": "2026-12-14",
+        "id": "workable:9EAFCC39DA",
+        "url": "https://apply.workable.com/origin-10x/j/9EAFCC39DA/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Senior Embedded Hardware Engineer",
+        "date": "2026-12-14",
+        "id": "workable:A4F2F2D285",
+        "url": "https://apply.workable.com/origin-10x/j/A4F2F2D285/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Lead AI Engineer",
+        "date": "2026-12-14",
+        "id": "workable:FDDAECC690",
+        "url": "https://apply.workable.com/origin-10x/j/FDDAECC690/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Industrial Designer",
+        "date": "2026-12-14",
+        "id": "workable:E8B21B37D8",
+        "url": "https://apply.workable.com/origin-10x/j/E8B21B37D8/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Technical Sourcing Manager",
+        "date": "2026-12-14",
+        "id": "workable:50BC27C803",
+        "url": "https://apply.workable.com/origin-10x/j/50BC27C803/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Founding AI Research Engineer - Robot Learning",
+        "date": "2026-12-14",
+        "id": "workable:F140311046",
+        "url": "https://apply.workable.com/origin-10x/j/F140311046/",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Lead Perception Engineer",
+        "date": "2026-12-14",
+        "id": "workable:299BD1EDC8",
+        "url": "https://apply.workable.com/origin-10x/j/299BD1EDC8/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Senior Software Engineer - Linux",
+        "date": "2026-12-14",
+        "id": "workable:F5FB63102A",
+        "url": "https://apply.workable.com/origin-10x/j/F5FB63102A/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Technical Program Manager",
+        "date": "2026-12-14",
+        "id": "workable:EC7F20B562",
+        "url": "https://apply.workable.com/origin-10x/j/EC7F20B562/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Product Manager",
+        "date": "2026-12-14",
+        "id": "workable:143609825F",
+        "url": "https://apply.workable.com/origin-10x/j/143609825F/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Logistics & Freight Manager",
+        "date": "2026-12-14",
+        "id": "workable:6EC462D4CF",
+        "url": "https://apply.workable.com/origin-10x/j/6EC462D4CF/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Founding Robot Learning Research Lead",
+        "date": "2026-12-14",
+        "id": "workable:EC46A2853B",
+        "url": "https://apply.workable.com/origin-10x/j/EC46A2853B/",
+        "location": "San Francisco, CA"
+      }
+    ],
+    "Gritt": [
+      {
+        "title": "Robot Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:22718c8d-02d4-4507-9e67-fccddeb3fbb1",
+        "url": "https://jobs.ashbyhq.com/gritt/22718c8d-02d4-4507-9e67-fccddeb3fbb1",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Robotics Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:731460ed-b7a1-4912-b32a-6dc05744a5a0",
+        "url": "https://jobs.ashbyhq.com/gritt/731460ed-b7a1-4912-b32a-6dc05744a5a0",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Construction Manager",
+        "date": "2026-12-14",
+        "id": "ashby:6d97e253-9d58-46aa-8e5d-f37d2d85bc09",
+        "url": "https://jobs.ashbyhq.com/gritt/6d97e253-9d58-46aa-8e5d-f37d2d85bc09",
+        "location": "US"
+      },
+      {
+        "title": "Technical Autonomous Fleet Manager",
+        "date": "2026-12-14",
+        "id": "ashby:23c0a075-b323-4b57-a269-725979131ef1",
+        "url": "https://jobs.ashbyhq.com/gritt/23c0a075-b323-4b57-a269-725979131ef1",
+        "location": "US"
+      },
+      {
+        "title": "Senior Mechanical Engineer - Robotic Platforms",
+        "date": "2026-12-14",
+        "id": "ashby:66a8c8a9-44f5-4b09-8d01-eccfb672c7f9",
+        "url": "https://jobs.ashbyhq.com/gritt/66a8c8a9-44f5-4b09-8d01-eccfb672c7f9",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Mechanical Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:ed459ec7-84ba-415c-9c44-5be778a7c6b0",
+        "url": "https://jobs.ashbyhq.com/gritt/ed459ec7-84ba-415c-9c44-5be778a7c6b0",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Robotics Software - Perception ML Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:0c8c31da-118d-4b83-8228-be58203d5649",
+        "url": "https://jobs.ashbyhq.com/gritt/0c8c31da-118d-4b83-8228-be58203d5649",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Robotics Software - Planning & Controls Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:7b70d83a-ef09-43e4-906e-754afbb8a229",
+        "url": "https://jobs.ashbyhq.com/gritt/7b70d83a-ef09-43e4-906e-754afbb8a229",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "ML Infrastructure Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:f3b0809e-31ae-4b2e-a027-907c7cdb2e2d",
+        "url": "https://jobs.ashbyhq.com/gritt/f3b0809e-31ae-4b2e-a027-907c7cdb2e2d",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Robotics System Test Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:5a834deb-09aa-406c-8c8d-c5d7cc6818ad",
+        "url": "https://jobs.ashbyhq.com/gritt/5a834deb-09aa-406c-8c8d-c5d7cc6818ad",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Robot Learning Engineer Intern",
+        "date": "2026-12-14",
+        "id": "ashby:5c4737ce-f546-453b-b30d-791a121fb9fd",
+        "url": "https://jobs.ashbyhq.com/gritt/5c4737ce-f546-453b-b30d-791a121fb9fd",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics Perception Engineer Intern",
+        "date": "2026-12-14",
+        "id": "ashby:26af4e71-339d-4aa3-9f22-91574c1166b9",
+        "url": "https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics Planning & Controls Engineer Intern",
+        "date": "2026-12-14",
+        "id": "ashby:df9254b5-e323-411a-a36f-57bd24a3de56",
+        "url": "https://jobs.ashbyhq.com/gritt/df9254b5-e323-411a-a36f-57bd24a3de56",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f ML & Cloud Infrastructure Engineer Intern",
+        "date": "2026-12-14",
+        "id": "ashby:46af6e69-40fc-4e53-940e-a99757137523",
+        "url": "https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Field Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:92f467ce-7e71-448f-8860-4e5321e09db6",
+        "url": "https://jobs.ashbyhq.com/gritt/92f467ce-7e71-448f-8860-4e5321e09db6",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Robotics Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:27a99c82-11f7-4f96-8b8c-1d97d751c1a4",
+        "url": "https://jobs.ashbyhq.com/gritt/27a99c82-11f7-4f96-8b8c-1d97d751c1a4",
+        "location": "India"
+      },
+      {
+        "title": "Senior Full Stack Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:7fc2e034-51be-442d-b58b-f8740e723bff",
+        "url": "https://jobs.ashbyhq.com/gritt/7fc2e034-51be-442d-b58b-f8740e723bff",
+        "location": "South San Francisco"
+      },
+      {
+        "title": "Robotics Testing Technician",
+        "date": "2026-12-14",
+        "id": "ashby:58ecef2e-5e55-49d2-a814-8bff13a8628f",
+        "url": "https://jobs.ashbyhq.com/gritt/58ecef2e-5e55-49d2-a814-8bff13a8628f",
+        "location": "South San Francisco"
+      }
+    ],
+    "Teleo": [
+      {
+        "title": "Senior Software Integration Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:6bb6602f-7ac4-4f23-8be7-ca0a797c6b3b",
+        "url": "https://jobs.ashbyhq.com/teleo/6bb6602f-7ac4-4f23-8be7-ca0a797c6b3b",
+        "location": "Palo Alto, Ca"
+      },
+      {
+        "title": "Senior Full Stack Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:5c2f8a83-f321-4f39-a9f8-30c293e86e5b",
+        "url": "https://jobs.ashbyhq.com/teleo/5c2f8a83-f321-4f39-a9f8-30c293e86e5b",
+        "location": "Palo Alto, Ca"
+      },
+      {
+        "title": "Head of Autonomy",
+        "date": "2026-12-14",
+        "id": "ashby:6f070b92-fab1-46c9-9176-2e883f7d9493",
+        "url": "https://jobs.ashbyhq.com/teleo/6f070b92-fab1-46c9-9176-2e883f7d9493",
+        "location": "Palo Alto, Ca"
+      },
+      {
+        "title": "Field Technician",
+        "date": "2026-12-14",
+        "id": "ashby:4286ecae-bdfd-4e9a-b664-4d4f423aaa43",
+        "url": "https://jobs.ashbyhq.com/teleo/4286ecae-bdfd-4e9a-b664-4d4f423aaa43",
+        "location": "Palo Alto, Ca"
+      },
+      {
+        "title": "Support Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:5ca357a2-790b-4c17-912c-79ca8105fcf6",
+        "url": "https://jobs.ashbyhq.com/teleo/5ca357a2-790b-4c17-912c-79ca8105fcf6",
+        "location": "Palo Alto, Ca"
+      },
+      {
+        "title": "Robotics Engineer, Electrical Integration",
+        "date": "2026-12-14",
+        "id": "ashby:e0e71591-be95-4391-9846-42e810b73bf1",
+        "url": "https://jobs.ashbyhq.com/teleo/e0e71591-be95-4391-9846-42e810b73bf1",
+        "location": "Palo Alto, Ca"
+      },
+      {
+        "title": "Lead Manufacturing Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:4acec2e4-668d-4c9f-a156-20a60d951e3a",
+        "url": "https://jobs.ashbyhq.com/teleo/4acec2e4-668d-4c9f-a156-20a60d951e3a",
+        "location": "Palo Alto, Ca"
+      }
+    ],
+    "Anvil Robotics": [
+      {
+        "title": "Head of Marketing",
+        "date": "2026-12-14",
+        "id": "ashby:b210b54b-db6c-4875-987c-5455950a576b",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/b210b54b-db6c-4875-987c-5455950a576b",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Head of Robot Hardware",
+        "date": "2026-12-14",
+        "id": "ashby:d5aa63fd-d023-44bb-a08c-fa2e4b245428",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/d5aa63fd-d023-44bb-a08c-fa2e4b245428",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Head of Robot Learning",
+        "date": "2026-12-14",
+        "id": "ashby:009b7c33-72c0-43ca-bfc9-fa262e620826",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/009b7c33-72c0-43ca-bfc9-fa262e620826",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Jr. Mechanical Engineer - Manufacturing",
+        "date": "2026-12-14",
+        "id": "ashby:33fe3225-226a-41cc-87fd-746aaa5ce1ef",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/33fe3225-226a-41cc-87fd-746aaa5ce1ef",
+        "location": "Taipei, Taiwan",
+        "early": "A sharp new grad with strong hands-on project or internship work beats years of narrow, repetitive drafting."
+      },
+      {
+        "title": "Sr. Software Engineer - Robot Platform",
+        "date": "2026-12-14",
+        "id": "ashby:0c41140b-1ae4-423d-843e-1e2ab32bffa1",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/0c41140b-1ae4-423d-843e-1e2ab32bffa1",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Sr. Software Engineer - Data Collection",
+        "date": "2026-12-14",
+        "id": "ashby:ce1313a5-e7b8-4a93-ae12-df4e2beeb40d",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/ce1313a5-e7b8-4a93-ae12-df4e2beeb40d",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Technical Customer Support",
+        "date": "2026-12-14",
+        "id": "ashby:b187f7b6-aa75-45b0-8978-759966f4c54f",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/b187f7b6-aa75-45b0-8978-759966f4c54f",
+        "location": "Taipei, Taiwan"
+      },
+      {
+        "title": "Technical Customer Support",
+        "date": "2026-12-14",
+        "id": "ashby:6a8ef806-fe35-4dd5-be46-7470c8a487aa",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/6a8ef806-fe35-4dd5-be46-7470c8a487aa",
+        "location": "St. Augustine, Trinidad"
+      },
+      {
+        "title": "Sr. Software Engineer - Data Collection",
+        "date": "2026-12-14",
+        "id": "ashby:407f46dd-0676-4f06-8ab4-23e06b57d282",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/407f46dd-0676-4f06-8ab4-23e06b57d282",
+        "location": "Taipei, Taiwan"
+      },
+      {
+        "title": "Sr. Software Engineer - Robot Platform",
+        "date": "2026-12-14",
+        "id": "ashby:0d3dad40-5f02-4341-b5fd-52ac82938a2d",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/0d3dad40-5f02-4341-b5fd-52ac82938a2d",
+        "location": "Taipei, Taiwan"
+      },
+      {
+        "title": "Assembly Technician",
+        "date": "2026-12-14",
+        "id": "ashby:ec33ecb0-49fb-477f-98b2-e4c2b7bb2931",
+        "url": "https://jobs.ashbyhq.com/anvil-robotics/ec33ecb0-49fb-477f-98b2-e4c2b7bb2931",
+        "location": "Taipei, Taiwan"
+      }
+    ],
+    "Voxel": [
+      {
+        "title": "General Opportunity",
+        "date": "2026-12-14",
+        "id": "ashby:2ec1c770-de05-4812-b782-5794297689cd",
+        "url": "https://jobs.ashbyhq.com/Voxel/2ec1c770-de05-4812-b782-5794297689cd",
+        "location": "Remote"
+      },
+      {
+        "title": "Tier 3 Support Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:5add9292-1fb1-42ec-b327-5373f63a26ea",
+        "url": "https://jobs.ashbyhq.com/Voxel/5add9292-1fb1-42ec-b327-5373f63a26ea",
+        "location": "Remote"
+      },
+      {
+        "title": "Director of Demand Generation",
+        "date": "2026-12-14",
+        "id": "ashby:9605d28e-4843-4a70-8d04-ad36943554a5",
+        "url": "https://jobs.ashbyhq.com/Voxel/9605d28e-4843-4a70-8d04-ad36943554a5",
+        "location": "Chicago, IL"
+      },
+      {
+        "title": "Solutions Architect, Enterprise IT",
+        "date": "2026-12-14",
+        "id": "ashby:5eb1acda-5257-402e-8f93-2f57a167e8ca",
+        "url": "https://jobs.ashbyhq.com/Voxel/5eb1acda-5257-402e-8f93-2f57a167e8ca",
+        "location": "Remote +1"
+      }
+    ],
+    "Orchard Robotics": [
+      {
+        "title": "Customer Success Manager",
+        "date": "2026-12-14",
+        "id": "ashby:251467ec-d294-4f0e-b4a4-74e56f936c0d",
+        "url": "https://jobs.ashbyhq.com/orchard/251467ec-d294-4f0e-b4a4-74e56f936c0d",
+        "location": "California"
+      },
+      {
+        "title": "Robotics Software Engineer (Perception & Localization)",
+        "date": "2026-12-14",
+        "id": "ashby:4f81b000-c82a-4285-b05d-a7861a576d6f",
+        "url": "https://jobs.ashbyhq.com/orchard/4f81b000-c82a-4285-b05d-a7861a576d6f",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Forward Deployed Robotics Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:b8f24465-3d29-446c-bac6-5ee49949a3b5",
+        "url": "https://jobs.ashbyhq.com/orchard/b8f24465-3d29-446c-bac6-5ee49949a3b5",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Senior Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:49a214b1-4bcd-4fbb-83b6-d281fc4d1b30",
+        "url": "https://jobs.ashbyhq.com/orchard/49a214b1-4bcd-4fbb-83b6-d281fc4d1b30",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:58cc4c3f-3ef2-4fe3-a81f-160916e67aaa",
+        "url": "https://jobs.ashbyhq.com/orchard/58cc4c3f-3ef2-4fe3-a81f-160916e67aaa",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Senior Robotics Software Engineer (Perception & Localization)",
+        "date": "2026-12-14",
+        "id": "ashby:d9a6c7d4-0494-4eef-bec9-0353ef3c1661",
+        "url": "https://jobs.ashbyhq.com/orchard/d9a6c7d4-0494-4eef-bec9-0353ef3c1661",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Field Operations Technician (Santa Rosa, CA)",
+        "date": "2026-12-14",
+        "id": "ashby:8b06df07-d199-4e3d-8007-374f82c789a2",
+        "url": "https://jobs.ashbyhq.com/orchard/8b06df07-d199-4e3d-8007-374f82c789a2",
+        "location": "Northern CA"
+      },
+      {
+        "title": "Field Operations Technician (Napa, CA)",
+        "date": "2026-12-14",
+        "id": "ashby:68f81b23-3482-4238-b92d-7f017c840eba",
+        "url": "https://jobs.ashbyhq.com/orchard/68f81b23-3482-4238-b92d-7f017c840eba",
+        "location": "Northern CA"
+      },
+      {
+        "title": "Customer Success Manager (Spanish Speaking)",
+        "date": "2026-12-14",
+        "id": "ashby:7bb1fca8-8663-467a-96ca-3292894f2c94",
+        "url": "https://jobs.ashbyhq.com/orchard/7bb1fca8-8663-467a-96ca-3292894f2c94",
+        "location": "California +3"
+      },
+      {
+        "title": "Sales Operations Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:88859272-7f44-4e82-9d03-a812ae46ef57",
+        "url": "https://jobs.ashbyhq.com/orchard/88859272-7f44-4e82-9d03-a812ae46ef57",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Full Stack Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:db4011f7-7775-4d61-bd1e-228b1d84ebbb",
+        "url": "https://jobs.ashbyhq.com/orchard/db4011f7-7775-4d61-bd1e-228b1d84ebbb",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Director of Finance & RevOps",
+        "date": "2026-12-14",
+        "id": "ashby:1881098b-b14d-464d-8c08-d96cc918abdb",
+        "url": "https://jobs.ashbyhq.com/orchard/1881098b-b14d-464d-8c08-d96cc918abdb",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Northern CA]",
+        "date": "2026-12-14",
+        "id": "ashby:6033a3ce-6b8d-4b7c-b736-6d166bd73a84",
+        "url": "https://jobs.ashbyhq.com/orchard/6033a3ce-6b8d-4b7c-b736-6d166bd73a84",
+        "location": "Northern CA"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Sacramento, CA]",
+        "date": "2026-12-14",
+        "id": "ashby:b26d18ef-a1b9-4275-abe9-6cec5f835f1c",
+        "url": "https://jobs.ashbyhq.com/orchard/b26d18ef-a1b9-4275-abe9-6cec5f835f1c",
+        "location": "Sacramento Valley"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Mexico]",
+        "date": "2026-12-14",
+        "id": "ashby:59af8d44-dd2d-4947-9f49-180b119afd35",
+        "url": "https://jobs.ashbyhq.com/orchard/59af8d44-dd2d-4947-9f49-180b119afd35",
+        "location": "Mexico"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Chile]",
+        "date": "2026-12-14",
+        "id": "ashby:c3eee2ab-68d3-43e4-85dd-63736674d11b",
+        "url": "https://jobs.ashbyhq.com/orchard/c3eee2ab-68d3-43e4-85dd-63736674d11b",
+        "location": "Chile"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Peru]",
+        "date": "2026-12-14",
+        "id": "ashby:a835e228-482b-451b-8537-767ea0ec2892",
+        "url": "https://jobs.ashbyhq.com/orchard/a835e228-482b-451b-8537-767ea0ec2892",
+        "location": "Peru"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Australia]",
+        "date": "2026-12-14",
+        "id": "ashby:9acc5a08-b7f6-43d4-82ca-4555c49050ba",
+        "url": "https://jobs.ashbyhq.com/orchard/9acc5a08-b7f6-43d4-82ca-4555c49050ba",
+        "location": "Australia"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [South Africa]",
+        "date": "2026-12-14",
+        "id": "ashby:ef752bfc-a1e3-4d93-91fc-30e0e6852680",
+        "url": "https://jobs.ashbyhq.com/orchard/ef752bfc-a1e3-4d93-91fc-30e0e6852680",
+        "location": "South Africa"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Spain]",
+        "date": "2026-12-14",
+        "id": "ashby:cf732f45-7db7-4ad9-95b1-6ad59ca55535",
+        "url": "https://jobs.ashbyhq.com/orchard/cf732f45-7db7-4ad9-95b1-6ad59ca55535",
+        "location": "Spain"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Italy]",
+        "date": "2026-12-14",
+        "id": "ashby:ee3692cd-220a-4169-a16e-585976d29dcf",
+        "url": "https://jobs.ashbyhq.com/orchard/ee3692cd-220a-4169-a16e-585976d29dcf",
+        "location": "Italy"
+      },
+      {
+        "title": "Director of Manufacturing Operations & Factory",
+        "date": "2026-12-14",
+        "id": "ashby:ec24f612-7b0e-4951-a675-096f8756532f",
+        "url": "https://jobs.ashbyhq.com/orchard/ec24f612-7b0e-4951-a675-096f8756532f",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [Brazil]",
+        "date": "2026-12-14",
+        "id": "ashby:0973422d-0511-4dc3-adda-5976ab214c5d",
+        "url": "https://jobs.ashbyhq.com/orchard/0973422d-0511-4dc3-adda-5976ab214c5d",
+        "location": "Brazil"
+      },
+      {
+        "title": "Senior Enterprise Account Executive [New Zealand]",
+        "date": "2026-12-14",
+        "id": "ashby:b855145f-2063-4245-94f1-a99b07699adc",
+        "url": "https://jobs.ashbyhq.com/orchard/b855145f-2063-4245-94f1-a99b07699adc",
+        "location": "New Zealand"
+      },
+      {
+        "title": "Senior Business Operations Associate",
+        "date": "2026-12-14",
+        "id": "ashby:f034a949-69c8-4fb7-b482-2a4fbf9d23c2",
+        "url": "https://jobs.ashbyhq.com/orchard/f034a949-69c8-4fb7-b482-2a4fbf9d23c2",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Hardware Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:fae157dc-4a5b-4b63-956a-2ea702712854",
+        "url": "https://jobs.ashbyhq.com/orchard/fae157dc-4a5b-4b63-956a-2ea702712854",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Hardware Technician",
+        "date": "2026-12-14",
+        "id": "ashby:416f2f65-5dff-4d72-95d1-c76fc799bdfd",
+        "url": "https://jobs.ashbyhq.com/orchard/416f2f65-5dff-4d72-95d1-c76fc799bdfd",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Product Engineer, AI & Internal Tooling",
+        "date": "2026-12-14",
+        "id": "ashby:224c3cf1-7e76-4f23-8c44-37f4e0316ce3",
+        "url": "https://jobs.ashbyhq.com/orchard/224c3cf1-7e76-4f23-8c44-37f4e0316ce3",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Embedded Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:e00077b2-d753-4cf5-9fa2-a7f9ca9efeaf",
+        "url": "https://jobs.ashbyhq.com/orchard/e00077b2-d753-4cf5-9fa2-a7f9ca9efeaf",
+        "location": "San Francisco +1"
+      }
+    ],
+    "Cosmic Robotics": [
+      {
+        "title": "Senior Electrical Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:c134a5d0-284a-4a4e-b0f3-05aa1c793614",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/c134a5d0-284a-4a4e-b0f3-05aa1c793614",
+        "location": "Cosmic HQ"
+      },
+      {
+        "title": "General Applicant",
+        "date": "2026-12-14",
+        "id": "ashby:6ab9c5a1-cfee-442d-b9ca-dfe0117d4836",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/6ab9c5a1-cfee-442d-b9ca-dfe0117d4836",
+        "location": "Cosmic HQ"
+      },
+      {
+        "title": "Forward Deployed Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:c7112880-fa0c-4386-8c01-6eac0b31bc65",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/c7112880-fa0c-4386-8c01-6eac0b31bc65",
+        "location": "Cosmic HQ"
+      },
+      {
+        "title": "Robot Deployment Technician",
+        "date": "2026-12-14",
+        "id": "ashby:0ad1d68d-8d44-4539-b85e-6f17e228e642",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/0ad1d68d-8d44-4539-b85e-6f17e228e642",
+        "location": "United States"
+      },
+      {
+        "title": "Senior Software Engineer - Calibration, Localization & Mapping",
+        "date": "2026-12-14",
+        "id": "ashby:323bba28-86f0-43a2-b757-321b7e5ccab4",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/323bba28-86f0-43a2-b757-321b7e5ccab4",
+        "location": "Cosmic HQ"
+      },
+      {
+        "title": "Robotics Software Engineer - Core/System",
+        "date": "2026-12-14",
+        "id": "ashby:f3fd6f58-3ded-4858-b881-c16f0b14ab60",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/f3fd6f58-3ded-4858-b881-c16f0b14ab60",
+        "location": "Cosmic HQ"
+      },
+      {
+        "title": "Robotics Technician - Manufacturing",
+        "date": "2026-12-14",
+        "id": "ashby:30856071-4f5e-428a-a67a-29bc7537a28c",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/30856071-4f5e-428a-a67a-29bc7537a28c",
+        "location": "Cosmic HQ"
+      },
+      {
+        "title": "Sr. Mechanical Engineering Technician",
+        "date": "2026-12-14",
+        "id": "ashby:a68e18b6-077d-4be8-baec-a072ab34ac79",
+        "url": "https://jobs.ashbyhq.com/cosmic-robotics/a68e18b6-077d-4be8-baec-a072ab34ac79",
+        "location": "Cosmic HQ"
+      }
+    ],
+    "Flow Engineering": [
+      {
+        "title": "Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:78a32a94-f09b-4005-91cd-21f7d0f517cf",
+        "url": "https://jobs.ashbyhq.com/flowengineering/78a32a94-f09b-4005-91cd-21f7d0f517cf",
+        "location": "London"
+      },
+      {
+        "title": "General Application",
+        "date": "2026-12-14",
+        "id": "ashby:a32abffc-0611-4d92-ae9b-da99ea3fed43",
+        "url": "https://jobs.ashbyhq.com/flowengineering/a32abffc-0611-4d92-ae9b-da99ea3fed43",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Forward Deployed Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:ed05415f-c172-4851-9392-1d97e0fd2968",
+        "url": "https://jobs.ashbyhq.com/flowengineering/ed05415f-c172-4851-9392-1d97e0fd2968",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:f1cb1247-bbd8-49b2-b380-57f195022c7b",
+        "url": "https://jobs.ashbyhq.com/flowengineering/f1cb1247-bbd8-49b2-b380-57f195022c7b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Executive Assistant",
+        "date": "2026-12-14",
+        "id": "ashby:f3f309aa-13d1-4ab0-9e00-92304c9c041b",
+        "url": "https://jobs.ashbyhq.com/flowengineering/f3f309aa-13d1-4ab0-9e00-92304c9c041b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:790f1dfd-d408-49ff-9a65-0e5b73414263",
+        "url": "https://jobs.ashbyhq.com/flowengineering/790f1dfd-d408-49ff-9a65-0e5b73414263",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer, Infrastructure",
+        "date": "2026-12-14",
+        "id": "ashby:0fc59da9-d62e-48d6-9f4e-4b334aee2fdd",
+        "url": "https://jobs.ashbyhq.com/flowengineering/0fc59da9-d62e-48d6-9f4e-4b334aee2fdd",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Field Account Executive, Enterprise",
+        "date": "2026-12-14",
+        "id": "ashby:3cbb75b8-abec-4eac-adc1-229c6481af19",
+        "url": "https://jobs.ashbyhq.com/flowengineering/3cbb75b8-abec-4eac-adc1-229c6481af19",
+        "location": "Austin"
+      },
+      {
+        "title": "Field Account Executive, Enterprise",
+        "date": "2026-12-14",
+        "id": "ashby:078bcb9d-5a8c-4838-af33-10889955d77e",
+        "url": "https://jobs.ashbyhq.com/flowengineering/078bcb9d-5a8c-4838-af33-10889955d77e",
+        "location": "Los Angeles"
+      },
+      {
+        "title": "Field Account Executive, Mid-Market",
+        "date": "2026-12-14",
+        "id": "ashby:4e9d238e-f2b8-4c14-ad96-139ab7bf655e",
+        "url": "https://jobs.ashbyhq.com/flowengineering/4e9d238e-f2b8-4c14-ad96-139ab7bf655e",
+        "location": "Austin"
+      },
+      {
+        "title": "Field Account Executive, Mid-Market",
+        "date": "2026-12-14",
+        "id": "ashby:4fa28e79-c49b-4eff-bde1-c6cd4a10473f",
+        "url": "https://jobs.ashbyhq.com/flowengineering/4fa28e79-c49b-4eff-bde1-c6cd4a10473f",
+        "location": "Los Angeles"
+      },
+      {
+        "title": "Solutions Architect",
+        "date": "2026-12-14",
+        "id": "ashby:d6d06674-e195-4a3b-a534-5787f8fb0d92",
+        "url": "https://jobs.ashbyhq.com/flowengineering/d6d06674-e195-4a3b-a534-5787f8fb0d92",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Senior Software Engineer - Integrations",
+        "date": "2026-12-14",
+        "id": "ashby:2a1f8b15-f4b7-46f1-ae3e-d9c939f2a302",
+        "url": "https://jobs.ashbyhq.com/flowengineering/2a1f8b15-f4b7-46f1-ae3e-d9c939f2a302",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Tech Lead Manager",
+        "date": "2026-12-14",
+        "id": "ashby:f37e7006-5e7d-4589-8006-c8d0215ee296",
+        "url": "https://jobs.ashbyhq.com/flowengineering/f37e7006-5e7d-4589-8006-c8d0215ee296",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer - Security",
+        "date": "2026-12-14",
+        "id": "ashby:82775bfe-e3e8-495d-9799-226e04d729d7",
+        "url": "https://jobs.ashbyhq.com/flowengineering/82775bfe-e3e8-495d-9799-226e04d729d7",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Account Executive - Enterprise",
+        "date": "2026-12-14",
+        "id": "ashby:649a17b9-b7ac-4656-b6f2-8b8b9a222123",
+        "url": "https://jobs.ashbyhq.com/flowengineering/649a17b9-b7ac-4656-b6f2-8b8b9a222123",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Account Executive, Mid-Market",
+        "date": "2026-12-14",
+        "id": "ashby:1868c3cb-46a3-4dfb-8672-25500fbd2f0f",
+        "url": "https://jobs.ashbyhq.com/flowengineering/1868c3cb-46a3-4dfb-8672-25500fbd2f0f",
+        "location": "London"
+      },
+      {
+        "title": "Account Executive, Mid-Market",
+        "date": "2026-12-14",
+        "id": "ashby:cd5265d9-0dd8-4f14-a480-f40d958705fb",
+        "url": "https://jobs.ashbyhq.com/flowengineering/cd5265d9-0dd8-4f14-a480-f40d958705fb",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Head of Solutions Engineering",
+        "date": "2026-12-14",
+        "id": "ashby:4897922b-962d-4d68-9be9-a0b98c27810a",
+        "url": "https://jobs.ashbyhq.com/flowengineering/4897922b-962d-4d68-9be9-a0b98c27810a",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Solutions Architect",
+        "date": "2026-12-14",
+        "id": "ashby:2abc88d1-3a66-41ce-adb0-943a0b679ecd",
+        "url": "https://jobs.ashbyhq.com/flowengineering/2abc88d1-3a66-41ce-adb0-943a0b679ecd",
+        "location": "London"
+      },
+      {
+        "title": "Senior/Staff Software Engineer - Product",
+        "date": "2026-12-14",
+        "id": "ashby:29938919-b83e-408f-bb2a-878711c4e5b1",
+        "url": "https://jobs.ashbyhq.com/flowengineering/29938919-b83e-408f-bb2a-878711c4e5b1",
+        "location": "London"
+      },
+      {
+        "title": "Solutions Architect",
+        "date": "2026-12-14",
+        "id": "ashby:dc3891be-d3a1-4a74-b997-15c4de87ae58",
+        "url": "https://jobs.ashbyhq.com/flowengineering/dc3891be-d3a1-4a74-b997-15c4de87ae58",
+        "location": "Austin"
+      },
+      {
+        "title": "Solutions Architect",
+        "date": "2026-12-14",
+        "id": "ashby:ae0cd10d-81d3-43e1-8c3c-0e0069f87f40",
+        "url": "https://jobs.ashbyhq.com/flowengineering/ae0cd10d-81d3-43e1-8c3c-0e0069f87f40",
+        "location": "Los Angeles"
+      },
+      {
+        "title": "Solutions Architect",
+        "date": "2026-12-14",
+        "id": "ashby:21f68eda-e1fb-4bb8-b259-11eb97b2f800",
+        "url": "https://jobs.ashbyhq.com/flowengineering/21f68eda-e1fb-4bb8-b259-11eb97b2f800",
+        "location": "Washington DC"
+      },
+      {
+        "title": "Head of Forward Deployed Engineering",
+        "date": "2026-12-14",
+        "id": "ashby:b77281cd-bfd0-4885-82eb-8ed0cc75a0fa",
+        "url": "https://jobs.ashbyhq.com/flowengineering/b77281cd-bfd0-4885-82eb-8ed0cc75a0fa",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Product Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:0c0b72e5-2ede-40af-9f49-1831b20cf8ae",
+        "url": "https://jobs.ashbyhq.com/flowengineering/0c0b72e5-2ede-40af-9f49-1831b20cf8ae",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Customer Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:ca874909-df87-486a-a835-478a380b34ee",
+        "url": "https://jobs.ashbyhq.com/flowengineering/ca874909-df87-486a-a835-478a380b34ee",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Forward Deployed Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:8d03c5ce-94c1-4d85-81a9-bdc23d9050fc",
+        "url": "https://jobs.ashbyhq.com/flowengineering/8d03c5ce-94c1-4d85-81a9-bdc23d9050fc",
+        "location": "London"
+      },
+      {
+        "title": "Sales Director",
+        "date": "2026-12-14",
+        "id": "ashby:6b8ef7f1-f465-4b61-991f-31eda6e9e5d1",
+        "url": "https://jobs.ashbyhq.com/flowengineering/6b8ef7f1-f465-4b61-991f-31eda6e9e5d1",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Sales Director - Field Sales",
+        "date": "2026-12-14",
+        "id": "ashby:51b3a34e-9915-450b-aca2-8b1c47a91119",
+        "url": "https://jobs.ashbyhq.com/flowengineering/51b3a34e-9915-450b-aca2-8b1c47a91119",
+        "location": "Los Angeles"
+      },
+      {
+        "title": "Sales Director - Field Sales",
+        "date": "2026-12-14",
+        "id": "ashby:8befcfc9-b73d-4840-8ed9-3680b447a007",
+        "url": "https://jobs.ashbyhq.com/flowengineering/8befcfc9-b73d-4840-8ed9-3680b447a007",
+        "location": "Austin"
+      },
+      {
+        "title": "Tech Lead Manager",
+        "date": "2026-12-14",
+        "id": "ashby:4585b7ba-849c-4358-b97e-327f3a430d77",
+        "url": "https://jobs.ashbyhq.com/flowengineering/4585b7ba-849c-4358-b97e-327f3a430d77",
+        "location": "London"
+      },
+      {
+        "title": "Senior/Staff Software Engineer - AI",
+        "date": "2026-12-14",
+        "id": "ashby:6abab6f6-7ef2-4624-9bf2-75969a706489",
+        "url": "https://jobs.ashbyhq.com/flowengineering/6abab6f6-7ef2-4624-9bf2-75969a706489",
+        "location": "London"
+      },
+      {
+        "title": "Field Account Executive, Enterprise",
+        "date": "2026-12-14",
+        "id": "ashby:7a2aeec7-3b7c-436d-a7c5-177be93e60be",
+        "url": "https://jobs.ashbyhq.com/flowengineering/7a2aeec7-3b7c-436d-a7c5-177be93e60be",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Field Account Executive, Mid-Market",
+        "date": "2026-12-14",
+        "id": "ashby:7be3eccb-ba9d-4835-a123-985d84c8f2e2",
+        "url": "https://jobs.ashbyhq.com/flowengineering/7be3eccb-ba9d-4835-a123-985d84c8f2e2",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer - Security",
+        "date": "2026-12-14",
+        "id": "ashby:6f536b3a-f232-4067-b3e2-f4fe19842fd5",
+        "url": "https://jobs.ashbyhq.com/flowengineering/6f536b3a-f232-4067-b3e2-f4fe19842fd5",
+        "location": "London"
+      },
+      {
+        "title": "Head of Customer Engineering",
+        "date": "2026-12-14",
+        "id": "ashby:3376cbb8-e803-4055-8164-ad96836c223c",
+        "url": "https://jobs.ashbyhq.com/flowengineering/3376cbb8-e803-4055-8164-ad96836c223c",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Marketing Generalist",
+        "date": "2026-12-14",
+        "id": "ashby:577d4626-e54f-4052-adca-cbe1b8e83c3c",
+        "url": "https://jobs.ashbyhq.com/flowengineering/577d4626-e54f-4052-adca-cbe1b8e83c3c",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Design Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:4aad0bc3-e4ff-4571-92a7-db62cd4164a4",
+        "url": "https://jobs.ashbyhq.com/flowengineering/4aad0bc3-e4ff-4571-92a7-db62cd4164a4",
+        "location": "San Francisco"
+      }
+    ],
+    "JITX": [
+      {
+        "title": "Pre-Sales Engineer",
+        "date": "2026-12-14",
+        "id": "lever:cf656133-3a62-461e-93b1-9b6d9a8636c9",
+        "url": "https://jobs.lever.co/jitxinc/cf656133-3a62-461e-93b1-9b6d9a8636c9",
+        "location": "Berkeley, Ca (Hybrid)"
+      },
+      {
+        "title": "Principal Full Stack Software Engineer",
+        "date": "2026-12-14",
+        "id": "lever:58b4ceee-01c2-4397-80d7-48560d763d73",
+        "url": "https://jobs.lever.co/jitxinc/58b4ceee-01c2-4397-80d7-48560d763d73",
+        "location": "Remote, or Bay Area (Hybrid)"
+      },
+      {
+        "title": "Senior Software Engineer",
+        "date": "2026-12-14",
+        "id": "lever:0a97f3ef-57ee-4ce0-a218-579eb36a25f3",
+        "url": "https://jobs.lever.co/jitxinc/0a97f3ef-57ee-4ce0-a218-579eb36a25f3",
+        "location": "Berkeley, Ca (Hybrid)"
+      }
+    ],
+    "Maxinsights": [
+      {
+        "title": "\u2b50\ufe0f Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
+        "date": "2026-12-14",
+        "id": "ashby:5c921b00-e1eb-47d1-8a1b-ca50e5ac926d",
+        "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Machine Learning Engineer (Video Foundation Models & Agentic AI)",
+        "date": "2026-12-14",
+        "id": "ashby:631ee3d8-07ca-455d-b6a2-dee4d3d33a72",
+        "url": "https://jobs.ashbyhq.com/maxinsights/631ee3d8-07ca-455d-b6a2-dee4d3d33a72",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Forward Deployed Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:18dcb270-3f1a-4f81-a4fc-554f9526d3ea",
+        "url": "https://jobs.ashbyhq.com/maxinsights/18dcb270-3f1a-4f81-a4fc-554f9526d3ea",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "HR Associate (Contract)",
+        "date": "2026-12-14",
+        "id": "ashby:38aaedcc-3bac-4b8a-af0d-54f51859ba19",
+        "url": "https://jobs.ashbyhq.com/maxinsights/38aaedcc-3bac-4b8a-af0d-54f51859ba19",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Embodied AI / VLA Research Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+        "url": "https://jobs.ashbyhq.com/maxinsights/79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Applied Scientist / Research Engineer -Data Quality & Evaluation",
+        "date": "2026-12-14",
+        "id": "ashby:3eaff7b3-f95f-4e3a-a7be-8ef0e06cedda",
+        "url": "https://jobs.ashbyhq.com/maxinsights/3eaff7b3-f95f-4e3a-a7be-8ef0e06cedda",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Robotics Research Engineer / Scientist - Robot Learning",
+        "date": "2026-12-14",
+        "id": "ashby:8c8ef041-42c1-4ec1-9402-15f657e63c3a",
+        "url": "https://jobs.ashbyhq.com/maxinsights/8c8ef041-42c1-4ec1-9402-15f657e63c3a",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Systems Software & Middleware Engineer (C++)",
+        "date": "2026-12-14",
+        "id": "ashby:a412efbf-b13c-4cf3-9dff-c32c74ecc850",
+        "url": "https://jobs.ashbyhq.com/maxinsights/a412efbf-b13c-4cf3-9dff-c32c74ecc850",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Data Collection Operator",
+        "date": "2026-12-14",
+        "id": "ashby:ad3525be-df56-444f-9485-a20b25f392bc",
+        "url": "https://jobs.ashbyhq.com/maxinsights/ad3525be-df56-444f-9485-a20b25f392bc",
+        "location": "Santa Clara",
+        "early": "Current students and recent graduates are encouraged to apply."
+      },
+      {
+        "title": "Embodied AI Simulation Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:577d6de0-faf3-4fd0-8f09-a1d77b65c3d5",
+        "url": "https://jobs.ashbyhq.com/maxinsights/577d6de0-faf3-4fd0-8f09-a1d77b65c3d5",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Data Operations Site Lead",
+        "date": "2026-12-14",
+        "id": "ashby:921106a8-ab0c-4a67-8537-fae38ce1f276",
+        "url": "https://jobs.ashbyhq.com/maxinsights/921106a8-ab0c-4a67-8537-fae38ce1f276",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Member of Technical Staff (Infrastructure)",
+        "date": "2026-12-14",
+        "id": "ashby:ae01e20b-353b-4580-bf37-fe0f24cdec55",
+        "url": "https://jobs.ashbyhq.com/maxinsights/ae01e20b-353b-4580-bf37-fe0f24cdec55",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Real2Sim Algorithm Engineer (3D Reconstruction & Rendering)",
+        "date": "2026-12-14",
+        "id": "ashby:65ecba27-753b-48e1-8df5-cb4ae1c60bf0",
+        "url": "https://jobs.ashbyhq.com/maxinsights/65ecba27-753b-48e1-8df5-cb4ae1c60bf0",
+        "location": "Santa Clara"
+      }
+    ],
+    "Lyte": [
+      {
+        "title": "Director / VP, Mechanical Engineering & Product Design",
+        "date": "2026-12-14",
+        "id": "rippling:541961bf-5586-41aa-991e-817a30af8c53",
+        "url": "https://ats.rippling.com/lyte/jobs/541961bf-5586-41aa-991e-817a30af8c53",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Systems Algorithm Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:88a68c40-8049-42dd-8858-291bd62bc73f",
+        "url": "https://ats.rippling.com/lyte/jobs/88a68c40-8049-42dd-8858-291bd62bc73f",
+        "location": "Bucharest, Romania +2"
+      },
+      {
+        "title": "Executive Assistant",
+        "date": "2026-12-14",
+        "id": "rippling:1c4d6571-87b9-4a6b-8fa4-0f3707306395",
+        "url": "https://ats.rippling.com/lyte/jobs/1c4d6571-87b9-4a6b-8fa4-0f3707306395",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Marketing Lead & Content Strategist (Robotics & Physical AI)",
+        "date": "2026-12-14",
+        "id": "rippling:d3683fe3-d410-4910-9383-10cd8037aa1f",
+        "url": "https://ats.rippling.com/lyte/jobs/d3683fe3-d410-4910-9383-10cd8037aa1f",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Assembly and Packaging Process Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:5ca26c7e-e611-47f1-a850-84b256bd4720",
+        "url": "https://ats.rippling.com/lyte/jobs/5ca26c7e-e611-47f1-a850-84b256bd4720",
+        "location": "Taiwan"
+      },
+      {
+        "title": "Buyer & Sourcing Specialist",
+        "date": "2026-12-14",
+        "id": "rippling:868e19d0-4234-4cf0-87f0-e4f5f21d1cfa",
+        "url": "https://ats.rippling.com/lyte/jobs/868e19d0-4234-4cf0-87f0-e4f5f21d1cfa",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Operations Engineer \u2013 III-V Photonics Manufacturing",
+        "date": "2026-12-14",
+        "id": "rippling:dcc56299-af85-4622-9416-341d5131adf4",
+        "url": "https://ats.rippling.com/lyte/jobs/dcc56299-af85-4622-9416-341d5131adf4",
+        "location": "Taiwan"
+      },
+      {
+        "title": "Optical Components Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:0ad11834-ffff-4344-8a97-9bdfca7dd7c8",
+        "url": "https://ats.rippling.com/lyte/jobs/0ad11834-ffff-4344-8a97-9bdfca7dd7c8",
+        "location": "Sunnyvale, CA +1"
+      },
+      {
+        "title": "Packaging and Assembly lead",
+        "date": "2026-12-14",
+        "id": "rippling:29ad1382-434b-489f-a0a1-29ea9e92ae35",
+        "url": "https://ats.rippling.com/lyte/jobs/29ad1382-434b-489f-a0a1-29ea9e92ae35",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Optical Test Development Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:59fa2daf-674e-4a2b-9994-4e5f06f83f33",
+        "url": "https://ats.rippling.com/lyte/jobs/59fa2daf-674e-4a2b-9994-4e5f06f83f33",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Package Substrate Design Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:4a77b4dc-fbf1-4c64-9d75-d0550fb5753b",
+        "url": "https://ats.rippling.com/lyte/jobs/4a77b4dc-fbf1-4c64-9d75-d0550fb5753b",
+        "location": "Taiwan"
+      },
+      {
+        "title": "Technical Program Engineer/Manager",
+        "date": "2026-12-14",
+        "id": "rippling:53be4688-e074-45bf-a4a9-b2edb13fde29",
+        "url": "https://ats.rippling.com/lyte/jobs/53be4688-e074-45bf-a4a9-b2edb13fde29",
+        "location": "Vietnam - Northern Region"
+      },
+      {
+        "title": "Test Systems Design Engineer \u2013 Optical Subsystem IQC/OQC & Automation",
+        "date": "2026-12-14",
+        "id": "rippling:e5f394c3-82f5-435e-bcdd-2f147896a2dd",
+        "url": "https://ats.rippling.com/lyte/jobs/e5f394c3-82f5-435e-bcdd-2f147896a2dd",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Test and Reliability Leader",
+        "date": "2026-12-14",
+        "id": "rippling:b04a253b-7a11-4baf-a6af-66d2a930b305",
+        "url": "https://ats.rippling.com/lyte/jobs/b04a253b-7a11-4baf-a6af-66d2a930b305",
+        "location": "Sunnyvale, CA +1"
+      },
+      {
+        "title": "Wafer Level Test Engineer/Lead",
+        "date": "2026-12-14",
+        "id": "rippling:a6377c71-6565-435a-ab72-d7be944b5d0e",
+        "url": "https://ats.rippling.com/lyte/jobs/a6377c71-6565-435a-ab72-d7be944b5d0e",
+        "location": "Taiwan"
+      },
+      {
+        "title": "Robotics Engineer (Algorithms & Software)",
+        "date": "2026-12-14",
+        "id": "rippling:6d781383-02f4-47e5-bcf8-6d398590d476",
+        "url": "https://ats.rippling.com/lyte/jobs/6d781383-02f4-47e5-bcf8-6d398590d476",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Camera & Vision Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:9e1d8431-bb70-458f-acc5-ba7ccde24cc9",
+        "url": "https://ats.rippling.com/lyte/jobs/9e1d8431-bb70-458f-acc5-ba7ccde24cc9",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Field Applications Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:b3371b40-9cc9-4847-a7f3-64fa821c20c2",
+        "url": "https://ats.rippling.com/lyte/jobs/b3371b40-9cc9-4847-a7f3-64fa821c20c2",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Laser Tech lead Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:29204262-6870-46d7-ae75-3053f277f9d7",
+        "url": "https://ats.rippling.com/lyte/jobs/29204262-6870-46d7-ae75-3053f277f9d7",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Packaging Design and SI/PI Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:549037a8-c086-41df-816d-f1aedc023c35",
+        "url": "https://ats.rippling.com/lyte/jobs/549037a8-c086-41df-816d-f1aedc023c35",
+        "location": "Bucharest, Romania +2"
+      },
+      {
+        "title": "Photonics IC Engineer - Tech Lead",
+        "date": "2026-12-14",
+        "id": "rippling:26a88cee-3b04-4af4-89c1-82ddd8c88fc7",
+        "url": "https://ats.rippling.com/lyte/jobs/26a88cee-3b04-4af4-89c1-82ddd8c88fc7",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Photonics Validation Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:0b6237e8-22e0-4a3e-b75e-5cce4ff1414d",
+        "url": "https://ats.rippling.com/lyte/jobs/0b6237e8-22e0-4a3e-b75e-5cce4ff1414d",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Algorithms Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:41d433b3-408b-4194-bcbb-0aa8ff1cf428",
+        "url": "https://ats.rippling.com/lyte/jobs/41d433b3-408b-4194-bcbb-0aa8ff1cf428",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Design Verification Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:8291a668-6403-4ed0-bcde-b510b04db915",
+        "url": "https://ats.rippling.com/lyte/jobs/8291a668-6403-4ed0-bcde-b510b04db915",
+        "location": "Bucharest, Romania"
+      },
+      {
+        "title": "Senior Logic Design Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:1827a89d-641c-426d-841a-ff8f7c26ab22",
+        "url": "https://ats.rippling.com/lyte/jobs/1827a89d-641c-426d-841a-ff8f7c26ab22",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior PHY-Algo Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:fa5741e2-117c-4241-a2ef-e2ca71cd3397",
+        "url": "https://ats.rippling.com/lyte/jobs/fa5741e2-117c-4241-a2ef-e2ca71cd3397",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "Senior SoC Architect",
+        "date": "2026-12-14",
+        "id": "rippling:a4e054e9-3b04-42a6-a7a1-e91002ce6739",
+        "url": "https://ats.rippling.com/lyte/jobs/a4e054e9-3b04-42a6-a7a1-e91002ce6739",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Silicon Validation Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:a515a001-1b7c-4988-bfa3-2913ecef5be0",
+        "url": "https://ats.rippling.com/lyte/jobs/a515a001-1b7c-4988-bfa3-2913ecef5be0",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Embedded Software Tools Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:4718bf07-6ad1-4ca5-8a07-74386184f862",
+        "url": "https://ats.rippling.com/lyte/jobs/4718bf07-6ad1-4ca5-8a07-74386184f862",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Australian Opportunities & Internships",
+        "date": "2026-12-14",
+        "id": "rippling:e89bae13-e888-4c9b-8904-4cd7c9978990",
+        "url": "https://ats.rippling.com/lyte/jobs/e89bae13-e888-4c9b-8904-4cd7c9978990",
+        "location": "Australia"
+      },
+      {
+        "title": "Functional Safety (FuSa) Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:2193247e-a606-401b-8027-27411271a416",
+        "url": "https://ats.rippling.com/lyte/jobs/2193247e-a606-401b-8027-27411271a416",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Software Engineering",
+        "date": "2026-12-14",
+        "id": "rippling:13e9e743-b6bd-4e76-a4ce-27d4dc61c73e",
+        "url": "https://ats.rippling.com/lyte/jobs/13e9e743-b6bd-4e76-a4ce-27d4dc61c73e",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Lead Functional Safety Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:1f006941-b307-477f-83f7-74909b1bac07",
+        "url": "https://ats.rippling.com/lyte/jobs/1f006941-b307-477f-83f7-74909b1bac07",
+        "location": "Remote (Sunnyvale, California, US) +1"
+      },
+      {
+        "title": "Optical System Integration Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:6136b8d2-90a9-449e-94b2-716f30cf8e3a",
+        "url": "https://ats.rippling.com/lyte/jobs/6136b8d2-90a9-449e-94b2-716f30cf8e3a",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Platform SW Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:d2a2220a-1914-4b76-afe5-c5d2a31129c5",
+        "url": "https://ats.rippling.com/lyte/jobs/d2a2220a-1914-4b76-afe5-c5d2a31129c5",
+        "location": "Bucharest, Romania"
+      },
+      {
+        "title": "RTOS SW Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:157161a4-6d12-4d80-a8ff-f7c9fcd16a7b",
+        "url": "https://ats.rippling.com/lyte/jobs/157161a4-6d12-4d80-a8ff-f7c9fcd16a7b",
+        "location": "Bucharest, Romania"
+      },
+      {
+        "title": "SDK SW Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:8fe7d438-16ba-4c8d-86e8-36f47dc8d35c",
+        "url": "https://ats.rippling.com/lyte/jobs/8fe7d438-16ba-4c8d-86e8-36f47dc8d35c",
+        "location": "Bucharest, Romania"
+      },
+      {
+        "title": "Senior Electrical Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:dae4133c-726e-47f6-a86b-18099eb5068f",
+        "url": "https://ats.rippling.com/lyte/jobs/dae4133c-726e-47f6-a86b-18099eb5068f",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "Senior Mechanical Design Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:9117ad00-6b38-4b00-b500-10a96eca47fb",
+        "url": "https://ats.rippling.com/lyte/jobs/9117ad00-6b38-4b00-b500-10a96eca47fb",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Optical Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:4e821bbf-b041-46bb-a88b-db0395b05239",
+        "url": "https://ats.rippling.com/lyte/jobs/4e821bbf-b041-46bb-a88b-db0395b05239",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "Senior Photonics Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:031a2d11-e0a2-4a9f-ad9f-fad60d3e3ed7",
+        "url": "https://ats.rippling.com/lyte/jobs/031a2d11-e0a2-4a9f-ad9f-fad60d3e3ed7",
+        "location": "Remote (California, US)"
+      },
+      {
+        "title": "Senior Photonics Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:47a2423d-a850-4419-a6d1-73a2cc74f4e2",
+        "url": "https://ats.rippling.com/lyte/jobs/47a2423d-a850-4419-a6d1-73a2cc74f4e2",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Signal/Power Integrity Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:32596885-cc64-4a89-b0a1-325a7063ee3d",
+        "url": "https://ats.rippling.com/lyte/jobs/32596885-cc64-4a89-b0a1-325a7063ee3d",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "Silicon Validation & Bring up Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:3cf2919d-19b4-4b2c-88d1-aae6b9606d3e",
+        "url": "https://ats.rippling.com/lyte/jobs/3cf2919d-19b4-4b2c-88d1-aae6b9606d3e",
+        "location": "Bucharest, Romania +1"
+      },
+      {
+        "title": "Software Engineer \u2013 Physical AI Platform Integration",
+        "date": "2026-12-14",
+        "id": "rippling:77c2e01b-4e63-4759-a769-7ac35b9d06b5",
+        "url": "https://ats.rippling.com/lyte/jobs/77c2e01b-4e63-4759-a769-7ac35b9d06b5",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Software Engineer \u2013 Platform & Tools team",
+        "date": "2026-12-14",
+        "id": "rippling:3ce2a7a5-7d10-4576-9886-be81a7cbe8bd",
+        "url": "https://ats.rippling.com/lyte/jobs/3ce2a7a5-7d10-4576-9886-be81a7cbe8bd",
+        "location": "Bucharest, Romania"
+      },
+      {
+        "title": "System & HW Validation Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:c0c572ab-f163-4ddf-b22b-3e167f2a97c5",
+        "url": "https://ats.rippling.com/lyte/jobs/c0c572ab-f163-4ddf-b22b-3e167f2a97c5",
+        "location": "Bucharest, Romania"
+      },
+      {
+        "title": "System Validation Engineer \u2013 PCB & Electro-Optics",
+        "date": "2026-12-14",
+        "id": "rippling:0c1e92bb-bc78-4d84-bcef-ce983ed6a1d9",
+        "url": "https://ats.rippling.com/lyte/jobs/0c1e92bb-bc78-4d84-bcef-ce983ed6a1d9",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Systems Engineer - Module Integration",
+        "date": "2026-12-14",
+        "id": "rippling:7c6ba5fa-48dc-446a-990b-878c694e996e",
+        "url": "https://ats.rippling.com/lyte/jobs/7c6ba5fa-48dc-446a-990b-878c694e996e",
+        "location": "Sunnyvale, CA"
+      }
+    ],
+    "Corvus Robotics": [
+      {
+        "title": "Business Development Representative",
+        "date": "2026-12-14",
+        "id": "greenhouse:4533457009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4533457009",
+        "location": "US Remote"
+      },
+      {
+        "title": "Business Operations Associate / Coordinator",
+        "date": "2026-12-14",
+        "id": "greenhouse:4529125009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4529125009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Customer Success Manager",
+        "date": "2026-12-14",
+        "id": "greenhouse:4529823009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4529823009",
+        "location": "US Remote"
+      },
+      {
+        "title": "Deployment Program Manager",
+        "date": "2026-12-14",
+        "id": "greenhouse:4522883009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4522883009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Enterprise Account Executive",
+        "date": "2026-12-14",
+        "id": "greenhouse:4533476009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4533476009",
+        "location": "US Remote"
+      },
+      {
+        "title": "Field Technician",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523137009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523137009",
+        "location": "US Remote",
+        "early": "This is an entry-level opportunity for someone who enjoys working with technology, traveling, and solving practical problems."
+      },
+      {
+        "title": "Manufacturing Technician",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523146009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523146009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Operations & Logistics Coordinator",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523147009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523147009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Product Implementation Engineer",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523138009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523138009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Quality & Integration Engineer",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523142009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523142009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Senior Autonomy Engineer",
+        "date": "2026-12-14",
+        "id": "greenhouse:4545950009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4545950009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Senior Software Engineer",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523133009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523133009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Sr. Computer Vision / Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523139009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523139009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Supply Chain Manager",
+        "date": "2026-12-14",
+        "id": "greenhouse:4523201009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4523201009",
+        "location": "Mountain View, CA"
+      }
+    ],
+    "Terranova": [
+      {
+        "title": "Mechanical Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:3440efe0-08af-4932-b239-5128cc3956b1",
+        "url": "https://jobs.ashbyhq.com/Terranova/3440efe0-08af-4932-b239-5128cc3956b1",
+        "location": "Berkeley"
+      },
+      {
+        "title": "Embedded Systems Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:63800973-e893-4a0c-8968-74ced42ffe68",
+        "url": "https://jobs.ashbyhq.com/Terranova/63800973-e893-4a0c-8968-74ced42ffe68",
+        "location": "Berkeley"
+      },
+      {
+        "title": "Back End Data Infrastructure Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:ab65c694-e140-4efe-b7f7-abca43e48ba7",
+        "url": "https://jobs.ashbyhq.com/Terranova/ab65c694-e140-4efe-b7f7-abca43e48ba7",
+        "location": "Berkeley"
+      },
+      {
+        "title": "General Application",
+        "date": "2026-12-14",
+        "id": "ashby:20073074-c3b2-45f0-b264-9252b1cbff80",
+        "url": "https://jobs.ashbyhq.com/Terranova/20073074-c3b2-45f0-b264-9252b1cbff80",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical/Test Engineering Intern",
+        "date": "2026-12-14",
+        "id": "ashby:7ba048ea-818d-46b5-8ff8-3ce58d39bcc6",
+        "url": "https://jobs.ashbyhq.com/Terranova/7ba048ea-818d-46b5-8ff8-3ce58d39bcc6",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f Embedded Systems Intern",
+        "date": "2026-12-14",
+        "id": "ashby:8fdce1f7-a1df-4e64-8f10-c78771a399da",
+        "url": "https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f Controls/Robotics Intern",
+        "date": "2026-12-14",
+        "id": "ashby:58b4f28b-80eb-449a-ad41-63469edb8c6d",
+        "url": "https://jobs.ashbyhq.com/Terranova/58b4f28b-80eb-449a-ad41-63469edb8c6d",
+        "location": "Berkeley"
+      },
+      {
+        "title": "VP of Ops",
+        "date": "2026-12-14",
+        "id": "ashby:06aba993-8576-4ed9-be30-173e7502765a",
+        "url": "https://jobs.ashbyhq.com/Terranova/06aba993-8576-4ed9-be30-173e7502765a",
+        "location": "Berkeley"
+      },
+      {
+        "title": "Field Equipment Operator",
+        "date": "2026-12-14",
+        "id": "ashby:bed9b2a7-1b58-4810-a787-4281570f9bf5",
+        "url": "https://jobs.ashbyhq.com/Terranova/bed9b2a7-1b58-4810-a787-4281570f9bf5",
+        "location": "Berkeley"
+      },
+      {
+        "title": "Class A CDL Driver / Heavy Equipment Operator",
+        "date": "2026-12-14",
+        "id": "ashby:4f0e795a-d1d1-4b74-bd1b-568c223dc9c0",
+        "url": "https://jobs.ashbyhq.com/Terranova/4f0e795a-d1d1-4b74-bd1b-568c223dc9c0",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f AI Intern \u2014 Part-Time, Temporary (In Person)",
+        "date": "2026-12-14",
+        "id": "ashby:b6ce03c4-07b6-45e1-94e9-24b3ec17d942",
+        "url": "https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f Embedded Systems Intern \u2013 Summer 2027",
+        "date": "2026-12-14",
+        "id": "ashby:8d28627e-0828-4acc-833d-cf53c4cce31f",
+        "url": "https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical/Test Engineering Intern \u2013 Summer 2027",
+        "date": "2026-12-14",
+        "id": "ashby:9839405f-c1f8-4a98-8801-0ec5bf603ccf",
+        "url": "https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf",
+        "location": "Berkeley"
+      },
+      {
+        "title": "\u2b50\ufe0f Controls/Robotics Intern \u2013 Summer 2027",
+        "date": "2026-12-14",
+        "id": "ashby:f4c1bbd8-da21-43a5-918f-bd25aa841656",
+        "url": "https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656",
+        "location": "Berkeley"
+      }
+    ],
+    "Luminary Cloud": [
+      {
+        "title": "Forward Deployed Engineer - Applied AI/ML",
+        "date": "2026-12-14",
+        "id": "rippling:c2b9847d-186c-4675-a32f-1a9ef7d478b4",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/c2b9847d-186c-4675-a32f-1a9ef7d478b4",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior / Principal Forward Deployed Engineer, Applications (CFD)",
+        "date": "2026-12-14",
+        "id": "rippling:ae016a8e-fec8-4934-910d-d8d248bc45fd",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/ae016a8e-fec8-4934-910d-d8d248bc45fd",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior / Principal Solutions Engineer, Physics AI",
+        "date": "2026-12-14",
+        "id": "rippling:e6b5abb3-379f-421d-94fe-8793df08c2d5",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/e6b5abb3-379f-421d-94fe-8793df08c2d5",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior/Principal Lead Delivery Engineer \u2014 Aerospace",
+        "date": "2026-12-14",
+        "id": "rippling:c558d8a4-482e-434e-96ce-dc16b63ab303",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/c558d8a4-482e-434e-96ce-dc16b63ab303",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior/Principal Lead Delivery Engineer \u2014 Automotive",
+        "date": "2026-12-14",
+        "id": "rippling:a8cdf59f-56d1-4318-8c93-c47d3c1479f8",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/a8cdf59f-56d1-4318-8c93-c47d3c1479f8",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior/Principal Lead Delivery Engineer \u2014 Defense",
+        "date": "2026-12-14",
+        "id": "rippling:24de6a57-4e00-418b-b330-1355fd53c80a",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/24de6a57-4e00-418b-b330-1355fd53c80a",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior/Principal Lead Delivery Engineer \u2014 Industrial",
+        "date": "2026-12-14",
+        "id": "rippling:d55dbca9-11ba-4439-a034-f2fbc2701154",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/d55dbca9-11ba-4439-a034-f2fbc2701154",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior/Principal Lead Delivery Engineer \u2014 Semiconductor",
+        "date": "2026-12-14",
+        "id": "rippling:bad0fb3a-086a-48b9-bde2-b8124dfe074e",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/bad0fb3a-086a-48b9-bde2-b8124dfe074e",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Enterprise Account Executive \u2014 Automotive, Industrial & Semiconductor",
+        "date": "2026-12-14",
+        "id": "rippling:7c6e45df-fb07-4aaa-8ad3-24aac4d5746d",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/7c6e45df-fb07-4aaa-8ad3-24aac4d5746d",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Enterprise Account Executive\u2014 Aerospace & Defense",
+        "date": "2026-12-14",
+        "id": "rippling:9efc5ec5-d8cb-4131-93f7-2c42dd568880",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/9efc5ec5-d8cb-4131-93f7-2c42dd568880",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Recruiting Coordinator",
+        "date": "2026-12-14",
+        "id": "rippling:2b199f1b-0941-4afb-be2f-6adb778a91c6",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/2b199f1b-0941-4afb-be2f-6adb778a91c6",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior Technical Recruiter",
+        "date": "2026-12-14",
+        "id": "rippling:3aff3781-67e5-4e67-9f91-c58ee9d269f4",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/3aff3781-67e5-4e67-9f91-c58ee9d269f4",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Senior Product Manager",
+        "date": "2026-12-14",
+        "id": "rippling:7d7af741-a01a-4255-b18c-985e95a2e18a",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/7d7af741-a01a-4255-b18c-985e95a2e18a",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Backend Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:2d54373d-db7f-4d55-8839-aec1a9822941",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/2d54373d-db7f-4d55-8839-aec1a9822941",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "BDR Manager (Player-Coach)",
+        "date": "2026-12-14",
+        "id": "rippling:c9c21314-f989-4167-ac8b-2cb2c2cdbcbc",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/c9c21314-f989-4167-ac8b-2cb2c2cdbcbc",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Sales Development Representative - Physics AI",
+        "date": "2026-12-14",
+        "id": "rippling:2d81d0d1-296d-4134-aad9-01d0012df74c",
+        "url": "https://ats.rippling.com/luminarycloud/jobs/2d81d0d1-296d-4134-aad9-01d0012df74c",
+        "location": "San Mateo, CA"
+      }
+    ],
+    "Dexmate": [
+      {
+        "title": "Chief of Staff to the CEO",
+        "date": "2026-12-14",
+        "id": "ashby:11a09429-ea67-490e-ace4-506972360d96",
+        "url": "https://jobs.ashbyhq.com/dexmate/11a09429-ea67-490e-ace4-506972360d96",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern, PhD (AI, Robotics)",
+        "date": "2026-12-14",
+        "id": "ashby:9361af41-d1e4-4b27-be37-683685bf48dc",
+        "url": "https://jobs.ashbyhq.com/dexmate/9361af41-d1e4-4b27-be37-683685bf48dc",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Robotics Navigation Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:d94861c3-f520-45fc-a43b-a05ea9c578c3",
+        "url": "https://jobs.ashbyhq.com/dexmate/d94861c3-f520-45fc-a43b-a05ea9c578c3",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Marketing Campaign and Event Manager",
+        "date": "2026-12-14",
+        "id": "ashby:5cfa9e5c-ef1f-4333-847b-db867550222d",
+        "url": "https://jobs.ashbyhq.com/dexmate/5cfa9e5c-ef1f-4333-847b-db867550222d",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Research Scientist, Robotics & AI",
+        "date": "2026-12-14",
+        "id": "ashby:8406769c-3680-4e00-9f5a-8374b84bdef5",
+        "url": "https://jobs.ashbyhq.com/dexmate/8406769c-3680-4e00-9f5a-8374b84bdef5",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Mechanical Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:40210ea9-d37d-46a2-ab96-c609b047b82c",
+        "url": "https://jobs.ashbyhq.com/dexmate/40210ea9-d37d-46a2-ab96-c609b047b82c",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Robotics Controls Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:d0660439-787f-4902-814f-62a2d256fd9f",
+        "url": "https://jobs.ashbyhq.com/dexmate/d0660439-787f-4902-814f-62a2d256fd9f",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Robot Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:aa3a9b20-0a00-4ec2-a9de-b5062e1cde68",
+        "url": "https://jobs.ashbyhq.com/dexmate/aa3a9b20-0a00-4ec2-a9de-b5062e1cde68",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Robotics Systems Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:97dfc1a1-287f-4ef5-a7b5-93a96999c0d8",
+        "url": "https://jobs.ashbyhq.com/dexmate/97dfc1a1-287f-4ef5-a7b5-93a96999c0d8",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Account Executive",
+        "date": "2026-12-14",
+        "id": "ashby:ad569b75-6d4f-413f-944f-9a2200ffeb15",
+        "url": "https://jobs.ashbyhq.com/dexmate/ad569b75-6d4f-413f-944f-9a2200ffeb15",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior CAE Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:e0e358ce-6fcb-433b-8fe0-f67e900d8c35",
+        "url": "https://jobs.ashbyhq.com/dexmate/e0e358ce-6fcb-433b-8fe0-f67e900d8c35",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Reinforcement Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:b96cfe35-f521-4322-90e9-aeaf9aeed3a9",
+        "url": "https://jobs.ashbyhq.com/dexmate/b96cfe35-f521-4322-90e9-aeaf9aeed3a9",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Robotics Field Engineer, Physical AI",
+        "date": "2026-12-14",
+        "id": "ashby:0f4bae60-f99e-4573-a231-4beeb971a619",
+        "url": "https://jobs.ashbyhq.com/dexmate/0f4bae60-f99e-4573-a231-4beeb971a619",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Developer Advocate Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:5a0cb1d6-688c-492b-b1c5-f9e672d39d60",
+        "url": "https://jobs.ashbyhq.com/dexmate/5a0cb1d6-688c-492b-b1c5-f9e672d39d60",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Firmware Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:2714dd5d-22e9-4f8e-a8e9-651c0972254f",
+        "url": "https://jobs.ashbyhq.com/dexmate/2714dd5d-22e9-4f8e-a8e9-651c0972254f",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Product Manager, Physical AI Agents",
+        "date": "2026-12-14",
+        "id": "ashby:d82445ef-6e56-4ae3-b969-2c41a914c1b1",
+        "url": "https://jobs.ashbyhq.com/dexmate/d82445ef-6e56-4ae3-b969-2c41a914c1b1",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Electrical Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:4c45348a-24b9-4445-9230-13d44d3eaa52",
+        "url": "https://jobs.ashbyhq.com/dexmate/4c45348a-24b9-4445-9230-13d44d3eaa52",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Lab Operations Specialist",
+        "date": "2026-12-14",
+        "id": "ashby:282c792d-815a-4e2e-96ab-b034df2034a6",
+        "url": "https://jobs.ashbyhq.com/dexmate/282c792d-815a-4e2e-96ab-b034df2034a6",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "\u2b50\ufe0f Robot Learning Intern",
+        "date": "2026-12-14",
+        "id": "ashby:2ba5c98b-721d-43db-9b11-aac5aa175df4",
+        "url": "https://jobs.ashbyhq.com/dexmate/2ba5c98b-721d-43db-9b11-aac5aa175df4",
+        "location": "Singapore Office"
+      },
+      {
+        "title": "CNC Machinist",
+        "date": "2026-12-14",
+        "id": "ashby:6a879793-59ee-4bff-b7c6-8bde13ac06bb",
+        "url": "https://jobs.ashbyhq.com/dexmate/6a879793-59ee-4bff-b7c6-8bde13ac06bb",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Robotics Engineering Lead",
+        "date": "2026-12-14",
+        "id": "ashby:a33bc248-d3e5-4cec-9da5-63e35314663c",
+        "url": "https://jobs.ashbyhq.com/dexmate/a33bc248-d3e5-4cec-9da5-63e35314663c",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Solutions Engineer, Physical AI",
+        "date": "2026-12-14",
+        "id": "ashby:a5f0f85d-0d7d-47b6-8168-8395f8200491",
+        "url": "https://jobs.ashbyhq.com/dexmate/a5f0f85d-0d7d-47b6-8168-8395f8200491",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Engineering Technician, Robot Systems",
+        "date": "2026-12-14",
+        "id": "ashby:0a2cb5e2-bf57-44be-97c6-35af838f9bf7",
+        "url": "https://jobs.ashbyhq.com/dexmate/0a2cb5e2-bf57-44be-97c6-35af838f9bf7",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "People Operations & Recruiting Partner",
+        "date": "2026-12-14",
+        "id": "ashby:da59211e-2c5e-4be8-ab10-0f68c68d90e4",
+        "url": "https://jobs.ashbyhq.com/dexmate/da59211e-2c5e-4be8-ab10-0f68c68d90e4",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Embedded Systems Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:d180f4c3-d13a-4fe2-aa84-d4991ea4d0e0",
+        "url": "https://jobs.ashbyhq.com/dexmate/d180f4c3-d13a-4fe2-aa84-d4991ea4d0e0",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Software Engineer, Data & Model",
+        "date": "2026-12-14",
+        "id": "ashby:61085218-56dd-41c6-a36e-cde15d05c162",
+        "url": "https://jobs.ashbyhq.com/dexmate/61085218-56dd-41c6-a36e-cde15d05c162",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Software Quality & Release Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:8b03f42a-37da-4934-9d32-6f9650081e9b",
+        "url": "https://jobs.ashbyhq.com/dexmate/8b03f42a-37da-4934-9d32-6f9650081e9b",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Software Engineer, Fleet & Edge",
+        "date": "2026-12-14",
+        "id": "ashby:0bc6fff7-59dd-41ee-a556-2238e732d1b2",
+        "url": "https://jobs.ashbyhq.com/dexmate/0bc6fff7-59dd-41ee-a556-2238e732d1b2",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Robotics Data Collection Operator",
+        "date": "2026-12-14",
+        "id": "ashby:6e94be86-61ec-4088-99db-c920df527d4e",
+        "url": "https://jobs.ashbyhq.com/dexmate/6e94be86-61ec-4088-99db-c920df527d4e",
+        "location": "Singapore Office"
+      },
+      {
+        "title": "Electrical Test & Validation Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:5541e09b-ca1b-4710-aa58-bef193460706",
+        "url": "https://jobs.ashbyhq.com/dexmate/5541e09b-ca1b-4710-aa58-bef193460706",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Robot Validation & HIL Test Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:8d24ff24-0109-40bb-86b3-0161c913a539",
+        "url": "https://jobs.ashbyhq.com/dexmate/8d24ff24-0109-40bb-86b3-0161c913a539",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Manufacturing Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:cb7ba695-dd64-4818-b98d-92f36bdb8c71",
+        "url": "https://jobs.ashbyhq.com/dexmate/cb7ba695-dd64-4818-b98d-92f36bdb8c71",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Thermal Engineer, Robotic Actuators",
+        "date": "2026-12-14",
+        "id": "ashby:e6cb3330-bb25-4bd5-abaa-89be219b3815",
+        "url": "https://jobs.ashbyhq.com/dexmate/e6cb3330-bb25-4bd5-abaa-89be219b3815",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Embedded Motor Controls Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:09567566-2f0a-4a83-80b9-58023f74985d",
+        "url": "https://jobs.ashbyhq.com/dexmate/09567566-2f0a-4a83-80b9-58023f74985d",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Motor Drive & Power Electronics Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:229e6821-fe85-4547-89e6-272df637c23e",
+        "url": "https://jobs.ashbyhq.com/dexmate/229e6821-fe85-4547-89e6-272df637c23e",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Senior Electrical Engineer, Robot Controller Hardware",
+        "date": "2026-12-14",
+        "id": "ashby:a73e3ddd-6d76-41c2-a4be-7a7ced399ea3",
+        "url": "https://jobs.ashbyhq.com/dexmate/a73e3ddd-6d76-41c2-a4be-7a7ced399ea3",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Motor Electromagnetic Design Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:f2f76181-e930-491f-b743-02bd4293684d",
+        "url": "https://jobs.ashbyhq.com/dexmate/f2f76181-e930-491f-b743-02bd4293684d",
+        "location": "Fremont Office"
+      },
+      {
+        "title": "Mechanical Design Engineer, Robotic Actuators",
+        "date": "2026-12-14",
+        "id": "ashby:a778a888-08ae-40f2-97bb-3fd9378ac408",
+        "url": "https://jobs.ashbyhq.com/dexmate/a778a888-08ae-40f2-97bb-3fd9378ac408",
+        "location": "Fremont Office"
+      }
+    ],
+    "Multiply Labs": [
+      {
+        "title": "Advanced Systems Integration Engineer",
+        "date": "2026-12-14",
+        "id": "lever:1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
+        "url": "https://jobs.lever.co/multiplylabs/1a6cf0ff-dcf9-4199-9637-c56f93255f7d",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Head of Product",
+        "date": "2026-12-14",
+        "id": "lever:7117520e-6a09-4321-9dcc-b2d1e7708f2e",
+        "url": "https://jobs.lever.co/multiplylabs/7117520e-6a09-4321-9dcc-b2d1e7708f2e",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Marketing & Communications Manager",
+        "date": "2026-12-14",
+        "id": "lever:a1e4436a-2691-4d2a-bb7f-22bc9de175bd",
+        "url": "https://jobs.lever.co/multiplylabs/a1e4436a-2691-4d2a-bb7f-22bc9de175bd",
+        "location": "San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineering Co-op/Intern (Spring 2027)",
+        "date": "2026-12-14",
+        "id": "lever:4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5",
+        "url": "https://jobs.lever.co/multiplylabs/4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Open Applications at Multiply Labs",
+        "date": "2026-12-14",
+        "id": "lever:a5e42c86-1ef6-43c4-9366-40019f610073",
+        "url": "https://jobs.lever.co/multiplylabs/a5e42c86-1ef6-43c4-9366-40019f610073",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Engineer",
+        "date": "2026-12-14",
+        "id": "lever:085e47ce-44eb-4103-8977-e83a034281a2",
+        "url": "https://jobs.lever.co/multiplylabs/085e47ce-44eb-4103-8977-e83a034281a2",
+        "location": "Milan/Pavia/Turin"
+      },
+      {
+        "title": "Robotics HW Engineer",
+        "date": "2026-12-14",
+        "id": "lever:04ae7064-39cc-421f-beee-41b7f9266c27",
+        "url": "https://jobs.lever.co/multiplylabs/04ae7064-39cc-421f-beee-41b7f9266c27",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Scientist II",
+        "date": "2026-12-14",
+        "id": "lever:903e01c9-800c-46c0-9075-da43859e9c00",
+        "url": "https://jobs.lever.co/multiplylabs/903e01c9-800c-46c0-9075-da43859e9c00",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior / Staff Robotics Research Scientist - Dexterous & Mobile Manipulation",
+        "date": "2026-12-14",
+        "id": "lever:0aef7837-c7d7-4dad-a090-b42d54de0ec3",
+        "url": "https://jobs.lever.co/multiplylabs/0aef7837-c7d7-4dad-a090-b42d54de0ec3",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Robotics Infrastructure Engineer",
+        "date": "2026-12-14",
+        "id": "lever:9f84f79a-a49a-421e-8844-01f698497b4b",
+        "url": "https://jobs.lever.co/multiplylabs/9f84f79a-a49a-421e-8844-01f698497b4b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Robotics Simulation Engineer",
+        "date": "2026-12-14",
+        "id": "lever:208315ed-cfd2-4512-bfb8-f522d9fb84ff",
+        "url": "https://jobs.lever.co/multiplylabs/208315ed-cfd2-4512-bfb8-f522d9fb84ff",
+        "location": "San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Intern",
+        "date": "2026-12-14",
+        "id": "lever:8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b",
+        "url": "https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer, Infrastructure",
+        "date": "2026-12-14",
+        "id": "lever:a184518b-cbbc-474d-a758-d46fa2587fa9",
+        "url": "https://jobs.lever.co/multiplylabs/a184518b-cbbc-474d-a758-d46fa2587fa9",
+        "location": "San Francisco"
+      },
+      {
+        "title": "VP of Commercial Strategy & Partnerships",
+        "date": "2026-12-14",
+        "id": "lever:5e5b9acb-f0c6-4dd7-86a6-5cb39c003c77",
+        "url": "https://jobs.lever.co/multiplylabs/5e5b9acb-f0c6-4dd7-86a6-5cb39c003c77",
+        "location": "San Francisco"
+      },
+      {
+        "title": "VP Software Engineering, Robotics & System",
+        "date": "2026-12-14",
+        "id": "lever:eacf89a7-44a5-4313-836b-78fe969dce75",
+        "url": "https://jobs.lever.co/multiplylabs/eacf89a7-44a5-4313-836b-78fe969dce75",
+        "location": "San Francisco"
+      }
+    ],
+    "Agtonomy": [
+      {
+        "title": "Events Coordinator",
+        "date": "2026-12-14",
+        "id": "lever:f0de000c-590b-4204-900f-eca44feb5c9f",
+        "url": "https://jobs.lever.co/agtonomy/f0de000c-590b-4204-900f-eca44feb5c9f",
+        "location": "South San Francisco, CA"
+      },
+      {
+        "title": "Head of Hardware",
+        "date": "2026-12-14",
+        "id": "lever:f92ced03-3f99-4c59-8b0f-bc9231492823",
+        "url": "https://jobs.lever.co/agtonomy/f92ced03-3f99-4c59-8b0f-bc9231492823",
+        "location": "South San Francisco, CA"
+      },
+      {
+        "title": "Lead Data Engineer, Analytics & Insights",
+        "date": "2026-12-14",
+        "id": "lever:dc4ec5b7-0ea2-4d9c-b0d7-a43d79a41adf",
+        "url": "https://jobs.lever.co/agtonomy/dc4ec5b7-0ea2-4d9c-b0d7-a43d79a41adf",
+        "location": "South San Francisco, CA"
+      },
+      {
+        "title": "Robot Operations Engineer",
+        "date": "2026-12-14",
+        "id": "lever:e9d477aa-5955-4508-a280-af9a0d958a18",
+        "url": "https://jobs.lever.co/agtonomy/e9d477aa-5955-4508-a280-af9a0d958a18",
+        "location": "South San Francisco, CA"
+      },
+      {
+        "title": "Senior/Staff Machine Learning Engineer, Perception",
+        "date": "2026-12-14",
+        "id": "lever:f9993d56-9fba-49c2-b0b2-a9f9e8aeaa0a",
+        "url": "https://jobs.lever.co/agtonomy/f9993d56-9fba-49c2-b0b2-a9f9e8aeaa0a",
+        "location": "South San Francisco, CA"
+      },
+      {
+        "title": "Staff Product Designer",
+        "date": "2026-12-14",
+        "id": "lever:aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
+        "url": "https://jobs.lever.co/agtonomy/aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
+        "location": "South San Francisco, CA"
+      },
+      {
+        "title": "Strategic Account Manager",
+        "date": "2026-12-14",
+        "id": "lever:ab5bff51-2fad-4287-91b7-3254cfe0dc84",
+        "url": "https://jobs.lever.co/agtonomy/ab5bff51-2fad-4287-91b7-3254cfe0dc84",
+        "location": "Bakersfield, CA"
+      }
+    ],
+    "Archetype AI": [
+      {
+        "title": "Enterprise Account Executive",
+        "date": "2026-12-14",
+        "id": "kula:51545",
+        "url": "https://careers.kula.ai/archetype-ai/51545",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "AI Researcher",
+        "date": "2026-12-14",
+        "id": "kula:53624",
+        "url": "https://careers.kula.ai/archetype-ai/53624",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Solutions Engineer",
+        "date": "2026-12-14",
+        "id": "kula:56280",
+        "url": "https://careers.kula.ai/archetype-ai/56280",
+        "location": "Remote, Japan"
+      },
+      {
+        "title": "Product Engineer, Platform",
+        "date": "2026-12-14",
+        "id": "kula:57529",
+        "url": "https://careers.kula.ai/archetype-ai/57529",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Machine Learning Systems Engineer",
+        "date": "2026-12-14",
+        "id": "kula:57531",
+        "url": "https://careers.kula.ai/archetype-ai/57531",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Demand Generation Lead",
+        "date": "2026-12-14",
+        "id": "kula:59162",
+        "url": "https://careers.kula.ai/archetype-ai/59162",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "AI Researcher (Ph.D.)",
+        "date": "2026-12-14",
+        "id": "kula:59348",
+        "url": "https://careers.kula.ai/archetype-ai/59348",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Campaign Manager Lead",
+        "date": "2026-12-14",
+        "id": "kula:64186",
+        "url": "https://careers.kula.ai/archetype-ai/64186",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Machine Learning Researcher",
+        "date": "2026-12-14",
+        "id": "kula:64596",
+        "url": "https://careers.kula.ai/archetype-ai/64596",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Head of Operations",
+        "date": "2026-12-14",
+        "id": "kula:66073",
+        "url": "https://careers.kula.ai/archetype-ai/66073",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Director of Product, AI",
+        "date": "2026-12-14",
+        "id": "kula:66947",
+        "url": "https://careers.kula.ai/archetype-ai/66947",
+        "location": "San Mateo, CA"
+      },
+      {
+        "title": "Applied Researcher, Vision & Video Foundation Models",
+        "date": "2026-12-14",
+        "id": "kula:69474",
+        "url": "https://careers.kula.ai/archetype-ai/69474",
+        "location": "San Mateo, CA"
+      }
+    ],
+    "Civ Robotics": [
+      {
+        "title": "Sales Engineer (Austin, TX)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoqy5m13gt-B6EUUYwyHmII",
+        "url": "https://jobs.gem.com/civrobotics-com/am9icG9zdDoqy5m13gt-B6EUUYwyHmII",
+        "location": "Texas"
+      },
+      {
+        "title": "Sales Engineer (West Coast)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrN2xNVvCAGmbyqk4LEhal3",
+        "url": "https://jobs.gem.com/civrobotics-com/am9icG9zdDrN2xNVvCAGmbyqk4LEhal3",
+        "location": "United State"
+      },
+      {
+        "title": "Senior Robotics Software Developer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqYyRVq1tHW3onPDI4mkT-d",
+        "url": "https://jobs.gem.com/civrobotics-com/am9icG9zdDqYyRVq1tHW3onPDI4mkT-d",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Physical AI Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDq0RuTjoUcO-DomeUfOWoJB",
+        "url": "https://jobs.gem.com/civrobotics-com/am9icG9zdDq0RuTjoUcO-DomeUfOWoJB",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Perception Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDq_r3tRy3dNwXKjnF-kF18L",
+        "url": "https://jobs.gem.com/civrobotics-com/am9icG9zdDq_r3tRy3dNwXKjnF-kF18L",
+        "location": "San Francisco"
+      }
+    ],
+    "Instrumental": [
+      {
+        "title": "Enterprise Account Executive",
+        "date": "2026-12-14",
+        "id": "gem:f63a2138-3484-4b2d-9ef5-4ea87d395dff",
+        "url": "https://jobs.gem.com/instrumental-inc-/f63a2138-3484-4b2d-9ef5-4ea87d395dff",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Data Quality Specialist (\u6570\u636e\u8d28\u91cf\u4e13\u5458)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpDr8SBmJ3jsJd_-4DyIdgV",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpDr8SBmJ3jsJd_-4DyIdgV",
+        "location": "Shenzhen"
+      },
+      {
+        "title": "Sr. Technical Program Manager",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoBBxW8nGGpVhN78qmfZvtj",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoBBxW8nGGpVhN78qmfZvtj",
+        "location": "Hanoi (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Sr. Software Engineer - Backend/Full-stack",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpALxrntB7yXJWrnGAd23XH",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpALxrntB7yXJWrnGAd23XH",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Forward-Deployed Manufacturing Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqZeUWbjCTMpcz5yE6uvgHo",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqZeUWbjCTMpcz5yE6uvgHo",
+        "location": "Dallas, Texas (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Deployment Engineer [TAIWAN]",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrYdiz2zuINdxr283OLJqNo",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrYdiz2zuINdxr283OLJqNo",
+        "location": "Taipei Area (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Senior Solutions Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpw1aJqZvWT3-NDIye3FtWr",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpw1aJqZvWT3-NDIye3FtWr",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Forward-Deployed Manufacturing Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoUo9QPEdFERidjPoMQPqHT",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoUo9QPEdFERidjPoMQPqHT",
+        "location": "Cincinnati, OH (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Senior Site Reliability Engineer (SRE)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoLtV7I8fsImcuSZU_7vvLH",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoLtV7I8fsImcuSZU_7vvLH",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Forward Deployed Manufacturing Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrf-kZwykoo0ttqDShbLkq9",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrf-kZwykoo0ttqDShbLkq9",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Site Reliability Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqBDVGdtctV2nJMJEvxO0zQ",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqBDVGdtctV2nJMJEvxO0zQ",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Principal Solutions Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoR4InutFakaI3PFY03XwhM",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoR4InutFakaI3PFY03XwhM",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Senior Commercial Manager (Deal Desk & Contracts)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpzesMuchuHL3I19WeSLKRh",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpzesMuchuHL3I19WeSLKRh",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Account Manager, Enterprise Accounts",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDq9QTMkl-U4m5BzZ9QfbmKn",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDq9QTMkl-U4m5BzZ9QfbmKn",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Senior Product Manager",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpVu583zeDLyGccjhD2wdjK",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpVu583zeDLyGccjhD2wdjK",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Sr. Manufacturing Solutions Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDotuDbcfV1WRqSa4oGtDXRY",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDotuDbcfV1WRqSa4oGtDXRY",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Principal Manufacturing Solutions Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDob0qSSw99ZkCBGMm0M0Hqr",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDob0qSSw99ZkCBGMm0M0Hqr",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Solutions Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqZgveig9s6kFKNA7doPgY0",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqZgveig9s6kFKNA7doPgY0",
+        "location": "Taipei Area (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Data Quality Specialist",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqQR1UkONgw6XwBuWQMX5Rd",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqQR1UkONgw6XwBuWQMX5Rd",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Senior Site Reliability Engineer (SRE)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDon2fgPLagQUkPWP9emnX2X",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDon2fgPLagQUkPWP9emnX2X",
+        "location": "Washington State +3"
+      },
+      {
+        "title": "Backend Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqbgX8gmTYBRDHOVjV3ZLHv",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqbgX8gmTYBRDHOVjV3ZLHv",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Front End Product Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqCN5wllyRsKVxoIFO227jH",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqCN5wllyRsKVxoIFO227jH",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Technical Customer Success Executive, Manufacturing",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoCWtlkjkRfDbLPIY9UUcNc",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoCWtlkjkRfDbLPIY9UUcNc",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Lead Product Manager",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrl0SGOkk3HDTObkcZ7k4gi",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrl0SGOkk3HDTObkcZ7k4gi",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "DevOps Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrUbKWG0lqdQzQoOwwVBwVt",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrUbKWG0lqdQzQoOwwVBwVt",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Mechanical Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrWRlATYmpLlq3viBYSPNh3",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrWRlATYmpLlq3viBYSPNh3",
+        "location": "Shenzhen"
+      },
+      {
+        "title": "Mechanical Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDqkUks860r9JtHe5Gnza4dx",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqkUks860r9JtHe5Gnza4dx",
+        "location": "Taipei Area (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Senior Deployment Engineer [TAIWAN]",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpnJB76A8iilaBztHgNX7NA",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpnJB76A8iilaBztHgNX7NA",
+        "location": "Taipei Area (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Fullstack Application Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrE7-OduHVVhtQfbBiDZiRD",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrE7-OduHVVhtQfbBiDZiRD",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Technical Program Manager",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDoYXC6fWORq4bvL3-iPgOhA",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoYXC6fWORq4bvL3-iPgOhA",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Hardware Operations Technician (Contract to Hire)",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDr9XJgVC-oh-ry93LncKYrQ",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDr9XJgVC-oh-ry93LncKYrQ",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Mechanical Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDpw91U-V88eVJ-M5UFOryiw",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDpw91U-V88eVJ-M5UFOryiw",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Forward Deployed Manufacturing Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrcRcghN9AMBqpadOAOyfF2",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrcRcghN9AMBqpadOAOyfF2",
+        "location": "Taoyuan District"
+      },
+      {
+        "title": "Manufacturing Intelligence Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDq08mI0f5cNREe1EJ0v4Iuf",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDq08mI0f5cNREe1EJ0v4Iuf",
+        "location": "Taoyuan District"
+      },
+      {
+        "title": "Front End Product Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrqtgGyNLwwDEsfI3DWWUYA",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrqtgGyNLwwDEsfI3DWWUYA",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Fullstack Application Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrevEBfi1UOt9rGp9aZflUL",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrevEBfi1UOt9rGp9aZflUL",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Senior Software Engineer - Application",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDrDPo_j-EtiAZw01T-nFvxm",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrDPo_j-EtiAZw01T-nFvxm",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Solutions Design Engineer",
+        "date": "2026-12-14",
+        "id": "gem:am9icG9zdDo4TAdCcYbWq2vMc1jIjfh6",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDo4TAdCcYbWq2vMc1jIjfh6",
+        "location": "Palo Alto, CA"
+      }
+    ],
+    "LightSource": [
+      {
+        "title": "Founding BDR",
+        "date": "2026-12-14",
+        "id": "ashby:ae8609a0-d30d-49f8-9b06-4a4a240f2482",
+        "url": "https://jobs.ashbyhq.com/lightsource/ae8609a0-d30d-49f8-9b06-4a4a240f2482",
+        "location": "San Francisco Office"
+      },
+      {
+        "title": "Senior Product Marketing Manager",
+        "date": "2026-12-14",
+        "id": "ashby:e2cbe65f-2e2b-4757-b681-d371361cc1b0",
+        "url": "https://jobs.ashbyhq.com/lightsource/e2cbe65f-2e2b-4757-b681-d371361cc1b0",
+        "location": "San Francisco Office"
+      },
+      {
+        "title": "Senior Product Manager",
+        "date": "2026-12-14",
+        "id": "ashby:35a08e24-384f-4d86-8daf-ac4fc82b408f",
+        "url": "https://jobs.ashbyhq.com/lightsource/35a08e24-384f-4d86-8daf-ac4fc82b408f",
+        "location": "San Francisco Office"
+      },
+      {
+        "title": "Software Engineering TLM",
+        "date": "2026-12-14",
+        "id": "ashby:a4f918a3-7237-4bdc-8c9d-9a119d03fcd3",
+        "url": "https://jobs.ashbyhq.com/lightsource/a4f918a3-7237-4bdc-8c9d-9a119d03fcd3",
+        "location": "San Francisco Office"
+      },
+      {
+        "title": "Sr. Growth & Demand Generation Manager",
+        "date": "2026-12-14",
+        "id": "ashby:704e8475-e907-4041-9d01-ebd676c78ede",
+        "url": "https://jobs.ashbyhq.com/lightsource/704e8475-e907-4041-9d01-ebd676c78ede",
+        "location": "San Francisco Office"
+      }
+    ],
+    "Vizcom": [
+      {
+        "title": "Senior Software Engineer \u2013 Backend",
+        "date": "2026-12-14",
+        "id": "ashby:40eba7ac-d55c-4e74-a311-48d12d1df663",
+        "url": "https://jobs.ashbyhq.com/vizcom/40eba7ac-d55c-4e74-a311-48d12d1df663",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Product Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:f5a3de83-74da-4758-a455-41f1643b589c",
+        "url": "https://jobs.ashbyhq.com/vizcom/f5a3de83-74da-4758-a455-41f1643b589c",
+        "location": "San Francisco"
+      },
+      {
+        "title": "General Application",
+        "date": "2026-12-14",
+        "id": "ashby:8a4dae00-8b1a-4440-9c9f-38ca3ce135f5",
+        "url": "https://jobs.ashbyhq.com/vizcom/8a4dae00-8b1a-4440-9c9f-38ca3ce135f5",
+        "location": "Remote in the U.S."
+      },
+      {
+        "title": "Research Engineer, Lead",
+        "date": "2026-12-14",
+        "id": "ashby:af6d48ad-3133-4fc5-9a6a-4d6c9bce14b1",
+        "url": "https://jobs.ashbyhq.com/vizcom/af6d48ad-3133-4fc5-9a6a-4d6c9bce14b1",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Data Engineer, Machine Learning",
+        "date": "2026-12-14",
+        "id": "ashby:03f6f749-80cb-4ff6-83fc-eb78ef471581",
+        "url": "https://jobs.ashbyhq.com/vizcom/03f6f749-80cb-4ff6-83fc-eb78ef471581",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Sales Development Representative",
+        "date": "2026-12-14",
+        "id": "ashby:8f92e53c-efdc-4e20-a2b9-69d6f29ad13e",
+        "url": "https://jobs.ashbyhq.com/vizcom/8f92e53c-efdc-4e20-a2b9-69d6f29ad13e",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Inside Sales Manager | SDR & Commercial AE",
+        "date": "2026-12-14",
+        "id": "ashby:b3b18db7-defb-46bb-b7ea-f8a4be89c2be",
+        "url": "https://jobs.ashbyhq.com/vizcom/b3b18db7-defb-46bb-b7ea-f8a4be89c2be",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Sr. Enterprise Account Executive",
+        "date": "2026-12-14",
+        "id": "ashby:fbeb78c9-2605-491d-affc-d6d58df0c1c0",
+        "url": "https://jobs.ashbyhq.com/vizcom/fbeb78c9-2605-491d-affc-d6d58df0c1c0",
+        "location": "Seattle"
+      },
+      {
+        "title": "Brand Designer",
+        "date": "2026-12-14",
+        "id": "ashby:476a3300-f0e8-4ad2-b722-72c33c8fa564",
+        "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
+        "location": "San Francisco"
+      }
+    ],
+    "Encord": [
+      {
+        "title": "Former & Future Founders",
+        "date": "2026-12-14",
+        "id": "ashby:37c87819-1f4a-4f57-91e2-310209c573ca",
+        "url": "https://jobs.ashbyhq.com/encord/37c87819-1f4a-4f57-91e2-310209c573ca",
+        "location": "London +2"
+      },
+      {
+        "title": "Deployment Strategist",
+        "date": "2026-12-14",
+        "id": "ashby:97ff1ae9-b6b0-4d4b-95b0-be6c4ea0fee9",
+        "url": "https://jobs.ashbyhq.com/encord/97ff1ae9-b6b0-4d4b-95b0-be6c4ea0fee9",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Solutions Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:ee007dcc-6ef6-4f4b-b247-cd1762e5d355",
+        "url": "https://jobs.ashbyhq.com/encord/ee007dcc-6ef6-4f4b-b247-cd1762e5d355",
+        "location": "London +1"
+      },
+      {
+        "title": "Commercial Associate",
+        "date": "2026-12-14",
+        "id": "ashby:fa922dac-6219-4379-be99-29c8ea59b813",
+        "url": "https://jobs.ashbyhq.com/encord/fa922dac-6219-4379-be99-29c8ea59b813",
+        "location": "London +2"
+      },
+      {
+        "title": "Revenue Associate, Enablement",
+        "date": "2026-12-14",
+        "id": "ashby:f2601b44-42ee-4403-a9a6-b29b8937f4b6",
+        "url": "https://jobs.ashbyhq.com/encord/f2601b44-42ee-4403-a9a6-b29b8937f4b6",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Senior Software Engineer, Full-Stack",
+        "date": "2026-12-14",
+        "id": "ashby:ef90e270-cbc0-49b9-a5d1-0887bb96795d",
+        "url": "https://jobs.ashbyhq.com/encord/ef90e270-cbc0-49b9-a5d1-0887bb96795d",
+        "location": "London"
+      },
+      {
+        "title": "Senior Software Engineer, Front-End Leaning",
+        "date": "2026-12-14",
+        "id": "ashby:3ba24b4e-82bd-404e-9dfc-f8f8867a237b",
+        "url": "https://jobs.ashbyhq.com/encord/3ba24b4e-82bd-404e-9dfc-f8f8867a237b",
+        "location": "London"
+      },
+      {
+        "title": "Senior Product Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:0bdd6260-d8e1-41bd-82de-591ee98e5260",
+        "url": "https://jobs.ashbyhq.com/encord/0bdd6260-d8e1-41bd-82de-591ee98e5260",
+        "location": "London"
+      },
+      {
+        "title": "Product Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:48e61550-e427-4048-a1b1-b1e1b483a6bf",
+        "url": "https://jobs.ashbyhq.com/encord/48e61550-e427-4048-a1b1-b1e1b483a6bf",
+        "location": "London"
+      },
+      {
+        "title": "Senior Security Engineer, GRC & Customer Trust",
+        "date": "2026-12-14",
+        "id": "ashby:0bc07586-e794-4ff3-97eb-583097a952cd",
+        "url": "https://jobs.ashbyhq.com/encord/0bc07586-e794-4ff3-97eb-583097a952cd",
+        "location": "London"
+      },
+      {
+        "title": "Account Executive",
+        "date": "2026-12-14",
+        "id": "ashby:8a88f55e-ae21-4a3f-b2ba-a72fa196007a",
+        "url": "https://jobs.ashbyhq.com/encord/8a88f55e-ae21-4a3f-b2ba-a72fa196007a",
+        "location": "London +2"
+      },
+      {
+        "title": "Special Forces",
+        "date": "2026-12-14",
+        "id": "ashby:3bda21f0-70ee-437b-8601-96ebb0dac6f1",
+        "url": "https://jobs.ashbyhq.com/encord/3bda21f0-70ee-437b-8601-96ebb0dac6f1",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Senior Software Engineer, Backend",
+        "date": "2026-12-14",
+        "id": "ashby:70ff84bd-9cb5-47a9-856f-5110f5b25d61",
+        "url": "https://jobs.ashbyhq.com/encord/70ff84bd-9cb5-47a9-856f-5110f5b25d61",
+        "location": "London"
+      },
+      {
+        "title": "Growth Associate",
+        "date": "2026-12-14",
+        "id": "ashby:554d188d-47fa-4701-8041-21cc1975a7a4",
+        "url": "https://jobs.ashbyhq.com/encord/554d188d-47fa-4701-8041-21cc1975a7a4",
+        "location": "London +2",
+        "early": "Exceptional new grads will be considered"
+      },
+      {
+        "title": "Growth Lead",
+        "date": "2026-12-14",
+        "id": "ashby:00893c0a-72c0-40ff-b2ff-a0fbfde9d84f",
+        "url": "https://jobs.ashbyhq.com/encord/00893c0a-72c0-40ff-b2ff-a0fbfde9d84f",
+        "location": "New York +1"
+      },
+      {
+        "title": "Regional Sales Director, West Coast",
+        "date": "2026-12-14",
+        "id": "ashby:c6874a42-6fdc-43e6-84d6-903e598a8d64",
+        "url": "https://jobs.ashbyhq.com/encord/c6874a42-6fdc-43e6-84d6-903e598a8d64",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Director of Business Development",
+        "date": "2026-12-14",
+        "id": "ashby:1375ec12-a86b-4ae9-98cf-1f2a3c6219f2",
+        "url": "https://jobs.ashbyhq.com/encord/1375ec12-a86b-4ae9-98cf-1f2a3c6219f2",
+        "location": "London +2"
+      },
+      {
+        "title": "Quant Developer in AI",
+        "date": "2026-12-14",
+        "id": "ashby:39a4dc33-d4a9-4191-9daa-7712e1fb9bc4",
+        "url": "https://jobs.ashbyhq.com/encord/39a4dc33-d4a9-4191-9daa-7712e1fb9bc4",
+        "location": "London"
+      },
+      {
+        "title": "Forward Deployed Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:3217ff0b-692c-434d-937c-d3ea22642952",
+        "url": "https://jobs.ashbyhq.com/encord/3217ff0b-692c-434d-937c-d3ea22642952",
+        "location": "London +2"
+      },
+      {
+        "title": "Regional Sales Director, EMEA",
+        "date": "2026-12-14",
+        "id": "ashby:af22b8b0-0fab-4359-a706-e1ff10308f7f",
+        "url": "https://jobs.ashbyhq.com/encord/af22b8b0-0fab-4359-a706-e1ff10308f7f",
+        "location": "London"
+      },
+      {
+        "title": "Research Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:19de3b55-70ac-4960-afaf-f488d46acaef",
+        "url": "https://jobs.ashbyhq.com/encord/19de3b55-70ac-4960-afaf-f488d46acaef",
+        "location": "London"
+      },
+      {
+        "title": "Supply Growth Lead, Post-Training",
+        "date": "2026-12-14",
+        "id": "ashby:7d350cc3-bc96-40bc-a9f6-1224b676f6c1",
+        "url": "https://jobs.ashbyhq.com/encord/7d350cc3-bc96-40bc-a9f6-1224b676f6c1",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:8c3e46a8-3b25-4672-9d5d-4c2d649035d4",
+        "url": "https://jobs.ashbyhq.com/encord/8c3e46a8-3b25-4672-9d5d-4c2d649035d4",
+        "location": "London"
+      },
+      {
+        "title": "Research Communications Lead, Physical AI",
+        "date": "2026-12-14",
+        "id": "ashby:97fda802-c11f-4e79-b9af-e9b06e8414f2",
+        "url": "https://jobs.ashbyhq.com/encord/97fda802-c11f-4e79-b9af-e9b06e8414f2",
+        "location": "London"
+      },
+      {
+        "title": "Account Manager",
+        "date": "2026-12-14",
+        "id": "ashby:c4b67153-e7d2-46f1-8893-c1d19509b027",
+        "url": "https://jobs.ashbyhq.com/encord/c4b67153-e7d2-46f1-8893-c1d19509b027",
+        "location": "London +2"
+      },
+      {
+        "title": "Manager, Business Development",
+        "date": "2026-12-14",
+        "id": "ashby:8788b370-1b12-46c0-813c-292bb791794b",
+        "url": "https://jobs.ashbyhq.com/encord/8788b370-1b12-46c0-813c-292bb791794b",
+        "location": "London +2"
+      },
+      {
+        "title": "Chief Information Security Officer",
+        "date": "2026-12-14",
+        "id": "ashby:cc5c10ab-9912-4e69-a099-397aeac63a09",
+        "url": "https://jobs.ashbyhq.com/encord/cc5c10ab-9912-4e69-a099-397aeac63a09",
+        "location": "London"
+      },
+      {
+        "title": "DevOps Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:4028d589-6973-42ab-919d-4b8e625b4913",
+        "url": "https://jobs.ashbyhq.com/encord/4028d589-6973-42ab-919d-4b8e625b4913",
+        "location": "India"
+      },
+      {
+        "title": "Senior Security Engineer, Application Security",
+        "date": "2026-12-14",
+        "id": "ashby:275cbc61-2834-4040-8bcd-ce885c55d4f6",
+        "url": "https://jobs.ashbyhq.com/encord/275cbc61-2834-4040-8bcd-ce885c55d4f6",
+        "location": "London"
+      },
+      {
+        "title": "Senior Cloud Security Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:464595db-7142-481c-b23c-712fa72a7eb3",
+        "url": "https://jobs.ashbyhq.com/encord/464595db-7142-481c-b23c-712fa72a7eb3",
+        "location": "London"
+      },
+      {
+        "title": "Senior Engineer, High Performance Data Systems",
+        "date": "2026-12-14",
+        "id": "ashby:594f819f-16b9-4e22-bc12-64efc7c55100",
+        "url": "https://jobs.ashbyhq.com/encord/594f819f-16b9-4e22-bc12-64efc7c55100",
+        "location": "London"
+      },
+      {
+        "title": "Revenue Associate, RevOps",
+        "date": "2026-12-14",
+        "id": "ashby:b996a718-6dc2-4255-b76c-2b7deeb985da",
+        "url": "https://jobs.ashbyhq.com/encord/b996a718-6dc2-4255-b76c-2b7deeb985da",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Senior Site Reliability Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:4a170d89-a286-45b9-af0c-6891a3c2c35b",
+        "url": "https://jobs.ashbyhq.com/encord/4a170d89-a286-45b9-af0c-6891a3c2c35b",
+        "location": "San Francisco +1"
+      }
+    ],
+    "Robust.AI": [
+      {
+        "title": "Mechanical Engineer",
+        "date": "2026-12-14",
+        "id": "lever:8b8b4a1a-62eb-45e9-bf84-b1cbff0bdfd7",
+        "url": "https://jobs.lever.co/robust-ai/8b8b4a1a-62eb-45e9-bf84-b1cbff0bdfd7",
+        "location": "San Carlos, CA"
+      },
+      {
+        "title": "Senior Hardware Engineer, Robotics",
+        "date": "2026-12-14",
+        "id": "lever:076bd6bd-2ac8-4892-9827-06204f55ef45",
+        "url": "https://jobs.lever.co/robust-ai/076bd6bd-2ac8-4892-9827-06204f55ef45",
+        "location": "San Carlos, CA"
+      },
+      {
+        "title": "Senior Manufacturing Test Engineer",
+        "date": "2026-12-14",
+        "id": "lever:438cc4b8-1094-4e6a-9541-3350e3c6b523",
+        "url": "https://jobs.lever.co/robust-ai/438cc4b8-1094-4e6a-9541-3350e3c6b523",
+        "location": "San Carlos, CA"
+      },
+      {
+        "title": "Senior Mechanical Engineer",
+        "date": "2026-12-14",
+        "id": "lever:bb523f0b-8ac2-41ee-b384-2a5304e7f5f5",
+        "url": "https://jobs.lever.co/robust-ai/bb523f0b-8ac2-41ee-b384-2a5304e7f5f5",
+        "location": "San Carlos, CA"
+      },
+      {
+        "title": "Sr. Deployment Engineer",
+        "date": "2026-12-14",
+        "id": "lever:1acb976a-f7cc-4644-a814-fa7b98280964",
+        "url": "https://jobs.lever.co/robust-ai/1acb976a-f7cc-4644-a814-fa7b98280964",
+        "location": "San Carlos, CA"
+      }
+    ],
+    "Squint": [
+      {
+        "title": "Build your Own Role!",
+        "date": "2026-12-14",
+        "id": "ashby:64e0066c-e4a5-4fb5-8ece-525ad53971a3",
+        "url": "https://jobs.ashbyhq.com/squint.ai/64e0066c-e4a5-4fb5-8ece-525ad53971a3",
+        "location": "San Francisco"
+      },
+      {
+        "title": "IT & Security Ops Manager",
+        "date": "2026-12-14",
+        "id": "ashby:c8c79a3c-13ad-4f8c-8cbe-8256400158f1",
+        "url": "https://jobs.ashbyhq.com/squint.ai/c8c79a3c-13ad-4f8c-8cbe-8256400158f1",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Deployment Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:a108a7a1-44d6-4b3f-bca3-b4561a82a4cf",
+        "url": "https://jobs.ashbyhq.com/squint.ai/a108a7a1-44d6-4b3f-bca3-b4561a82a4cf",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Enterprise Sales Representative",
+        "date": "2026-12-14",
+        "id": "ashby:d1270c32-8c10-4ead-be71-711880e6287e",
+        "url": "https://jobs.ashbyhq.com/squint.ai/d1270c32-8c10-4ead-be71-711880e6287e",
+        "location": "Remote"
+      },
+      {
+        "title": "Inside Sales Representative",
+        "date": "2026-12-14",
+        "id": "ashby:75ec0131-27b7-44a6-bd31-7ab9ff6a3251",
+        "url": "https://jobs.ashbyhq.com/squint.ai/75ec0131-27b7-44a6-bd31-7ab9ff6a3251",
+        "location": "San Francisco",
+        "early": "A recent degree or early-career experience (0\u20132 years) \u2014 your major matters far less than your judgment and drive."
+      },
+      {
+        "title": "Head of Lean Six Sigma",
+        "date": "2026-12-14",
+        "id": "ashby:1697dd11-66c9-4a9a-ac1a-3a46ec72c0ec",
+        "url": "https://jobs.ashbyhq.com/squint.ai/1697dd11-66c9-4a9a-ac1a-3a46ec72c0ec",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Deployment Strategist",
+        "date": "2026-12-14",
+        "id": "ashby:b37811a8-23f6-4701-8002-275962a7c1eb",
+        "url": "https://jobs.ashbyhq.com/squint.ai/b37811a8-23f6-4701-8002-275962a7c1eb",
+        "location": "San Francisco"
+      }
+    ],
+    "UnitX": [
+      {
+        "title": "Product Manager, Vision & Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:42762a56-2207-4e72-bf90-f5321683c638",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/42762a56-2207-4e72-bf90-f5321683c638",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Account Executive",
+        "date": "2026-12-14",
+        "id": "ashby:07b68d8a-4b4a-4b9e-aed4-b523a7fa6ab6",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/07b68d8a-4b4a-4b9e-aed4-b523a7fa6ab6",
+        "location": "Remote"
+      },
+      {
+        "title": "Product Operations Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:839e403d-8050-4432-925f-3e59fe65feae",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/839e403d-8050-4432-925f-3e59fe65feae",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:dd8f4858-46b6-40cf-a529-e21a94f643c3",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/dd8f4858-46b6-40cf-a529-e21a94f643c3",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Business Development Representative",
+        "date": "2026-12-14",
+        "id": "ashby:080ad88e-3a26-4517-a80d-74d89e159a2e",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/080ad88e-3a26-4517-a80d-74d89e159a2e",
+        "location": "Remote"
+      },
+      {
+        "title": "Solutions Manager",
+        "date": "2026-12-14",
+        "id": "ashby:dfc0c0b5-7334-41b3-b9f2-1840f4261092",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/dfc0c0b5-7334-41b3-b9f2-1840f4261092",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:d75b1e49-8513-4c21-a879-10678d64e056",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/d75b1e49-8513-4c21-a879-10678d64e056",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Director of Business Development",
+        "date": "2026-12-14",
+        "id": "ashby:4c9fa409-5318-436a-84b2-220e421bd8e6",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/4c9fa409-5318-436a-84b2-220e421bd8e6",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Mechatronics Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:fedbbe00-38fe-45c3-98ea-37ccddceaa4c",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/fedbbe00-38fe-45c3-98ea-37ccddceaa4c",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Supply Chain & Operations Manager (North America)",
+        "date": "2026-12-14",
+        "id": "ashby:1e4f3975-b84a-411b-a609-7c9e6fbfa359",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/1e4f3975-b84a-411b-a609-7c9e6fbfa359",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Director of Finance",
+        "date": "2026-12-14",
+        "id": "ashby:0b05dd72-bea6-4073-b558-b055ef539f00",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/0b05dd72-bea6-4073-b558-b055ef539f00",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Sr. Technical Program Manager (TPM)",
+        "date": "2026-12-14",
+        "id": "ashby:406b670c-ad05-4bba-8b30-dff3e92ee896",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/406b670c-ad05-4bba-8b30-dff3e92ee896",
+        "location": "Milpitas, CA - HQ"
+      },
+      {
+        "title": "Sales Director, Southeast Asia",
+        "date": "2026-12-14",
+        "id": "ashby:e5090f14-958c-4f2a-b55b-0882ea52d3aa",
+        "url": "https://jobs.ashbyhq.com/unitxlabs/e5090f14-958c-4f2a-b55b-0882ea52d3aa",
+        "location": "Singapore"
+      }
+    ],
+    "Osaro": [
+      {
+        "title": "Backend Software Engineer",
+        "date": "2026-12-14",
+        "id": "lever:09de0522-722c-4c47-8792-2733349ed52e",
+        "url": "https://jobs.lever.co/osaro/09de0522-722c-4c47-8792-2733349ed52e",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Controls Engineer, PLC Programming",
+        "date": "2026-12-14",
+        "id": "lever:c2137e2f-3e01-4eb4-b635-0c97fddc8c57",
+        "url": "https://jobs.lever.co/osaro/c2137e2f-3e01-4eb4-b635-0c97fddc8c57",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Deployment Engineer",
+        "date": "2026-12-14",
+        "id": "lever:ab8362cf-9932-4018-a8d4-3659fc188d4e",
+        "url": "https://jobs.lever.co/osaro/ab8362cf-9932-4018-a8d4-3659fc188d4e",
+        "location": "San Francisco or Remote"
+      },
+      {
+        "title": "Junior Mechatronics Engineer",
+        "date": "2026-12-14",
+        "id": "lever:47d6dad3-7673-42cd-8054-90d24cadbb36",
+        "url": "https://jobs.lever.co/osaro/47d6dad3-7673-42cd-8054-90d24cadbb36",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Maintenance Technician",
+        "date": "2026-12-14",
+        "id": "lever:8f66deed-01d8-42c4-bf32-1ebfa4a9ab78",
+        "url": "https://jobs.lever.co/osaro/8f66deed-01d8-42c4-bf32-1ebfa4a9ab78",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Electrical Technician",
+        "date": "2026-12-14",
+        "id": "lever:c5149892-220c-49f7-b180-8117c9d793ee",
+        "url": "https://jobs.lever.co/osaro/c5149892-220c-49f7-b180-8117c9d793ee",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Mechatronics Engineer",
+        "date": "2026-12-14",
+        "id": "lever:0ab010ad-8c21-40e1-a44d-db570c2522e2",
+        "url": "https://jobs.lever.co/osaro/0ab010ad-8c21-40e1-a44d-db570c2522e2",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Robotics Software Engineer",
+        "date": "2026-12-14",
+        "id": "lever:601ab3e8-f48b-473d-81ff-17c8eea17df0",
+        "url": "https://jobs.lever.co/osaro/601ab3e8-f48b-473d-81ff-17c8eea17df0",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Software Engineering Manager",
+        "date": "2026-12-14",
+        "id": "lever:9cc3bea4-f509-4253-9d0c-098f3ff6250f",
+        "url": "https://jobs.lever.co/osaro/9cc3bea4-f509-4253-9d0c-098f3ff6250f",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Technical Support Engineer",
+        "date": "2026-12-14",
+        "id": "lever:977be1c4-52c5-4136-b256-499cf7fb6538",
+        "url": "https://jobs.lever.co/osaro/977be1c4-52c5-4136-b256-499cf7fb6538",
+        "location": "San Francisco"
+      },
+      {
+        "title": "\ub85c\ubd07 \uc624\ud37c\ub808\uc774\ud130(\ud604\uc7a5\uc9c1, \ud30c\ud2b8\ud0c0\uc784) Part-Time Robot Support Technician - Korea",
+        "date": "2026-12-14",
+        "id": "lever:da85dc15-7e19-449f-a79c-d416f54891c2",
+        "url": "https://jobs.lever.co/osaro/da85dc15-7e19-449f-a79c-d416f54891c2",
+        "location": "Gyeonggi"
+      }
+    ],
+    "Formant": [
+      {
+        "title": "Founding Account Executive - Physical AI",
+        "date": "2026-12-14",
+        "id": "rippling:758ad102-662d-4b2e-be24-cc35b0c3c460",
+        "url": "https://ats.rippling.com/formant-careers/jobs/758ad102-662d-4b2e-be24-cc35b0c3c460",
+        "location": "San Francisco, CA"
+      }
+    ],
+    "Sight Machine": [
+      {
+        "title": "Platform Backend Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:a2b3026d-f155-488c-9345-d954537e8367",
+        "url": "https://ats.rippling.com/sightmachine/jobs/a2b3026d-f155-488c-9345-d954537e8367",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Staff Site Reliability Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:97bb5608-4b8e-48c8-bf45-30db521c6709",
+        "url": "https://ats.rippling.com/sightmachine/jobs/97bb5608-4b8e-48c8-bf45-30db521c6709",
+        "location": "Remote (Ann Arbor, Michigan, US)"
+      },
+      {
+        "title": "Staff Site Reliability Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:411a2caf-0727-4d23-973d-ed0ecdb4c11e",
+        "url": "https://ats.rippling.com/sightmachine/jobs/411a2caf-0727-4d23-973d-ed0ecdb4c11e",
+        "location": "Hybrid (San Francisco, California, US)"
+      },
+      {
+        "title": "Forward Deployed Engineer",
+        "date": "2026-12-14",
+        "id": "rippling:111463d8-4a0c-4b0a-9bf0-410c33d5ca34",
+        "url": "https://ats.rippling.com/sightmachine/jobs/111463d8-4a0c-4b0a-9bf0-410c33d5ca34",
+        "location": "Hybrid (San Francisco, California, US)"
+      },
+      {
+        "title": "Industrial AI Forward Deployed Strategist",
+        "date": "2026-12-14",
+        "id": "rippling:c2db79fd-516f-4723-84ba-d0525ea86ec2",
+        "url": "https://ats.rippling.com/sightmachine/jobs/c2db79fd-516f-4723-84ba-d0525ea86ec2",
+        "location": "Hybrid (Ann Arbor, Michigan, US) +1"
+      },
+      {
+        "title": "Account Lead",
+        "date": "2026-12-14",
+        "id": "rippling:3820dba6-fb52-4c31-9b3f-b416b85666eb",
+        "url": "https://ats.rippling.com/sightmachine/jobs/3820dba6-fb52-4c31-9b3f-b416b85666eb",
+        "location": "Ann Arbor, MI +1"
+      }
+    ],
+    "Navier AI": [],
+    "Litmus": [],
+    "Trener Robotics": [
+      {
+        "title": "Senior Cloud Infrastructure Engineer - Product",
+        "date": "2026-12-14",
+        "id": "ashby:2472a123-4c60-4287-a550-9c0473a3afb5",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/2472a123-4c60-4287-a550-9c0473a3afb5",
+        "location": "San Jose (US-HQ) +1"
+      },
+      {
+        "title": "Senior Robot Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:eebf82a2-2085-459b-a6d7-47edc08cd78b",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/eebf82a2-2085-459b-a6d7-47edc08cd78b",
+        "location": "Trondheim, Norway"
+      },
+      {
+        "title": "Vision Systems Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:9d4c0eab-c876-4537-a4eb-8854f2127e0a",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/9d4c0eab-c876-4537-a4eb-8854f2127e0a",
+        "location": "Trondheim, Norway +2"
+      },
+      {
+        "title": "Robotics Integration Engineer (Field-Focused)",
+        "date": "2026-12-14",
+        "id": "ashby:a7cbaac1-ee61-44c5-b953-778d92ecafd3",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/a7cbaac1-ee61-44c5-b953-778d92ecafd3",
+        "location": "San Jose (US-HQ)"
+      },
+      {
+        "title": "Senior AI Compute Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:b11629ca-dbfa-4b22-8366-fdfb678d556e",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/b11629ca-dbfa-4b22-8366-fdfb678d556e",
+        "location": "San Jose (US-HQ)"
+      },
+      {
+        "title": "Senior Software Engineer, Edge Platform - Product",
+        "date": "2026-12-14",
+        "id": "ashby:b355f8b5-5dae-4c8d-8a20-60a062f4b280",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/b355f8b5-5dae-4c8d-8a20-60a062f4b280",
+        "location": "Trondheim, Norway"
+      },
+      {
+        "title": "Senior Software Engineer, Integration Suite",
+        "date": "2026-12-14",
+        "id": "ashby:01eae725-6c2e-4e70-b55b-a1421cae76f3",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/01eae725-6c2e-4e70-b55b-a1421cae76f3",
+        "location": "Montreal, Canada (Remote)"
+      },
+      {
+        "title": "Technical Program Manager, T-Labs",
+        "date": "2026-12-14",
+        "id": "ashby:436d842c-edb6-4662-bd04-70f4cfd6e709",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/436d842c-edb6-4662-bd04-70f4cfd6e709",
+        "location": "Trondheim, Norway or San Jose, California"
+      },
+      {
+        "title": "Robotics Research Engineer (VLA Engineer)",
+        "date": "2026-12-14",
+        "id": "ashby:f643db01-f158-42bb-9a71-345fbc0e42de",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/f643db01-f158-42bb-9a71-345fbc0e42de",
+        "location": "San Jose (US-HQ)"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics Engineer/ Lab Technician (Intern)",
+        "date": "2026-12-14",
+        "id": "ashby:49c2c8a6-7016-4c54-895e-9a3a4a060a74",
+        "url": "https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74",
+        "location": "San Jose (US-HQ)"
+      }
+    ],
+    "Third Wave Automation": [],
+    "Backflip": [
+      {
+        "title": "General Interest",
+        "date": "2026-12-14",
+        "id": "ashby:ccb27287-7c90-4f39-b085-cbba77d98285",
+        "url": "https://jobs.ashbyhq.com/backflip.ai/ccb27287-7c90-4f39-b085-cbba77d98285",
+        "location": "San Francisco"
+      }
+    ],
+    "Glacier": [
+      {
+        "title": "Director of Computer Vision",
+        "date": "2026-12-14",
+        "id": "ashby:2fe94ea8-9d9b-4306-b93c-d8c4e172f2e1",
+        "url": "https://jobs.ashbyhq.com/glacier/2fe94ea8-9d9b-4306-b93c-d8c4e172f2e1",
+        "location": "San Francisco Office"
+      },
+      {
+        "title": "Senior Business Development Manager - robotics startup",
+        "date": "2026-12-14",
+        "id": "ashby:0d8170c8-062b-460c-8531-ca2dd434fb06",
+        "url": "https://jobs.ashbyhq.com/glacier/0d8170c8-062b-460c-8531-ca2dd434fb06",
+        "location": "Remote MT or CT times"
+      }
+    ],
+    "Watney Robotics": [
+      {
+        "title": "Executive Assistant",
+        "date": "2026-12-14",
+        "id": "ashby:0c3fbf3a-dd5e-47c7-93e4-ad9a9c4e3059",
+        "url": "https://jobs.ashbyhq.com/watney/0c3fbf3a-dd5e-47c7-93e4-ad9a9c4e3059",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Program Manager - Teleoperations",
+        "date": "2026-12-14",
+        "id": "ashby:0f939c50-c1bf-4737-a626-563c81007ec1",
+        "url": "https://jobs.ashbyhq.com/watney/0f939c50-c1bf-4737-a626-563c81007ec1",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Deployment Strategist",
+        "date": "2026-12-14",
+        "id": "ashby:b6b6278e-fa90-4e17-a62a-a5915e7d5116",
+        "url": "https://jobs.ashbyhq.com/watney/b6b6278e-fa90-4e17-a62a-a5915e7d5116",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Recruiter",
+        "date": "2026-12-14",
+        "id": "ashby:3ffbc8e1-5db5-4248-8ec6-79855e887333",
+        "url": "https://jobs.ashbyhq.com/watney/3ffbc8e1-5db5-4248-8ec6-79855e887333",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Controls Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:6f1dd768-3d12-4861-b76f-f0bea20f9ea7",
+        "url": "https://jobs.ashbyhq.com/watney/6f1dd768-3d12-4861-b76f-f0bea20f9ea7",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:1a6879c8-acce-45bf-b9af-d28f4102d137",
+        "url": "https://jobs.ashbyhq.com/watney/1a6879c8-acce-45bf-b9af-d28f4102d137",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer - ML Infrastructure",
+        "date": "2026-12-14",
+        "id": "ashby:1a576abc-e266-40c2-9d51-221db5b8b5b6",
+        "url": "https://jobs.ashbyhq.com/watney/1a576abc-e266-40c2-9d51-221db5b8b5b6",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Software Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:df868f89-e151-4872-b27c-0ef98e7313ce",
+        "url": "https://jobs.ashbyhq.com/watney/df868f89-e151-4872-b27c-0ef98e7313ce",
+        "location": "San Francisco"
+      },
+      {
+        "title": "General Application",
+        "date": "2026-12-14",
+        "id": "ashby:b2321bc6-ea61-41c6-bc61-1fe2a2797b9b",
+        "url": "https://jobs.ashbyhq.com/watney/b2321bc6-ea61-41c6-bc61-1fe2a2797b9b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Engineering Program Manager - Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:dee72b23-5f50-4f01-afd6-43910e2fb6d9",
+        "url": "https://jobs.ashbyhq.com/watney/dee72b23-5f50-4f01-afd6-43910e2fb6d9",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Technical Sourcer",
+        "date": "2026-12-14",
+        "id": "ashby:c47a4b0e-a604-4e58-8cf6-3bec302c5f2c",
+        "url": "https://jobs.ashbyhq.com/watney/c47a4b0e-a604-4e58-8cf6-3bec302c5f2c",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Technician",
+        "date": "2026-12-14",
+        "id": "ashby:149fb389-48a6-4231-b33f-d3f1b6dd072a",
+        "url": "https://jobs.ashbyhq.com/watney/149fb389-48a6-4231-b33f-d3f1b6dd072a",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Mechanical Engineer - Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:6e02edbb-d3a0-49fc-8e74-c6f71ec4fc35",
+        "url": "https://jobs.ashbyhq.com/watney/6e02edbb-d3a0-49fc-8e74-c6f71ec4fc35",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Finance Manager",
+        "date": "2026-12-14",
+        "id": "ashby:da6c232e-6ced-4ebb-b362-28e6b865cb8f",
+        "url": "https://jobs.ashbyhq.com/watney/da6c232e-6ced-4ebb-b362-28e6b865cb8f",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:cef13944-13da-402b-b999-cab5b13e9381",
+        "url": "https://jobs.ashbyhq.com/watney/cef13944-13da-402b-b999-cab5b13e9381",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:8cd202b3-b7a6-4d46-8452-929c32e3eea3",
+        "url": "https://jobs.ashbyhq.com/watney/8cd202b3-b7a6-4d46-8452-929c32e3eea3",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Mechanical Engineer - Robotics",
+        "date": "2026-12-14",
+        "id": "ashby:b636a61d-5725-4f4b-8336-1f489d7382c6",
+        "url": "https://jobs.ashbyhq.com/watney/b636a61d-5725-4f4b-8336-1f489d7382c6",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Research Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:21eae754-caa6-4cc2-ae73-462fa131b14e",
+        "url": "https://jobs.ashbyhq.com/watney/21eae754-caa6-4cc2-ae73-462fa131b14e",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Manufacturing Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:7888c74e-455d-425c-ae0c-12071217b4f0",
+        "url": "https://jobs.ashbyhq.com/watney/7888c74e-455d-425c-ae0c-12071217b4f0",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Business Operations Lead - Supply Chain",
+        "date": "2026-12-14",
+        "id": "ashby:fdf091f8-7e11-4eb1-b433-fb8b14b5a9ae",
+        "url": "https://jobs.ashbyhq.com/watney/fdf091f8-7e11-4eb1-b433-fb8b14b5a9ae",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Software Engineer - Infrastructure",
+        "date": "2026-12-14",
+        "id": "ashby:004cd31f-941d-4d5b-b92a-c5967050856a",
+        "url": "https://jobs.ashbyhq.com/watney/004cd31f-941d-4d5b-b92a-c5967050856a",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Staff Firmware Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:4e478c24-8da8-48d3-8257-72c4d36004d9",
+        "url": "https://jobs.ashbyhq.com/watney/4e478c24-8da8-48d3-8257-72c4d36004d9",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Software Engineer - Tools",
+        "date": "2026-12-14",
+        "id": "ashby:384da207-1b8a-4ec7-be98-590d064424b1",
+        "url": "https://jobs.ashbyhq.com/watney/384da207-1b8a-4ec7-be98-590d064424b1",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Product Designer",
+        "date": "2026-12-14",
+        "id": "ashby:cc6a2d30-f6e3-4572-be90-5afbf7be73d0",
+        "url": "https://jobs.ashbyhq.com/watney/cc6a2d30-f6e3-4572-be90-5afbf7be73d0",
+        "location": "San Francisco"
+      }
+    ],
+    "Rescale": [
+      {
+        "title": "Customer Success Engineer - Remote in the US",
+        "date": "2026-12-14",
+        "id": "ashby:f520b63c-fc7d-4667-85bb-bd7b591a4eab",
+        "url": "https://jobs.ashbyhq.com/rescale/f520b63c-fc7d-4667-85bb-bd7b591a4eab",
+        "location": "Remote (North America)"
+      },
+      {
+        "title": "Technical Support Engineer (Japan)",
+        "date": "2026-12-14",
+        "id": "ashby:ea0503db-b1f2-46e9-bf1b-e48eea97dd38",
+        "url": "https://jobs.ashbyhq.com/rescale/ea0503db-b1f2-46e9-bf1b-e48eea97dd38",
+        "location": "Tokyo"
+      },
+      {
+        "title": "Principal Security GRC Analyst",
+        "date": "2026-12-14",
+        "id": "ashby:66146020-d7a6-4a71-8272-4c4b5f8f0dac",
+        "url": "https://jobs.ashbyhq.com/rescale/66146020-d7a6-4a71-8272-4c4b5f8f0dac",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Senior Solutions Architect",
+        "date": "2026-12-14",
+        "id": "ashby:8c2dad36-ea79-4d16-9403-3a447ff14212",
+        "url": "https://jobs.ashbyhq.com/rescale/8c2dad36-ea79-4d16-9403-3a447ff14212",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Director of Accounting",
+        "date": "2026-12-14",
+        "id": "ashby:eb70135e-d28c-4013-aaca-26e7da452619",
+        "url": "https://jobs.ashbyhq.com/rescale/eb70135e-d28c-4013-aaca-26e7da452619",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Customer Success Engineer (Japan)",
+        "date": "2026-12-14",
+        "id": "ashby:b8e09f69-f683-475a-adce-4c142680ec8e",
+        "url": "https://jobs.ashbyhq.com/rescale/b8e09f69-f683-475a-adce-4c142680ec8e",
+        "location": "Tokyo"
+      },
+      {
+        "title": "Customer Success Engineer, Public Sector",
+        "date": "2026-12-14",
+        "id": "ashby:33dc13f0-39af-47ad-9ea1-639d15b275a2",
+        "url": "https://jobs.ashbyhq.com/rescale/33dc13f0-39af-47ad-9ea1-639d15b275a2",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Software Engineer, Money Team",
+        "date": "2026-12-14",
+        "id": "ashby:13c6317e-4b89-4b34-8f0f-4473db854bc6",
+        "url": "https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6",
+        "location": "Remote (North America)"
+      },
+      {
+        "title": "Senior HPC Engineer, Services",
+        "date": "2026-12-14",
+        "id": "ashby:adb301ee-1db7-493a-82d2-5258cfe8999e",
+        "url": "https://jobs.ashbyhq.com/rescale/adb301ee-1db7-493a-82d2-5258cfe8999e",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Technical Support Engineer - Korea",
+        "date": "2026-12-14",
+        "id": "ashby:07491a71-702b-4384-b23e-3c5c6a583c7a",
+        "url": "https://jobs.ashbyhq.com/rescale/07491a71-702b-4384-b23e-3c5c6a583c7a",
+        "location": "Seoul"
+      },
+      {
+        "title": "Senior Commercial Counsel",
+        "date": "2026-12-14",
+        "id": "ashby:e07bb926-5f84-4460-9906-2465b79498ba",
+        "url": "https://jobs.ashbyhq.com/rescale/e07bb926-5f84-4460-9906-2465b79498ba",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Strategic Account Executive - France",
+        "date": "2026-12-14",
+        "id": "ashby:5cfa63e9-1858-4e1d-be62-1b41698afb1f",
+        "url": "https://jobs.ashbyhq.com/rescale/5cfa63e9-1858-4e1d-be62-1b41698afb1f",
+        "location": "France"
+      },
+      {
+        "title": "Solutions Architect - EMEA",
+        "date": "2026-12-14",
+        "id": "ashby:791a0629-bef4-4981-bb2c-251d5a2ef88e",
+        "url": "https://jobs.ashbyhq.com/rescale/791a0629-bef4-4981-bb2c-251d5a2ef88e",
+        "location": "EMEA"
+      },
+      {
+        "title": "Corporate Account Executive - EMEA",
+        "date": "2026-12-14",
+        "id": "ashby:b6f152eb-780d-4679-8e33-8f3fbdbc5488",
+        "url": "https://jobs.ashbyhq.com/rescale/b6f152eb-780d-4679-8e33-8f3fbdbc5488",
+        "location": "EMEA"
+      },
+      {
+        "title": "Software Engineer, Agentic AI Systems",
+        "date": "2026-12-14",
+        "id": "ashby:7000359c-888c-4686-a17f-513a75d883a0",
+        "url": "https://jobs.ashbyhq.com/rescale/7000359c-888c-4686-a17f-513a75d883a0",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Head of Pricing and Deal Desk",
+        "date": "2026-12-14",
+        "id": "ashby:112b9103-2715-4085-9f14-1ad85a862533",
+        "url": "https://jobs.ashbyhq.com/rescale/112b9103-2715-4085-9f14-1ad85a862533",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "Industry Lead, Manufacturing",
+        "date": "2026-12-14",
+        "id": "ashby:6558d181-f7a6-422f-87df-54639e1eed17",
+        "url": "https://jobs.ashbyhq.com/rescale/6558d181-f7a6-422f-87df-54639e1eed17",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Agentic AI Solutions",
+        "date": "2026-12-14",
+        "id": "ashby:c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
+        "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - HPC Engineer, Services",
+        "date": "2026-12-14",
+        "id": "ashby:e9345800-2ed2-4871-a08a-69ef0470619a",
+        "url": "https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Software Engineer, AI",
+        "date": "2026-12-14",
+        "id": "ashby:bd05ed91-5452-4e83-8698-f1445aa50912",
+        "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912",
+        "location": "Remote (United States)"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Software Engineer, Agent Platform",
+        "date": "2026-12-14",
+        "id": "ashby:e8cc3cce-efc0-4d25-82a1-da198842248f",
+        "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+        "location": "Remote (United States)"
+      }
+    ],
+    "Hyphen": [],
+    "Terabase Energy": []
   },
   "email_threads": {
     "internship": {
@@ -161143,7 +164801,43 @@
     "Sunrise Robotics": "2026-12-14",
     "Perplexity": "2026-12-14",
     "Ultra": "2026-12-14",
-    "HubSpot": "2026-12-14"
+    "HubSpot": "2026-12-14",
+    "Origin": "2026-12-14",
+    "Gritt": "2026-12-14",
+    "Teleo": "2026-12-14",
+    "Anvil Robotics": "2026-12-14",
+    "Voxel": "2026-12-14",
+    "Orchard Robotics": "2026-12-14",
+    "Cosmic Robotics": "2026-12-14",
+    "Flow Engineering": "2026-12-14",
+    "JITX": "2026-12-14",
+    "Maxinsights": "2026-12-14",
+    "Lyte": "2026-12-14",
+    "Corvus Robotics": "2026-12-14",
+    "Terranova": "2026-12-14",
+    "Luminary Cloud": "2026-12-14",
+    "Dexmate": "2026-12-14",
+    "Multiply Labs": "2026-12-14",
+    "Agtonomy": "2026-12-14",
+    "Archetype AI": "2026-12-14",
+    "Civ Robotics": "2026-12-14",
+    "Instrumental": "2026-12-14",
+    "LightSource": "2026-12-14",
+    "Vizcom": "2026-12-14",
+    "Encord": "2026-12-14",
+    "Robust.AI": "2026-12-14",
+    "Squint": "2026-12-14",
+    "UnitX": "2026-12-14",
+    "Osaro": "2026-12-14",
+    "Formant": "2026-12-14",
+    "Sight Machine": "2026-12-14",
+    "Trener Robotics": "2026-12-14",
+    "Third Wave Automation": "2026-12-14",
+    "Backflip": "2026-12-14",
+    "Glacier": "2026-12-14",
+    "Watney Robotics": "2026-12-14",
+    "Rescale": "2026-12-14",
+    "Terabase Energy": "2026-12-14"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -161166,29 +164860,9 @@
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
     },
-    "Snap": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
     "Target": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
     },
     "General Motors": {
       "since": "2026-12-14",
@@ -161202,37 +164876,29 @@
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Autodesk": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Bank of America": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Navier AI": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/navierai/jobs?content=true"
+    },
+    "Litmus": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/litmus46/jobs?content=true"
+    },
+    "Hyphen": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
+    },
+    "Razer": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
