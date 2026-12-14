@@ -490,7 +490,8 @@
         "date": "2026-11-04",
         "id": "workday:JR2026798",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798",
-        "location": "US, CA, Santa Clara"
+        "location": "US, CA, Santa Clara",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Strategic Partnerships MBA Intern, Enterprise GTM - Summer 2027",
@@ -1097,8 +1098,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027326",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Brain-Computer Interfaces",
@@ -1580,14 +1580,16 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -9185,7 +9187,8 @@
         "date": "N/A",
         "id": "ashby:aabcda71-f098-4c42-a094-46dc9d832c94",
         "url": "https://jobs.ashbyhq.com/skydio/aabcda71-f098-4c42-a094-46dc9d832c94",
-        "location": "Tampere, Finland"
+        "location": "Tampere, Finland",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineer Intern - Winter 2027",
@@ -9418,6 +9421,13 @@
         "url": "https://jobs.ashbyhq.com/skydio/547038e0-b191-4972-8766-f1fd176cd0d6",
         "location": "San Mateo, California, United States",
         "early": "This is a ground-floor opportunity to learn recruiting from the inside, and a great fit for a recent graduate or early-career professional who wants to build a career in recruiting."
+      },
+      {
+        "title": "\u2b50\ufe0f Computational Photography Intern",
+        "date": "2026-12-14",
+        "id": "ashby:39c4238e-4f2d-4c38-8fae-0dde7a014561",
+        "url": "https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561",
+        "location": "FI Tampere"
       }
     ],
     "Relativity": [
@@ -11355,7 +11365,8 @@
         "date": "2026-10-13",
         "id": "tesla:283117",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-data-platforms-winter-spring-2027-283117",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Internship, Data Engineer, Fleet Data, Self-Driving (Winter/Spring 2027)",
@@ -11368,7 +11379,8 @@
         "date": "2026-10-13",
         "id": "tesla:282916",
         "url": "https://www.tesla.com/careers/search/job/internship-machine-learning-engineer-factory-software-winter-spring-2027-282916",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Internship, Software Engineer, Autonomy Systems Foundations (Winter/Spring 2027)",
@@ -11472,7 +11484,8 @@
         "date": "2026-10-13",
         "id": "tesla:281473",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-information-security-winter-spring-2027-281473",
-        "location": "Bellevue, WA"
+        "location": "Bellevue, WA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Internship, Software Integration Engineer, Optimus (Winter/Spring 2027)",
@@ -12264,7 +12277,8 @@
         "date": "2026-12-02",
         "id": "tesla:291709",
         "url": "https://www.tesla.com/careers/search/job/internship-launch-test-engineer-manufacturing-testing-summer-2027-291709",
-        "location": "Fremont, CA"
+        "location": "Fremont, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Internship, Mechanical Design Engineer, Automated Test Equipment (Summer 2027)",
@@ -18538,7 +18552,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:7984786003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984786003",
-        "location": "Long Beach, CA"
+        "location": "Long Beach, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Intern Summer 2027",
@@ -23042,6 +23057,13 @@
         "id": "greenhouse:8981578002",
         "url": "https://job-boards.greenhouse.io/maymobility/jobs/8981578002",
         "location": "Ann Arbor, MI - Onsite"
+      },
+      {
+        "title": "Senior Machine Learning Engineer",
+        "date": "2026-12-14",
+        "id": "greenhouse:8187463002",
+        "url": "https://job-boards.greenhouse.io/maymobility/jobs/8187463002",
+        "location": "Ann Arbor, MI - Remote"
       }
     ],
     "Beep": [
@@ -23540,7 +23562,8 @@
         "date": "N/A",
         "id": "ashby:c33ea8bd-7059-4d5a-a85f-79309381d0c9",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/c33ea8bd-7059-4d5a-a85f-79309381d0c9",
-        "location": "Mountain View, CA +1"
+        "location": "Mountain View, CA +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "Software Engineer II, Pipeline Automation & Acceleration",
@@ -30127,8 +30150,7 @@
         "date": "N/A",
         "id": "greenhouse:8144807",
         "url": "https://nuro.ai/careersitem?gh_jid=8144807",
-        "location": "Mountain View, California (HQ)",
-        "closed": "2026-11-06"
+        "location": "Mountain View, California (HQ)"
       },
       {
         "title": "Senior Technical Sourcer",
@@ -45614,8 +45636,7 @@
         "date": "2026-12-02",
         "id": "ashby:b2ef3e1a-f275-4be9-b457-abea1bd69056",
         "url": "https://jobs.ashbyhq.com/shield/b2ef3e1a-f275-4be9-b457-abea1bd69056",
-        "location": "Dallas, TX, US",
-        "closed": "2026-12-03"
+        "location": "Dallas, TX, US"
       },
       {
         "title": "\u2b50\ufe0f 2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
@@ -50822,7 +50843,8 @@
         "date": "2026-10-16",
         "id": "ashby:2476335e-87e7-4e1e-80d0-d5082bce17d8",
         "url": "https://jobs.ashbyhq.com/applied/2476335e-87e7-4e1e-80d0-d5082bce17d8",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-14"
       },
       {
         "title": "Full-Stack Software Engineer, People Intelligence",
@@ -54695,7 +54717,8 @@
         "date": "2026-10-15",
         "id": "google:134821866207355590",
         "url": "https://www.google.com/about/careers/applications/jobs/results/134821866207355590",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-14"
       },
       {
         "title": "Product Manager, CBRNE, DeepMind",
@@ -54946,7 +54969,8 @@
         "date": "N/A",
         "id": "google:95551382492193478",
         "url": "https://www.google.com/about/careers/applications/jobs/results/95551382492193478",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-14"
       },
       {
         "title": "Staff Software Engineer, GeminiApp Growth and Discovery, DeepMind",
@@ -54961,7 +54985,8 @@
         "date": "N/A",
         "id": "google:72530409325241030",
         "url": "https://www.google.com/about/careers/applications/jobs/results/72530409325241030",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Technical Program Manager, Gemini Post-Training, Knowledge Work, DeepMind",
@@ -55197,7 +55222,8 @@
         "date": "N/A",
         "id": "google:122138458415080134",
         "url": "https://www.google.com/about/careers/applications/jobs/results/122138458415080134",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-14"
       },
       {
         "title": "Introspection Probe Research Engineer, Development and Infrastructure, Gemini Security, DeepMind",
@@ -67660,14 +67686,16 @@
         "date": "2026-10-14",
         "id": "bamboohr:757",
         "url": "https://berkshiregrey.bamboohr.com/careers/757",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Principal Solutions Architect (Warehousing/MHE)",
         "date": "2026-10-14",
         "id": "bamboohr:759",
         "url": "https://berkshiregrey.bamboohr.com/careers/759",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Spring 2027 Mechanical Engineering Co-op",
@@ -67782,7 +67810,8 @@
         "date": "2026-10-19",
         "id": "bamboohr:782",
         "url": "https://berkshiregrey.bamboohr.com/careers/782",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Cloud Networking Engineer",
@@ -72554,6 +72583,13 @@
         "id": "workday:R8762",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Field-Services-Engineer_R8762",
         "location": "USA Remote & Travel"
+      },
+      {
+        "title": "Manager, Executive Coordination",
+        "date": "2026-12-14",
+        "id": "workday:R8774",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Manager--Executive-Coordination_R8774",
+        "location": "USA Wilmington, MA - HQ"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -79478,7 +79514,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1439867900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer-%28Compute-Test%2C-North-Reading%29-MA/1439867900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Mechanical Engineer (Teradyne, North Reading, MA)",
@@ -79518,7 +79555,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1376112400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Supply-Line-Engineer-%28TERADYNE%2C-North-Reading%2C-MA%29-MA/1376112400/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Hardware Engineer, (Defense & Aerospace, North Reading, MA)",
@@ -79532,7 +79570,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1439496600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Lab-Manager-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1439496600/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Mechanical Quality Engineer (Teradyne, Agoura Hills, CA)",
@@ -79649,14 +79688,16 @@
         "date": "2026-10-14",
         "id": "successfactors:1430163900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-SupplierPlanner-%28Teradyne%2C-N_-Reading-MA%29-MA/1430163900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Sr. Packaging Engineer (TERADYNE, North Reading, MA)",
         "date": "2026-10-14",
         "id": "successfactors:1420393900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Sr_-Packaging-Engineer-%28TERADYNE%2C-North-Reading%2C-MA%29-MA/1420393900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Software Engineering Manager (Innovation Lab, North Reading)",
@@ -79690,14 +79731,16 @@
       },
       {
         "title": "Supplier/Planner (Teradyne, N. Reading MA)",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-14"
       },
       {
         "title": "Optical Engineering Manager (Teradyne, North Reading, MA)",
         "date": "2026-10-14",
         "id": "successfactors:1430269000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Optical-Engineering-Manager-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1430269000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Mechanical Engineer (Teradyne, North Reading, MA)",
@@ -79708,7 +79751,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1393526900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Engineering-Lab-Assistant-%28Teradyne%2C-North-Reading%2C-MA-MA/1393526900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Systems Quality Engineer (Integrated System Test, Sunnyvale)",
@@ -79728,14 +79772,16 @@
         "date": "2026-10-14",
         "id": "successfactors:1430158900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Data-Governance-Analyst-%28Teradyne%2C-North-Reading%29-MA/1430158900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "ASIC Verification Engineer (TERADYNE, North Reading, MA)",
         "date": "2026-10-14",
         "id": "successfactors:1430378300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-ASIC-Verification-Engineer-%28TERADYNE%2C-North-Reading%2C-MA%29-MA/1430378300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "NPI Manufacturing Engineer (TERADYNE, Agoura Hills, CA)",
@@ -79767,7 +79813,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1440131800",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Sales-Support-Administrator-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1440131800/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Head of Application Engineering, North America (Teradyne Robotics, US remote)",
@@ -80271,7 +80318,8 @@
         "date": "N/A",
         "id": "successfactors:1449691900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Compensation-Analyst-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1449691900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Director Supply and Demand Planning (Teradyne, North Reading, MA)",
@@ -81739,49 +81787,56 @@
         "date": "N/A",
         "id": "successfactors:1430153100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-NPI-Master-Scheduler-%28Teradyne%2C-N_-Reading-MA%29-MA/1430153100/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Windows Performance Architect (Compute Test, North Reading)",
         "date": "N/A",
         "id": "successfactors:1440026900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Windows-Performance-Architect-%28Compute-Test%2C-North-Reading%29-MA/1440026900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Commodity Manager (IST Group)(Teradyne, North Reading, MA)",
         "date": "N/A",
         "id": "successfactors:1437913500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Commodity-Manager-%28IST-Group%29%28Teradyne%2C-North-Reading%2C-MA%29-MA/1437913500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Director, Product Quality (Compute Test, North Reading)",
         "date": "2026-11-12",
         "id": "successfactors:1450196100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Director%2C-Product-Quality-%28Compute-Test%2C-North-Reading%29-MA/1450196100/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "New Product Master Scheduler (Teradyne, Agoura Hills CA)",
         "date": "2026-11-12",
         "id": "successfactors:1450346200",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-New-Product-Master-Scheduler-%28Teradyne%2C-Agoura-Hills-CA%29-CA-91301/1450346200/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "New Product Master Scheduler (Teradyne, N. Reading MA)",
         "date": "2026-11-12",
         "id": "successfactors:1450343300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-New-Product-Master-Scheduler-%28Teradyne%2C-N_-Reading-MA%29-MA/1450343300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Project Manager (Semi Test, North Reading, MA)",
         "date": "2026-11-12",
         "id": "successfactors:1450369000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Project-Manager-%28Semi-Test%2C-North-Reading%2C-MA%29-MA/1450369000/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Material Handler (Litepoint, San Jose, CA)",
@@ -82425,27 +82480,38 @@
         "date": "2026-12-10",
         "id": "successfactors:1457825400",
         "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Hardware-Engineer-%28Compute-Test%2C-Tualatin%2C-OR%29-OR/1457825400/",
-        "location": "Tualatin, OR"
+        "location": "Tualatin, OR",
+        "closed": "2026-12-14"
       },
       {
         "title": "Applications Engineer - Rotational Development Program, New College Graduate (North Reading, MA)",
         "date": "2026-12-11",
         "id": "successfactors:1457950500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Applications-Engineer-Rotational-Development-Program%2C-New-College-Graduate-%28North-Reading%2C-MA%29-MA/1457950500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Software Machine Learning Engineer (Teradyne, North Reading, MA)",
         "date": "2026-12-11",
         "id": "successfactors:1457946100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Machine-Learning-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457946100/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)",
         "date": "2026-12-11",
         "id": "successfactors:1457942600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Digital-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457942600/",
+        "location": "North Reading, MA",
+        "closed": "2026-12-14"
+      },
+      {
+        "title": "\u2b50\ufe0f Hardware Engineering Intern, (Teradyne, North Reading, MA))",
+        "date": "2026-12-14",
+        "id": "successfactors:1458418300",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Engineering-Intern%2C-%28Teradyne%2C-North-Reading%2C-MA%29%29-MA/1458418300/",
         "location": "North Reading, MA"
       }
     ],
@@ -93307,7 +93373,8 @@
         "date": "2026-10-22",
         "id": "ashby:9b1b62f5-1400-4672-910a-fda6f975f642",
         "url": "https://jobs.ashbyhq.com/openai/9b1b62f5-1400-4672-910a-fda6f975f642",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Full Stack Software Engineer, Growth",
@@ -96012,7 +96079,8 @@
         "date": "2026-10-22",
         "id": "ashby:400f0a9a-4c37-4603-bffa-4f168aed73b5",
         "url": "https://jobs.ashbyhq.com/openai/400f0a9a-4c37-4603-bffa-4f168aed73b5",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-14"
       },
       {
         "title": "Consumer Marketing Manager, Japan",
@@ -99515,7 +99583,8 @@
         "date": "2026-11-03",
         "id": "ashby:f363932f-2820-4056-9786-14cb697f4a93",
         "url": "https://jobs.ashbyhq.com/openai/f363932f-2820-4056-9786-14cb697f4a93",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Sales Manager, ANZ | Large Enterprise",
@@ -99550,7 +99619,8 @@
         "date": "2026-11-03",
         "id": "ashby:7d10d614-dc7c-427f-abc1-9a4d4ef7a82f",
         "url": "https://jobs.ashbyhq.com/openai/7d10d614-dc7c-427f-abc1-9a4d4ef7a82f",
-        "location": "Dublin, Ireland"
+        "location": "Dublin, Ireland",
+        "closed": "2026-12-14"
       },
       {
         "title": "Counsel, AI Safety & Cyber Incident Response",
@@ -100864,7 +100934,8 @@
         "date": "2026-11-19",
         "id": "ashby:145f2801-4c59-4e90-a847-32085d20511c",
         "url": "https://jobs.ashbyhq.com/openai/145f2801-4c59-4e90-a847-32085d20511c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Risk & Fraud Analyst",
@@ -101929,7 +102000,8 @@
         "date": "2026-12-07",
         "id": "ashby:e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee",
         "url": "https://jobs.ashbyhq.com/openai/e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-14"
       },
       {
         "title": "Controls Engineer, Power Generation & Microgrid",
@@ -107009,6 +107081,13 @@
         "id": "eightfold:996477501057",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
         "location": "Eielson AFB, AK"
+      },
+      {
+        "title": "\u2b50\ufe0f Classified Cyber Security Intern- Grand Prairie, TX",
+        "date": "2026-12-14",
+        "id": "eightfold:996478364978",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364978",
+        "location": "Grand Prairie, TX"
       }
     ],
     "Vecna Robotics": [
@@ -108911,7 +108990,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5440821008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-14"
       },
       {
         "title": "Applied AI Engineer, Beneficial Deployments (Life Sciences)",
@@ -113983,7 +114063,8 @@
         "date": "2026-11-05",
         "id": "greenhouse:5473110008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473110008",
-        "location": "San Francisco, CA; Washington, DC"
+        "location": "San Francisco, CA; Washington, DC",
+        "closed": "2026-12-14"
       },
       {
         "title": "Partner Account Manager - France",
@@ -115836,6 +115917,13 @@
         "id": "greenhouse:5509744008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "GTM Strategy & Ops, Frontier - Market Intelligence",
+        "date": "2026-12-14",
+        "id": "greenhouse:5506708008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -119639,8 +119727,7 @@
         "date": "2026-10-27",
         "id": "workday:JR101148",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Frontend-SDE-II_JR101148",
-        "location": "Remote",
-        "closed": "2026-12-14"
+        "location": "Remote"
       },
       {
         "title": "Industrial Engineer - General Assembly",
@@ -124178,7 +124265,8 @@
         "date": "N/A",
         "id": "ibm:134058",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=134058",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f SAP Supply Chain Intern 2027",
@@ -124739,7 +124827,8 @@
         "date": "N/A",
         "id": "ibm:133504",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133504",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Intern Application Developer \u2013 Adobe - 2027",
@@ -124776,7 +124865,8 @@
         "date": "N/A",
         "id": "ibm:132533",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132533",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Quantum Control Distributed Runtime Internship 2027",
@@ -125508,7 +125598,8 @@
         "date": "N/A",
         "id": "ibm:130369",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130369",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-14"
       },
       {
         "title": "Entry Level Supply Chain Hardware Developer",
@@ -125622,7 +125713,8 @@
         "date": "2026-11-12",
         "id": "ibm:129927",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129927",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-14"
       },
       {
         "title": "Printed Circuit Board Technician Apprentice",
@@ -125644,7 +125736,8 @@
         "date": "2026-11-13",
         "id": "ibm:130103",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130103",
-        "location": "Rochester"
+        "location": "Rochester",
+        "closed": "2026-12-14"
       },
       {
         "title": "Data Scientist & AI ELH - RTP 2027",
@@ -125764,7 +125857,8 @@
         "date": "2026-11-20",
         "id": "ibm:135996",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=135996",
-        "location": "Tucson"
+        "location": "Tucson",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Technical Support Intern - RTP, Durham, Poughkeepsie & Tucson 2027",
@@ -125924,7 +126018,8 @@
         "date": "2026-12-02",
         "id": "ibm:130784",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130784",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f P-TECH at IBM Summer Intern 2027 - Newburgh Free Academy P-TECH (Newburgh, NY)",
@@ -126064,7 +126159,8 @@
         "date": "2026-12-09",
         "id": "ibm:129906",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129906",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Software Developer Intern 2027 SVL",
@@ -126120,7 +126216,15 @@
         "date": "2026-12-11",
         "id": "ibm:128633",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128633",
-        "location": "Dallas"
+        "location": "Dallas",
+        "closed": "2026-12-14"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern Finance Specialist \u2013 Finance Transformation \u2013 2027",
+        "date": "2026-12-14",
+        "id": "ibm:132002",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=132002",
+        "location": "Baton Rouge"
       }
     ],
     "Bank of America": [
@@ -128673,7 +128777,8 @@
         "date": "2026-12-04",
         "id": "ashby:cf424011-c37e-4477-b19c-65dcfb416054",
         "url": "https://jobs.ashbyhq.com/cohere/cf424011-c37e-4477-b19c-65dcfb416054",
-        "location": "United States +1"
+        "location": "United States +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "HR Business Partner",
@@ -141790,7 +141895,8 @@
         "date": "2026-11-17",
         "id": "ashby:8b638123-4596-4eba-b240-cf526392a20d",
         "url": "https://jobs.ashbyhq.com/replit/8b638123-4596-4eba-b240-cf526392a20d",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Head of Creative",
@@ -145501,7 +145607,8 @@
         "date": "N/A",
         "id": "eightfold:44208630",
         "url": "https://apply.hp.com/careers/job/44208630",
-        "location": "Corvallis, OR"
+        "location": "Corvallis, OR",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Finance Intern",
@@ -150583,8 +150690,7 @@
         "date": "N/A",
         "id": "pinpoint:569277",
         "url": "https://impulsespace.pinpointhq.com/en/postings/a5d84171-843a-49fd-ad87-bee014c03608",
-        "location": "Mojave, CA",
-        "closed": "2026-12-01"
+        "location": "Mojave, CA"
       },
       {
         "title": "\u2b50\ufe0f Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027)",
@@ -152899,7 +153005,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1453464700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Collateral-Information-System-Security-Officer-MA-02420/1453464700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Optical Fabrication Specialist",
@@ -153183,7 +153290,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1452092200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-Hypersonic-and-multi-physics-simulation-MA-02420/1452092200/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Associate Staff 3/4 - Systems Engineer",
@@ -157382,7 +157490,8 @@
         "date": "2026-12-02",
         "id": "greenhouse:8969325002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8969325002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Accounting Transformation Specialist",
@@ -157489,6 +157598,13 @@
         "date": "2026-12-11",
         "id": "greenhouse:8980533002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8980533002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Transport - Strategy & Operations",
+        "date": "2026-12-14",
+        "id": "greenhouse:8980724002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8980724002",
         "location": "San Francisco, CA"
       }
     ],
@@ -160985,6 +161101,58 @@
     "Lightwheel": {
       "since": "2026-12-10",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
+    },
+    "Snap": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
