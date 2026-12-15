@@ -3721,7 +3721,8 @@
         "date": "2026-10-14",
         "id": "meta:29216393121298039",
         "url": "https://www.metacareers.com/profile/job_details/29216393121298039/",
-        "location": "Sunnyvale, CA +1"
+        "location": "Sunnyvale, CA +1",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Structural Design Engineer - FEA (Intern)",
@@ -17397,8 +17398,7 @@
         "date": "2026-10-27",
         "id": "teamio:2001501244",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001501244",
-        "location": "Bratislava-Ru\u017einov, Slovensko",
-        "closed": "2026-11-23"
+        "location": "Bratislava-Ru\u017einov, Slovensko"
       },
       {
         "title": "Elektromechanik - stavba a o\u017eivovanie robotov",
@@ -28657,6 +28657,13 @@
         "id": "lever:eec561d0-52d7-4934-bd94-d62689933b1e",
         "url": "https://jobs.lever.co/zoox/eec561d0-52d7-4934-bd94-d62689933b1e",
         "location": "Atlanta, GA"
+      },
+      {
+        "title": "Senior Land Use & Entitlements Manager",
+        "date": "2026-12-15",
+        "id": "lever:8c5a323a-42be-4ec0-982d-cf72d7d0efee",
+        "url": "https://jobs.lever.co/zoox/8c5a323a-42be-4ec0-982d-cf72d7d0efee",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -33266,7 +33273,8 @@
         "date": "2026-11-06",
         "id": "smartrecruiters:744000160208440",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160208440",
-        "location": "Farmington Hills, MI"
+        "location": "Farmington Hills, MI",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Human Resources Intern",
@@ -48722,6 +48730,13 @@
         "id": "ashby:62d3fe79-0118-4c07-ad94-e169893ac378",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/62d3fe79-0118-4c07-ad94-e169893ac378",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Workplace Operations Specialist",
+        "date": "2026-12-15",
+        "id": "ashby:67b940d7-9c93-419f-8242-dca7593049b5",
+        "url": "https://jobs.ashbyhq.com/bedrock-robotics/67b940d7-9c93-419f-8242-dca7593049b5",
+        "location": "San Francisco, CA"
       }
     ],
     "Applied Intuition": [
@@ -53485,7 +53500,8 @@
         "date": "N/A",
         "id": "ashby:97be853c-df80-4be3-84c6-f0cdcf91d6dc",
         "url": "https://jobs.ashbyhq.com/humanoid/97be853c-df80-4be3-84c6-f0cdcf91d6dc",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-15"
       },
       {
         "title": "AI Data Collector",
@@ -60711,7 +60727,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8687664002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8687664002",
-        "location": "Ann Arbor, MI"
+        "location": "Ann Arbor, MI",
+        "closed": "2026-12-15"
       },
       {
         "title": "Staff, Machine Learning Engineer - BEV/Multi-Modal Perception",
@@ -61216,6 +61233,20 @@
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8971641002",
         "location": "Ann Arbor, MI",
         "closed": "2026-12-08"
+      },
+      {
+        "title": "ML Engineer, II - Tracking",
+        "date": "2026-12-15",
+        "id": "greenhouse:8985461002",
+        "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8985461002",
+        "location": "Ann Arbor, MI ; Dallas, TX ; Blacksburg, VA"
+      },
+      {
+        "title": "Software Engineer, II - Tracking",
+        "date": "2026-12-15",
+        "id": "greenhouse:8985463002",
+        "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8985463002",
+        "location": "Ann Arbor, MI ; Blacksburg, VA ; Dallas Fort Worth, TX"
       }
     ],
     "Saronic": [
@@ -63981,6 +64012,13 @@
         "id": "ashby:8e1ecd30-5a86-4e6d-aa91-2c4289318c3f",
         "url": "https://jobs.ashbyhq.com/saronic/8e1ecd30-5a86-4e6d-aa91-2c4289318c3f",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Senior Growth Manager \u2013 SOCOM - West Coast",
+        "date": "2026-12-15",
+        "id": "ashby:64285834-62ed-4890-bbd3-0eb33bbda6e0",
+        "url": "https://jobs.ashbyhq.com/saronic/64285834-62ed-4890-bbd3-0eb33bbda6e0",
+        "location": "San Diego, CA +1"
       }
     ],
     "Built Robotics": [
@@ -66768,6 +66806,13 @@
         "id": "ashby:ccffd001-09f3-4838-b272-d487794841a2",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/ccffd001-09f3-4838-b272-d487794841a2",
         "location": "Mesa, AZ"
+      },
+      {
+        "title": "Director of Product, Factory Operations",
+        "date": "2026-12-15",
+        "id": "ashby:7af98498-0396-46b2-9d22-dc4acd54e8c7",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/7af98498-0396-46b2-9d22-dc4acd54e8c7",
+        "location": "Los Angeles, CA"
       }
     ],
     "Saildrone": [
@@ -83274,6 +83319,13 @@
         "id": "successfactors:1458649000",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Field-Application-Engineer-CA-95101/1458649000/",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "Senior Optical Engineer - PIC, Transceiver (Teradyne, North Reading, MA)",
+        "date": "2026-12-15",
+        "id": "successfactors:1458964900",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Senior-Optical-Engineer-PIC%2C-Transceiver-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1458964900/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -94489,7 +94541,8 @@
         "id": "ashby:55150071-fce8-48f5-aea4-14ed78b83511",
         "url": "https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511",
         "location": "San Francisco",
-        "early": "0-1 years of experience in software engineering or a relevant field"
+        "early": "0-1 years of experience in software engineering or a relevant field",
+        "closed": "2026-12-15"
       },
       {
         "title": "Software Engineer, Backend \u2014 Dots",
@@ -95041,7 +95094,8 @@
         "date": "2026-10-22",
         "id": "ashby:1bec1791-b073-4f2a-9de6-34e36238c216",
         "url": "https://jobs.ashbyhq.com/openai/1bec1791-b073-4f2a-9de6-34e36238c216",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-15"
       },
       {
         "title": "System Performance Engineer, Consumer Devices",
@@ -95068,7 +95122,8 @@
         "date": "2026-10-22",
         "id": "ashby:831960f4-a877-4c41-8fda-17fd321c0230",
         "url": "https://jobs.ashbyhq.com/openai/831960f4-a877-4c41-8fda-17fd321c0230",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-15"
       },
       {
         "title": "Systems Test Engineer, End-to-End Validation | Consumer Devices",
@@ -103495,6 +103550,13 @@
         "id": "ashby:a4453a40-6853-4361-a7c0-99accafae797",
         "url": "https://jobs.ashbyhq.com/openai/a4453a40-6853-4361-a7c0-99accafae797",
         "location": "London, UK"
+      },
+      {
+        "title": "GTM Pricing Lead",
+        "date": "2026-12-15",
+        "id": "ashby:21e96eef-7e01-4e5a-a463-8717f353034c",
+        "url": "https://jobs.ashbyhq.com/openai/21e96eef-7e01-4e5a-a463-8717f353034c",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -113469,7 +113531,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5369710008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369710008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-15"
       },
       {
         "title": "Staff Infrastructure Engineer, Cluster Infrastructure",
@@ -117049,6 +117112,13 @@
         "id": "greenhouse:5509998008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509998008",
         "location": "San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Scaled Enablement Program Manager",
+        "date": "2026-12-15",
+        "id": "greenhouse:5511483008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -126103,7 +126173,8 @@
         "date": "N/A",
         "id": "ibm:131195",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131195",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f 2027 Incentives Professional Intern",
@@ -127348,7 +127419,8 @@
         "date": "2026-12-10",
         "id": "ibm:131023",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131023",
-        "location": "Tucson"
+        "location": "Tucson",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Data Science and AI Intern - Austin 2027",
@@ -130097,6 +130169,13 @@
         "id": "ashby:17de61f5-8fcf-446f-b6ef-1cc09739b8d3",
         "url": "https://jobs.ashbyhq.com/cohere/17de61f5-8fcf-446f-b6ef-1cc09739b8d3",
         "location": "Stockholm"
+      },
+      {
+        "title": "Events Marketing Specialist",
+        "date": "2026-12-15",
+        "id": "ashby:fbf800f5-d74f-4685-8b74-84627162f95a",
+        "url": "https://jobs.ashbyhq.com/cohere/fbf800f5-d74f-4685-8b74-84627162f95a",
+        "location": "Toronto +2"
       }
     ],
     "Ramp": [
@@ -132524,7 +132603,8 @@
         "date": "N/A",
         "id": "bytedance:7672976491146004741",
         "url": "https://lifeattiktok.com/search/7672976491146004741",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Neural Graphics and World Models Research Scientist/Software Engineer Graduate (TikTok, Engine&Tools) - 2027 Start (PhD)",
@@ -141843,6 +141923,13 @@
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813638090",
         "location": "Arden Hills, MN",
         "closed": "2026-12-15"
+      },
+      {
+        "title": "\u2b50\ufe0f Supplier Engineering Internship",
+        "date": "2026-12-15",
+        "id": "eightfold:563602813620654",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602813620654",
+        "location": "Arden Hills, MN"
       }
     ],
     "Cloudflare": [
@@ -147824,7 +147911,8 @@
         "date": "N/A",
         "id": "workday:R0000450445",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/8940-East-Rita-Park-Drive-TucsonAZ-85747-9255/Operation-Manager-Intern--Starting-Summer-2027--Fulfillment-Distribution-Center---Tucson--AZ_R0000450445",
-        "location": "8940 East Rita Park Drive, Tucson,AZ 85747-9255"
+        "location": "8940 East Rita Park Drive, Tucson,AZ 85747-9255",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Operations Manager Intern (Starting Summer 2027) IR3 Distribution Center, Joliet, IL",
@@ -159946,6 +160034,13 @@
         "id": "ashby:e6fea384-02b3-4a1d-ba86-8579f5f4ad1c",
         "url": "https://jobs.ashbyhq.com/mecka.ai/e6fea384-02b3-4a1d-ba86-8579f5f4ad1c",
         "location": "Toronto GTA"
+      },
+      {
+        "title": "Product Manager, Robotics Research",
+        "date": "2026-12-15",
+        "id": "ashby:796140d5-0021-4df7-af90-65e77e3e5f79",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/796140d5-0021-4df7-af90-65e77e3e5f79",
+        "location": "Toronto GTA +2"
       }
     ],
     "Maven Robotics": [
@@ -161345,6 +161440,13 @@
         "date": "2026-12-14",
         "id": "ashby:c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
         "url": "https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Program Manager, Workplace Internal Events & Experiences",
+        "date": "2026-12-15",
+        "id": "ashby:70fb9ef4-fc5a-40a9-99c9-bb33bcaaa988",
+        "url": "https://jobs.ashbyhq.com/Perplexity/70fb9ef4-fc5a-40a9-99c9-bb33bcaaa988",
         "location": "San Francisco"
       }
     ],
@@ -166478,6 +166580,22 @@
     "ABB": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Siemens": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
+    },
+    "Unity": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
