@@ -1123,8 +1123,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1246,8 +1245,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1261,8 +1259,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042156",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms Group: Generative Modeling",
@@ -1739,8 +1736,7 @@
         "date": "2026-12-09",
         "id": "eightfold:1970393557132052",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Error Correction",
@@ -16047,6 +16043,20 @@
         "date": "2026-12-10",
         "id": "ashby:3a6a2fed-b942-489e-b3da-c3b7be102565",
         "url": "https://jobs.ashbyhq.com/graymatter-robotics/3a6a2fed-b942-489e-b3da-c3b7be102565",
+        "location": "Los Angeles - HQ"
+      },
+      {
+        "title": "General Manager",
+        "date": "2026-12-14",
+        "id": "ashby:803309cb-b5a4-457c-a070-76d3ed648be0",
+        "url": "https://jobs.ashbyhq.com/graymatter-robotics/803309cb-b5a4-457c-a070-76d3ed648be0",
+        "location": "Los Angeles - HQ"
+      },
+      {
+        "title": "Lead Forward Deployed Engineer",
+        "date": "2026-12-14",
+        "id": "ashby:ddf20be3-28c8-4f56-9abf-8278b731d15f",
+        "url": "https://jobs.ashbyhq.com/graymatter-robotics/ddf20be3-28c8-4f56-9abf-8278b731d15f",
         "location": "Los Angeles - HQ"
       }
     ],
@@ -42508,7 +42518,8 @@
         "date": "N/A",
         "id": "ashby:e4ff71eb-2d91-47d7-8518-b6fa71d147dd",
         "url": "https://jobs.ashbyhq.com/shield/e4ff71eb-2d91-47d7-8518-b6fa71d147dd",
-        "location": "Singapore, Singapore"
+        "location": "Singapore, Singapore",
+        "closed": "2026-12-14"
       },
       {
         "title": "Chief Engineer, Weapons",
@@ -72885,6 +72896,13 @@
         "id": "workday:R8774",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Manager--Executive-Coordination_R8774",
         "location": "USA Wilmington, MA - HQ"
+      },
+      {
+        "title": "Robot Teleoperations Support Specialist (IT Support/ Helpdesk)",
+        "date": "2026-12-14",
+        "id": "workday:R8769",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Robot-Teleoperations-Support-Specialist--IT-Support--Helpdesk-_R8769",
+        "location": "VNM Ho Chi Minh"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -102962,6 +102980,20 @@
         "id": "ashby:52b36b1f-1fa9-413c-a4e2-186a71a9116b",
         "url": "https://jobs.ashbyhq.com/openai/52b36b1f-1fa9-413c-a4e2-186a71a9116b",
         "location": "San Francisco"
+      },
+      {
+        "title": "Infrastructure Partnership Delivery Lead",
+        "date": "2026-12-14",
+        "id": "ashby:176b9de4-a5cf-4655-987c-872da1f5fe57",
+        "url": "https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57",
+        "location": "US - Remote"
+      },
+      {
+        "title": "Applied AI Delivery Lead, Tokyo",
+        "date": "2026-12-14",
+        "id": "ashby:96d70065-38c7-4dc4-a58a-126eff528ea8",
+        "url": "https://jobs.ashbyhq.com/openai/96d70065-38c7-4dc4-a58a-126eff528ea8",
+        "location": "Tokyo, Japan"
       }
     ],
     "John Deere": [
@@ -116419,6 +116451,13 @@
         "id": "greenhouse:5510744008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510744008",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Workday Business Systems Analyst, PATT",
+        "date": "2026-12-14",
+        "id": "greenhouse:5509366008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -143857,6 +143896,13 @@
         "id": "talentbrew:104493830304",
         "url": "https://www.disneycareers.com/en/job/orlando/technical-product-management-intern-summer-2027/391/104493830304",
         "location": "Orlando, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f ESPN Strategy Intern, New York City, Summer 2027",
+        "date": "2026-12-14",
+        "id": "talentbrew:104621983088",
+        "url": "https://www.disneycareers.com/en/job/new-york/espn-strategy-intern-new-york-city-summer-2027/391/104621983088",
+        "location": "New York"
       }
     ],
     "Goldman Sachs": [
@@ -165497,18 +165543,6 @@
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
     },
-    "Tesla": {
-      "since": "2026-12-14",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Snap": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -165517,33 +165551,49 @@
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Caterpillar": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Hugging Face": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    "Pony.ai": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
     "Draper": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     },
-    "Realtime Robotics": {
+    "Nvidia": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Origin": {
+    "Unity": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Terabase Energy": {
+    "Razer": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
