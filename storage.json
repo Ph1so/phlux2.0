@@ -1450,7 +1450,8 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
@@ -18099,6 +18100,13 @@
         "id": "greenhouse:8956354002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8956354002?gh_jid=8956354002",
         "location": "Columbus, Ohio"
+      },
+      {
+        "title": "NDE Level II Technician \u2013 Computed Tomography (CT)",
+        "date": "2026-12-15",
+        "id": "greenhouse:8986596002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8986596002?gh_jid=8986596002",
+        "location": "Columbus, Ohio"
       }
     ],
     "Figure AI": [
@@ -33084,7 +33092,8 @@
         "date": "2026-10-30",
         "id": "smartrecruiters:744000158774734",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158774734",
-        "location": "Grand Rapids, MI"
+        "location": "Grand Rapids, MI",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Manufacturing Engineering Intern (Jan 2027)",
@@ -40995,14 +41004,16 @@
         "date": "N/A",
         "id": "ashby:fec88f95-22e9-46c1-a81c-3b515ba53d2b",
         "url": "https://jobs.ashbyhq.com/shield/fec88f95-22e9-46c1-a81c-3b515ba53d2b",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-15"
       },
       {
         "title": "Engineer II, Propulsion - Engine Performance (R5907)",
         "date": "N/A",
         "id": "ashby:79e84275-3aed-4c37-8a52-dd5bfb0fabbb",
         "url": "https://jobs.ashbyhq.com/shield/79e84275-3aed-4c37-8a52-dd5bfb0fabbb",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-15"
       },
       {
         "title": "Director, Avionics Mechanical Engineering",
@@ -46434,6 +46445,13 @@
         "id": "ashby:1e61b7c5-701f-46a3-89da-3770e37c0d7d",
         "url": "https://jobs.ashbyhq.com/shield/1e61b7c5-701f-46a3-89da-3770e37c0d7d",
         "location": "Melbourne, Australia"
+      },
+      {
+        "title": "Sr Global Shipping & Receiving Specialist",
+        "date": "2026-12-15",
+        "id": "ashby:d48943de-025c-4304-8765-6b39e35452a0",
+        "url": "https://jobs.ashbyhq.com/shield/d48943de-025c-4304-8765-6b39e35452a0",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -56690,6 +56708,13 @@
         "id": "google:127647795233333958",
         "url": "https://www.google.com/about/careers/applications/jobs/results/127647795233333958",
         "location": "Singapore"
+      },
+      {
+        "title": "Research Scientist, DeepMind",
+        "date": "2026-12-15",
+        "id": "google:137166267394990790",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/137166267394990790",
+        "location": "London, UK"
       }
     ],
     "Wing": [
@@ -62190,7 +62215,8 @@
         "date": "2026-10-14",
         "id": "ashby:b89a87e4-fad6-4390-a327-e205d928d3c2",
         "url": "https://jobs.ashbyhq.com/saronic/b89a87e4-fad6-4390-a327-e205d928d3c2",
-        "location": "Brownsville, TX +1"
+        "location": "Brownsville, TX +1",
+        "closed": "2026-12-15"
       },
       {
         "title": "Manufacturing Engineer \u2013 Paint & Coatings Planning",
@@ -76446,7 +76472,8 @@
         "date": "N/A",
         "id": "workday:JR00046850",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Contracts-Manager--EL-Solutions_JR00046850",
-        "location": "Houston, Texas, United States of America"
+        "location": "Houston, Texas, United States of America",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Commissioning Technician",
@@ -78036,8 +78063,7 @@
         "date": "2026-11-16",
         "id": "workday:JR00052830",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Greenville-South-Carolina-United-States-of-America/Product-Marketing-Specialist_JR00052830",
-        "location": "2 Locations",
-        "closed": "2026-12-15"
+        "location": "2 Locations"
       },
       {
         "title": "CNC Manufacturing Engineer",
@@ -78192,8 +78218,7 @@
         "date": "2026-11-17",
         "id": "workday:JR00053530-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Technical-Design---Promotion-Specialist_JR00053530-1",
-        "location": "184 Locations",
-        "closed": "2026-12-15"
+        "location": "184 Locations"
       },
       {
         "title": "Operations Controller",
@@ -79941,6 +79966,13 @@
         "id": "workday:JR00056234-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Fabrication-Welder-1st-shift_JR00056234-1",
         "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "EOEM Technical Application Manager",
+        "date": "2026-12-15",
+        "id": "workday:JR00055355",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/EOEM-Technical-Application-Manager_JR00055355",
+        "location": "USA, NC, Cary"
       }
     ],
     "Teradyne": [
@@ -88318,6 +88350,38 @@
       {
         "title": "Integrator Performance Technician",
         "date": "2026-12-07"
+      },
+      {
+        "title": "Maintenance Technician - Warehouse Automation",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Onderhoudsmonteur Logistieke Automatisering & Robotica",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Maintenance Technician - Warehouse Automation",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Planning Director - Warehouse Robotics & Automation",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Stage - Technicien(ne) mise en service robotique (F/H)",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Purchasing Director",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Senior Business Development Specialist",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "Senior Marketing Communication Specialist APAC",
+        "date": "2026-12-15"
       }
     ],
     "Humble Robotics": [
@@ -102792,7 +102856,8 @@
         "date": "2026-12-10",
         "id": "ashby:87e74756-24cf-44c7-b850-cebc6c6022ea",
         "url": "https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-15"
       },
       {
         "title": "B2B Partnerships, Partner Growth",
@@ -107660,6 +107725,13 @@
         "id": "eightfold:996478364978",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364978",
         "location": "Grand Prairie, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Data Engineer- Intern",
+        "date": "2026-12-15",
+        "id": "eightfold:996478360115",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115",
+        "location": "Colorado Springs, CO +1"
       }
     ],
     "Vecna Robotics": [
@@ -108427,7 +108499,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4373604009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4373604009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Principal Scientist / Associate Director, Agentic AI Research for Materials Science",
@@ -129565,6 +129638,13 @@
         "id": "ashby:7494b3e3-eaee-444c-9775-11fa402b0e48",
         "url": "https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48",
         "location": "Japan +1"
+      },
+      {
+        "title": "Senior Account Executive - Financial Services, UK&I",
+        "date": "2026-12-15",
+        "id": "ashby:c0451e94-7b7b-453b-846a-53dbc29bb133",
+        "url": "https://jobs.ashbyhq.com/cohere/c0451e94-7b7b-453b-846a-53dbc29bb133",
+        "location": "United Kingdom +1"
       }
     ],
     "Ramp": [
@@ -141817,8 +141897,7 @@
         "date": "2026-12-01",
         "id": "jibe:140625",
         "url": "https://careers.se.com/global/jobs/140625",
-        "location": "Seattle, WA +2",
-        "closed": "2026-12-07"
+        "location": "Seattle, WA +2"
       },
       {
         "title": "\u2b50\ufe0f Sales Operations Program Specialist Intern",
@@ -143738,7 +143817,8 @@
         "date": "N/A",
         "id": "greenhouse:8175366",
         "url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
-        "location": "Hybrid - New York, NY"
+        "location": "Hybrid - New York, NY",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Credit Risk Intern",
@@ -148151,6 +148231,13 @@
         "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Ponce-Puerto-Rico-United-States-of-America/Medtronic-Summer-Internship-PR-2027--Ponce-and-Villalba-Site_R77124",
         "location": "2 Locations",
         "closed": "2026-11-20"
+      },
+      {
+        "title": "\u2b50\ufe0f Surgical Sales Internship - Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:R83901-1",
+        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Boston-Massachusetts-United-States-of-America/Surgical-Sales-Internship---Summer-2027_R83901-1",
+        "location": "8 Locations"
       }
     ],
     "T-Mobile": [
@@ -149461,7 +149548,8 @@
         "date": "2026-12-03",
         "id": "workday:JR003202-1",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f FP&A Intern (Summer 2027)",
@@ -151172,7 +151260,8 @@
         "date": "N/A",
         "id": "pinpoint:540809",
         "url": "https://impulsespace.pinpointhq.com/en/postings/26675011-ec04-49a8-a17b-e8a6b20d8f10",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Lead, Spacecraft Mechanisms",
@@ -161282,14 +161371,16 @@
         "date": "2026-12-01",
         "id": "greenhouse:5986120",
         "url": "https://www.hubspot.com/careers/jobs/5986120?gh_jid=5986120",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Account Executive, Mid-Market -France",
         "date": "2026-12-01",
         "id": "greenhouse:5986119",
         "url": "https://www.hubspot.com/careers/jobs/5986119?gh_jid=5986119",
-        "location": "Remote - France"
+        "location": "Remote - France",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Account Executive, Mid Market - Hebrew speaker",
