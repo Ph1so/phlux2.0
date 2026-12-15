@@ -775,6 +775,41 @@
         "id": "workday:JR2031055",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Applied Physics ML Research Intern - Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2031239",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Communications Intern- Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2030497",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Communications-Intern--Summer-2027_JR2030497",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Marketing Intern- Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2030498",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Marketing-Intern--Summer-2027_JR2030498",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Developer Relations Intern, Physical AI - Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2031603",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Treasury Analyst MBA Intern \u2013 Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2031490",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -15235,7 +15270,8 @@
         "date": "2026-10-05",
         "id": "workday:JR-202621778",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping_JR-202621778",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Intern - Industrial Design",
@@ -15612,7 +15648,8 @@
         "date": "2026-10-15",
         "id": "workday:JR-202622539",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping--Masters-_JR-202622539",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, Onboard Autonomy, Embodied AI (PhD)",
@@ -15625,7 +15662,8 @@
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, AI/ML Engineer, Mapping (PhD)",
-        "date": "2026-10-15"
+        "date": "2026-10-15",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Intern - Industrial/Graphic Design",
@@ -17229,6 +17267,13 @@
         "date": "2026-12-14",
         "id": "ashby:963ae47d-cb96-473d-b6f3-600e874ef3e0",
         "url": "https://jobs.ashbyhq.com/cobot/963ae47d-cb96-473d-b6f3-600e874ef3e0",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f SWE Intern, Platform",
+        "date": "2026-12-15",
+        "id": "ashby:e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+        "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
         "location": "Santa Clara"
       }
     ],
@@ -26264,7 +26309,8 @@
         "date": "N/A",
         "id": "lever:ba1f2937-abf0-4bde-86e9-e302202a6b0e",
         "url": "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Contract Student Worker Software Engineer (6-month Contract) (20/hrs week)",
@@ -26980,7 +27026,8 @@
         "title": "Senior Software Engineer - Planner GPU Compute",
         "date": "N/A",
         "id": "lever:ac1e86dd-aaea-4e5e-a9bb-1b95909da846",
-        "closed": "N/A"
+        "url": "https://jobs.lever.co/zoox/ac1e86dd-aaea-4e5e-a9bb-1b95909da846",
+        "location": "Boston, MA +1"
       },
       {
         "title": "Senior Software Engineer - Robot Software Infrastructure",
@@ -29943,7 +29990,8 @@
         "date": "N/A",
         "id": "greenhouse:8187498",
         "url": "https://nuro.ai/careersitem?gh_jid=8187498",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-15"
       },
       {
         "title": "Chief of Staff, Nuro Driver",
@@ -45809,7 +45857,8 @@
         "date": "2026-11-27",
         "id": "ashby:7378153f-32ca-426c-a157-8069d5b284c8",
         "url": "https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern - Aerostructures Intern - 6472 - 6427 - 6415",
@@ -46724,6 +46773,41 @@
         "id": "ashby:9b8e37a3-1903-42e6-97e3-c9fbbacfc3be",
         "url": "https://jobs.ashbyhq.com/shield/9b8e37a3-1903-42e6-97e3-c9fbbacfc3be",
         "location": "Remote"
+      },
+      {
+        "title": "Structures Design Engineer I, Launch & Recovery (6751)",
+        "date": "2026-12-15",
+        "id": "ashby:ad3adcde-7061-4503-af4d-e2c7de6c91a9",
+        "url": "https://jobs.ashbyhq.com/shield/ad3adcde-7061-4503-af4d-e2c7de6c91a9",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Structures Design Engineer, Launch & Recovery (6752)",
+        "date": "2026-12-15",
+        "id": "ashby:a88b926b-9c93-49f5-9f84-4d30a8b40901",
+        "url": "https://jobs.ashbyhq.com/shield/a88b926b-9c93-49f5-9f84-4d30a8b40901",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Structures Design Engineer, Launch & Recovery (6752)",
+        "date": "2026-12-15",
+        "id": "ashby:dda16fe8-9e7d-4a2d-98d2-f4fccca786d0",
+        "url": "https://jobs.ashbyhq.com/shield/dda16fe8-9e7d-4a2d-98d2-f4fccca786d0",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Engineer, Structural Analysis - Launch & Recovery (6753)",
+        "date": "2026-12-15",
+        "id": "ashby:91d297b2-c3e8-42c8-9104-f615fcd53680",
+        "url": "https://jobs.ashbyhq.com/shield/91d297b2-c3e8-42c8-9104-f615fcd53680",
+        "location": "Seattle, WA, US +2"
+      },
+      {
+        "title": "Staff Structures Design Engineer, Launch & Recovery (6750)",
+        "date": "2026-12-15",
+        "id": "ashby:f4d53ab9-bbbe-4d94-b83e-66b3297d2715",
+        "url": "https://jobs.ashbyhq.com/shield/f4d53ab9-bbbe-4d94-b83e-66b3297d2715",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -55289,7 +55373,8 @@
         "date": "2026-10-16",
         "id": "google:120896585801310918",
         "url": "https://www.google.com/about/careers/applications/jobs/results/120896585801310918",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-15"
       },
       {
         "title": "Post-Training Technical Program Manager, Data Governance, DeepMind",
@@ -55711,7 +55796,8 @@
         "date": "N/A",
         "id": "google:135513115423843014",
         "url": "https://www.google.com/about/careers/applications/jobs/results/135513115423843014",
-        "location": "London, UK +1"
+        "location": "London, UK +1",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Data Scientist, GeminiApp, DeepMind",
@@ -56940,7 +57026,8 @@
         "date": "2026-12-11",
         "id": "google:113586450263352006",
         "url": "https://www.google.com/about/careers/applications/jobs/results/113586450263352006",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Research Scientist, DeepMind (Fixed-Term Contract)",
@@ -58918,7 +59005,8 @@
         "date": "2026-10-29",
         "id": "ashby:6ebc3be6-4601-4ac9-82be-c30cc79d69f9",
         "url": "https://jobs.ashbyhq.com/standardbots/6ebc3be6-4601-4ac9-82be-c30cc79d69f9",
-        "location": "Boston, MA"
+        "location": "Boston, MA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Mechanical Engineer (On-site)",
@@ -58926,28 +59014,32 @@
         "id": "ashby:35bc9140-1548-4780-bc69-8c90591ee070",
         "url": "https://jobs.ashbyhq.com/standardbots/35bc9140-1548-4780-bc69-8c90591ee070",
         "location": "Boston, MA",
-        "early": "Experience: Bachelor's degree in Mechanical Engineering, Mechatronics, or related, and 0\u20133 years of hands-on hardware experience (internships and project teams count)"
+        "early": "Experience: Bachelor's degree in Mechanical Engineering, Mechatronics, or related, and 0\u20133 years of hands-on hardware experience (internships and project teams count)",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Electrical Engineer \u2014 Safety & Systems Integration (On-site)",
         "date": "2026-10-29",
         "id": "ashby:f5fe4e60-21c4-4de7-8f21-e8cae48e7d63",
         "url": "https://jobs.ashbyhq.com/standardbots/f5fe4e60-21c4-4de7-8f21-e8cae48e7d63",
-        "location": "Boston, MA"
+        "location": "Boston, MA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Staff Mechanical Engineer (On-site)",
         "date": "2026-10-29",
         "id": "ashby:fddbc0ed-a924-44bf-913f-6ee04d6f0e69",
         "url": "https://jobs.ashbyhq.com/standardbots/fddbc0ed-a924-44bf-913f-6ee04d6f0e69",
-        "location": "Boston, MA"
+        "location": "Boston, MA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Staff Electrical Engineer (On-site)",
         "date": "2026-10-29",
         "id": "ashby:9cc89fce-b6bb-4b9c-8695-5692071adbdf",
         "url": "https://jobs.ashbyhq.com/standardbots/9cc89fce-b6bb-4b9c-8695-5692071adbdf",
-        "location": "Boston, MA"
+        "location": "Boston, MA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Internal Purchasing Specialist",
@@ -60867,7 +60959,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8883469002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8883469002",
-        "location": "Ann Arbor, MI"
+        "location": "Ann Arbor, MI",
+        "closed": "2026-12-15"
       },
       {
         "title": "Software Engineer, II - Autonomy Data",
@@ -66813,6 +66906,13 @@
         "id": "ashby:7af98498-0396-46b2-9d22-dc4acd54e8c7",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/7af98498-0396-46b2-9d22-dc4acd54e8c7",
         "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Director, Cost Accounting",
+        "date": "2026-12-15",
+        "id": "ashby:37ae55aa-b950-4374-8db7-191fbe2fae63",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/37ae55aa-b950-4374-8db7-191fbe2fae63",
+        "location": "Los Angeles, CA +1"
       }
     ],
     "Saildrone": [
@@ -73750,8 +73850,7 @@
         "date": "2026-10-14",
         "id": "workday:JR00044379",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-SC-Greenville-1-Research-Drive/R-D-Senior-Electrical-Engineer_JR00044379",
-        "location": "USA, SC, Greenville, 1 Research Drive",
-        "closed": "2026-12-10"
+        "location": "USA, SC, Greenville, 1 Research Drive"
       },
       {
         "title": "Senior PLC Field Service Technician \u2013 Data Center Power Systems",
@@ -75060,8 +75159,7 @@
         "date": "N/A",
         "id": "workday:JR00052049-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Memphis/Technical-Application-Specialist---Electrical-Products_JR00052049-1",
-        "location": "USA, TN, Memphis",
-        "closed": "2026-12-10"
+        "location": "USA, TN, Memphis"
       },
       {
         "title": "ELDS LV SWGR Production Operator 1st shift",
@@ -77650,8 +77748,7 @@
         "date": "N/A",
         "id": "workday:JR00049178",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Utah-United-States-of-America/Site-Manager_JR00049178",
-        "location": "Remote, Utah, United States of America",
-        "closed": "2026-11-20"
+        "location": "Remote, Utah, United States of America"
       },
       {
         "title": "QCS Resident Field Service Technician-De Pere, WI",
@@ -78139,8 +78236,7 @@
         "date": "2026-11-12",
         "id": "workday:JR00041509",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Selmer/HSE-Technician--2nd-shift-_JR00041509",
-        "location": "USA, TN, Selmer",
-        "closed": "2026-12-10"
+        "location": "USA, TN, Selmer"
       },
       {
         "title": "R&D Senior Engineer",
@@ -80313,6 +80409,48 @@
         "id": "workday:JR00056350",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NJ-Hackettstown/Packing---Assembler_JR00056350",
         "location": "USA, NJ, Hackettstown"
+      },
+      {
+        "title": "ELDS LV SWGR Wiring Harness Technician 2nd Shift",
+        "date": "2026-12-15",
+        "id": "workday:JR00056855",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Wiring-Harness-Technician-2nd-Shift_JR00056855",
+        "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "Quality Systems & Data Analyst",
+        "date": "2026-12-15",
+        "id": "workday:JR00054251",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Quality-Systems---Data-Analyst_JR00054251",
+        "location": "Houston, Texas, United States of America"
+      },
+      {
+        "title": "Global Mobility Partner",
+        "date": "2026-12-15",
+        "id": "workday:JR00056381",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Global-Mobility-Partner_JR00056381",
+        "location": "USA, NC, Cary"
+      },
+      {
+        "title": "Demand Service Technician",
+        "date": "2026-12-15",
+        "id": "workday:JR00055766",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-ID--Lewiston-Home-Office/Demand-Service-Technician_JR00055766",
+        "location": "USA, ID, Lewiston, Home Office"
+      },
+      {
+        "title": "Senior Project Engineer - Electrical",
+        "date": "2026-12-15",
+        "id": "workday:JR00056529",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Senior-Project-Engineer---Electrical_JR00056529",
+        "location": "3 Locations"
+      },
+      {
+        "title": "Territory Sales Manager - Ohio",
+        "date": "2026-12-15",
+        "id": "workday:JR00043868",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Ohio-United-States-of-America/Territory-Sales-Manager---Ohio_JR00043868",
+        "location": "Remote, Ohio, United States of America"
       }
     ],
     "Teradyne": [
@@ -103557,6 +103695,20 @@
         "id": "ashby:21e96eef-7e01-4e5a-a463-8717f353034c",
         "url": "https://jobs.ashbyhq.com/openai/21e96eef-7e01-4e5a-a463-8717f353034c",
         "location": "San Francisco"
+      },
+      {
+        "title": "Technical Sourcer, Research",
+        "date": "2026-12-15",
+        "id": "ashby:fdf2201f-e2ad-4b4a-9da4-776f64b4fa62",
+        "url": "https://jobs.ashbyhq.com/openai/fdf2201f-e2ad-4b4a-9da4-776f64b4fa62",
+        "location": "San Francisco +3"
+      },
+      {
+        "title": "Manager, Cyber - Applied AI Architect EMEA",
+        "date": "2026-12-15",
+        "id": "ashby:3387b210-e788-4d36-b284-be9fa26b3080",
+        "url": "https://jobs.ashbyhq.com/openai/3387b210-e788-4d36-b284-be9fa26b3080",
+        "location": "London, UK"
       }
     ],
     "John Deere": [
@@ -122580,6 +122732,13 @@
         "id": "greenhouse:5504309008",
         "url": "https://job-boards.greenhouse.io/icarus/jobs/5504309008",
         "location": "El Segundo"
+      },
+      {
+        "title": "Founding Technical Recruiter",
+        "date": "2026-12-15",
+        "id": "greenhouse:5511863008",
+        "url": "https://job-boards.greenhouse.io/icarus/jobs/5511863008",
+        "location": "El Segundo"
       }
     ],
     "Pyka": [
@@ -130062,7 +130221,8 @@
         "date": "2026-12-11",
         "id": "ashby:f483b800-eff5-4f3f-a4e2-3d344b972a29",
         "url": "https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29",
-        "location": "Toronto +2"
+        "location": "Toronto +2",
+        "closed": "2026-12-15"
       },
       {
         "title": "Counsel, Commercial Technology",
@@ -130176,6 +130336,13 @@
         "id": "ashby:fbf800f5-d74f-4685-8b74-84627162f95a",
         "url": "https://jobs.ashbyhq.com/cohere/fbf800f5-d74f-4685-8b74-84627162f95a",
         "location": "Toronto +2"
+      },
+      {
+        "title": "RevOps Deal Desk Analyst",
+        "date": "2026-12-15",
+        "id": "ashby:603cdc81-013f-48fb-98f1-ec3e69e0bfbf",
+        "url": "https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf",
+        "location": "New York +3"
       }
     ],
     "Ramp": [
@@ -134907,6 +135074,13 @@
         "id": "oraclehcm:42217",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
         "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f TRX Engineer Co-op",
+        "date": "2026-12-15",
+        "id": "oraclehcm:42616",
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
+        "location": "United States"
       }
     ],
     "Expedia": [
@@ -137579,6 +137753,20 @@
         "url": "https://joinbytedance.com/search/7709968441256888629",
         "location": "San Jose, CA",
         "early": "Please state your availability and graduation date clearly in your resume."
+      },
+      {
+        "title": "\u2b50\ufe0f Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+        "date": "2026-12-15",
+        "id": "bytedance:7673617571165620533",
+        "url": "https://joinbytedance.com/search/7673617571165620533",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+        "date": "2026-12-15",
+        "id": "bytedance:7670364362450733317",
+        "url": "https://joinbytedance.com/search/7670364362450733317",
+        "location": "San Jose, CA"
       }
     ],
     "Oracle": [
@@ -145680,7 +145868,8 @@
         "date": "N/A",
         "id": "workday:R-00195528",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Systems-Administration-Intern_R-00195528",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Network Site Design Intern",
@@ -159874,7 +160063,8 @@
         "date": "2026-12-01",
         "id": "ashby:913e3661-95fc-4165-83ee-205b5adde1ef",
         "url": "https://jobs.ashbyhq.com/mecka.ai/913e3661-95fc-4165-83ee-205b5adde1ef",
-        "location": "Toronto GTA +2"
+        "location": "Toronto GTA +2",
+        "closed": "2026-12-15"
       },
       {
         "title": "Robotics Writer/Publisher",
@@ -163946,6 +164136,13 @@
         "id": "rippling:ada9fa85-0917-4380-9a2b-0319c6b65d24",
         "url": "https://ats.rippling.com/lyte/jobs/ada9fa85-0917-4380-9a2b-0319c6b65d24",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "System Bring-up and Validation Engineer",
+        "date": "2026-12-15",
+        "id": "rippling:b6fbcba4-4321-44cd-81c7-343cb05c5f05",
+        "url": "https://ats.rippling.com/lyte/jobs/b6fbcba4-4321-44cd-81c7-343cb05c5f05",
+        "location": "Sunnyvale, CA"
       }
     ],
     "Corvus Robotics": [
@@ -166573,29 +166770,9 @@
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
     },
-    "General Motors": {
+    "Bank of America": {
       "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Siemens": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
-    },
-    "Unity": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
     }
   },
   "closures_untracked": {
