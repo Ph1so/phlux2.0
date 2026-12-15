@@ -1053,7 +1053,8 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -1098,7 +1099,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027326",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Brain-Computer Interfaces",
@@ -1239,8 +1241,7 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
@@ -1437,7 +1438,8 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557052982",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Internship Opportunities",
@@ -1682,7 +1684,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557109739",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI-Assisted Hardware Design and Security",
@@ -1759,7 +1762,8 @@
         "date": "2026-12-11",
         "id": "eightfold:1970393557136624",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Accelerator Pathfinding",
@@ -9454,6 +9458,20 @@
         "id": "ashby:2282be30-b1b5-41d5-b0b3-d72215338639",
         "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
         "location": "San Mateo, California, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Camera Systems Engineering Intern - Summer 2027",
+        "date": "2026-12-14",
+        "id": "ashby:d0434556-f668-45f5-a20f-8cebc9565a52",
+        "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52",
+        "location": "San Mateo, California, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Image Quality Intern",
+        "date": "2026-12-14",
+        "id": "ashby:273efaaf-3425-460b-b5ec-8b8739d9a06a",
+        "url": "https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a",
+        "location": "FI Tampere"
       }
     ],
     "Relativity": [
@@ -11245,8 +11263,7 @@
         "date": "2026-10-13",
         "id": "tesla:284490",
         "url": "https://www.tesla.com/careers/search/job/internship-it-support-technician-infrastructure-engineering-winter-spring-2027-284490",
-        "location": "Fremont, CA",
-        "closed": "2026-12-10"
+        "location": "Fremont, CA"
       },
       {
         "title": "\u2b50\ufe0f Internship, Robotics Modeling & Simulation Engineer, Optimus (Winter/Spring 2027)",
@@ -11347,8 +11364,7 @@
         "date": "2026-10-13",
         "id": "tesla:282777",
         "url": "https://www.tesla.com/careers/search/job/internship-audio-visual-technician-infrastructure-engineering-winter-spring-2027-282777",
-        "location": "Palo Alto, CA",
-        "closed": "2026-12-10"
+        "location": "Palo Alto, CA"
       },
       {
         "title": "\u2b50\ufe0f Internship, Software Engineer, Camera & Robotics (Winter/Spring 2027)",
@@ -11591,16 +11607,14 @@
         "date": "2026-10-13",
         "id": "tesla:281482",
         "url": "https://www.tesla.com/careers/search/job/internship-site-reliability-engineer-infrastructure-engineering-winter-spring-2027-281482",
-        "location": "Fremont, CA",
-        "closed": "2026-12-14"
+        "location": "Fremont, CA"
       },
       {
         "title": "\u2b50\ufe0f Internship, Backend Engineer, Infrastructure Engineering (Winter/Spring 2027)",
         "date": "2026-10-13",
         "id": "tesla:281467",
         "url": "https://www.tesla.com/careers/search/job/internship-backend-engineer-infrastructure-engineering-winter-spring-2027-281467",
-        "location": "Fremont, CA",
-        "closed": "2026-12-14"
+        "location": "Fremont, CA"
       },
       {
         "title": "\u2b50\ufe0f Internship, Powertrain & Energy Products, Manufacturing Engineering (Winter/Spring 2027)",
@@ -11886,16 +11900,14 @@
         "date": "2026-10-13",
         "id": "tesla:281462",
         "url": "https://www.tesla.com/careers/search/job/internship-fullstack-engineer-infrastructure-engineering-winter-spring-2027-281462",
-        "location": "Fremont, CA",
-        "closed": "2026-12-14"
+        "location": "Fremont, CA"
       },
       {
         "title": "\u2b50\ufe0f Internship, Network Engineer, Infrastructure Engineering (Winter/Spring 2027)",
         "date": "2026-10-13",
         "id": "tesla:281476",
         "url": "https://www.tesla.com/careers/search/job/internship-network-engineer-infrastructure-engineering-winter-spring-2027-281476",
-        "location": "Fremont, CA",
-        "closed": "2026-12-10"
+        "location": "Fremont, CA"
       },
       {
         "title": "\u2b50\ufe0f Internship, Launch Engineer, Manufacturing (Winter/Spring 2027)",
@@ -12525,6 +12537,13 @@
         "date": "2026-12-14",
         "id": "tesla:293008",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-si-ml-platform-summer-2027-293008",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, New Technology, Cell Engineering (Winter/Spring 2027)",
+        "date": "2026-12-14",
+        "id": "tesla:292186",
+        "url": "https://www.tesla.com/careers/search/job/internship-new-technology-cell-engineering-winter-spring-2027-292186",
         "location": "Palo Alto, CA"
       }
     ],
@@ -27486,7 +27505,8 @@
         "date": "N/A",
         "id": "lever:bdeeba8c-947d-474d-9d90-d788d09d0ce6",
         "url": "https://jobs.lever.co/zoox/bdeeba8c-947d-474d-9d90-d788d09d0ce6",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Strategic Sourcing Manager",
@@ -43294,7 +43314,8 @@
         "date": "N/A",
         "id": "ashby:dc144aa4-3106-4046-9320-7913191e83af",
         "url": "https://jobs.ashbyhq.com/shield/dc144aa4-3106-4046-9320-7913191e83af",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-14"
       },
       {
         "title": "Staff Systems Engineer (R5982)",
@@ -56215,8 +56236,7 @@
         "date": "2026-11-20",
         "id": "google:140824270639899334",
         "url": "https://www.google.com/about/careers/applications/jobs/results/140824270639899334",
-        "location": "London, UK",
-        "closed": "2026-12-14"
+        "location": "London, UK"
       },
       {
         "title": "Senior Software Engineer, AI/ML, GeminiApp, DeepMind",
@@ -60553,7 +60573,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8556815002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8556815002",
-        "location": "Remote, U.S, Ann Arbor, MI"
+        "location": "Remote, U.S, Ann Arbor, MI",
+        "closed": "2026-12-14"
       },
       {
         "title": "Senior Systems Integration Engineer",
@@ -60702,7 +60723,8 @@
         "date": "2026-11-02",
         "id": "greenhouse:8921960002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8921960002",
-        "location": "Ann Arbor, MI"
+        "location": "Ann Arbor, MI",
+        "closed": "2026-12-14"
       },
       {
         "title": "Application Integration Engineer 1",
@@ -66389,6 +66411,13 @@
         "date": "2026-12-11",
         "id": "ashby:40187548-b1f6-444b-a339-c69ff8f10bec",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/40187548-b1f6-444b-a339-c69ff8f10bec",
+        "location": "Mesa, AZ"
+      },
+      {
+        "title": "Quality Specialist",
+        "date": "2026-12-14",
+        "id": "ashby:ccffd001-09f3-4838-b272-d487794841a2",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/ccffd001-09f3-4838-b272-d487794841a2",
         "location": "Mesa, AZ"
       }
     ],
@@ -83095,7 +83124,8 @@
         "date": "N/A",
         "id": "successfactors:1376371555",
         "url": "https://jobs.kuka.com/job/Denver-Field-Service-Engineer-Rover-%28High-Travel%29-Denver-Dallas-Chicago-Philadelphia-NY-12421/1376371555/",
-        "location": "Denver"
+        "location": "Denver",
+        "closed": "2026-12-14"
       },
       {
         "title": "Technical Support Specialist - Transport Automation",
@@ -101071,7 +101101,8 @@
         "date": "2026-11-16",
         "id": "ashby:953a7b29-7890-47f6-aaed-a83743f8d105",
         "url": "https://jobs.ashbyhq.com/openai/953a7b29-7890-47f6-aaed-a83743f8d105",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-14"
       },
       {
         "title": "Sales Enablement Lead",
@@ -113623,7 +113654,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5456016008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456016008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "Tax Director, Provision & Compliance",
@@ -116338,6 +116370,13 @@
         "id": "greenhouse:5510787008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008",
         "location": "New York City, NY; San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Strategic Operations Manager",
+        "date": "2026-12-14",
+        "id": "greenhouse:5510744008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510744008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -150496,7 +150535,8 @@
         "date": "N/A",
         "id": "pinpoint:588898",
         "url": "https://impulsespace.pinpointhq.com/en/postings/8fd7b633-63e8-4d8d-8180-35bd1e3b8073",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-14"
       },
       {
         "title": "NDT Engineer, Computed Tomography (CT Level III)",
@@ -150576,8 +150616,7 @@
         "date": "N/A",
         "id": "pinpoint:604530",
         "url": "https://impulsespace.pinpointhq.com/en/postings/bd865ecf-a264-4fff-812d-65a9abc86a96",
-        "location": "Redondo Beach, CA",
-        "closed": "2026-12-09"
+        "location": "Redondo Beach, CA"
       },
       {
         "title": "Manager, Composites Manufacturing",
@@ -151637,7 +151676,8 @@
         "id": "pinpoint:632138",
         "url": "https://impulsespace.pinpointhq.com/en/postings/32eba241-f1be-4aac-bb4f-87436b31131c",
         "location": "Redondo Beach, CA",
-        "early": "Internships, co-ops, and relevant projects qualify for entry-level consideration."
+        "early": "Internships, co-ops, and relevant projects qualify for entry-level consideration.",
+        "closed": "2026-12-14"
       },
       {
         "title": "Optics Lead (Laser Communications)",
@@ -159356,7 +159396,8 @@
         "date": "2026-12-01",
         "id": "ashby:2df92d4a-48eb-422f-af9c-4a963fd6135c",
         "url": "https://jobs.ashbyhq.com/Perplexity/2df92d4a-48eb-422f-af9c-4a963fd6135c",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-14"
       },
       {
         "title": "Member of Technical Staff (Software Engineer, Enterprise Knowledge Platform)",
@@ -160803,14 +160844,16 @@
         "date": "2026-12-01",
         "id": "greenhouse:7873690",
         "url": "https://www.hubspot.com/careers/jobs/7873690?gh_jid=7873690",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-14"
       },
       {
         "title": "Lead Solutions Engineer | Upmarket, ANZ",
         "date": "2026-12-01",
         "id": "greenhouse:8401399",
         "url": "https://www.hubspot.com/careers/jobs/8401399?gh_jid=8401399",
-        "location": "Remote - Australia"
+        "location": "Remote - Australia",
+        "closed": "2026-12-14"
       },
       {
         "title": "Manager, Analytics Engineering, Data & AI Foundations",
@@ -165387,6 +165430,34 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
+    },
+    "Bank of America": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Scheider Electric": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?keywords=internship&sortBy=relevance&country=United+States&tags1=Intern&page=1&limit=100"
+    },
+    "Hugging Face": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+    },
+    "Origin": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
