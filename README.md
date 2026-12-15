@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-43.8k-475467?style=flat-square" alt="43,752 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-43.8k-475467?style=flat-square" alt="43,767 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 670 most recent of 43,767 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -85,6 +85,20 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.metacareers.com/jobsearch/?roles[0]=Internship"><img src="https://cdn.brandfetch.io/meta.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Meta" height="20" style="vertical-align:middle; margin-right:6px;"> Meta</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.metacareers.com/profile/job_details/1455976896722903/">⭐️ Research Scientist Intern, Flexible and Stretchable Electronics (PhD)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.metacareers.com/jobsearch/?roles[0]=Internship"><img src="https://cdn.brandfetch.io/meta.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Meta" height="20" style="vertical-align:middle; margin-right:6px;"> Meta</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.metacareers.com/profile/job_details/1468763265366666/">⭐️ Optical Engineering Intern — Display Systems Engineering, Reality Labs</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.tesla.com/careers/search/?type=intern&site=US"><img src="https://cdn.brandfetch.io/tesla.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Tesla" height="20" style="vertical-align:middle; margin-right:6px;"> Tesla</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.tesla.com/careers/search/job/internship-software-engineer-si-infrastructure-summer-2027-293013">⭐️ Internship, Software Engineer, SI Infrastructure (Summer 2027)</a></div></td>
@@ -109,6 +123,20 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=pathrobotics"><img src="https://cdn.brandfetch.io/path-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Path Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Path Robotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://boards.greenhouse.io/pathrobotics/jobs/8986742002?gh_jid=8986742002">Proposal Writer - Government Solutions</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=pathrobotics"><img src="https://cdn.brandfetch.io/path-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Path Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Path Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://boards.greenhouse.io/pathrobotics/jobs/8987270002?gh_jid=8987270002">Director of Quality - HYPR</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=pathrobotics"><img src="https://cdn.brandfetch.io/path-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Path Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Path Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://boards.greenhouse.io/pathrobotics/jobs/8987282002?gh_jid=8987282002">Production Manager - HYPR</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -277,6 +305,20 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/137166267394990790">Research Scientist, DeepMind</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dyna-robotics"><img src="https://cdn.brandfetch.io/dyna.co/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dyna Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Dyna Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dyna-robotics/549d894f-b701-4e50-aaf2-5043209e3031">Software Engineer, AI Agents</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/persona.ai"><img src="https://cdn.brandfetch.io/personainc.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Persona AI" height="20" style="vertical-align:middle; margin-right:6px;"> Persona AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/persona.ai/b8de688e-37b8-48c7-874f-1be4bf3ac49d">Soft Goods Designer</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -484,6 +526,13 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lockheedmartin.eightfold.ai/careers?location=United%20States&levelOfExperience=Intern,Co-Op/Summer%20Intern&sort_by=timestamp"><img src="https://cdn.brandfetch.io/lockheedmartin.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lockheed Martin" height="20" style="vertical-align:middle; margin-right:6px;"> Lockheed Martin</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lockheedmartin.eightfold.ai/careers/job/996477103414">⭐️ Technical Engineering - Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5510792008">Scaled Adoption Manager</a></div></td>
@@ -508,6 +557,20 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5504358008">Enterprise Account Executive, Tech</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5511630008">Policy Development, Safety Practices & Standards</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5509998008">Program Manager, Equity Programs</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -729,6 +792,13 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8966366002">Senior Software Engineer - Finance Systems</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/pronto"><img src="https://www.google.com/s2/favicons?domain=pronto.ai&sz=128" alt="Pronto" height="20" style="vertical-align:middle; margin-right:6px;"> Pronto</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/pronto/jobs/8982000002">Senior Electrical PCB Design Engineer</a></div></td>
@@ -736,9 +806,44 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/57cf7002-c121-4310-b89f-0e23335b7cdb">Robotics Systems Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/e6fea384-02b3-4a1d-ba86-8579f5f4ad1c">Strategic Global Sourcing & Supply Chain Lead</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/origin-10x/"><img src="https://cdn.brandfetch.io/useorigin.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Origin" height="20" style="vertical-align:middle; margin-right:6px;"> Origin</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/origin-10x/j/616CB8A78A/">Senior Mechanical Design Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/lyte/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/lyte.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyte" height="20" style="vertical-align:middle; margin-right:6px;"> Lyte</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/lyte/jobs/4256a56e-7d09-4ad7-822d-0ca5da347a57">Senior IT Infrastructure Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/lyte/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/lyte.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyte" height="20" style="vertical-align:middle; margin-right:6px;"> Lyte</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/lyte/jobs/e6cc06d5-5692-4042-9ee3-d4d0cd731f1e">Senior IT Linux Systems Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/lyte/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/lyte.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyte" height="20" style="vertical-align:middle; margin-right:6px;"> Lyte</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/lyte/jobs/ada9fa85-0917-4380-9a2b-0319c6b65d24">Senior IT Systems Engineer - Linux</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -4617,111 +4722,6 @@ Showing the 670 most recent of 43,752 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/0bdd6260-d8e1-41bd-82de-591ee98e5260">Senior Product Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/48e61550-e427-4048-a1b1-b1e1b483a6bf">Product Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/0bc07586-e794-4ff3-97eb-583097a952cd">Senior Security Engineer, GRC & Customer Trust</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/8a88f55e-ae21-4a3f-b2ba-a72fa196007a">Account Executive</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/3bda21f0-70ee-437b-8601-96ebb0dac6f1">Special Forces</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/70ff84bd-9cb5-47a9-856f-5110f5b25d61">Senior Software Engineer, Backend</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/554d188d-47fa-4701-8041-21cc1975a7a4">Growth Associate</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/00893c0a-72c0-40ff-b2ff-a0fbfde9d84f">Growth Lead</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/c6874a42-6fdc-43e6-84d6-903e598a8d64">Regional Sales Director, West Coast</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/1375ec12-a86b-4ae9-98cf-1f2a3c6219f2">Director of Business Development</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/39a4dc33-d4a9-4191-9daa-7712e1fb9bc4">Quant Developer in AI</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/3217ff0b-692c-434d-937c-d3ea22642952">Forward Deployed Software Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/af22b8b0-0fab-4359-a706-e1ff10308f7f">Regional Sales Director, EMEA</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/19de3b55-70ac-4960-afaf-f488d46acaef">Research Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/7d350cc3-bc96-40bc-a9f6-1224b676f6c1">Supply Growth Lead, Post-Training</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/encord"><img src="https://cdn.brandfetch.io/encord.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Encord" height="20" style="vertical-align:middle; margin-right:6px;"> Encord</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/encord/8c3e46a8-3b25-4672-9d5d-4c2d649035d4">Senior Machine Learning Engineer</a></div></td>
   <td>2026-12-14</td>
 </tr>
 
