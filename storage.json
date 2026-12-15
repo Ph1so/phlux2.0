@@ -1091,8 +1091,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1",
-        "closed": "2026-12-14"
+        "location": "United States, Massachusetts, Cambridge +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -1124,7 +1123,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1239,15 +1239,15 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1541,8 +1541,7 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075074",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075074",
-        "location": "United States, Washington, Redmond +6",
-        "closed": "2026-12-14"
+        "location": "United States, Washington, Redmond +6"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Firmware Security",
@@ -1740,7 +1739,8 @@
         "date": "2026-12-09",
         "id": "eightfold:1970393557132052",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Error Correction",
@@ -38329,6 +38329,13 @@
         "id": "greenhouse:5324595007",
         "url": "https://www.neros.tech/role?gh_jid=5324595007",
         "location": "Torrance, California, United States"
+      },
+      {
+        "title": "FPV Technician Lead",
+        "date": "2026-12-14",
+        "id": "greenhouse:5326933007",
+        "url": "https://www.neros.tech/role?gh_jid=5326933007",
+        "location": "Torrance, California, United States"
       }
     ],
     "Lyft": [
@@ -46398,6 +46405,13 @@
         "date": "2026-12-14",
         "id": "ashby:0f5119ff-b3a6-4ab7-af85-c1898036b7b5",
         "url": "https://jobs.ashbyhq.com/shield/0f5119ff-b3a6-4ab7-af85-c1898036b7b5",
+        "location": "Melbourne, Australia"
+      },
+      {
+        "title": "Vision Portfolio Lead",
+        "date": "2026-12-14",
+        "id": "ashby:1e61b7c5-701f-46a3-89da-3770e37c0d7d",
+        "url": "https://jobs.ashbyhq.com/shield/1e61b7c5-701f-46a3-89da-3770e37c0d7d",
         "location": "Melbourne, Australia"
       }
     ],
@@ -89283,8 +89297,7 @@
         "date": "2026-10-22",
         "id": "lever:19eba664-5273-4221-831c-e27a8266a4f7",
         "url": "https://jobs.lever.co/woven-by-toyota/19eba664-5273-4221-831c-e27a8266a4f7",
-        "location": "Tokyo +1",
-        "closed": "2026-12-14"
+        "location": "Tokyo +1"
       },
       {
         "title": "AI\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbDriver Workload Estimation",
@@ -144796,28 +144809,32 @@
         "date": "N/A",
         "id": "workday:R-00193769",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193769",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193327",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193327",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193767",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193767",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Business Systems AI Intern",
         "date": "N/A",
         "id": "workday:R-00193770",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193770",
-        "location": "6314 Remote/Teleworker US"
+        "location": "6314 Remote/Teleworker US",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Junior Software Engineer / Data Scientist Intern",
@@ -144863,7 +144880,8 @@
         "date": "2026-11-16",
         "id": "workday:R-00197087",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Cybersecurity-Intern_R-00197087",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Intern",
@@ -144902,14 +144920,16 @@
         "date": "2026-11-19",
         "id": "workday:R-00197399-1",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer Intern",
         "date": "2026-11-19",
         "id": "workday:R-00197398",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398",
-        "location": "Fort Belvoir, VA"
+        "location": "Fort Belvoir, VA",
+        "closed": "2026-12-14"
       },
       {
         "title": "\u2b50\ufe0f AI/ML Intern",
@@ -145715,6 +145735,13 @@
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
         "location": "Palo Alto, CA",
         "closed": "2026-12-11"
+      },
+      {
+        "title": "\u2b50\ufe0f Marketing Operation Intern 108478",
+        "date": "2026-12-14",
+        "id": "tencent:2132556281574244352",
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Marketing-Operation-Intern_R108478",
+        "location": "Los Angeles, CA"
       }
     ],
     "Point72": [
@@ -149535,7 +149562,8 @@
         "id": "greenhouse:8260048",
         "url": "https://www.bluerivertechnology.com/job/?gh_jid=8260048",
         "location": "Santa Clara, CA",
-        "early": "Summary We are seeking a highly motivated individual to join our team as a junior/early-career Test Automation Engineer."
+        "early": "Summary We are seeking a highly motivated individual to join our team as a junior/early-career Test Automation Engineer.",
+        "closed": "2026-12-14"
       },
       {
         "title": "Sr Robotics Software Manager, Perception",
@@ -165473,49 +165501,13 @@
       "since": "2026-12-14",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Nvidia": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
     "Snap": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Workday": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
     "Rockwell Automation": {
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
     },
     "General Motors": {
       "since": "2026-12-14",
@@ -165529,13 +165521,29 @@
       "since": "2026-12-14",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     },
-    "Northrop Grumman": {
+    "Hugging Face": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
     },
-    "Oshkosh": {
+    "Pony.ai": {
       "since": "2026-12-14",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+    },
+    "Origin": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2026-12-14",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
