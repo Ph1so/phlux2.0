@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-43.7k-475467?style=flat-square" alt="43,685 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-43.7k-475467?style=flat-square" alt="43,698 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 665 most recent of 43,698 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,41 @@ Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.metacareers.com/jobsearch/?roles[0]=Internship"><img src="https://cdn.brandfetch.io/meta.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Meta" height="20" style="vertical-align:middle; margin-right:6px;"> Meta</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.metacareers.com/profile/job_details/1209043004893414/">⭐️ Research Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.metacareers.com/jobsearch/?roles[0]=Internship"><img src="https://cdn.brandfetch.io/meta.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Meta" height="20" style="vertical-align:middle; margin-right:6px;"> Meta</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.metacareers.com/profile/job_details/2220426085498247/">⭐️ Research Scientist Intern, Physical Foundational Model (PhD)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.metacareers.com/jobsearch/?roles[0]=Internship"><img src="https://cdn.brandfetch.io/meta.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Meta" height="20" style="vertical-align:middle; margin-right:6px;"> Meta</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.metacareers.com/profile/job_details/1198735375923955/">⭐️ Research Intern, Optical and Display Systems Research (PhD)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.metacareers.com/jobsearch/?roles[0]=Internship"><img src="https://cdn.brandfetch.io/meta.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Meta" height="20" style="vertical-align:middle; margin-right:6px;"> Meta</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.metacareers.com/profile/job_details/1753601116368347/">⭐️ Research Intern, On-Chip Laser Beam Scanning for Display and Sensing (PhD)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://mujin.bamboohr.com/careers"><img src="https://cdn.brandfetch.io/mujin.co.jp/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Mujin" height="20" style="vertical-align:middle; margin-right:6px;"> Mujin</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://mujin.bamboohr.com/careers/217">Senior SQE - Software Developer - Test</a></div></td>
+  <td>2026-12-15</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=pathrobotics"><img src="https://cdn.brandfetch.io/path-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Path Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Path Robotics</a></div>
@@ -53,6 +88,13 @@ Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/d48943de-025c-4304-8765-6b39e35452a0">Sr Global Shipping & Receiving Specialist</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/fee726a7-e5b6-43cb-b850-12bb00ec0545">Senior Staff / Staff Technical Program Manager (6713)</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -155,6 +197,34 @@ Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/walden-robotics/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/waldenrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Walden Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Walden Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/walden-robotics/jobs/65644af9-9258-4ffe-9b15-df637c3f50cd">Member of Technical Staff: Manufacturing Digital Infrastructure Lead</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/walden-robotics/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/waldenrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Walden Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Walden Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/walden-robotics/jobs/d5e63a01-b8a5-4878-862b-c39c0653d800">Member of Technical Staff: Manufacturing Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/walden-robotics/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/waldenrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Walden Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Walden Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/walden-robotics/jobs/40e50147-2404-4579-896a-ad1057155172">Member of Technical Staff: Staff Manufacturing Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site?workerSubType=a111b0a898f10129e4db58f2e700d97a"><img src="https://cdn.brandfetch.io/northropgrumman.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Northrop Grumman" height="20" style="vertical-align:middle; margin-right:6px;"> Northrop Grumman</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189">⭐️ 2027 Mechanical or Facilities Engineering Intern- Commerce CA</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/4dc968e0-933f-4081-a84f-c7597e92ad48">Technical Enablement Lead, AI Deployment, EMEA</a></div></td>
@@ -172,6 +242,20 @@ Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://lockheedmartin.eightfold.ai/careers?location=United%20States&levelOfExperience=Intern,Co-Op/Summer%20Intern&sort_by=timestamp"><img src="https://cdn.brandfetch.io/lockheedmartin.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lockheed Martin" height="20" style="vertical-align:middle; margin-right:6px;"> Lockheed Martin</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://lockheedmartin.eightfold.ai/careers/job/996478360115">⭐️ Data Engineer- Intern</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5510792008">Scaled Adoption Manager</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/anthropic"><img src="https://cdn.brandfetch.io/anthropic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anthropic" height="20" style="vertical-align:middle; margin-right:6px;"> Anthropic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/anthropic/jobs/5510789008">Transaction Specialist</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -228,6 +312,13 @@ Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.sig.com/jobs"><img src="https://cdn.brandfetch.io/sig.com/w/320/h/320?c=1id3bKTXJOZMzbEUjOA" alt="Susquehanna" height="20" style="vertical-align:middle; margin-right:6px;"> Susquehanna</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.sig.com/jobs/15842">Production Engineer - Mid (Multiple Openings)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers"><img src="https://cdn.brandfetch.io/rockwellautomation.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rockwell Automation" height="20" style="vertical-align:middle; margin-right:6px;"> Rockwell Automation</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Brampton-Ontario-Canada/EDGE-Program--Technical-Sales-and-Consulting--Account-Manager--Canada-_R26-5759">EDGE Program, Technical Sales and Consulting, Account Manager (Canada)</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -4596,111 +4687,6 @@ Showing the 667 most recent of 43,685 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/sightmachine/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/sightmachine.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sight Machine" height="20" style="vertical-align:middle; margin-right:6px;"> Sight Machine</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/sightmachine/jobs/97bb5608-4b8e-48c8-bf45-30db521c6709">Staff Site Reliability Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/sightmachine/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/sightmachine.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sight Machine" height="20" style="vertical-align:middle; margin-right:6px;"> Sight Machine</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/sightmachine/jobs/411a2caf-0727-4d23-973d-ed0ecdb4c11e">Staff Site Reliability Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/sightmachine/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/sightmachine.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sight Machine" height="20" style="vertical-align:middle; margin-right:6px;"> Sight Machine</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/sightmachine/jobs/111463d8-4a0c-4b0a-9bf0-410c33d5ca34">Forward Deployed Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/sightmachine/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/sightmachine.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sight Machine" height="20" style="vertical-align:middle; margin-right:6px;"> Sight Machine</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/sightmachine/jobs/c2db79fd-516f-4723-84ba-d0525ea86ec2">Industrial AI Forward Deployed Strategist</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://ats.rippling.com/sightmachine/jobs?page=0&pageSize=100"><img src="https://cdn.brandfetch.io/sightmachine.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sight Machine" height="20" style="vertical-align:middle; margin-right:6px;"> Sight Machine</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://ats.rippling.com/sightmachine/jobs/3820dba6-fb52-4c31-9b3f-b416b85666eb">Account Lead</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/2472a123-4c60-4287-a550-9c0473a3afb5">Senior Cloud Infrastructure Engineer - Product</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/eebf82a2-2085-459b-a6d7-47edc08cd78b">Senior Robot Software Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/9d4c0eab-c876-4537-a4eb-8854f2127e0a">Vision Systems Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/a7cbaac1-ee61-44c5-b953-778d92ecafd3">Robotics Integration Engineer (Field-Focused)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/b11629ca-dbfa-4b22-8366-fdfb678d556e">Senior AI Compute Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/b355f8b5-5dae-4c8d-8a20-60a062f4b280">Senior Software Engineer, Edge Platform - Product</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/01eae725-6c2e-4e70-b55b-a1421cae76f3">Senior Software Engineer, Integration Suite</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/436d842c-edb6-4662-bd04-70f4cfd6e709">Technical Program Manager, T-Labs</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/f643db01-f158-42bb-9a71-345fbc0e42de">Robotics Research Engineer (VLA Engineer)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/trener-robotics"><img src="https://cdn.brandfetch.io/t-robotics.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Trener Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Trener Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74">⭐️ Robotics Engineer/ Lab Technician (Intern)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/backflip.ai"><img src="https://cdn.brandfetch.io/backflip.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Backflip" height="20" style="vertical-align:middle; margin-right:6px;"> Backflip</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/backflip.ai/ccb27287-7c90-4f39-b085-cbba77d98285">General Interest</a></div></td>
   <td>2026-12-14</td>
 </tr>
 

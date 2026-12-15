@@ -1450,8 +1450,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-15"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
@@ -5028,6 +5027,34 @@
         "id": "meta:1129574636745960",
         "url": "https://www.metacareers.com/profile/job_details/1129574636745960/",
         "location": "Menlo Park, CA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern",
+        "date": "2026-12-15",
+        "id": "meta:1209043004893414",
+        "url": "https://www.metacareers.com/profile/job_details/1209043004893414/",
+        "location": "Redmond, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, Physical Foundational Model (PhD)",
+        "date": "2026-12-15",
+        "id": "meta:2220426085498247",
+        "url": "https://www.metacareers.com/profile/job_details/2220426085498247/",
+        "location": "Redmond, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern, Optical and Display Systems Research (PhD)",
+        "date": "2026-12-15",
+        "id": "meta:1198735375923955",
+        "url": "https://www.metacareers.com/profile/job_details/1198735375923955/",
+        "location": "Redmond, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern, On-Chip Laser Beam Scanning for Display and Sensing (PhD)",
+        "date": "2026-12-15",
+        "id": "meta:1753601116368347",
+        "url": "https://www.metacareers.com/profile/job_details/1753601116368347/",
+        "location": "Sunnyvale, CA"
       }
     ],
     "Apple": [
@@ -13805,7 +13832,8 @@
         "date": "2026-10-22",
         "id": "bamboohr:201",
         "url": "https://mujin.bamboohr.com/careers/201",
-        "location": "Suwanee, GA"
+        "location": "Suwanee, GA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Software Developer \u2013 Warehouse Execution",
@@ -13880,6 +13908,13 @@
         "url": "https://mujin.bamboohr.com/careers/216",
         "location": "Suwanee, GA",
         "closed": "2026-12-11"
+      },
+      {
+        "title": "Senior SQE - Software Developer - Test",
+        "date": "2026-12-15",
+        "id": "bamboohr:217",
+        "url": "https://mujin.bamboohr.com/careers/217",
+        "location": "Suwanee, GA"
       }
     ],
     "GreyOrange": [
@@ -17186,7 +17221,8 @@
         "date": "2026-10-13",
         "id": "teamio:2001281579",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001281579",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-12-15"
       },
       {
         "title": "Receptionist (Part-Time)",
@@ -17236,7 +17272,8 @@
         "date": "2026-10-13",
         "id": "teamio:2000835660",
         "url": "https://brightpick.ai/careers/?r=detail&id=2000835660",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-12-15"
       },
       {
         "title": "Robotics Field Technician/On-site Service Technician [Broomfield, CO]",
@@ -17629,7 +17666,8 @@
         "date": "N/A",
         "id": "greenhouse:8662122002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8662122002?gh_jid=8662122002",
-        "location": "Columbus, Ohio"
+        "location": "Columbus, Ohio",
+        "closed": "2026-12-15"
       },
       {
         "title": "Robotic Operations Support Specialist, Weekend Shift",
@@ -20133,7 +20171,8 @@
         "date": "N/A",
         "id": "greenhouse:5791008004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/5791008004?gh_jid=5791008004",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-15"
       },
       {
         "title": "Firmware Engineer - Actuation",
@@ -42990,7 +43029,8 @@
         "date": "N/A",
         "id": "ashby:c191dc9a-0016-4c70-9613-ef894bd9a2ce",
         "url": "https://jobs.ashbyhq.com/shield/c191dc9a-0016-4c70-9613-ef894bd9a2ce",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Network Engineer (R5667)",
@@ -45297,7 +45337,8 @@
         "date": "N/A",
         "id": "ashby:2e89c0b3-1f15-4b93-b840-7899441fb3c8",
         "url": "https://jobs.ashbyhq.com/shield/2e89c0b3-1f15-4b93-b840-7899441fb3c8",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-15"
       },
       {
         "title": "Chief Accountant",
@@ -46452,6 +46493,13 @@
         "id": "ashby:d48943de-025c-4304-8765-6b39e35452a0",
         "url": "https://jobs.ashbyhq.com/shield/d48943de-025c-4304-8765-6b39e35452a0",
         "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Staff / Staff Technical Program Manager (6713)",
+        "date": "2026-12-15",
+        "id": "ashby:fee726a7-e5b6-43cb-b850-12bb00ec0545",
+        "url": "https://jobs.ashbyhq.com/shield/fee726a7-e5b6-43cb-b850-12bb00ec0545",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -53436,7 +53484,8 @@
         "date": "N/A",
         "id": "ashby:0604ab87-d57e-4a3f-ae79-d58b84a72d34",
         "url": "https://jobs.ashbyhq.com/humanoid/0604ab87-d57e-4a3f-ae79-d58b84a72d34",
-        "location": "UK, London"
+        "location": "UK, London",
+        "closed": "2026-12-15"
       },
       {
         "title": "Software Engineer - Device Security & Identity",
@@ -60592,7 +60641,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8613575002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8613575002",
-        "location": "Blacksburg, VA, Remote - US"
+        "location": "Blacksburg, VA, Remote - US",
+        "closed": "2026-12-15"
       },
       {
         "title": "Staff Systems Engineer",
@@ -77301,8 +77351,7 @@
         "date": "N/A",
         "id": "workday:JR00050996",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Tennessee-United-States-of-America/Commercial---Industrial-Account-Manager_JR00050996",
-        "location": "Remote, Tennessee, United States of America",
-        "closed": "2026-11-20"
+        "location": "Remote, Tennessee, United States of America"
       },
       {
         "title": "Senior Technical Business Developer \u2013 Grid Automation",
@@ -86612,8 +86661,7 @@
         "date": "2026-10-14",
         "id": "adp:5001237812206",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001237812206",
-        "location": "Rochester Hills, MI",
-        "closed": "2026-11-23"
+        "location": "Rochester Hills, MI"
       },
       {
         "title": "Technical Sales Engineer",
@@ -88750,6 +88798,27 @@
         "date": "2026-12-08",
         "id": "rippling:868f4280-748a-43f1-b925-44e447c8b90e",
         "url": "https://ats.rippling.com/walden-robotics/jobs/868f4280-748a-43f1-b925-44e447c8b90e",
+        "location": "Cambridge, MA"
+      },
+      {
+        "title": "Member of Technical Staff: Manufacturing Digital Infrastructure Lead",
+        "date": "2026-12-15",
+        "id": "rippling:65644af9-9258-4ffe-9b15-df637c3f50cd",
+        "url": "https://ats.rippling.com/walden-robotics/jobs/65644af9-9258-4ffe-9b15-df637c3f50cd",
+        "location": "Cambridge, MA"
+      },
+      {
+        "title": "Member of Technical Staff: Manufacturing Engineer",
+        "date": "2026-12-15",
+        "id": "rippling:d5e63a01-b8a5-4878-862b-c39c0653d800",
+        "url": "https://ats.rippling.com/walden-robotics/jobs/d5e63a01-b8a5-4878-862b-c39c0653d800",
+        "location": "Cambridge, MA"
+      },
+      {
+        "title": "Member of Technical Staff: Staff Manufacturing Engineer",
+        "date": "2026-12-15",
+        "id": "rippling:40e50147-2404-4579-896a-ad1057155172",
+        "url": "https://ats.rippling.com/walden-robotics/jobs/40e50147-2404-4579-896a-ad1057155172",
         "location": "Cambridge, MA"
       }
     ],
@@ -91108,7 +91177,8 @@
         "date": "2026-11-02",
         "id": "ashby:909d15dc-054c-4ebd-93be-036b61f72acf",
         "url": "https://jobs.ashbyhq.com/genesis/909d15dc-054c-4ebd-93be-036b61f72acf",
-        "location": "Bay Area"
+        "location": "Bay Area",
+        "closed": "2026-12-15"
       },
       {
         "title": "Growth Engineer, Recruiting & People",
@@ -92085,7 +92155,8 @@
         "date": "2026-10-22",
         "id": "greenhouse:4536883101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=4536883101&gh_jid=4536883101",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-15"
       },
       {
         "title": "Engineer",
@@ -93213,8 +93284,7 @@
         "date": "2026-11-23",
         "id": "workday:R10249471",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Cyber-Systems-Engineer-Intern---Roy-UT_R10249471",
-        "location": "United States-Utah-Roy",
-        "closed": "2026-11-27"
+        "location": "United States-Utah-Roy"
       },
       {
         "title": "\u2b50\ufe0f 2027 Systems Engineer Intern - Chantilly VA",
@@ -93652,6 +93722,13 @@
         "id": "workday:R10264104",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104",
         "location": "United States-Arizona-Gilbert"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Mechanical or Facilities Engineering Intern- Commerce CA",
+        "date": "2026-12-15",
+        "id": "workday:R10264189",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Commerce/XMLNAME-2027-Mechanical-or-Facilities-Engineering-Intern--Commerce-CA_R10264189",
+        "location": "United States-California-Commerce"
       }
     ],
     "OpenAI": [
@@ -97381,7 +97458,8 @@
         "date": "2026-10-22",
         "id": "ashby:2bdd1b8b-2883-40fb-b006-583959ad4c5f",
         "url": "https://jobs.ashbyhq.com/openai/2bdd1b8b-2883-40fb-b006-583959ad4c5f",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-15"
       },
       {
         "title": "Electrical Engineer, PCBA Test Infrastructure, Robotics",
@@ -112984,7 +113062,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5412272008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412272008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-15"
       },
       {
         "title": "Software Engineer, Research Productivity",
@@ -116616,6 +116695,20 @@
         "date": "2026-12-14",
         "id": "greenhouse:5509366008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Scaled Adoption Manager",
+        "date": "2026-12-15",
+        "id": "greenhouse:5510792008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Transaction Specialist",
+        "date": "2026-12-15",
+        "id": "greenhouse:5510789008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510789008",
         "location": "San Francisco, CA | New York City, NY"
       }
     ],
@@ -129445,8 +129538,7 @@
         "date": "2026-11-25",
         "id": "ashby:e0c52579-05a3-4a54-b960-258cf67eb81e",
         "url": "https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e",
-        "location": "United States +1",
-        "closed": "2026-12-07"
+        "location": "United States +1"
       },
       {
         "title": "Account Executive Korea",
@@ -140682,6 +140774,13 @@
         "id": "workday:R26-9447",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447",
         "location": "East Setauket, New York, United States"
+      },
+      {
+        "title": "EDGE Program, Technical Sales and Consulting, Account Manager (Canada)",
+        "date": "2026-12-15",
+        "id": "workday:R26-5759",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Brampton-Ontario-Canada/EDGE-Program--Technical-Sales-and-Consulting--Account-Manager--Canada-_R26-5759",
+        "location": "7 Locations"
       }
     ],
     "Siemens": [
@@ -145007,8 +145106,7 @@
         "date": "N/A",
         "id": "workday:R-00196247-1",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Helpdesk-IT-Support-Intern_R-00196247-1",
-        "location": "2 Locations",
-        "closed": "2026-11-17"
+        "location": "2 Locations"
       },
       {
         "title": "\u2b50\ufe0f Energy & Infrastructure Consulting Summer Intern",
@@ -148718,7 +148816,8 @@
         "date": "N/A",
         "id": "greenhouse:8036614",
         "url": "https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614",
-        "location": "Chicago, IL"
+        "location": "Chicago, IL",
+        "closed": "2026-12-15"
       },
       {
         "title": "Junior Developer - C++",
@@ -149489,7 +149588,8 @@
         "date": "2026-11-20",
         "id": "workday:JR003182",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Space GNC Intern (Summer 2027)",
@@ -159201,7 +159301,8 @@
         "date": "2026-12-01",
         "id": "ashby:e6eb5860-be88-43dd-8d65-68d236be2382",
         "url": "https://jobs.ashbyhq.com/mecka.ai/e6eb5860-be88-43dd-8d65-68d236be2382",
-        "location": "New York +1"
+        "location": "New York +1",
+        "closed": "2026-12-15"
       },
       {
         "title": "Marketing Lead",
@@ -165413,8 +165514,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-14",
-      "message_id": "<179726554246.2314.6549373137009283185@phlux>"
+      "date": "2026-12-15",
+      "message_id": "<179735075418.2223.11983686919070128132@phlux>"
     },
     "internship_all": {
       "date": "2026-12-15",
@@ -165799,7 +165900,7 @@
     },
     "Citadel": {
       "since": "2026-11-12",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.citadel.com/sitemap/career.xml"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.citadel.com/sitemap.xml"
     },
     "AWS": {
       "since": "2026-12-02",
