@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-43.7k-475467?style=flat-square" alt="43,653 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-43.7k-475467?style=flat-square" alt="43,671 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 666 most recent of 43,653 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 666 most recent of 43,671 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -34,6 +34,132 @@ Showing the 666 most recent of 43,653 roles tracked across 351 companies. ⭐️
   </thead>
   <tbody>
 
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/glydways/"><img src="https://cdn.brandfetch.io/glydways.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Glydways" height="20" style="vertical-align:middle; margin-right:6px;"> Glydways</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/glydways/jobs/5326384007">Partner Marketing Manager</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/127647795233333958">Product Manager, Cross Sector Enterprises, Applied AI, DeepMind</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jj.wd5.myworkdayjobs.com/en-US/JJ?workerSubType=ca32b336cc4a472a863c62c03f6e63b6&workerSubType=c8cdc206cb91013d31d96bb30f801468"><img src="https://cdn.brandfetch.io/jnj.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Johnson & Johnson" height="20" style="vertical-align:middle; margin-right:6px;"> Johnson & Johnson</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Norderstedt-Schleswig-Holstein-Germany/Werkstudent--w-m-d----JJ-Vision-Care-Marketing_R-115432">Werkstudent (w/m/d) - JJ Vision Care Marketing</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page?locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/abb.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="ABB" height="20" style="vertical-align:middle; margin-right:6px;"> ABB</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-Fabrication-Welder-1st-shift_JR00056234-1">ELDS Fabrication Welder 1st shift</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.teradyne.com/teradyne/search/?q=&locationsearch=United+States&sortColumn=referencedate&sortDirection=desc"><img src="https://cdn.brandfetch.io/teradyne.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Teradyne" height="20" style="vertical-align:middle; margin-right:6px;"> Teradyne</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.teradyne.com/Teradyne/job/San-Jose-Field-Application-Engineer-CA-95101/1458649000/">Field Application Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/4dc968e0-933f-4081-a84f-c7597e92ad48">Technical Enablement Lead, AI Deployment, EMEA</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.eu.lever.co/mobileye"><img src="https://cdn.brandfetch.io/mobileye.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Mobileye" height="20" style="vertical-align:middle; margin-right:6px;"> Mobileye</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.eu.lever.co/mobileye/1168e494-7215-450b-a3b8-d86dd101772e">Joint Module Software Test Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903">Solutions Architect, Spain</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177">Solutions Architect, UK</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816">Solutions Architect, Benelux</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4">Partner Solutions Architect, UAE</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48">Business Development Representative Japan</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.atlassian.com/company/careers/all-jobs?team=Interns&location=&search="><img src="https://cdn.brandfetch.io/atlassian.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Atlassian" height="20" style="vertical-align:middle; margin-right:6px;"> Atlassian</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.atlassian.com/company/careers/details/26002">Analyst Relations Associate, 2027 Graduate U.S.</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.sig.com/jobs"><img src="https://cdn.brandfetch.io/sig.com/w/320/h/320?c=1id3bKTXJOZMzbEUjOA" alt="Susquehanna" height="20" style="vertical-align:middle; margin-right:6px;"> Susquehanna</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.sig.com/jobs/15842">Production Engineer - Mid (Multiple Openings)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.sw.siemens.com/locations/usa/jobs/?q=intern"><img src="https://cdn.brandfetch.io/siemens.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Siemens" height="20" style="vertical-align:middle; margin-right:6px;"> Siemens</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.sw.siemens.com/huntsville-al/strategic-student-program-3d-tech-intern-summer-2027-ebs/479D368541DD4FBB989B9D9FAEADD5CB/job/">⭐️ Strategic Student Program: 3D Tech Intern (Summer 2027, EBS)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.sw.siemens.com/locations/usa/jobs/?q=intern"><img src="https://cdn.brandfetch.io/siemens.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Siemens" height="20" style="vertical-align:middle; margin-right:6px;"> Siemens</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.sw.siemens.com/huntsville-al/strategic-student-program-infrastructure-security-software-engineering-intern-summer-2027-ebs/EC693D568D4144E0963127571203C393/job/">⭐️ Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.disneycareers.com/en/search-jobs?k=intern&alrpm=6252001"><img src="https://cdn.brandfetch.io/thewaltdisneycompany.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Disney" height="20" style="vertical-align:middle; margin-right:6px;"> Disney</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.disneycareers.com/en/job/new-york/espn-research-intern-new-york-city-summer-2027/391/104636461216">⭐️ ESPN Research Intern, New York City, Summer 2027</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/origin-10x/"><img src="https://cdn.brandfetch.io/useorigin.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Origin" height="20" style="vertical-align:middle; margin-right:6px;"> Origin</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/origin-10x/j/616CB8A78A/">Senior Mechanical Design Engineer</a></div></td>
+  <td>2026-12-15</td>
+</tr>
   <tr>
   <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.careers.microsoft.com/careers?query=intern&location=United%20States&sort_by=relevance"><img src="https://cdn.brandfetch.io/microsoft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Microsoft" height="20" style="vertical-align:middle; margin-right:6px;"> Microsoft</a></div>
@@ -4568,132 +4694,6 @@ Showing the 666 most recent of 43,653 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/149fb389-48a6-4231-b33f-d3f1b6dd072a">Robotics Technician</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/6e02edbb-d3a0-49fc-8e74-c6f71ec4fc35">Senior Mechanical Engineer - Robotics</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/da6c232e-6ced-4ebb-b362-28e6b865cb8f">Finance Manager</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/cef13944-13da-402b-b999-cab5b13e9381">Machine Learning Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/8cd202b3-b7a6-4d46-8452-929c32e3eea3">Staff Machine Learning Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/b636a61d-5725-4f4b-8336-1f489d7382c6">Staff Mechanical Engineer - Robotics</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/21eae754-caa6-4cc2-ae73-462fa131b14e">Senior Research Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/7888c74e-455d-425c-ae0c-12071217b4f0">Senior Manufacturing Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/fdf091f8-7e11-4eb1-b433-fb8b14b5a9ae">Business Operations Lead - Supply Chain</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/004cd31f-941d-4d5b-b92a-c5967050856a">Staff Software Engineer - Infrastructure</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/4e478c24-8da8-48d3-8257-72c4d36004d9">Staff Firmware Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/384da207-1b8a-4ec7-be98-590d064424b1">Senior Software Engineer - Tools</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/watney"><img src="https://cdn.brandfetch.io/watneyrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Watney Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Watney Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/watney/cc6a2d30-f6e3-4572-be90-5afbf7be73d0">Senior Product Designer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/rescale"><img src="https://cdn.brandfetch.io/rescale.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rescale" height="20" style="vertical-align:middle; margin-right:6px;"> Rescale</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/rescale/f520b63c-fc7d-4667-85bb-bd7b591a4eab">Customer Success Engineer - Remote in the US</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/rescale"><img src="https://cdn.brandfetch.io/rescale.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rescale" height="20" style="vertical-align:middle; margin-right:6px;"> Rescale</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/rescale/ea0503db-b1f2-46e9-bf1b-e48eea97dd38">Technical Support Engineer (Japan)</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/rescale"><img src="https://cdn.brandfetch.io/rescale.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rescale" height="20" style="vertical-align:middle; margin-right:6px;"> Rescale</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/rescale/66146020-d7a6-4a71-8272-4c4b5f8f0dac">Principal Security GRC Analyst</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/rescale"><img src="https://cdn.brandfetch.io/rescale.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rescale" height="20" style="vertical-align:middle; margin-right:6px;"> Rescale</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/rescale/8c2dad36-ea79-4d16-9403-3a447ff14212">Senior Solutions Architect</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/rescale"><img src="https://cdn.brandfetch.io/rescale.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rescale" height="20" style="vertical-align:middle; margin-right:6px;"> Rescale</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/rescale/eb70135e-d28c-4013-aaca-26e7da452619">Director of Accounting</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/rescale"><img src="https://cdn.brandfetch.io/rescale.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Rescale" height="20" style="vertical-align:middle; margin-right:6px;"> Rescale</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/rescale/b8e09f69-f683-475a-adce-4c142680ec8e">Customer Success Engineer (Japan)</a></div></td>
   <td>2026-12-14</td>
 </tr>
 
