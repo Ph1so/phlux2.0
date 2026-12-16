@@ -1448,8 +1448,7 @@
         "date": "2026-10-28",
         "id": "eightfold:1970393557050039",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557050039",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-16"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Applied Scientist: Internship Opportunities, Turing",
@@ -1847,6 +1846,13 @@
         "date": "2026-12-15",
         "id": "eightfold:1970393557138831",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+        "location": "United States, Washington, Redmond"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern - Efficient AI",
+        "date": "2026-12-16",
+        "id": "eightfold:1970393557139312",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
         "location": "United States, Washington, Redmond"
       }
     ],
@@ -3567,6 +3573,13 @@
         "id": "amazon:10630537",
         "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
         "location": "Seattle, WA"
+      },
+      {
+        "title": "System Development Engineer",
+        "date": "2026-12-16",
+        "id": "amazon:10631029",
+        "url": "https://www.amazon.jobs/en/jobs/10631029/system-development-engineer",
+        "location": "Herndon, VA"
       }
     ],
     "Meta": [
@@ -3917,7 +3930,8 @@
         "date": "2026-10-19",
         "id": "meta:1866779221408793",
         "url": "https://www.metacareers.com/profile/job_details/1866779221408793/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, On-Device AI Model Optimization (PhD)",
@@ -15477,7 +15491,8 @@
         "date": "2026-10-08",
         "id": "workday:JR-202622064",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Autonomous-Driving-Software-Engineer--Bachelor-s---Master-s-_JR-202622064",
-        "location": "Sunnyvale, California, United States of America"
+        "location": "Sunnyvale, California, United States of America",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, Fleet Reliability & Test Engineering, ASD",
@@ -22424,6 +22439,13 @@
         "id": "greenhouse:5290760007",
         "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007",
         "location": "Newark, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Indirect Procurement Intern",
+        "date": "2026-12-16",
+        "id": "greenhouse:5327138007",
+        "url": "https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007",
+        "location": "Amsterdam, NH"
       }
     ],
     "Avride": [
@@ -24754,6 +24776,13 @@
         "id": "ashby:de60f01d-f5b1-404f-bfea-6762d93a6b2e",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/de60f01d-f5b1-404f-bfea-6762d93a6b2e",
         "location": "Bozeman, MT"
+      },
+      {
+        "title": "Staff Supplier Quality Engineer",
+        "date": "2026-12-16",
+        "id": "ashby:a3f894dc-db2f-41bc-96a5-295ff1c37c6f",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/a3f894dc-db2f-41bc-96a5-295ff1c37c6f",
+        "location": "Livonia, MI"
       }
     ],
     "Zoox": [
@@ -35648,7 +35677,8 @@
         "date": "N/A",
         "id": "rippling:815a7910-26fc-4439-bc38-c7d32a57a6ba",
         "url": "https://ats.rippling.com/forterra/jobs/815a7910-26fc-4439-bc38-c7d32a57a6ba",
-        "location": "Clarksburg, MD"
+        "location": "Clarksburg, MD",
+        "closed": "2026-12-16"
       },
       {
         "title": "Vehicle Controls Systems Architect",
@@ -39039,14 +39069,16 @@
         "date": "N/A",
         "id": "greenhouse:8620998002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8620998002?gh_jid=8620998002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Senior Data Scientist, Algorithms, Lyft Biz",
         "date": "N/A",
         "id": "greenhouse:8621789002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8621789002?gh_jid=8621789002",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-16"
       },
       {
         "title": "Senior Data Scientist, Causal Inference",
@@ -47225,6 +47257,13 @@
         "id": "ashby:f16796b6-bdff-4882-ac1e-159a527cd446",
         "url": "https://jobs.ashbyhq.com/shield/f16796b6-bdff-4882-ac1e-159a527cd446",
         "location": "San Mateo, CA, US +1"
+      },
+      {
+        "title": "Staff Mechanical Engineer, Composites (R6731)",
+        "date": "2026-12-16",
+        "id": "ashby:0c085bd4-44d5-4ccc-ad9d-2d43f90fc53b",
+        "url": "https://jobs.ashbyhq.com/shield/0c085bd4-44d5-4ccc-ad9d-2d43f90fc53b",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -67928,6 +67967,13 @@
         "id": "greenhouse:4546754009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4546754009",
         "location": "Alameda, California, United States"
+      },
+      {
+        "title": "Manager, Test Engineering",
+        "date": "2026-12-16",
+        "id": "greenhouse:4554489009",
+        "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4554489009",
+        "location": "Alameda, California, United States"
       }
     ],
     "Mytra": [
@@ -74529,8 +74575,7 @@
         "date": "2026-10-14",
         "id": "workday:JR00044356",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/XMLNAME-2nd-Shift-Production-Supervisor_JR00044356",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-12-10"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "Senior Director, Service Manager",
@@ -80063,7 +80108,8 @@
         "date": "2026-12-02",
         "id": "workday:JR00053956-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Manufacturing-HR-Generalist---High-Volume-Recruiting_JR00053956-1",
-        "location": "USA, MS, Senatobia"
+        "location": "USA, MS, Senatobia",
+        "closed": "2026-12-16"
       },
       {
         "title": "HR Assistant (2nd Shift, Tues. - Sat.)",
@@ -82698,7 +82744,8 @@
         "date": "N/A",
         "id": "successfactors:1436409500",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Manager-%28Compute-Test%2C-North-Reading%2C-MA%29-MA/1436409500/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Software Engineer (Compute Test, North Reading, MA)",
@@ -83336,7 +83383,8 @@
         "date": "N/A",
         "id": "successfactors:1422588800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Commodity-Manager-D%2BA-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1422588800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Engineering Program Management Department Manager (IST, North Reading, MA)",
@@ -83789,8 +83837,7 @@
         "date": "2026-12-01",
         "id": "successfactors:1454904700",
         "url": "https://jobs.teradyne.com/Teradyne/job/Wixom-Electro-mechanical-Assembler-%28Teradyne%2C-Wixom%2C-MI%29-MI/1454904700/",
-        "location": "Wixom, MI",
-        "closed": "2026-12-02"
+        "location": "Wixom, MI"
       },
       {
         "title": "Senior Electrical Design Engineer (Compute Test, Arden Hills, MN)",
@@ -84089,7 +84136,8 @@
         "date": "2026-12-14",
         "id": "successfactors:1458418300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Engineering-Intern%2C-%28Teradyne%2C-North-Reading%2C-MA%29%29-MA/1458418300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Field Production Support Team Lead (Global Customer Services - Grimes, County, TX",
@@ -84651,6 +84699,13 @@
         "id": "successfactors:1381163255",
         "url": "https://jobs.kuka.com/job/Atlanta-P&O-Operations-&-Process-Excellence-Specialist-GA-30301/1381163255/",
         "location": "Atlanta"
+      },
+      {
+        "title": "Senior Region Sales Director, Northeast Region - TransLogic, Construction Sales",
+        "date": "2026-12-16",
+        "id": "successfactors:1329784455",
+        "url": "https://jobs.kuka.com/job/Denver-Senior-Region-Sales-Director%2C-Northeast-Region-TransLogic%2C-Construction-Sales-NY-12421/1329784455/",
+        "location": "Denver"
       }
     ],
     "Intuitive Machines": [
@@ -86817,7 +86872,8 @@
         "id": "greenhouse:4452421009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4452421009",
         "location": "Pueblo, CO",
-        "early": "Bachelor's degree in Aerospace, Mechanical, or Chemical Engineering with 2 years of experience in rocket motor or propulsion test engineering OR Master's degree with 0 years of experience OR 6 years of experience in li\u2026"
+        "early": "Bachelor's degree in Aerospace, Mechanical, or Chemical Engineering with 2 years of experience in rocket motor or propulsion test engineering OR Master's degree with 0 years of experience OR 6 years of experience in li\u2026",
+        "closed": "2026-12-16"
       },
       {
         "title": "Radiation Effects Scientist",
@@ -103347,8 +103403,7 @@
         "date": "2026-11-30",
         "id": "ashby:6febb1f2-99dc-4721-9905-2070bad33c09",
         "url": "https://jobs.ashbyhq.com/openai/6febb1f2-99dc-4721-9905-2070bad33c09",
-        "location": "Dublin, Ireland",
-        "closed": "2026-12-14"
+        "location": "Dublin, Ireland"
       },
       {
         "title": "Software Engineer, Businesses on ChatGPT",
@@ -103942,7 +103997,8 @@
         "date": "2026-12-08",
         "id": "ashby:c3c752e9-e996-40b0-b0d3-be58aa209d26",
         "url": "https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26",
-        "location": "US - Remote"
+        "location": "US - Remote",
+        "closed": "2026-12-16"
       },
       {
         "title": "Manager, Technical Revenue Enablement(B2B Enterprise)",
@@ -104588,6 +104644,13 @@
         "id": "ashby:35e650c8-f5a1-470e-82e0-f5366afddfc8",
         "url": "https://jobs.ashbyhq.com/openai/35e650c8-f5a1-470e-82e0-f5366afddfc8",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Software Engineer, Integrity Foundations - London",
+        "date": "2026-12-16",
+        "id": "ashby:46703db4-6023-4ac6-93a8-22dc95009945",
+        "url": "https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945",
+        "location": "London, UK"
       }
     ],
     "John Deere": [
@@ -111664,7 +111727,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5454800008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454800008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-16"
       },
       {
         "title": "Customer Success Manager, Industries",
@@ -118111,7 +118175,8 @@
         "date": "2026-12-14",
         "id": "greenhouse:5509591008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509591008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-16"
       },
       {
         "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
@@ -118253,6 +118318,27 @@
         "id": "greenhouse:5503592008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503592008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Corporate Finance & Strategy, Equity FP&A",
+        "date": "2026-12-16",
+        "id": "greenhouse:5512232008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Product Policy Manager, Customer Engagement",
+        "date": "2026-12-16",
+        "id": "greenhouse:5509597008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509597008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      },
+      {
+        "title": "SOX and Internal Audit, Order-to-Cash",
+        "date": "2026-12-16",
+        "id": "greenhouse:5512234008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -126822,7 +126908,8 @@
         "date": "N/A",
         "id": "ibm:134473",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=134473",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Co-Op Package Consultant - SAP 2027",
@@ -135390,7 +135477,8 @@
         "date": "N/A",
         "id": "greenhouse:8209134",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
-        "location": "Austin; New York City; San Francisco"
+        "location": "Austin; New York City; San Francisco",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f 2027 - Software Engineer Intern, Dublin - 6 Month Internship",
@@ -136192,6 +136280,13 @@
         "date": "2026-12-16",
         "id": "oraclehcm:42889",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42889",
+        "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Bell Labs Machine Learning & AI Intern",
+        "date": "2026-12-16",
+        "id": "oraclehcm:42732",
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
         "location": "United States"
       }
     ],
@@ -146302,14 +146397,16 @@
         "date": "N/A",
         "id": "oraclehcm:164009",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/164009",
-        "location": "Dallas, TX"
+        "location": "Dallas, TX",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Salt Lake City | Compliance | Summer Analyst",
         "date": "N/A",
         "id": "oraclehcm:164010",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/164010",
-        "location": "Salt Lake City, UT"
+        "location": "Salt Lake City, UT",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Salt Lake City | Operations | Summer Analyst",
@@ -163809,7 +163906,8 @@
         "date": "2026-12-02",
         "id": "greenhouse:8346343",
         "url": "https://careers.hubspot.com/en/jobs/8346343?gh_jid=8346343",
-        "location": "Remote - Colombia"
+        "location": "Remote - Colombia",
+        "closed": "2026-12-16"
       },
       {
         "title": "Associate, Corporate Development",
@@ -167752,6 +167850,30 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Robotics and AI Insitute": {
+      "since": "2026-12-16T12:42-05:00",
+      "keys": [
+        "lever:121d35df-b89c-44d3-9421-dddc40ecce41",
+        "lever:19db0e83-532a-4ac9-9887-74df968f6ee8",
+        "lever:1ae50e2c-4091-4836-9b4f-4d496cfa9391",
+        "lever:46c744a8-2817-4453-8b3b-20b6d0ea1ed9",
+        "lever:54b6f66d-335c-4934-a18d-1537cc777755",
+        "lever:567c4e33-ca4a-4693-9e54-fa8d038189e4",
+        "lever:633e8c86-e62a-45f6-9d4a-1a9d52768357",
+        "lever:63e31038-09c5-4722-bb5f-43c8dd33fb40",
+        "lever:7add1b9b-aa30-4d93-8cef-2c0a57e6d11f",
+        "lever:9a4e89e6-fa5e-4a78-b632-95f2f62974df",
+        "lever:9c70a767-a960-42b8-9b8d-d8924261a518",
+        "lever:a53dfee0-fc12-4969-a651-c9aac54eb22f",
+        "lever:bc686db9-9b82-42aa-ba65-b086f8a423d4",
+        "lever:c121ffe1-e462-4902-a32f-d4f4aec02bc0",
+        "lever:da2d4ddb-0391-4ac6-bc73-1092a083bdb6",
+        "lever:de23edf4-b3b8-4e36-bf0b-b95a154fe6c0",
+        "lever:dff73976-3e91-4897-af10-8d2433c63204",
+        "lever:e9b44d46-321f-48dc-863e-b37b2a4cd3b9",
+        "lever:f81d9938-fef7-4b81-8ec2-94658b79c982"
+      ]
     }
   },
   "checked": {
