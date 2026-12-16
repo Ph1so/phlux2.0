@@ -1832,8 +1832,7 @@
         "date": "2026-12-11",
         "id": "eightfold:1970393557136624",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-16"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Accelerator Pathfinding",
@@ -14106,6 +14105,13 @@
         "date": "2026-12-15",
         "id": "bamboohr:217",
         "url": "https://mujin.bamboohr.com/careers/217",
+        "location": "Suwanee, GA"
+      },
+      {
+        "title": "Financial Planning and Analysis Manager",
+        "date": "2026-12-16",
+        "id": "bamboohr:218",
+        "url": "https://mujin.bamboohr.com/careers/218",
         "location": "Suwanee, GA"
       }
     ],
@@ -57481,6 +57487,13 @@
         "id": "google:112834912590930630",
         "url": "https://www.google.com/about/careers/applications/jobs/results/112834912590930630",
         "location": "London, UK"
+      },
+      {
+        "title": "Senior Research Scientist Manager, DeepMind",
+        "date": "2026-12-16",
+        "id": "google:73182125246816966",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/73182125246816966",
+        "location": "London, UK"
       }
     ],
     "Wing": [
@@ -80988,6 +81001,13 @@
         "id": "workday:JR00055484",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Functional-Analyst-II_JR00055484",
         "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "Operator - 3rd Shift",
+        "date": "2026-12-16",
+        "id": "workday:JR00056830",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ozark-Arkansas-USA/Operator---3rd-Shift_JR00056830",
+        "location": "Ozark, Arkansas, USA"
       }
     ],
     "Teradyne": [
@@ -104391,6 +104411,13 @@
         "id": "ashby:1e45143e-df24-470c-b3e7-68b7da5330b0",
         "url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
         "location": "US - Remote"
+      },
+      {
+        "title": "Data Scientist, Capacity Analysis & Tooling",
+        "date": "2026-12-16",
+        "id": "ashby:4948533f-1df6-49f7-af9e-a2da0e02ebca",
+        "url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -110623,6 +110650,13 @@
         "date": "2026-12-11",
         "id": "greenhouse:4540516009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4540516009",
+        "location": "Cambridge, MA USA"
+      },
+      {
+        "title": "Scientist I, Translational Biology",
+        "date": "2026-12-16",
+        "id": "greenhouse:4548721009",
+        "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4548721009",
         "location": "Cambridge, MA USA"
       }
     ],
@@ -143559,7 +143593,8 @@
         "date": "2026-12-01",
         "id": "jibe:140625",
         "url": "https://careers.se.com/global/jobs/140625",
-        "location": "Seattle, WA +2"
+        "location": "Seattle, WA +2",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Sales Operations Program Specialist Intern",
@@ -159423,7 +159458,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8948605002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8948605002",
-        "location": "Paris, FRA"
+        "location": "Paris, FRA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Inventory Specialist",
@@ -167500,7 +167536,7 @@
     "Mundane": "2026-12-16",
     "Uber": "2026-12-16",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-15",
+    "Tesla": "2026-12-16",
     "Beyond Reach Labs": "2026-12-16",
     "Relling": "2026-12-16",
     "Icarus": "2026-12-16",
@@ -167733,58 +167769,6 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
-    },
-    "Tesla": {
-      "since": "2026-12-16",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Bank of America": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Nvidia": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Bose": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
