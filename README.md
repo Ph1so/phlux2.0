@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-43.9k-475467?style=flat-square" alt="43,880 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-43.9k-475467?style=flat-square" alt="43,888 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 668 most recent of 43,880 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 668 most recent of 43,888 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -123,6 +123,13 @@ Showing the 668 most recent of 43,880 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amazon.jobs/en/search?base_query=intern&country%5B%5D=USA&sort=recent"><img src="https://cdn.brandfetch.io/amazon.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amazon" height="20" style="vertical-align:middle; margin-right:6px;"> Amazon</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries">Applied Scientist, Amazon Cryptographic Libraries, Amazon Cryptographic Libraries</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amazon.jobs/en/search?base_query=intern&country%5B%5D=USA&sort=recent"><img src="https://cdn.brandfetch.io/amazon.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amazon" height="20" style="vertical-align:middle; margin-right:6px;"> Amazon</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd">⭐️ 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -375,6 +382,13 @@ Showing the 668 most recent of 43,880 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/zoox"><img src="https://cdn.brandfetch.io/zoox.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zoox" height="20" style="vertical-align:middle; margin-right:6px;"> Zoox</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/zoox/83e431ee-15d4-4f3f-b884-e96242829689">Senior/Staff Manufacturing Equipment Engineer - Body-in-White (BIW)</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/zoox"><img src="https://cdn.brandfetch.io/zoox.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zoox" height="20" style="vertical-align:middle; margin-right:6px;"> Zoox</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/zoox/36c2b019-b454-42e2-a6df-577ae3cdc22f">Senior/Staff Manufacturing Equipment Engineer - High Voltage Battery</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -645,6 +659,34 @@ Showing the 668 most recent of 43,880 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/6d31c363-b2ef-4da5-9825-7796d96097ae">Sr. Sourcing Specialist, Mechanical</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/58b58a54-bbdf-487b-823e-c20058ed5e5e">Associate Sourcing Specialist, Mechanical</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/880651d0-6b3a-4243-9344-858ebec64c82">Supplier Development Engineer, Mechanical</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/58ca9a80-9c4c-40ee-89df-47d2b6f03302">Strategic Sourcing Manager, Mechanical</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/bedrock-robotics/"><img src="https://cdn.brandfetch.io/bedrockrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Bedrock Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Bedrock Robotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/bedrock-robotics/67b940d7-9c93-419f-8242-dca7593049b5">Workplace Operations Specialist</a></div></td>
@@ -718,6 +760,20 @@ Showing the 668 most recent of 43,880 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/saronic"><img src="https://cdn.brandfetch.io/saronic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Saronic" height="20" style="vertical-align:middle; margin-right:6px;"> Saronic</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/saronic/64285834-62ed-4890-bbd3-0eb33bbda6e0">Senior Growth Manager – SOCOM - West Coast</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/saronic"><img src="https://cdn.brandfetch.io/saronic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Saronic" height="20" style="vertical-align:middle; margin-right:6px;"> Saronic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/saronic/5befaa2c-4203-4ccf-a1fb-3349fdfbcc11">Senior Integrated Master Scheduler</a></div></td>
+  <td>2026-12-15</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/saronic"><img src="https://cdn.brandfetch.io/saronic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Saronic" height="20" style="vertical-align:middle; margin-right:6px;"> Saronic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/saronic/02939167-0a4a-4933-9540-a8ba22704e9b">Lead Integrated Master Scheduler</a></div></td>
   <td>2026-12-15</td>
 </tr>
   <tr>
@@ -4652,62 +4708,6 @@ Showing the 668 most recent of 43,880 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/5cfa9e5c-ef1f-4333-847b-db867550222d">Marketing Campaign and Event Manager</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/8406769c-3680-4e00-9f5a-8374b84bdef5">Research Scientist, Robotics & AI</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/40210ea9-d37d-46a2-ab96-c609b047b82c">Senior Mechanical Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/d0660439-787f-4902-814f-62a2d256fd9f">Senior Robotics Controls Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/aa3a9b20-0a00-4ec2-a9de-b5062e1cde68">Robot Learning Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/97dfc1a1-287f-4ef5-a7b5-93a96999c0d8">Robotics Systems Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/ad569b75-6d4f-413f-944f-9a2200ffeb15">Account Executive</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/e0e358ce-6fcb-433b-8fe0-f67e900d8c35">Senior CAE Engineer, Robotics</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/dexmate"><img src="https://cdn.brandfetch.io/dexmate.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Dexmate" height="20" style="vertical-align:middle; margin-right:6px;"> Dexmate</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/dexmate/b96cfe35-f521-4322-90e9-aeaf9aeed3a9">Reinforcement Learning Engineer</a></div></td>
   <td>2026-12-14</td>
 </tr>
 

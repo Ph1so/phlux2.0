@@ -3557,6 +3557,13 @@
         "id": "amazon:10630464",
         "url": "https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
         "location": "Seattle, WA +5"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+        "date": "2026-12-15",
+        "id": "amazon:10630537",
+        "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+        "location": "Seattle, WA"
       }
     ],
     "Meta": [
@@ -28906,6 +28913,13 @@
         "id": "lever:83e431ee-15d4-4f3f-b884-e96242829689",
         "url": "https://jobs.lever.co/zoox/83e431ee-15d4-4f3f-b884-e96242829689",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior/Staff Manufacturing Equipment Engineer - High Voltage Battery",
+        "date": "2026-12-15",
+        "id": "lever:36c2b019-b454-42e2-a6df-577ae3cdc22f",
+        "url": "https://jobs.lever.co/zoox/36c2b019-b454-42e2-a6df-577ae3cdc22f",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -47094,6 +47108,34 @@
         "id": "ashby:99f37033-2418-445e-b967-97078274303a",
         "url": "https://jobs.ashbyhq.com/shield/99f37033-2418-445e-b967-97078274303a",
         "location": "San Diego, CA, US"
+      },
+      {
+        "title": "Sr. Sourcing Specialist, Mechanical",
+        "date": "2026-12-15",
+        "id": "ashby:6d31c363-b2ef-4da5-9825-7796d96097ae",
+        "url": "https://jobs.ashbyhq.com/shield/6d31c363-b2ef-4da5-9825-7796d96097ae",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Associate Sourcing Specialist, Mechanical",
+        "date": "2026-12-15",
+        "id": "ashby:58b58a54-bbdf-487b-823e-c20058ed5e5e",
+        "url": "https://jobs.ashbyhq.com/shield/58b58a54-bbdf-487b-823e-c20058ed5e5e",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Supplier Development Engineer, Mechanical",
+        "date": "2026-12-15",
+        "id": "ashby:880651d0-6b3a-4243-9344-858ebec64c82",
+        "url": "https://jobs.ashbyhq.com/shield/880651d0-6b3a-4243-9344-858ebec64c82",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Strategic Sourcing Manager, Mechanical",
+        "date": "2026-12-15",
+        "id": "ashby:58ca9a80-9c4c-40ee-89df-47d2b6f03302",
+        "url": "https://jobs.ashbyhq.com/shield/58ca9a80-9c4c-40ee-89df-47d2b6f03302",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -57100,8 +57142,7 @@
         "date": "2026-11-25",
         "id": "google:137385797132133062",
         "url": "https://www.google.com/about/careers/applications/jobs/results/137385797132133062",
-        "location": "Mountain View, CA",
-        "closed": "2026-12-15"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Technical Program Manager, AI for Science, DeepMind",
@@ -62345,8 +62386,7 @@
         "date": "2026-10-14",
         "id": "ashby:465d68b4-1185-45b9-824d-94f24eb69d42",
         "url": "https://jobs.ashbyhq.com/saronic/465d68b4-1185-45b9-824d-94f24eb69d42",
-        "location": "Franklin, LA",
-        "closed": "2026-11-04"
+        "location": "Franklin, LA"
       },
       {
         "title": "Integration Technician",
@@ -64432,6 +64472,20 @@
         "id": "ashby:64285834-62ed-4890-bbd3-0eb33bbda6e0",
         "url": "https://jobs.ashbyhq.com/saronic/64285834-62ed-4890-bbd3-0eb33bbda6e0",
         "location": "San Diego, CA +1"
+      },
+      {
+        "title": "Senior Integrated Master Scheduler",
+        "date": "2026-12-15",
+        "id": "ashby:5befaa2c-4203-4ccf-a1fb-3349fdfbcc11",
+        "url": "https://jobs.ashbyhq.com/saronic/5befaa2c-4203-4ccf-a1fb-3349fdfbcc11",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Lead Integrated Master Scheduler",
+        "date": "2026-12-15",
+        "id": "ashby:02939167-0a4a-4933-9540-a8ba22704e9b",
+        "url": "https://jobs.ashbyhq.com/saronic/02939167-0a4a-4933-9540-a8ba22704e9b",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -152744,7 +152798,8 @@
         "date": "N/A",
         "id": "pinpoint:498721",
         "url": "https://impulsespace.pinpointhq.com/en/postings/b55b7eb9-15ee-4b36-9465-3d808735a5f5",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Lead Avionics Engineer",
@@ -167024,6 +167079,12 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Boeing": {
+      "since": "2026-12-15T23:00-05:00",
+      "keys": [
+        "talentbrew:103739522960"
+      ]
     }
   },
   "checked": {
@@ -167421,6 +167482,74 @@
     "General Motors": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Siemens": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
+    },
+    "Blue Origin": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
