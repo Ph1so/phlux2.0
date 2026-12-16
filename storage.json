@@ -1344,7 +1344,8 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -83881,7 +83882,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1368222855",
         "url": "https://jobs.kuka.com/job/Atlanta-Project-Procurement-Manager-GA-30301/1368222855/",
-        "location": "Atlanta"
+        "location": "Atlanta",
+        "closed": "2026-12-16"
       },
       {
         "title": "Systems Engineer, Pharmacy Automation",
@@ -106746,7 +106748,8 @@
         "date": "2026-10-22",
         "id": "eightfold:996477362267",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257710",
-        "location": "Moorestown, NJ"
+        "location": "Moorestown, NJ",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f IT Intern",
@@ -106973,7 +106976,8 @@
         "date": "2026-10-22",
         "id": "eightfold:996477363008",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477760586",
-        "location": "Lexington, KY"
+        "location": "Lexington, KY",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Engineering - Intern",
@@ -107610,7 +107614,8 @@
         "date": "N/A",
         "id": "eightfold:996477720890",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477720890",
-        "location": "Stratford, CT"
+        "location": "Stratford, CT",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Cyber Intelligence Intern - Summer 2027",
@@ -107738,7 +107743,8 @@
         "date": "N/A",
         "id": "eightfold:996477567827",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477567827",
-        "location": "Stratford, CT"
+        "location": "Stratford, CT",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Intern",
@@ -107938,7 +107944,8 @@
         "date": "N/A",
         "id": "eightfold:996477500693",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477500693",
-        "location": "Stratford, CT"
+        "location": "Stratford, CT",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Radio Frequency Engineering Intern",
@@ -108522,7 +108529,8 @@
         "date": "2026-11-30",
         "id": "eightfold:996477911092",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477911092",
-        "location": "Titusville, FL"
+        "location": "Titusville, FL",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Test Engineering Summer Intern",
@@ -108569,7 +108577,8 @@
         "date": "2026-11-30",
         "id": "eightfold:996477380828",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477380828",
-        "location": "Owego, NY"
+        "location": "Owego, NY",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Program Management Intern",
@@ -108591,28 +108600,32 @@
         "date": "2026-12-01",
         "id": "eightfold:996478059724",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478059724",
-        "location": "Marietta, GA"
+        "location": "Marietta, GA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Information System Security Officer- Intern",
         "date": "2026-12-01",
         "id": "eightfold:996478092398",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
-        "location": "Liverpool, NY"
+        "location": "Liverpool, NY",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer (Integration & Test) - Intern",
         "date": "2026-12-01",
         "id": "eightfold:996478257280",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257280",
-        "location": "Moorestown, NJ"
+        "location": "Moorestown, NJ",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer (Design) - Intern",
         "date": "2026-12-01",
         "id": "eightfold:996478247197",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247197",
-        "location": "Moorestown, NJ"
+        "location": "Moorestown, NJ",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineer- Intern",
@@ -111646,7 +111659,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5371065008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5371065008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-16"
       },
       {
         "title": "Enterprise Account Executive, Automotive",
@@ -156529,7 +156543,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1448990700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Security-Manager-Special-Programs-MA-02420/1448990700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Systems Analyst - Technical Staff",
@@ -156550,84 +156565,96 @@
         "date": "2026-11-27",
         "id": "successfactors:1449120300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Systems-Exploitation-Researcher-MA-02420/1449120300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Associate Staff 3/4 - Engineering",
         "date": "2026-11-27",
         "id": "successfactors:1448914400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-34-Engineering-MA-02420/1448914400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Real-Time C/C++ Software Engineer",
         "date": "2026-11-27",
         "id": "successfactors:1448931100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Real-Time-CC%2B%2B-Software-Engineer-MA-02420/1448931100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Systems Analyst - Assistant Staff",
         "date": "2026-11-27",
         "id": "successfactors:1448989900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-Assistant-Staff-MA-02420/1448989900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Staff Scientist - AI / ML Developer",
         "date": "2026-11-27",
         "id": "successfactors:1448929600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Staff-Scientist-AI-ML-Developer-MA-02420/1448929600/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Trapped-ion Experimentalist (Assistant Staff 1/2)",
         "date": "2026-11-27",
         "id": "successfactors:1449003300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Trapped-ion-Experimentalist-%28Assistant-Staff-12%29-MA-02420/1449003300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Trapped-ion Experimental Physicist (Technical Staff 5/6)",
         "date": "2026-11-27",
         "id": "successfactors:1449003700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Trapped-ion-Experimental-Physicist-%28Technical-Staff-56%29-MA-02420/1449003700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Cyber Systems Exploitation Researcher ( Fort Meade, MD)",
         "date": "2026-11-27",
         "id": "successfactors:1449113100",
         "url": "https://careers.ll.mit.edu/job/Ft-Meade-Cyber-Systems-Exploitation-Researcher-%28-Fort-Meade%2C-MD%29-MD-20755/1449113100/",
-        "location": "Ft Meade, MD"
+        "location": "Ft Meade, MD",
+        "closed": "2026-12-16"
       },
       {
         "title": "Integrated Cyber Exploitation Researcher (Fort Meade, MD)",
         "date": "2026-11-27",
         "id": "successfactors:1449135900",
         "url": "https://careers.ll.mit.edu/job/Ft-Meade-Integrated-Cyber-Exploitation-Researcher-%28Fort-Meade%2C-MD%29-MD-20755/1449135900/",
-        "location": "Ft Meade, MD"
+        "location": "Ft Meade, MD",
+        "closed": "2026-12-16"
       },
       {
         "title": "Cyber Systems Exploitation Researcher",
         "date": "2026-11-27",
         "id": "successfactors:1449100000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Systems-Exploitation-Researcher-MA-02420/1449100000/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Cyber Systems Exploitation Researcher",
         "date": "2026-11-27",
         "id": "successfactors:1449104100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Systems-Exploitation-Researcher-MA-02420/1449104100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "PCB Process Engineer - Specialist II",
         "date": "2026-11-27",
         "id": "successfactors:1409174900",
         "url": "https://careers.ll.mit.edu/job/Lexington-PCB-Process-Engineer-Specialist-II-MA-02420/1409174900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Associate Staff - Straylight Analysis (Optical Engineering Group)",
@@ -156642,112 +156669,128 @@
         "date": "2026-11-27",
         "id": "successfactors:1438250000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-AI-&-Machine-Learning-Researcher-%28Group-05-52%29-MA-02420/1438250000/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Communications Networks & Analysis (Group 06-65)",
         "date": "2026-11-27",
         "id": "successfactors:1438265400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Communications-Networks-&-Analysis-%28Group-06-65%29-MA-02420/1438265400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Project Machinist",
         "date": "2026-11-27",
         "id": "successfactors:1418356100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Project-Machinist-MA-02420/1418356100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Fabrication Engineering Integration (Group 07-72)",
         "date": "2026-11-27",
         "id": "successfactors:1448734700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Fabrication-Engineering-Integration-%28Group-07-72%29-MA-02420/1448734700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Lasercom R&D Engineer-Assistant Staff",
         "date": "2026-11-27",
         "id": "successfactors:1448647800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Lasercom-R&D-Engineer-Assistant-Staff-MA-02420/1448647800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Advanced Concepts and Technologies (Group 03-39)",
         "date": "2026-11-27",
         "id": "successfactors:1448622600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Advanced-Concepts-and-Technologies-%28Group-03-39%29-MA-02420/1448622600/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Human Health and Performance Systems Co-op (June - December 2027) - Group 02-24",
         "date": "2026-11-27",
         "id": "successfactors:1448624200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28June-December-2027%29-Group-02-24-MA-02420/1448624200/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Image Sensor Characterization Engineer",
         "date": "2026-11-27",
         "id": "successfactors:1448658900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Image-Sensor-Characterization-Engineer-MA-02420/1448658900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Fabrication Engineering, Facilities and Logistics (Group 07-72)",
         "date": "2026-11-27",
         "id": "successfactors:1448735400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Fabrication-Engineering%2C-Facilities-and-Logistics-%28Group-07-72%29-MA-02420/1448735400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Fabrication Engineering - Digital Architecture (Group 07-72)",
         "date": "2026-11-27",
         "id": "successfactors:1448736300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Fabrication-Engineering-Digital-Architecture-%28Group-07-72%29-MA-02420/1448736300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Electrical / Physics Engineer Advanced Imaging",
         "date": "2026-11-27",
         "id": "successfactors:1448657700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Electrical-Physics-Engineer-Advanced-Imaging-MA-02420/1448657700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "RF Communications System Analyst-Technical Staff",
         "date": "2026-11-27",
         "id": "successfactors:1448639700",
         "url": "https://careers.ll.mit.edu/job/Lexington-RF-Communications-System-Analyst-Technical-Staff-MA-02420/1448639700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "NC3 Systems Analyst-Technical Staff",
         "date": "2026-11-27",
         "id": "successfactors:1448644300",
         "url": "https://careers.ll.mit.edu/job/Lexington-NC3-Systems-Analyst-Technical-Staff-MA-02420/1448644300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Pointing/Acquisition/Tracking and Controls Engineer-Technical Staff",
         "date": "2026-11-27",
         "id": "successfactors:1448651100",
         "url": "https://careers.ll.mit.edu/job/Lexington-PointingAcquisitionTracking-and-Controls-Engineer-Technical-Staff-MA-02420/1448651100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, ISR Systems & Architectures (Group 10-01)",
         "date": "2026-11-27",
         "id": "successfactors:1437705000",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-ISR-Systems-&-Architectures-%28Group-10-01%29-MA-02420/1437705000/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Airborne Radar Systems and Techniques (Group 10-05)",
         "date": "2026-11-27",
         "id": "successfactors:1437798100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Airborne-Radar-Systems-and-Techniques-%28Group-10-05%29-MA-02420/1437798100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Radar Systems Engineer",
@@ -156762,21 +156805,24 @@
         "date": "2026-11-27",
         "id": "successfactors:1437940900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Inspector-A-%28Mech%29-MA-02420/1437940900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Energy Systems (Group 04-47)",
         "date": "2026-11-27",
         "id": "successfactors:1437696200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Energy-Systems-%28Group-04-47%29-MA-02420/1437696200/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program 2027, Graphic Artist Intern, ISR Systems & Architectures (Group 10-01)",
         "date": "2026-11-27",
         "id": "successfactors:1437796400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-2027%2C-Graphic-Artist-Intern%2C-ISR-Systems-&-Architectures-%28Group-10-01%29-MA-02420/1437796400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "RF Communications System Engineer/Analyst-Associate Staff",
@@ -156790,7 +156836,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1448148800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Robotics-and-Autonomy-Assistant-Staff-MA-02420/1448148800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Systems Analyst",
@@ -156839,7 +156886,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1448187000",
         "url": "https://careers.ll.mit.edu/job/Westford-Technician-A-%28Electronics%29-MA-01886/1448187000/",
-        "location": "Westford, MA"
+        "location": "Westford, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Applied AI/ML Researcher",
@@ -157036,7 +157084,8 @@
         "date": "2026-12-01",
         "id": "successfactors:1365418900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cable-Interconnect-Engineer-MA-02420/1365418900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Special Security Representative IV TS/SCI",
@@ -157116,14 +157165,16 @@
         "date": "2026-12-03",
         "id": "successfactors:1391103300",
         "url": "https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2026-MA-02420/1391103300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Electronics for Contested Space IT Co-Op (Spring 2027) - Group 09-94",
         "date": "2026-12-03",
         "id": "successfactors:1316028700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Electronics-for-Contested-Space-IT-Co-Op-%28Spring-2027%29-Group-09-94-MA-02420/1316028700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Asst. Carpenter Supervisor",
@@ -157137,7 +157188,8 @@
         "date": "2026-12-07",
         "id": "successfactors:1456323800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-Assistant-Staff-MA-02420/1456323800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Security Officer",
@@ -157152,70 +157204,80 @@
         "date": "2026-12-07",
         "id": "successfactors:1456366300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-Precision-Fabrication-MA-02420/1456366300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "IV A/P Assistant",
         "date": "2026-12-07",
         "id": "successfactors:1456396700",
         "url": "https://careers.ll.mit.edu/job/Lexington-IV-AP-Assistant-MA-02420/1456396700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f RDTEU - Mechanical Fabrication CO-OP Student",
         "date": "2026-12-07",
         "id": "successfactors:1456442700",
         "url": "https://careers.ll.mit.edu/job/Lexington-RDTEU-Mechanical-Fabrication-CO-OP-Student-MA-02420/1456442700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Superconducting Qubit Experimentalist",
         "date": "2026-12-07",
         "id": "successfactors:1456446300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Superconducting-Qubit-Experimentalist-MA-02420/1456446300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Systems Engineering (Group 07-75)",
         "date": "2026-12-07",
         "id": "successfactors:1456507200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-Engineering-%28Group-07-75%29-MA-02420/1456507200/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "HF RF Radar Hardware Engineer (Assoc Staff)",
         "date": "2026-12-07",
         "id": "successfactors:1456590500",
         "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Assoc-Staff%29-MA-02420/1456590500/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "HF RF Radar Hardware Engineer (Asst Staff)",
         "date": "2026-12-07",
         "id": "successfactors:1456588800",
         "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Asst-Staff%29-MA-02420/1456588800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "HF RF Radar Hardware Engineer (Tech Staff)",
         "date": "2026-12-08",
         "id": "successfactors:1456705900",
         "url": "https://careers.ll.mit.edu/job/Lexington-HF-RF-Radar-Hardware-Engineer-%28Tech-Staff%29-MA-02420/1456705900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Data Scientist / Data Analyst",
         "date": "2026-12-08",
         "id": "successfactors:1456757800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Data-Scientist-Data-Analyst-MA-02420/1456757800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Technical Staff (Level 6)",
         "date": "2026-12-08",
         "id": "successfactors:1456861500",
         "url": "https://careers.ll.mit.edu/job/Ft-Meade-Technical-Staff-%28Level-6%29-MD-20755/1456861500/",
-        "location": "Ft Meade, MD"
+        "location": "Ft Meade, MD",
+        "closed": "2026-12-16"
       },
       {
         "title": "Assistant Staff 1/2 (Space Tactics and Test)",
@@ -167118,137 +167180,137 @@
     "Kodiak Robotics": "2026-12-15",
     "XPENG": "2026-12-15",
     "C3": "2026-12-15",
-    "Toyota Research Insitute": "2026-12-15",
+    "Toyota Research Insitute": "2026-12-16",
     "Qualcomm": "2026-12-15",
-    "Mitsubishi Electric Research Laboratories": "2026-12-15",
-    "Mujin": "2026-12-15",
+    "Mitsubishi Electric Research Laboratories": "2026-12-16",
+    "Mujin": "2026-12-16",
     "Microsoft": "2026-12-15",
-    "Intuitive Surgical": "2026-12-15",
-    "Onward Robotics": "2026-12-15",
-    "Agility Robotics": "2026-12-15",
-    "iRobot": "2026-12-15",
-    "Honda Research Insitute": "2026-12-15",
-    "Brightpick": "2026-12-15",
-    "Locus Robotics": "2026-12-15",
-    "Path Robotics": "2026-12-15",
-    "GrayMatter Robotics": "2026-12-15",
-    "Chef Robotics": "2026-12-15",
-    "Cobot": "2026-12-15",
-    "Ambi Robotics": "2026-12-15",
-    "Apptronik": "2026-12-15",
-    "Figure AI": "2026-12-15",
-    "1x": "2026-12-15",
-    "Sanctuary AI": "2026-12-15",
-    "Motional": "2026-12-15",
-    "Lucid Motors": "2026-12-15",
-    "Titan Robotics": "2026-12-15",
-    "Near Earth Autonomy": "2026-12-15",
-    "Skild AI": "2026-12-15",
-    "Aurora Innovation": "2026-12-15",
-    "Tensor Auto": "2026-12-15",
-    "Avride": "2026-12-15",
-    "May Mobility": "2026-12-15",
-    "Beep": "2026-12-15",
-    "Zoox": "2026-12-15",
-    "Pony.ai": "2026-12-15",
-    "Nuro": "2026-12-15",
-    "Lila Sciences": "2026-12-15",
-    "Serve Robotics": "2026-12-15",
-    "Bosch": "2026-12-15",
-    "Anduril": "2026-12-15",
-    "Aeva": "2026-12-15",
-    "Forterra": "2026-12-15",
-    "Intrinsic": "2026-12-15",
-    "Gecko Robotics": "2026-12-15",
-    "Robotics and AI Insitute": "2026-12-15",
-    "Sunday": "2026-12-15",
-    "Machina Labs": "2026-12-15",
-    "Matic Robots": "2026-12-15",
-    "GreyOrange": "2026-12-15",
-    "ScoutAI": "2026-12-15",
-    "AeroVect": "2026-12-15",
-    "Gather AI": "2026-12-15",
-    "Carbon Robotics": "2026-12-15",
-    "Pickle Robot": "2026-12-15",
-    "Scythe Robotics": "2026-12-15",
-    "Futurewei Technologies": "2026-12-15",
-    "Diligent Robotics": "2026-12-15",
-    "Phantom AI": "2026-12-15",
-    "Neros Technologies": "2026-12-15",
-    "Swarm Aero": "2026-12-15",
-    "Wayve": "2026-12-15",
-    "Shield AI": "2026-12-15",
-    "DeepMind": "2026-12-15",
-    "Waymo": "2026-12-15",
-    "Bedrock Robotics": "2026-12-15",
-    "Applied Intuition": "2026-12-15",
-    "FieldAI": "2026-12-15",
-    "Humanoid": "2026-12-15",
-    "World Labs": "2026-12-15",
+    "Intuitive Surgical": "2026-12-16",
+    "Onward Robotics": "2026-12-16",
+    "Agility Robotics": "2026-12-16",
+    "iRobot": "2026-12-16",
+    "Honda Research Insitute": "2026-12-16",
+    "Brightpick": "2026-12-16",
+    "Locus Robotics": "2026-12-16",
+    "Path Robotics": "2026-12-16",
+    "GrayMatter Robotics": "2026-12-16",
+    "Chef Robotics": "2026-12-16",
+    "Cobot": "2026-12-16",
+    "Ambi Robotics": "2026-12-16",
+    "Apptronik": "2026-12-16",
+    "Figure AI": "2026-12-16",
+    "1x": "2026-12-16",
+    "Sanctuary AI": "2026-12-16",
+    "Motional": "2026-12-16",
+    "Lucid Motors": "2026-12-16",
+    "Titan Robotics": "2026-12-16",
+    "Near Earth Autonomy": "2026-12-16",
+    "Skild AI": "2026-12-16",
+    "Aurora Innovation": "2026-12-16",
+    "Tensor Auto": "2026-12-16",
+    "Avride": "2026-12-16",
+    "May Mobility": "2026-12-16",
+    "Beep": "2026-12-16",
+    "Zoox": "2026-12-16",
+    "Pony.ai": "2026-12-16",
+    "Nuro": "2026-12-16",
+    "Lila Sciences": "2026-12-16",
+    "Serve Robotics": "2026-12-16",
+    "Bosch": "2026-12-16",
+    "Anduril": "2026-12-16",
+    "Aeva": "2026-12-16",
+    "Forterra": "2026-12-16",
+    "Intrinsic": "2026-12-16",
+    "Gecko Robotics": "2026-12-16",
+    "Robotics and AI Insitute": "2026-12-16",
+    "Sunday": "2026-12-16",
+    "Machina Labs": "2026-12-16",
+    "Matic Robots": "2026-12-16",
+    "GreyOrange": "2026-12-16",
+    "ScoutAI": "2026-12-16",
+    "AeroVect": "2026-12-16",
+    "Gather AI": "2026-12-16",
+    "Carbon Robotics": "2026-12-16",
+    "Pickle Robot": "2026-12-16",
+    "Scythe Robotics": "2026-12-16",
+    "Futurewei Technologies": "2026-12-16",
+    "Diligent Robotics": "2026-12-16",
+    "Phantom AI": "2026-12-16",
+    "Neros Technologies": "2026-12-16",
+    "Swarm Aero": "2026-12-16",
+    "Wayve": "2026-12-16",
+    "Shield AI": "2026-12-16",
+    "DeepMind": "2026-12-16",
+    "Waymo": "2026-12-16",
+    "Bedrock Robotics": "2026-12-16",
+    "Applied Intuition": "2026-12-16",
+    "FieldAI": "2026-12-16",
+    "Humanoid": "2026-12-16",
+    "World Labs": "2026-12-16",
     "General Motors": "2026-12-15",
-    "Niantic Spatial": "2026-12-15",
-    "Wing": "2026-12-15",
-    "Physical Intelligence": "2026-12-15",
-    "The Bot Company": "2026-12-15",
-    "Dyna Robotics": "2026-12-15",
-    "Nimble Robotics": "2026-12-15",
-    "Standard Bots": "2026-12-15",
-    "Dexterity": "2026-12-15",
-    "Formic": "2026-12-15",
-    "Bright Machines": "2026-12-15",
-    "Stack AV": "2026-12-15",
-    "Torc Robotics": "2026-12-15",
-    "Saronic": "2026-12-15",
-    "Reliable Robotics": "2026-12-15",
-    "Built Robotics": "2026-12-15",
-    "Coco Robotics": "2026-12-15",
-    "Mytra": "2026-12-15",
-    "Waabi": "2026-12-15",
-    "Overland AI": "2026-12-15",
-    "Plus One Robotics": "2026-12-15",
-    "Persona AI": "2026-12-15",
-    "Ghost Robotics": "2026-12-15",
-    "PlusAI": "2026-12-15",
-    "Miso Robotics": "2026-12-15",
-    "Gatik": "2026-12-15",
-    "Humble Robotics": "2026-12-15",
-    "Rhoda AI": "2026-12-15",
-    "Walden Robotics": "2026-12-15",
-    "Symbotic": "2026-12-15",
-    "Generalist AI": "2026-12-15",
-    "Genesis AI": "2026-12-15",
-    "Mind Robotics": "2026-12-15",
-    "Woven by Toyota": "2026-12-15",
-    "OpenAI": "2026-12-15",
-    "Ocado": "2026-12-15",
+    "Niantic Spatial": "2026-12-16",
+    "Wing": "2026-12-16",
+    "Physical Intelligence": "2026-12-16",
+    "The Bot Company": "2026-12-16",
+    "Dyna Robotics": "2026-12-16",
+    "Nimble Robotics": "2026-12-16",
+    "Standard Bots": "2026-12-16",
+    "Dexterity": "2026-12-16",
+    "Formic": "2026-12-16",
+    "Bright Machines": "2026-12-16",
+    "Stack AV": "2026-12-16",
+    "Torc Robotics": "2026-12-16",
+    "Saronic": "2026-12-16",
+    "Reliable Robotics": "2026-12-16",
+    "Built Robotics": "2026-12-16",
+    "Coco Robotics": "2026-12-16",
+    "Mytra": "2026-12-16",
+    "Waabi": "2026-12-16",
+    "Overland AI": "2026-12-16",
+    "Plus One Robotics": "2026-12-16",
+    "Persona AI": "2026-12-16",
+    "Ghost Robotics": "2026-12-16",
+    "PlusAI": "2026-12-16",
+    "Miso Robotics": "2026-12-16",
+    "Gatik": "2026-12-16",
+    "Humble Robotics": "2026-12-16",
+    "Rhoda AI": "2026-12-16",
+    "Walden Robotics": "2026-12-16",
+    "Symbotic": "2026-12-16",
+    "Generalist AI": "2026-12-16",
+    "Genesis AI": "2026-12-16",
+    "Mind Robotics": "2026-12-16",
+    "Woven by Toyota": "2026-12-16",
+    "OpenAI": "2026-12-16",
+    "Ocado": "2026-12-16",
     "Caterpillar": "2026-12-15",
-    "Joby Aviation": "2026-12-15",
-    "Mobileye": "2026-12-15",
-    "Neura Robotics": "2026-12-15",
-    "Dusty Robotics": "2026-12-15",
-    "Vecna Robotics": "2026-12-15",
-    "Realtime Robotics": "2026-12-15",
-    "John Deere": "2026-12-15",
-    "Anthropic": "2026-12-15",
-    "Thinking Machines Lab": "2026-12-15",
-    "Bot Auto": "2026-12-15",
-    "Slate Auto": "2026-12-15",
-    "Ford": "2026-12-15",
-    "Mundane": "2026-12-15",
+    "Joby Aviation": "2026-12-16",
+    "Mobileye": "2026-12-16",
+    "Neura Robotics": "2026-12-16",
+    "Dusty Robotics": "2026-12-16",
+    "Vecna Robotics": "2026-12-16",
+    "Realtime Robotics": "2026-12-16",
+    "John Deere": "2026-12-16",
+    "Anthropic": "2026-12-16",
+    "Thinking Machines Lab": "2026-12-16",
+    "Bot Auto": "2026-12-16",
+    "Slate Auto": "2026-12-16",
+    "Ford": "2026-12-16",
+    "Mundane": "2026-12-16",
     "Uber": "2026-12-15",
     "Anywhere Robotics": "2026-11-01",
     "Tesla": "2026-12-15",
-    "Beyond Reach Labs": "2026-12-15",
-    "Relling": "2026-12-15",
-    "Icarus": "2026-12-15",
-    "Pyka": "2026-12-15",
-    "Tuesday Labs": "2026-12-15",
-    "Weave Robotics": "2026-12-15",
-    "Boost Robotics": "2026-12-15",
+    "Beyond Reach Labs": "2026-12-16",
+    "Relling": "2026-12-16",
+    "Icarus": "2026-12-16",
+    "Pyka": "2026-12-16",
+    "Tuesday Labs": "2026-12-16",
+    "Weave Robotics": "2026-12-16",
+    "Boost Robotics": "2026-12-16",
     "Oshkosh": "2026-12-15",
-    "General Robotics": "2026-12-15",
-    "Eka Robotics": "2026-12-15",
-    "Bonsai Robotics": "2026-12-15",
+    "General Robotics": "2026-12-16",
+    "Eka Robotics": "2026-12-16",
+    "Bonsai Robotics": "2026-12-16",
     "Welch's": "2026-12-15",
     "ispace": "2026-12-15",
     "Pinterest": "2026-12-15",
@@ -167334,109 +167396,109 @@
     "Samsung": "2026-12-15",
     "Medtronic": "2026-12-15",
     "T-Mobile": "2026-12-15",
-    "Akuna Capital": "2026-12-15",
-    "Bose": "2026-12-15",
-    "Stoke Space": "2026-12-15",
-    "RocketLab": "2026-12-15",
-    "Northwood Space": "2026-12-15",
+    "Akuna Capital": "2026-12-16",
+    "Bose": "2026-12-16",
+    "Stoke Space": "2026-12-16",
+    "RocketLab": "2026-12-16",
+    "Northwood Space": "2026-12-16",
     "Zillow": "2026-12-15",
-    "Mitre": "2026-12-15",
+    "Mitre": "2026-12-16",
     "Draper": "2026-12-15",
-    "Lyft": "2026-12-15",
-    "Glydways": "2026-12-15",
+    "Lyft": "2026-12-16",
+    "Glydways": "2026-12-16",
     "JP Morgan Chase": "2026-12-15",
-    "Blue River Technology": "2026-12-15",
-    "Lodestar": "2026-12-15",
-    "Morsecorp": "2026-12-15",
-    "Outrider": "2026-12-15",
-    "Viam": "2026-12-15",
-    "ANYbotics": "2026-12-15",
-    "Foxglove": "2026-12-15",
-    "Impulse Space": "2026-12-15",
-    "Hadrian": "2026-12-15",
-    "Saildrone": "2026-12-15",
+    "Blue River Technology": "2026-12-16",
+    "Lodestar": "2026-12-16",
+    "Morsecorp": "2026-12-16",
+    "Outrider": "2026-12-16",
+    "Viam": "2026-12-16",
+    "ANYbotics": "2026-12-16",
+    "Foxglove": "2026-12-16",
+    "Impulse Space": "2026-12-16",
+    "Hadrian": "2026-12-16",
+    "Saildrone": "2026-12-16",
     "Johnson & Johnson": "2026-12-15",
     "Stryker": "2026-12-15",
-    "PROCEPT BioRobotics": "2026-12-15",
-    "Berkshire Grey": "2026-12-15",
-    "Teradyne": "2026-12-15",
-    "KUKA": "2026-12-15",
-    "Zimmer Biomet": "2026-12-15",
-    "Intuitive Machines": "2026-12-15",
-    "Voyager Technologies": "2026-12-15",
-    "FANUC America": "2026-12-15",
-    "Starship Technologies": "2026-12-15",
-    "Shure": "2026-12-15",
-    "Northrop Grumman": "2026-12-15",
+    "PROCEPT BioRobotics": "2026-12-16",
+    "Berkshire Grey": "2026-12-16",
+    "Teradyne": "2026-12-16",
+    "KUKA": "2026-12-16",
+    "Zimmer Biomet": "2026-12-16",
+    "Intuitive Machines": "2026-12-16",
+    "Voyager Technologies": "2026-12-16",
+    "FANUC America": "2026-12-16",
+    "Starship Technologies": "2026-12-16",
+    "Shure": "2026-12-16",
+    "Northrop Grumman": "2026-12-16",
     "ABB": "2026-12-15",
-    "Exotec": "2026-12-15",
-    "Lockheed Martin": "2026-12-15",
-    "Simbe Robotics": "2026-12-15",
-    "Medra": "2026-12-15",
-    "RoboForce": "2026-12-15",
-    "OpenMind": "2026-12-15",
+    "Exotec": "2026-12-16",
+    "Lockheed Martin": "2026-12-16",
+    "Simbe Robotics": "2026-12-16",
+    "Medra": "2026-12-16",
+    "RoboForce": "2026-12-16",
+    "OpenMind": "2026-12-16",
     "Lightwheel": "2026-12-10",
-    "Tutor Intelligence": "2026-12-15",
+    "Tutor Intelligence": "2026-12-16",
     "AMD": "2026-12-15",
     "Unity": "2026-12-15",
     "Konrad": "2026-12-15",
-    "MIT Lincoln Laboratory": "2026-12-15",
-    "General Intuition": "2026-12-15",
-    "AMI Labs": "2026-12-15",
-    "Odyssey": "2026-12-15",
-    "Zeromatter": "2026-12-15",
-    "Veeda": "2026-12-15",
-    "Antioch": "2026-12-15",
-    "MicroAGI": "2026-12-15",
-    "SE3": "2026-12-15",
-    "Moonlake": "2026-12-15",
-    "XDOF": "2026-12-15",
-    "Atoms": "2026-12-15",
-    "Embo": "2026-12-15",
-    "Pronto": "2026-12-15",
-    "Ixian Robotics": "2026-12-15",
-    "Mecka": "2026-12-15",
-    "Maven Robotics": "2026-12-15",
-    "Sunrise Robotics": "2026-12-15",
-    "Perplexity": "2026-12-15",
-    "Ultra": "2026-12-15",
-    "HubSpot": "2026-12-15",
-    "Origin": "2026-12-15",
-    "Gritt": "2026-12-15",
-    "Teleo": "2026-12-15",
-    "Anvil Robotics": "2026-12-15",
-    "Voxel": "2026-12-15",
-    "Orchard Robotics": "2026-12-15",
-    "Cosmic Robotics": "2026-12-15",
-    "Flow Engineering": "2026-12-15",
-    "JITX": "2026-12-15",
-    "Maxinsights": "2026-12-15",
-    "Lyte": "2026-12-15",
-    "Corvus Robotics": "2026-12-15",
-    "Terranova": "2026-12-15",
-    "Luminary Cloud": "2026-12-15",
-    "Dexmate": "2026-12-15",
-    "Multiply Labs": "2026-12-15",
-    "Agtonomy": "2026-12-15",
-    "Archetype AI": "2026-12-15",
-    "Civ Robotics": "2026-12-15",
-    "Instrumental": "2026-12-15",
-    "LightSource": "2026-12-15",
-    "Vizcom": "2026-12-15",
-    "Encord": "2026-12-15",
-    "Robust.AI": "2026-12-15",
-    "Squint": "2026-12-15",
-    "UnitX": "2026-12-15",
-    "Osaro": "2026-12-15",
-    "Formant": "2026-12-15",
-    "Sight Machine": "2026-12-15",
-    "Trener Robotics": "2026-12-15",
-    "Third Wave Automation": "2026-12-15",
-    "Backflip": "2026-12-15",
-    "Glacier": "2026-12-15",
-    "Watney Robotics": "2026-12-15",
-    "Rescale": "2026-12-15",
-    "Terabase Energy": "2026-12-15"
+    "MIT Lincoln Laboratory": "2026-12-16",
+    "General Intuition": "2026-12-16",
+    "AMI Labs": "2026-12-16",
+    "Odyssey": "2026-12-16",
+    "Zeromatter": "2026-12-16",
+    "Veeda": "2026-12-16",
+    "Antioch": "2026-12-16",
+    "MicroAGI": "2026-12-16",
+    "SE3": "2026-12-16",
+    "Moonlake": "2026-12-16",
+    "XDOF": "2026-12-16",
+    "Atoms": "2026-12-16",
+    "Embo": "2026-12-16",
+    "Pronto": "2026-12-16",
+    "Ixian Robotics": "2026-12-16",
+    "Mecka": "2026-12-16",
+    "Maven Robotics": "2026-12-16",
+    "Sunrise Robotics": "2026-12-16",
+    "Perplexity": "2026-12-16",
+    "Ultra": "2026-12-16",
+    "HubSpot": "2026-12-16",
+    "Origin": "2026-12-16",
+    "Gritt": "2026-12-16",
+    "Teleo": "2026-12-16",
+    "Anvil Robotics": "2026-12-16",
+    "Voxel": "2026-12-16",
+    "Orchard Robotics": "2026-12-16",
+    "Cosmic Robotics": "2026-12-16",
+    "Flow Engineering": "2026-12-16",
+    "JITX": "2026-12-16",
+    "Maxinsights": "2026-12-16",
+    "Lyte": "2026-12-16",
+    "Corvus Robotics": "2026-12-16",
+    "Terranova": "2026-12-16",
+    "Luminary Cloud": "2026-12-16",
+    "Dexmate": "2026-12-16",
+    "Multiply Labs": "2026-12-16",
+    "Agtonomy": "2026-12-16",
+    "Archetype AI": "2026-12-16",
+    "Civ Robotics": "2026-12-16",
+    "Instrumental": "2026-12-16",
+    "LightSource": "2026-12-16",
+    "Vizcom": "2026-12-16",
+    "Encord": "2026-12-16",
+    "Robust.AI": "2026-12-16",
+    "Squint": "2026-12-16",
+    "UnitX": "2026-12-16",
+    "Osaro": "2026-12-16",
+    "Formant": "2026-12-16",
+    "Sight Machine": "2026-12-16",
+    "Trener Robotics": "2026-12-16",
+    "Third Wave Automation": "2026-12-16",
+    "Backflip": "2026-12-16",
+    "Glacier": "2026-12-16",
+    "Watney Robotics": "2026-12-16",
+    "Rescale": "2026-12-16",
+    "Terabase Energy": "2026-12-16"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -167483,21 +167545,9 @@
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Siemens": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
-    },
-    "Blue Origin": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
     "Snap": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
     },
     "Rockwell Automation": {
       "since": "2026-12-15",
@@ -167506,10 +167556,6 @@
     "Unity": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
     },
     "Boston Dynamics": {
       "since": "2026-12-15",
@@ -167543,13 +167589,37 @@
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     },
-    "Northrop Grumman": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     }
   },
   "closures_untracked": {
