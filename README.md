@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-44k-475467?style=flat-square" alt="44,015 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-44k-475467?style=flat-square" alt="44,033 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 652 most recent of 44,033 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -39,6 +39,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.careers.microsoft.com/careers?query=intern&location=United%20States&sort_by=relevance"><img src="https://cdn.brandfetch.io/microsoft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Microsoft" height="20" style="vertical-align:middle; margin-right:6px;"> Microsoft</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.careers.microsoft.com/careers/job/1970393557139312">⭐️ Research Intern - Efficient AI</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.careers.microsoft.com/careers?query=intern&location=United%20States&sort_by=relevance"><img src="https://cdn.brandfetch.io/microsoft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Microsoft" height="20" style="vertical-align:middle; margin-right:6px;"> Microsoft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.careers.microsoft.com/careers/job/1970393557114594">⭐️ Security Research: Internship Opportunities, SPEAR Team</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -81,6 +88,34 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/skydio"><img src="https://cdn.brandfetch.io/skydio.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Skydio" height="20" style="vertical-align:middle; margin-right:6px;"> Skydio</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408">⭐️ Communications Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/tri/?commitment=Intern"><img src="https://cdn.brandfetch.io/tri.global/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Toyota Research Insitute" height="20" style="vertical-align:middle; margin-right:6px;"> Toyota Research Insitute</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab">⭐️ Robotics Intern, Interactive Robot Policy Learning</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.tesla.com/careers/search/?type=intern&site=US"><img src="https://cdn.brandfetch.io/tesla.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Tesla" height="20" style="vertical-align:middle; margin-right:6px;"> Tesla</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.tesla.com/careers/search/job/internship-machine-learning-software-engineer-information-security-summer-2027-293242">⭐️ Internship, Machine Learning Software Engineer, Information Security (Summer 2027)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.tesla.com/careers/search/?type=intern&site=US"><img src="https://cdn.brandfetch.io/tesla.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Tesla" height="20" style="vertical-align:middle; margin-right:6px;"> Tesla</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.tesla.com/careers/search/job/internship-security-engineer-designer-technical-security-and-intel-summer-2027-293237">⭐️ Internship, Security Engineer Designer, Technical Security and Intel (Summer 2027)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.tesla.com/careers/search/?type=intern&site=US"><img src="https://cdn.brandfetch.io/tesla.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Tesla" height="20" style="vertical-align:middle; margin-right:6px;"> Tesla</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.tesla.com/careers/search/job/internship-industrial-security-engineer-information-security-summer-2027-293229">⭐️ Internship, Industrial Security Engineer, Information Security (Summer 2027)</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -155,6 +190,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/sunday/"><img src="https://cdn.brandfetch.io/sunday.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Sunday" height="20" style="vertical-align:middle; margin-right:6px;"> Sunday</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/sunday/c0c3f5cd-1c32-47ab-ac4b-cd6540338d41">Program Manager, Service and Support</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=andurilindustries"><img src="https://cdn.brandfetch.io/anduril.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anduril" height="20" style="vertical-align:middle; margin-right:6px;"> Anduril</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007">2027 New Grad Product Manager</a></div></td>
@@ -162,9 +204,23 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/embed/job_board?for=andurilindustries"><img src="https://cdn.brandfetch.io/anduril.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Anduril" height="20" style="vertical-align:middle; margin-right:6px;"> Anduril</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007">⭐️ 2027 Software Engineer Intern - Connected Warfare</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002">Data Scientist, Algorithms - Integrity & Identity</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002">Product Manager, Rider App</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -249,6 +305,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/0b01f430-06ec-42c9-9d13-0a3e4ef34cae">Staff Software Engineer, Perception - San Mateo / Seattle (R5421)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/3c73cf85-3305-48fd-90ac-ec149836d903">Chief AI Engineer</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -386,6 +449,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://symbotic.wd504.myworkdayjobs.com/Symbotic"><img src="https://cdn.brandfetch.io/symbotic.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Symbotic" height="20" style="vertical-align:middle; margin-right:6px;"> Symbotic</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497">Software Engineer, Integrated Testing</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT?locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/procept-biorobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="PROCEPT BioRobotics" height="20" style="vertical-align:middle; margin-right:6px;"> PROCEPT BioRobotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/California---San-Jose/Senior-Sales-Operations-Analyst_2026-R369">Senior Sales Operations Analyst</a></div></td>
@@ -494,6 +564,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.zimmerbiomet.com/us/en/search-results?keywords=intern"><img src="https://cdn.brandfetch.io/zimmerbiomet.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zimmer Biomet" height="20" style="vertical-align:middle; margin-right:6px;"> Zimmer Biomet</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.zimmerbiomet.com/us/en/job/14007/2027-Summer-Intern-Sales-Minneapolis-MN">⭐️ 2027 Summer Intern, Sales -Minneapolis, MN</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc"><img src="https://cdn.brandfetch.io/voyagertechnologies.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Voyager Technologies" height="20" style="vertical-align:middle; margin-right:6px;"> Voyager Technologies</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4557136009">Site Manager</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -743,6 +820,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site?workerSubType=3a910852b2c31010f48d2cefdccd0000&CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/salesforce.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Salesforce" height="20" style="vertical-align:middle; margin-right:6px;"> Salesforce</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1">⭐️ Summer 2027 Intern - Slack Research, PhD</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.ibm.com/careers/search?field_keyword_18[0]=Internship&field_keyword_05[0]=United%20States"><img src="https://cdn.brandfetch.io/ibm.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="IBM" height="20" style="vertical-align:middle; margin-right:6px;"> IBM</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.ibm.com/careers/JobDetail?jobId=128497">⭐️ Software Developer Intern 2027</a></div></td>
@@ -781,6 +865,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/ramp"><img src="https://cdn.brandfetch.io/ramp.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Ramp" height="20" style="vertical-align:middle; margin-right:6px;"> Ramp</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88">Sales Development Representative \| New Grad</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://salesforce.wd12.myworkdayjobs.com/Slack"><img src="https://cdn.brandfetch.io/slack.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Slack" height="20" style="vertical-align:middle; margin-right:6px;"> Slack</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3">⭐️ Summer 2027 Intern - Slack Research, PhD</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -883,9 +974,23 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://bostonscientific.eightfold.ai/careers?start=0&location=United+States&pid=563602797912246&sort_by=distance&filter_include_remote=1&filter_seniority=Intern"><img src="https://cdn.brandfetch.io/bostonscientific.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Boston Scientific" height="20" style="vertical-align:middle; margin-right:6px;"> Boston Scientific</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://bostonscientific.eightfold.ai/careers/job/563602814129935">⭐️ Urology Biostatistics Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.se.com/global/jobs?keywords=internship&sortBy=relevance&page=1&country=United%20States&tags1=Intern"><img src="https://cdn.brandfetch.io/se.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Scheider Electric" height="20" style="vertical-align:middle; margin-right:6px;"> Scheider Electric</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.se.com/global/jobs/159201">⭐️ AI/ML Engineer PhD Intern</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.se.com/global/jobs?keywords=internship&sortBy=relevance&page=1&country=United%20States&tags1=Intern"><img src="https://cdn.brandfetch.io/se.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Scheider Electric" height="20" style="vertical-align:middle; margin-right:6px;"> Scheider Electric</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.se.com/global/jobs/149665">⭐️ Software Engineer Intern</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -925,6 +1030,13 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://target.wd5.myworkdayjobs.com/targetcareers?jobFamilyGroup=daccab9f1d25019c1fe2b73634578e0d"><img src="https://cdn.brandfetch.io/target.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Target" height="20" style="vertical-align:middle; margin-right:6px;"> Target</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Software-Engineering-Summer-Internship-Minneapolis--MN--Starting-June-2027-_R0000451082">⭐️ Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027)</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://tmobile.wd1.myworkdayjobs.com/External?Job_Family_Group=426b19690b7b1036f85c59a787b10a19"><img src="https://cdn.brandfetch.io/t-mobile.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="T-Mobile" height="20" style="vertical-align:middle; margin-right:6px;"> T-Mobile</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419">⭐️ Summer 2027 AI Engineering Intern</a></div></td>
@@ -960,9 +1072,37 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8980580002">Senior PLM Specialist</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/1b93d2e5-f95b-4c64-bd5f-6e9158d0990c">Office Manager</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/hubspotjobs"><img src="https://cdn.brandfetch.io/hubspot.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="HubSpot" height="20" style="vertical-align:middle; margin-right:6px;"> HubSpot</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.hubspot.com/en/jobs/8289092?gh_jid=8289092">Senior Solutions Engineer - Sao Paulo, Hybrid</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/orchard"><img src="https://cdn.brandfetch.io/orchard-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Orchard Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Orchard Robotics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/orchard/f592c84f-1f22-406b-be34-de5a7932de8a">Senior Enterprise Account Executive [Portugal]</a></div></td>
+  <td>2026-12-16</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/1576bd07-0558-4830-b86c-533b009e8624">Marketer (PMM & Content)</a></div></td>
   <td>2026-12-16</td>
 </tr>
   <tr>
@@ -4456,174 +4596,6 @@ Showing the 656 most recent of 44,015 roles tracked across 351 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/orchard"><img src="https://cdn.brandfetch.io/orchard-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Orchard Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Orchard Robotics</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/orchard/fae157dc-4a5b-4b63-956a-2ea702712854">Hardware Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/orchard"><img src="https://cdn.brandfetch.io/orchard-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Orchard Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Orchard Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/orchard/416f2f65-5dff-4d72-95d1-c76fc799bdfd">Hardware Technician</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/orchard"><img src="https://cdn.brandfetch.io/orchard-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Orchard Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Orchard Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/orchard/224c3cf1-7e76-4f23-8c44-37f4e0316ce3">Senior Product Engineer, AI & Internal Tooling</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/orchard"><img src="https://cdn.brandfetch.io/orchard-robotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Orchard Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Orchard Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/orchard/e00077b2-d753-4cf5-9fa2-a7f9ca9efeaf">Embedded Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/c134a5d0-284a-4a4e-b0f3-05aa1c793614">Senior Electrical Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/6ab9c5a1-cfee-442d-b9ca-dfe0117d4836">General Applicant</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/c7112880-fa0c-4386-8c01-6eac0b31bc65">Forward Deployed Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/0ad1d68d-8d44-4539-b85e-6f17e228e642">Robot Deployment Technician</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/323bba28-86f0-43a2-b757-321b7e5ccab4">Senior Software Engineer - Calibration, Localization & Mapping</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/f3fd6f58-3ded-4858-b881-c16f0b14ab60">Robotics Software Engineer - Core/System</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/30856071-4f5e-428a-a67a-29bc7537a28c">Robotics Technician - Manufacturing</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cosmic-robotics"><img src="https://cdn.brandfetch.io/cosmicrobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cosmic Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Cosmic Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cosmic-robotics/a68e18b6-077d-4be8-baec-a072ab34ac79">Sr. Mechanical Engineering Technician</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/78a32a94-f09b-4005-91cd-21f7d0f517cf">Software Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/a32abffc-0611-4d92-ae9b-da99ea3fed43">General Application</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/ed05415f-c172-4851-9392-1d97e0fd2968">Forward Deployed Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/f1cb1247-bbd8-49b2-b380-57f195022c7b">Senior Software Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/f3f309aa-13d1-4ab0-9e00-92304c9c041b">Executive Assistant</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/790f1dfd-d408-49ff-9a65-0e5b73414263">Staff Software Engineer</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/0fc59da9-d62e-48d6-9f4e-4b334aee2fdd">Staff Software Engineer, Infrastructure</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/3cbb75b8-abec-4eac-adc1-229c6481af19">Field Account Executive, Enterprise</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/078bcb9d-5a8c-4838-af33-10889955d77e">Field Account Executive, Enterprise</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/4e9d238e-f2b8-4c14-ad96-139ab7bf655e">Field Account Executive, Mid-Market</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/4fa28e79-c49b-4eff-bde1-c6cd4a10473f">Field Account Executive, Mid-Market</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/d6d06674-e195-4a3b-a534-5787f8fb0d92">Solutions Architect</a></div></td>
-  <td>2026-12-14</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/flowengineering"><img src="https://cdn.brandfetch.io/flowengineering.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Flow Engineering" height="20" style="vertical-align:middle; margin-right:6px;"> Flow Engineering</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/flowengineering/2a1f8b15-f4b7-46f1-ae3e-d9c939f2a302">Senior Software Engineer - Integrations</a></div></td>
   <td>2026-12-14</td>
 </tr>
 
