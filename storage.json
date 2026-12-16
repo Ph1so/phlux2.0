@@ -832,6 +832,13 @@
         "id": "workday:JR2031619",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Heat-Recovery-and-Acoustics-Intern---Summer-2027_JR2031619",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2030977",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -10463,14 +10470,16 @@
         "date": "2026-10-13",
         "id": "eightfold:446721246663",
         "url": "https://careers.qualcomm.com/careers/job/446721246663",
-        "location": "Los Altos, CA"
+        "location": "Los Altos, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Wireless Systems Engineering Internship - Summer 2027",
         "date": "2026-10-13",
         "id": "eightfold:446720740637",
         "url": "https://careers.qualcomm.com/careers/job/446720740637",
-        "location": "San Diego, CA +3"
+        "location": "San Diego, CA +3",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Multimedia Engineering Internship \u2013 Summer 2027",
@@ -10491,14 +10500,16 @@
         "date": "2026-10-14",
         "id": "eightfold:446720737089",
         "url": "https://careers.qualcomm.com/careers/job/446720737089",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Internship - Summer 2027",
         "date": "2026-10-14",
         "id": "eightfold:446720740529",
         "url": "https://careers.qualcomm.com/careers/job/446720740529",
-        "location": "San Diego, CA +7"
+        "location": "San Diego, CA +7",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
@@ -10512,14 +10523,16 @@
         "date": "2026-10-14",
         "id": "eightfold:446720740553",
         "url": "https://careers.qualcomm.com/careers/job/446720740553",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Wireless Firmware Engineer",
         "date": "2026-12-11",
         "id": "eightfold:446721161553",
         "url": "https://careers.qualcomm.com/careers/job/446721161553",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-15"
       }
     ],
     "Toyota Research Insitute": [
@@ -19609,7 +19622,8 @@
         "date": "N/A",
         "id": "greenhouse:8005081003",
         "url": "https://motional.com/open-positions/?gh_jid=8005081003#/8005081003",
-        "location": "Singapore, Central, Singapore"
+        "location": "Singapore, Central, Singapore",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Software Engineer, Data Platform",
@@ -21427,6 +21441,13 @@
         "id": "greenhouse:5499875008",
         "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5499875008",
         "location": "San Mateo, CA"
+      },
+      {
+        "title": "Security Engineer",
+        "date": "2026-12-15",
+        "id": "greenhouse:5512245008",
+        "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5512245008",
+        "location": "Bengaluru, India"
       }
     ],
     "Sanctuary AI": [
@@ -22351,6 +22372,13 @@
         "date": "2026-12-10",
         "id": "greenhouse:5290782007",
         "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+        "location": "Newark, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, IT Applications Engineering, Summer 2027",
+        "date": "2026-12-15",
+        "id": "greenhouse:5290760007",
+        "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007",
         "location": "Newark, CA"
       }
     ],
@@ -27908,7 +27936,8 @@
         "date": "N/A",
         "id": "lever:ac297a1f-2bd3-42bc-9f4f-7fdeb0273e06",
         "url": "https://jobs.lever.co/zoox/ac297a1f-2bd3-42bc-9f4f-7fdeb0273e06",
-        "location": "Hayward, CA"
+        "location": "Hayward, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Systems Test Engineer, System Behavior Analysis",
@@ -30504,8 +30533,7 @@
         "date": "N/A",
         "id": "greenhouse:8097555",
         "url": "https://nuro.ai/careersitem?gh_jid=8097555",
-        "location": "Mountain View, California (HQ)",
-        "closed": "2026-12-03"
+        "location": "Mountain View, California (HQ)"
       },
       {
         "title": "Senior/Staff Software Engineer, Applied Controls",
@@ -46837,7 +46865,8 @@
         "date": "2026-12-15",
         "id": "ashby:dbfbe3a3-cd2e-4249-9141-f33078fccb10",
         "url": "https://jobs.ashbyhq.com/shield/dbfbe3a3-cd2e-4249-9141-f33078fccb10",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-15"
       },
       {
         "title": "Sr. Contracts Manager",
@@ -58080,7 +58109,8 @@
         "date": "2026-10-14",
         "id": "ashby:ec8f09de-ee26-4117-9b41-d317b074c2dc",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/ec8f09de-ee26-4117-9b41-d317b074c2dc",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Research Internship",
@@ -91251,6 +91281,20 @@
         "id": "lever:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
         "url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Robot Mechanical Design Engineer, Robot Platform Hardware",
+        "date": "2026-12-15",
+        "id": "lever:abcfe2cc-ca02-42cc-9010-32c6ef1370cf",
+        "url": "https://jobs.lever.co/woven-by-toyota/abcfe2cc-ca02-42cc-9010-32c6ef1370cf",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u30ed\u30dc\u30c3\u30c8\u6a5f\u69cb\u8a2d\u8a08\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbRobot Platform Hardware",
+        "date": "2026-12-15",
+        "id": "lever:e9d73b84-41f0-4a7a-83e7-bc72db27ee87",
+        "url": "https://jobs.lever.co/woven-by-toyota/e9d73b84-41f0-4a7a-83e7-bc72db27ee87",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
       }
     ],
     "Generalist AI": [
@@ -146873,7 +146917,8 @@
         "date": "2026-11-20",
         "id": "workday:JR2026008123",
         "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Repair-Operations-Intern_JR2026008123",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Ecommerce Platform Intern",
@@ -147821,7 +147866,8 @@
         "date": "2026-11-11",
         "id": "eightfold:43321900",
         "url": "https://apply.hp.com/careers/job/43321900",
-        "location": "Spring, TX"
+        "location": "Spring, TX",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Audio and DSP Development Engineering Intern",
@@ -149190,6 +149236,10 @@
       {
         "title": "\u2b50\ufe0f Medical Services Manager Intern (Skillbridge)",
         "date": "2026-12-14"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineering Intern - Summer 2027",
+        "date": "2026-12-15"
       }
     ],
     "Mercedes Benz": [],
@@ -159123,7 +159173,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8871477002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8871477002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Network Engineer",
@@ -159224,7 +159275,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8920485002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8920485002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Real Estate Development Manager",
@@ -165435,6 +165487,13 @@
         "id": "lever:ab5bff51-2fad-4287-91b7-3254cfe0dc84",
         "url": "https://jobs.lever.co/agtonomy/ab5bff51-2fad-4287-91b7-3254cfe0dc84",
         "location": "Bakersfield, CA"
+      },
+      {
+        "title": "Site Test Lead \u2013 Industrial Autonomous Vehicles",
+        "date": "2026-12-15",
+        "id": "lever:2644a3a8-95ed-4f6b-9bd8-1a71d6ce5031",
+        "url": "https://jobs.lever.co/agtonomy/2644a3a8-95ed-4f6b-9bd8-1a71d6ce5031",
+        "location": "Remote"
       }
     ],
     "Archetype AI": [
@@ -167322,10 +167381,6 @@
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
     },
-    "Razer": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "ABB": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
@@ -167342,10 +167397,6 @@
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Mosaic": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
     "General Motors": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -167353,6 +167404,26 @@
     "Oshkosh": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Siemens": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Target": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
