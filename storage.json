@@ -839,6 +839,13 @@
         "id": "workday:JR2030977",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Marketing Communications Intern- Local AI Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2030499",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Marketing-Communications-Intern--Local-AI-Summer-2027_JR2030499",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -4756,7 +4763,8 @@
         "date": "N/A",
         "id": "meta:1725888355192236",
         "url": "https://www.metacareers.com/profile/job_details/1725888355192236/",
-        "location": "Redmond, WA +1"
+        "location": "Redmond, WA +1",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Optical System Design (PhD)",
@@ -10470,16 +10478,14 @@
         "date": "2026-10-13",
         "id": "eightfold:446721246663",
         "url": "https://careers.qualcomm.com/careers/job/446721246663",
-        "location": "Los Altos, CA",
-        "closed": "2026-12-15"
+        "location": "Los Altos, CA"
       },
       {
         "title": "\u2b50\ufe0f Wireless Systems Engineering Internship - Summer 2027",
         "date": "2026-10-13",
         "id": "eightfold:446720740637",
         "url": "https://careers.qualcomm.com/careers/job/446720740637",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-15"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f Multimedia Engineering Internship \u2013 Summer 2027",
@@ -10500,16 +10506,14 @@
         "date": "2026-10-14",
         "id": "eightfold:446720737089",
         "url": "https://careers.qualcomm.com/careers/job/446720737089",
-        "location": "San Diego, CA +2",
-        "closed": "2026-12-15"
+        "location": "San Diego, CA +2"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Internship - Summer 2027",
         "date": "2026-10-14",
         "id": "eightfold:446720740529",
         "url": "https://careers.qualcomm.com/careers/job/446720740529",
-        "location": "San Diego, CA +7",
-        "closed": "2026-12-15"
+        "location": "San Diego, CA +7"
       },
       {
         "title": "\u2b50\ufe0f Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
@@ -10523,16 +10527,14 @@
         "date": "2026-10-14",
         "id": "eightfold:446720740553",
         "url": "https://careers.qualcomm.com/careers/job/446720740553",
-        "location": "San Diego, CA",
-        "closed": "2026-12-15"
+        "location": "San Diego, CA"
       },
       {
         "title": "Wireless Firmware Engineer",
         "date": "2026-12-11",
         "id": "eightfold:446721161553",
         "url": "https://careers.qualcomm.com/careers/job/446721161553",
-        "location": "San Diego, CA",
-        "closed": "2026-12-15"
+        "location": "San Diego, CA"
       }
     ],
     "Toyota Research Insitute": [
@@ -28890,6 +28892,20 @@
         "id": "lever:8c5a323a-42be-4ec0-982d-cf72d7d0efee",
         "url": "https://jobs.lever.co/zoox/8c5a323a-42be-4ec0-982d-cf72d7d0efee",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Manufacturing Equipment Engineer - General Assembly",
+        "date": "2026-12-15",
+        "id": "lever:cbdd3e67-ad02-431c-a852-3eb586e96628",
+        "url": "https://jobs.lever.co/zoox/cbdd3e67-ad02-431c-a852-3eb586e96628",
+        "location": "Hayward, CA"
+      },
+      {
+        "title": "Senior/Staff Manufacturing Equipment Engineer - Body-in-White (BIW)",
+        "date": "2026-12-15",
+        "id": "lever:83e431ee-15d4-4f3f-b884-e96242829689",
+        "url": "https://jobs.lever.co/zoox/83e431ee-15d4-4f3f-b884-e96242829689",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -35460,6 +35476,13 @@
         "id": "ashby:32de9fa5-7094-405a-87df-35791fbdf7e2",
         "url": "https://jobs.ashbyhq.com/MaticRobots/32de9fa5-7094-405a-87df-35791fbdf7e2",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "HW Program Manager",
+        "date": "2026-12-15",
+        "id": "ashby:2a620896-324a-4139-a816-0643d8951e71",
+        "url": "https://jobs.ashbyhq.com/MaticRobots/2a620896-324a-4139-a816-0643d8951e71",
+        "location": "Menlo Park, CA"
       }
     ],
     "Forterra": [
@@ -45254,7 +45277,8 @@
         "date": "N/A",
         "id": "ashby:b5b01871-fe49-4c74-b6a4-e01a5a930654",
         "url": "https://jobs.ashbyhq.com/shield/b5b01871-fe49-4c74-b6a4-e01a5a930654",
-        "location": "Melbourne, Australia"
+        "location": "Melbourne, Australia",
+        "closed": "2026-12-15"
       },
       {
         "title": "HMS Simulation Framework Lead (R6397)",
@@ -57076,7 +57100,8 @@
         "date": "2026-11-25",
         "id": "google:137385797132133062",
         "url": "https://www.google.com/about/careers/applications/jobs/results/137385797132133062",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Technical Program Manager, AI for Science, DeepMind",
@@ -145195,7 +145220,8 @@
         "date": "N/A",
         "id": "greenhouse:8221238",
         "url": "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238",
-        "location": "Hybrid - New York, NY"
+        "location": "Hybrid - New York, NY",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Internal Audit Intern",
@@ -158886,7 +158912,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8863736002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8863736002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Embedded Software QA Engineer - San Francisco",
@@ -159312,8 +159339,7 @@
         "date": "2026-11-27",
         "id": "greenhouse:8769769002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8769769002",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-11"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Senior Autonomous Vehicle Service Technician",
@@ -165537,7 +165563,8 @@
         "date": "2026-12-14",
         "id": "kula:59162",
         "url": "https://careers.kula.ai/archetype-ai/59162",
-        "location": "San Mateo, CA"
+        "location": "San Mateo, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "AI Researcher (Ph.D.)",
@@ -165551,7 +165578,8 @@
         "date": "2026-12-14",
         "id": "kula:64186",
         "url": "https://careers.kula.ai/archetype-ai/64186",
-        "location": "San Mateo, CA"
+        "location": "San Mateo, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Machine Learning Researcher",
@@ -165565,7 +165593,8 @@
         "date": "2026-12-14",
         "id": "kula:66073",
         "url": "https://careers.kula.ai/archetype-ai/66073",
-        "location": "San Mateo, CA"
+        "location": "San Mateo, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Director of Product, AI",
@@ -167389,41 +167418,9 @@
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Snap": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "General Motors": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Siemens": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-15",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
