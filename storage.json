@@ -3599,6 +3599,13 @@
         "id": "amazon:10631376",
         "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
         "location": "Boston, MA"
+      },
+      {
+        "title": "Security Engineer I, RTA Security Engineering",
+        "date": "2026-12-16",
+        "id": "amazon:10631544",
+        "url": "https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering",
+        "location": "Seattle, WA +2"
       }
     ],
     "Meta": [
@@ -18677,7 +18684,8 @@
         "date": "2026-10-16",
         "id": "greenhouse:4722086006",
         "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Developer Productivity Intern [Winter 2027]",
@@ -18698,6 +18706,34 @@
         "date": "2026-12-14",
         "id": "greenhouse:4736285006",
         "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Developer Productivity Intern [Summer 2027]",
+        "date": "2026-12-16",
+        "id": "greenhouse:4736955006",
+        "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Embedded Software Engineering Intern [Summer 2027]",
+        "date": "2026-12-16",
+        "id": "greenhouse:4736969006",
+        "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Middleware Intern [Summer 2027]",
+        "date": "2026-12-16",
+        "id": "greenhouse:4736967006",
+        "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Test Automation Intern [Summer 2027]",
+        "date": "2026-12-16",
+        "id": "greenhouse:4736958006",
+        "url": "https://job-boards.greenhouse.io/figureai/jobs/4736958006",
         "location": "San Jose, CA"
       }
     ],
@@ -29113,6 +29149,13 @@
         "id": "lever:36c2b019-b454-42e2-a6df-577ae3cdc22f",
         "url": "https://jobs.lever.co/zoox/36c2b019-b454-42e2-a6df-577ae3cdc22f",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Team Lead, Vehicle Technicians (1st Shift)",
+        "date": "2026-12-16",
+        "id": "lever:2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba",
+        "url": "https://jobs.lever.co/zoox/2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba",
+        "location": "Los Angeles, CA"
       }
     ],
     "Pony.ai": [
@@ -32926,7 +32969,8 @@
         "date": "2026-10-09",
         "id": "smartrecruiters:744000155120934",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155120934",
-        "location": "Farmington Hills, MI"
+        "location": "Farmington Hills, MI",
+        "closed": "2026-12-16"
       },
       {
         "title": "Channel Development Specialist",
@@ -55537,8 +55581,7 @@
         "date": "2026-09-30",
         "id": "ashby:a09075f5-ae36-4b3c-ae4c-d33e2e17a60b",
         "url": "https://jobs.ashbyhq.com/niantic-spatial/a09075f5-ae36-4b3c-ae4c-d33e2e17a60b",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-14"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Staff Engineer - Robot Learning, Embodied AI",
@@ -57443,7 +57486,8 @@
         "date": "2026-11-24",
         "id": "google:127687090962866886",
         "url": "https://www.google.com/about/careers/applications/jobs/results/127687090962866886",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Group Product Manager, Gemini on Devices, Gemini App, DeepMind",
@@ -64962,6 +65006,13 @@
         "id": "ashby:4c637b38-63f5-4de9-a561-6d2777e2a273",
         "url": "https://jobs.ashbyhq.com/saronic/4c637b38-63f5-4de9-a561-6d2777e2a273",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Art Director, Brand",
+        "date": "2026-12-16",
+        "id": "ashby:f6109a25-5523-40db-8319-9de9641a82ad",
+        "url": "https://jobs.ashbyhq.com/saronic/f6109a25-5523-40db-8319-9de9641a82ad",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -72112,7 +72163,8 @@
         "date": "2026-11-13",
         "id": "workday:R-110492",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Allschwil-Basel-Country-Switzerland/Epidemiology-Trainee_R-110492",
-        "location": "Allschwil, Basel-Country, Switzerland"
+        "location": "Allschwil, Basel-Country, Switzerland",
+        "closed": "2026-12-16"
       },
       {
         "title": "Stage in Operations Support",
@@ -105005,6 +105057,13 @@
         "id": "ashby:46703db4-6023-4ac6-93a8-22dc95009945",
         "url": "https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945",
         "location": "London, UK"
+      },
+      {
+        "title": "Investigations Manager, Misalignment",
+        "date": "2026-12-16",
+        "id": "ashby:6d8203cd-f7eb-41cb-bd40-b91148e29d56",
+        "url": "https://jobs.ashbyhq.com/openai/6d8203cd-f7eb-41cb-bd40-b91148e29d56",
+        "location": "San Francisco +2"
       }
     ],
     "John Deere": [
@@ -118732,6 +118791,13 @@
         "id": "greenhouse:5512426008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Corporate Counsel, Global Entity Management",
+        "date": "2026-12-16",
+        "id": "greenhouse:5511966008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -126807,7 +126873,8 @@
         "date": "N/A",
         "id": "ibm:133127",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133127",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f QA/Test Engineer Intern-Tucson, AZ",
@@ -127405,7 +127472,8 @@
         "date": "N/A",
         "id": "ibm:133146",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133146",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-16"
       },
       {
         "title": "Mainframe System Verification Tester Apprentice",
@@ -150245,7 +150313,8 @@
         "date": "2026-12-16",
         "id": "workday:R0000451082",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Software-Engineering-Summer-Internship-Minneapolis--MN--Starting-June-2027-_R0000451082",
-        "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445"
+        "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
+        "closed": "2026-12-16"
       }
     ],
     "DRW": [
@@ -151763,7 +151832,8 @@
         "title": "\u2b50\ufe0f Human Centered Engineer Intern /User Experience Engineer Intern",
         "date": "N/A",
         "id": "phenom:R117593",
-        "url": "https://careers.mitre.org/us/en/job/R117593/Human-Centered-Engineer-Intern-User-Experience-Engineer-Intern"
+        "url": "https://careers.mitre.org/us/en/job/R117593/Human-Centered-Engineer-Intern-User-Experience-Engineer-Intern",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Autonomous Systems Intern",
@@ -154038,7 +154108,8 @@
         "date": "N/A",
         "id": "pinpoint:505873",
         "url": "https://impulsespace.pinpointhq.com/en/postings/05f1fb2d-46e9-4c34-bfb4-c406fb7d8b24",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Avionics Engineer - Batteries (All levels)",
@@ -163594,6 +163665,13 @@
         "id": "ashby:70fb9ef4-fc5a-40a9-99c9-bb33bcaaa988",
         "url": "https://jobs.ashbyhq.com/Perplexity/70fb9ef4-fc5a-40a9-99c9-bb33bcaaa988",
         "location": "San Francisco"
+      },
+      {
+        "title": "Strategic Finance Lead - Sales",
+        "date": "2026-12-16",
+        "id": "ashby:107abf86-a005-4dc5-adb0-6ee421098944",
+        "url": "https://jobs.ashbyhq.com/Perplexity/107abf86-a005-4dc5-adb0-6ee421098944",
+        "location": "San Francisco"
       }
     ],
     "Ultra": [
@@ -165352,14 +165430,16 @@
         "date": "2026-12-14",
         "id": "ashby:4e9d238e-f2b8-4c14-ad96-139ab7bf655e",
         "url": "https://jobs.ashbyhq.com/flowengineering/4e9d238e-f2b8-4c14-ad96-139ab7bf655e",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-16"
       },
       {
         "title": "Field Account Executive, Mid-Market",
         "date": "2026-12-14",
         "id": "ashby:4fa28e79-c49b-4eff-bde1-c6cd4a10473f",
         "url": "https://jobs.ashbyhq.com/flowengineering/4fa28e79-c49b-4eff-bde1-c6cd4a10473f",
-        "location": "Los Angeles"
+        "location": "Los Angeles",
+        "closed": "2026-12-16"
       },
       {
         "title": "Solutions Architect",
@@ -165532,7 +165612,8 @@
         "date": "2026-12-14",
         "id": "ashby:7be3eccb-ba9d-4835-a123-985d84c8f2e2",
         "url": "https://jobs.ashbyhq.com/flowengineering/7be3eccb-ba9d-4835-a123-985d84c8f2e2",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-16"
       },
       {
         "title": "Staff Software Engineer - Security",
@@ -165610,7 +165691,8 @@
         "date": "2026-12-14",
         "id": "ashby:12110b99-eeb7-40cd-b3c9-3a9c6b92a9ce",
         "url": "https://jobs.ashbyhq.com/flowengineering/12110b99-eeb7-40cd-b3c9-3a9c6b92a9ce",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-16"
       },
       {
         "title": "Account Executive, SMB",
@@ -165771,14 +165853,16 @@
         "date": "2026-12-14",
         "id": "rippling:1c4d6571-87b9-4a6b-8fa4-0f3707306395",
         "url": "https://ats.rippling.com/lyte/jobs/1c4d6571-87b9-4a6b-8fa4-0f3707306395",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Marketing Lead & Content Strategist (Robotics & Physical AI)",
         "date": "2026-12-14",
         "id": "rippling:d3683fe3-d410-4910-9383-10cd8037aa1f",
         "url": "https://ats.rippling.com/lyte/jobs/d3683fe3-d410-4910-9383-10cd8037aa1f",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Assembly and Packaging Process Engineer",
@@ -166230,6 +166314,13 @@
         "id": "greenhouse:4523201009",
         "url": "https://www.corvus-robotics.com/careers?gh_jid=4523201009",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Solutions Engineer",
+        "date": "2026-12-16",
+        "id": "greenhouse:4557370009",
+        "url": "https://www.corvus-robotics.com/careers?gh_jid=4557370009",
+        "location": "US Remote"
       }
     ],
     "Terranova": [
@@ -166833,6 +166924,21 @@
         "id": "lever:eb80d3cd-c83f-40d4-89f4-17034124d8b9",
         "url": "https://jobs.lever.co/multiplylabs/eb80d3cd-c83f-40d4-89f4-17034124d8b9",
         "location": "Boston"
+      },
+      {
+        "title": "Senior Robotics Perception Engineer",
+        "date": "2026-12-16",
+        "id": "lever:c193195b-e763-4908-9a81-07c05bf605ac",
+        "url": "https://jobs.lever.co/multiplylabs/c193195b-e763-4908-9a81-07c05bf605ac",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Software Engineer, Planning",
+        "date": "2026-12-16",
+        "id": "lever:09a94738-a6cc-443a-82c3-b878d0e1d198",
+        "url": "https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198",
+        "location": "San Francisco",
+        "early": "BS, MS, or PhD in computer science, robotics, or a related field 0\u20133 years of industry experience (2+ years of shipping production software for P2) Strong Python: idiomatic, well-tested code Solid data structures and\u2026"
       }
     ],
     "Agtonomy": [
@@ -168816,10 +168922,6 @@
       "since": "2026-12-16",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "Snap": {
       "since": "2026-12-16",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -168828,21 +168930,57 @@
       "since": "2026-12-16",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Target": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-16",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Johnson & Johnson": {
+    "Bank of America": {
       "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Tesla": {
+      "since": "2026-12-16",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Honda Research Insitute": {
+      "since": "2026-12-16",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='usa.honda-ri.com', port=443): Max retries exceeded with url: /intern-positions (Caused by ConnectTimeoutError(<HTTPSConnection(host='usa.honda-ri.com', port=4"
+    },
+    "Nvidia": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Hugging Face": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Bose": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Origin": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
