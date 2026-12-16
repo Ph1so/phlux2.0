@@ -811,6 +811,27 @@
         "id": "workday:JR2031490",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection",
+        "date": "2026-12-15",
+        "id": "workday:JR2031622",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622",
+        "location": "2 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2031621-1",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Heat Recovery and Acoustics Intern - Summer 2027",
+        "date": "2026-12-15",
+        "id": "workday:JR2031619",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Heat-Recovery-and-Acoustics-Intern---Summer-2027_JR2031619",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -1737,16 +1758,14 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-15"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
         "date": "2026-12-03",
         "id": "eightfold:1970393557114605",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-15"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
@@ -1783,16 +1802,14 @@
         "date": "2026-12-09",
         "id": "eightfold:1970393557132215",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-15"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Compiler and Runtime Optimization of LLM Inference",
         "date": "2026-12-10",
         "id": "eightfold:1970393557132582",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-15"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - OneDrive and SharePoint",
@@ -3519,6 +3536,13 @@
         "url": "https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
         "location": "Arlington, VA +1",
         "closed": "2026-12-15"
+      },
+      {
+        "title": "Applied Scientist, Amazon Cryptographic Libraries, Amazon Cryptographic Libraries",
+        "date": "2026-12-15",
+        "id": "amazon:10630464",
+        "url": "https://www.amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+        "location": "Seattle, WA +5"
       }
     ],
     "Meta": [
@@ -10292,6 +10316,13 @@
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4518079009",
         "location": "Mountain View, CA",
         "closed": "2026-11-30"
+      },
+      {
+        "title": "Director of Equity Administration",
+        "date": "2026-12-15",
+        "id": "greenhouse:4555602009",
+        "url": "https://job-boards.greenhouse.io/kodiak/jobs/4555602009",
+        "location": "Mountain View, CA"
       }
     ],
     "XPENG": [
@@ -17337,6 +17368,62 @@
         "date": "2026-12-15",
         "id": "ashby:bf3aded4-d792-4ad1-b3c8-af21f642a494",
         "url": "https://jobs.ashbyhq.com/cobot/bf3aded4-d792-4ad1-b3c8-af21f642a494",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f AI Research Engineer Intern",
+        "date": "2026-12-15",
+        "id": "ashby:4ebb8088-8efe-4944-b8fd-08747ef7db27",
+        "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineering Intern \u2013 Rising Freshmen, Sophomores & Juniors",
+        "date": "2026-12-15",
+        "id": "ashby:f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
+        "url": "https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f SWE Intern, Autonomy",
+        "date": "2026-12-15",
+        "id": "ashby:bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+        "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f SWE Intern, Agentic Robotics - Graduate",
+        "date": "2026-12-15",
+        "id": "ashby:dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
+        "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+        "date": "2026-12-15",
+        "id": "ashby:413b33ca-8093-484e-9fc7-a434ed1e2686",
+        "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Test Engineering Intern",
+        "date": "2026-12-15",
+        "id": "ashby:588be72a-87f1-4c61-80df-19d8656113f7",
+        "url": "https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Engineer Intern, Design & Validation",
+        "date": "2026-12-15",
+        "id": "ashby:55e5c261-148e-4447-b1e9-b0cdb4f3df9a",
+        "url": "https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f SWE Intern, Autonomy - Rising Senior",
+        "date": "2026-12-15",
+        "id": "ashby:bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
+        "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
         "location": "Santa Clara"
       }
     ],
@@ -37611,7 +37698,8 @@
         "date": "N/A",
         "id": "greenhouse:5244575007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5244575007",
-        "location": "Washington, District of Columbia, United States"
+        "location": "Washington, District of Columbia, United States",
+        "closed": "2026-12-15"
       },
       {
         "title": "Government Affair Manager",
@@ -46224,7 +46312,8 @@
         "date": "2026-12-03",
         "id": "ashby:064152ad-d169-478d-bec5-16365f5d785d",
         "url": "https://jobs.ashbyhq.com/shield/064152ad-d169-478d-bec5-16365f5d785d",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-15"
       },
       {
         "title": "Principal Engineer, Electric Power System",
@@ -46627,7 +46716,8 @@
         "date": "2026-12-11",
         "id": "ashby:88de9526-0743-4e0d-aac8-65e81d1700cd",
         "url": "https://jobs.ashbyhq.com/shield/88de9526-0743-4e0d-aac8-65e81d1700cd",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-15"
       },
       {
         "title": "Lead Procurement Operations Specialist",
@@ -46944,6 +47034,13 @@
         "id": "ashby:198185c3-c831-4c84-ab8b-dd72b30bb4ca",
         "url": "https://jobs.ashbyhq.com/shield/198185c3-c831-4c84-ab8b-dd72b30bb4ca",
         "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Associate Technical Recruiter",
+        "date": "2026-12-15",
+        "id": "ashby:99f37033-2418-445e-b967-97078274303a",
+        "url": "https://jobs.ashbyhq.com/shield/99f37033-2418-445e-b967-97078274303a",
+        "location": "San Diego, CA, US"
       }
     ],
     "Swarm Aero": [
@@ -58041,7 +58138,8 @@
         "date": "2026-11-06",
         "id": "ashby:e999e084-97ae-4f45-a810-36295e355573",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/e999e084-97ae-4f45-a810-36295e355573",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Senior Network and Systems Engineer",
@@ -58343,6 +58441,13 @@
         "date": "2026-12-14",
         "id": "lever:a22f14ba-7c18-4c85-89d3-5841fb42f0a7",
         "url": "https://jobs.lever.co/dexterity/a22f14ba-7c18-4c85-89d3-5841fb42f0a7",
+        "location": "Redwood City, CA"
+      },
+      {
+        "title": "Sr. Manager, Field Service Operations",
+        "date": "2026-12-15",
+        "id": "lever:323d144c-e0a0-4a7f-99d6-b587899e2a0a",
+        "url": "https://jobs.lever.co/dexterity/323d144c-e0a0-4a7f-99d6-b587899e2a0a",
         "location": "Redwood City, CA"
       }
     ],
@@ -58713,6 +58818,13 @@
         "date": "2026-12-03",
         "id": "greenhouse:4531880009",
         "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Controller",
+        "date": "2026-12-15",
+        "id": "greenhouse:4555613009",
+        "url": "https://nimble.ai/careers?gh_jid=4555613009",
         "location": "San Francisco, CA"
       }
     ],
@@ -61485,6 +61597,13 @@
         "id": "greenhouse:8985463002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8985463002",
         "location": "Ann Arbor, MI ; Blacksburg, VA ; Dallas Fort Worth, TX"
+      },
+      {
+        "title": "Software Engineer, II - Camera Model",
+        "date": "2026-12-15",
+        "id": "greenhouse:8985459002",
+        "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8985459002",
+        "location": "Montreal, Canada"
       }
     ],
     "Saronic": [
@@ -67539,6 +67658,13 @@
         "id": "greenhouse:4543414009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4543414009",
         "location": "Alameda, California, United States"
+      },
+      {
+        "title": "Vehicle Assembly & Service Technician - Tech Lead",
+        "date": "2026-12-15",
+        "id": "greenhouse:4546754009",
+        "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4546754009",
+        "location": "Alameda, California, United States"
       }
     ],
     "Mytra": [
@@ -68008,6 +68134,13 @@
         "date": "2026-12-10",
         "id": "rippling:1d29fbd4-4b19-4da0-a3e9-ecd74dd9f6d2",
         "url": "https://ats.rippling.com/mytra/jobs/1d29fbd4-4b19-4da0-a3e9-ecd74dd9f6d2",
+        "location": "Brisbane, CA"
+      },
+      {
+        "title": "Systems Architect",
+        "date": "2026-12-15",
+        "id": "rippling:c682048c-afb3-4aca-a89a-18c9453b9206",
+        "url": "https://ats.rippling.com/mytra/jobs/c682048c-afb3-4aca-a89a-18c9453b9206",
         "location": "Brisbane, CA"
       }
     ],
@@ -111203,7 +111336,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5430222008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5430222008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-15"
       },
       {
         "title": "Director of Payroll, APAC",
@@ -130728,7 +130862,8 @@
         "date": "N/A",
         "id": "atlassian:26275",
         "url": "https://www.atlassian.com/company/careers/details/26275",
-        "location": "Canada"
+        "location": "Canada",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f Data Engineer Intern, 2027 Summer U.S.",
@@ -141153,6 +141288,83 @@
         "id": "greenhouse:8136071002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8136071002",
         "location": "San Francisco, California"
+      },
+      {
+        "title": "Manager, Developer Relations - Open Source",
+        "date": "2026-12-15",
+        "id": "greenhouse:8716189002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716189002",
+        "location": "San Francisco, California"
+      },
+      {
+        "title": "Manager, Developer Relations - Open Source",
+        "date": "2026-12-15",
+        "id": "greenhouse:8716713002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002",
+        "location": "Seattle, Washington"
+      },
+      {
+        "title": "Sr. Product Manager, Compute Platform",
+        "date": "2026-12-15",
+        "id": "greenhouse:8200284002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002",
+        "location": "Seattle, Washington"
+      },
+      {
+        "title": "Sr. Product Manager, Compute Platform",
+        "date": "2026-12-15",
+        "id": "greenhouse:8200462002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002",
+        "location": "San Francisco, California"
+      },
+      {
+        "title": "Sr. Product Manager, Databricks Repos",
+        "date": "2026-12-15",
+        "id": "greenhouse:8326570002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326570002",
+        "location": "Seattle, Washington"
+      },
+      {
+        "title": "Sr. Product Manager, Databricks Repos",
+        "date": "2026-12-15",
+        "id": "greenhouse:8326513002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326513002",
+        "location": "San Francisco, California"
+      },
+      {
+        "title": "Sr. Product Manager, Lakebase/Lakehouse",
+        "date": "2026-12-15",
+        "id": "greenhouse:8811265002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002",
+        "location": "San Francisco, California"
+      },
+      {
+        "title": "Sr. Product Manager, Lakebase/Lakehouse",
+        "date": "2026-12-15",
+        "id": "greenhouse:8876675002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002",
+        "location": "Seattle, Washington"
+      },
+      {
+        "title": "Sr. Product Manager, Lakeflow",
+        "date": "2026-12-15",
+        "id": "greenhouse:8186386002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8186386002",
+        "location": "Amsterdam, Netherlands"
+      },
+      {
+        "title": "Staff Product Manager, Serverless Workspaces",
+        "date": "2026-12-15",
+        "id": "greenhouse:8427954002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002",
+        "location": "Seattle, Washington"
+      },
+      {
+        "title": "Staff Product Manager, Serverless Workspaces",
+        "date": "2026-12-15",
+        "id": "greenhouse:8420607002",
+        "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002",
+        "location": "San Francisco, California"
       }
     ],
     "Rockwell Automation": [
@@ -145862,7 +146074,8 @@
         "date": "2026-11-17",
         "id": "oraclehcm:182574",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/182574",
-        "location": "Sao Paulo, Brazil"
+        "location": "Sao Paulo, Brazil",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Albany | Engineering | Summer Analyst",
@@ -145890,14 +146103,16 @@
         "date": "2026-12-15",
         "id": "oraclehcm:182577",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/182577",
-        "location": "Sao Paulo, Brazil"
+        "location": "Sao Paulo, Brazil",
+        "closed": "2026-12-15"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Sao Paulo | Tax | Seasonal/Off Cycle Internship",
         "date": "2026-12-15",
         "id": "oraclehcm:182579",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/182579",
-        "location": "Sao Paulo, Brazil"
+        "location": "Sao Paulo, Brazil",
+        "closed": "2026-12-15"
       }
     ],
     "Beli": [
@@ -157286,7 +157501,8 @@
         "date": "2026-11-27",
         "id": "ashby:8552ec6b-0399-4432-a472-2e79f118121a",
         "url": "https://jobs.ashbyhq.com/odysseyml/8552ec6b-0399-4432-a472-2e79f118121a",
-        "location": "London"
+        "location": "London",
+        "closed": "2026-12-15"
       },
       {
         "title": "Member of Technical Staff, Foundation Models",
@@ -159706,6 +159922,20 @@
         "date": "2026-12-15",
         "id": "greenhouse:8966366002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8966366002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Corporate Finance Senior Director",
+        "date": "2026-12-15",
+        "id": "greenhouse:8571068002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8571068002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Senior Accountant",
+        "date": "2026-12-15",
+        "id": "greenhouse:8980733002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8980733002",
         "location": "San Francisco, CA"
       }
     ],
@@ -166099,7 +166329,8 @@
         "date": "2026-12-14",
         "id": "ashby:1e4f3975-b84a-411b-a609-7c9e6fbfa359",
         "url": "https://jobs.ashbyhq.com/unitxlabs/1e4f3975-b84a-411b-a609-7c9e6fbfa359",
-        "location": "Milpitas, CA - HQ"
+        "location": "Milpitas, CA - HQ",
+        "closed": "2026-12-15"
       },
       {
         "title": "Director of Finance",
@@ -167102,6 +167333,26 @@
     "Samsung": {
       "since": "2026-12-15",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-15",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
