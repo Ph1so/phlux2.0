@@ -1760,8 +1760,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113289",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-16"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Crypto Agility for Hardware Root of Trust",
@@ -1833,7 +1832,8 @@
         "date": "2026-12-11",
         "id": "eightfold:1970393557136624",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Accelerator Pathfinding",
@@ -40946,8 +40946,7 @@
         "date": "2026-09-29",
         "id": "greenhouse:5252204007",
         "url": "https://job-boards.greenhouse.io/glydways/jobs/5252204007",
-        "location": "Richmond, CA",
-        "closed": "2026-12-02"
+        "location": "Richmond, CA"
       },
       {
         "title": "Senior or Staff Systems Engineer - Autonomous Vehicles",
@@ -47147,6 +47146,20 @@
         "id": "ashby:58ca9a80-9c4c-40ee-89df-47d2b6f03302",
         "url": "https://jobs.ashbyhq.com/shield/58ca9a80-9c4c-40ee-89df-47d2b6f03302",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Staff Deal Strategy",
+        "date": "2026-12-16",
+        "id": "ashby:8b11488a-4c69-4a58-8baa-b2b1492cb11a",
+        "url": "https://jobs.ashbyhq.com/shield/8b11488a-4c69-4a58-8baa-b2b1492cb11a",
+        "location": "Abu Dhabi, UAE"
+      },
+      {
+        "title": "Senior Staff Deal Strategy",
+        "date": "2026-12-16",
+        "id": "ashby:137c3639-d218-41b5-a184-34bffd7adc01",
+        "url": "https://jobs.ashbyhq.com/shield/137c3639-d218-41b5-a184-34bffd7adc01",
+        "location": "London, UK"
       }
     ],
     "Swarm Aero": [
@@ -55520,7 +55533,8 @@
         "title": "Research Scientist, Multilingual, Multicultural and Multimodal LLM, DeepMind",
         "date": "N/A",
         "id": "google:123744396079178438",
-        "closed": "N/A"
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77707715106742982",
+        "location": "Tokyo, Japan"
       },
       {
         "title": "Technical Program Manager, Sustainability, DeepMind",
@@ -57452,6 +57466,20 @@
         "date": "2026-12-16",
         "id": "google:77598313699779270",
         "url": "https://www.google.com/about/careers/applications/jobs/results/77598313699779270",
+        "location": "London, UK"
+      },
+      {
+        "title": "Senior Research Scientist, Embodied Generalist Agent, Gaming, DeepMind",
+        "date": "2026-12-16",
+        "id": "google:90400477337789126",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/90400477337789126",
+        "location": "Tokyo, Japan"
+      },
+      {
+        "title": "Research Engineer, Responsible Frontier AI, DeepMind",
+        "date": "2026-12-16",
+        "id": "google:112834912590930630",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/112834912590930630",
         "location": "London, UK"
       }
     ],
@@ -72038,6 +72066,13 @@
         "id": "workday:R-114924",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/HCC-Intern_R-114924",
         "location": "Shanghai, China"
+      },
+      {
+        "title": "\u2b50\ufe0f International Recruitment and Development Intern hiring 2027Germany",
+        "date": "2026-12-16",
+        "id": "workday:R-116653",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Neuss-North-Rhine-Westphalia-Germany/International-Recruitment-and-Development-Intern-hiring-2027Germany_R-116653",
+        "location": "Neuss, North Rhine-Westphalia, Germany"
       }
     ],
     "PlusAI": [
@@ -104349,6 +104384,13 @@
         "id": "ashby:2283bb05-5ed7-439f-88c9-4e0888bb8c71",
         "url": "https://jobs.ashbyhq.com/openai/2283bb05-5ed7-439f-88c9-4e0888bb8c71",
         "location": "Seoul, South Korea"
+      },
+      {
+        "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
+        "date": "2026-12-16",
+        "id": "ashby:1e45143e-df24-470c-b3e7-68b7da5330b0",
+        "url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
+        "location": "US - Remote"
       }
     ],
     "John Deere": [
@@ -104769,8 +104811,7 @@
         "date": "2026-10-22",
         "id": "lever:b62913b8-da97-4467-85ff-7d495ef44cf4",
         "url": "https://jobs.eu.lever.co/mobileye/b62913b8-da97-4467-85ff-7d495ef44cf4",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-12-16"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "Senior Validation Project Manager- Reliability Lab",
@@ -106530,8 +106571,7 @@
         "date": "2026-11-25",
         "id": "lever:603cb801-760e-4155-be2c-f7f8951d75dc",
         "url": "https://jobs.eu.lever.co/mobileye/603cb801-760e-4155-be2c-f7f8951d75dc",
-        "location": "Ramat Gan, Israel",
-        "closed": "2026-12-15"
+        "location": "Ramat Gan, Israel"
       },
       {
         "title": "SW Testing Engineer",
@@ -106863,6 +106903,20 @@
         "date": "2026-12-16",
         "id": "lever:020c7ce6-e22e-4999-ad1d-5c4816334ddd",
         "url": "https://jobs.eu.lever.co/mobileye/020c7ce6-e22e-4999-ad1d-5c4816334ddd",
+        "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Data & ML Engineer",
+        "date": "2026-12-16",
+        "id": "lever:1e12a744-eebb-45a4-b4e0-22555c82e0c2",
+        "url": "https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2",
+        "location": "Ramat Gan, Israel"
+      },
+      {
+        "title": "Software Developer (Development Infrastructure) - Temporary Position",
+        "date": "2026-12-16",
+        "id": "lever:759d73fc-b558-427e-821a-6858137efee7",
+        "url": "https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7",
         "location": "Jerusalem, Israel"
       }
     ],
@@ -110329,7 +110383,8 @@
         "date": "2026-10-30",
         "id": "greenhouse:4472542009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472542009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Co-Op, SCADA Engineer",
@@ -135861,7 +135916,8 @@
         "date": "2026-11-24",
         "id": "workday:R-110382-1",
         "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---PhD---2027---Austin--San-Jose--Seattle_R-110382-1",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-12-16"
       }
     ],
     "EA": [
@@ -143569,32 +143625,28 @@
         "date": "N/A",
         "id": "greenhouse:8345947",
         "url": "https://www.weareroku.com/jobs/8345947?gh_jid=8345947",
-        "location": "Cambridge, United Kingdom",
-        "closed": "2026-11-27"
+        "location": "Cambridge, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f AI Engineering Internship Program (Summer 2027)",
         "date": "N/A",
         "id": "greenhouse:8345954",
         "url": "https://www.weareroku.com/jobs/8345954?gh_jid=8345954",
-        "location": "Manchester, United Kingdom",
-        "closed": "2026-11-27"
+        "location": "Manchester, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Internship Program (Summer 2027)",
         "date": "N/A",
         "id": "greenhouse:8345963",
         "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
-        "location": "Cambridge, United Kingdom",
-        "closed": "2026-11-27"
+        "location": "Cambridge, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Internship Program (Summer 2027)",
         "date": "N/A",
         "id": "greenhouse:8345967",
         "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
-        "location": "Manchester, United Kingdom",
-        "closed": "2026-11-27"
+        "location": "Manchester, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern, AI Engineering",
@@ -157542,6 +157594,13 @@
         "id": "successfactors:1458887700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Specialist-Superconducting-Qubit-Quantum-Engineer-MA-02420/1458887700/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "Superconductor Electronics Device Physicist",
+        "date": "2026-12-16",
+        "id": "successfactors:1459102700",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Superconductor-Electronics-Device-Physicist-MA-02420/1459102700/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -167289,12 +167348,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Expedia": {
-      "since": "2026-12-16T06:47-05:00",
-      "keys": [
-        "workday:R-110382-1"
-      ]
     }
   },
   "checked": {
@@ -167684,6 +167737,54 @@
     "Tesla": {
       "since": "2026-12-16",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Bank of America": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Nvidia": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Bose": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
