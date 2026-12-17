@@ -6060,14 +6060,16 @@
         "date": "2026-10-13",
         "id": "greenhouse:8644376002",
         "url": "https://www.optiver.com/join-us/jobs/8644376002/?gh_jid=8644376002",
-        "location": "Shanghai, China"
+        "location": "Shanghai, China",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Quantitative Trading Internship (Summer 2027 - Shanghai)",
         "date": "2026-10-13",
         "id": "greenhouse:8623923002",
         "url": "https://www.optiver.com/join-us/jobs/8623923002/?gh_jid=8623923002",
-        "location": "Shanghai, China"
+        "location": "Shanghai, China",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f 2027 Shanghai Software Developer Summer Internship",
@@ -27706,8 +27708,7 @@
         "date": "N/A",
         "id": "lever:90ee9fbc-f0e4-4b47-a337-09493ecf4902",
         "url": "https://jobs.lever.co/zoox/90ee9fbc-f0e4-4b47-a337-09493ecf4902",
-        "location": "Hayward, CA",
-        "closed": "2026-11-09"
+        "location": "Hayward, CA"
       },
       {
         "title": "Senior Technical Recruiter, Hardware",
@@ -47621,6 +47622,13 @@
         "id": "ashby:6d6f7caa-dd04-4ff8-9323-cf7f2e07310f",
         "url": "https://jobs.ashbyhq.com/shield/6d6f7caa-dd04-4ff8-9323-cf7f2e07310f",
         "location": "San Mateo, CA, US"
+      },
+      {
+        "title": "Lead HSE Manager",
+        "date": "2026-12-16",
+        "id": "ashby:88f30f7e-d51b-4a26-877a-047cfa62d027",
+        "url": "https://jobs.ashbyhq.com/shield/88f30f7e-d51b-4a26-877a-047cfa62d027",
+        "location": "Melbourne, Australia"
       }
     ],
     "Swarm Aero": [
@@ -92253,6 +92261,34 @@
         "id": "lever:56798d5b-69bd-4b2b-aff1-44c2b1e875df",
         "url": "https://jobs.lever.co/woven-by-toyota/56798d5b-69bd-4b2b-aff1-44c2b1e875df",
         "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Engineer, Applied Robot Learning (Internship)",
+        "date": "2026-12-16",
+        "id": "lever:e91bbef9-676b-4f4b-ab1a-0b08066eab51",
+        "url": "https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer, Applied Robot Learning (Internship)",
+        "date": "2026-12-16",
+        "id": "lever:5ecb5df1-95b2-41c6-9743-d7dc3b82bad8",
+        "url": "https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u30bd\u30d5\u30c8\u30a6\u30a7\u30a2\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbApplied Robot Learning (\u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-16",
+        "id": "lever:577d6e41-f656-4110-be93-0de734caf05b",
+        "url": "https://jobs.lever.co/woven-by-toyota/577d6e41-f656-4110-be93-0de734caf05b",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u30ea\u30b5\u30fc\u30c1\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbApplied Robot Learning (\u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-16",
+        "id": "lever:1219ec29-c2a2-497b-a6b1-1cb66eae95be",
+        "url": "https://jobs.lever.co/woven-by-toyota/1219ec29-c2a2-497b-a6b1-1cb66eae95be",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
       }
     ],
     "Generalist AI": [
@@ -98884,7 +98920,8 @@
         "date": "2026-10-22",
         "id": "ashby:c717b98e-5394-4ad1-ae3f-e036717ad9b5",
         "url": "https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "Business Lead, Special Situations",
@@ -103276,7 +103313,8 @@
         "date": "2026-11-17",
         "id": "ashby:e47f0627-6aef-49b0-beea-f46cb6cc07ad",
         "url": "https://jobs.ashbyhq.com/openai/e47f0627-6aef-49b0-beea-f46cb6cc07ad",
-        "location": "Seoul, South Korea"
+        "location": "Seoul, South Korea",
+        "closed": "2026-12-16"
       },
       {
         "title": "Sales Manager, Large Enterprise | India",
@@ -118770,8 +118808,7 @@
         "date": "2026-12-14",
         "id": "greenhouse:5462987008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462987008",
-        "location": "San Francisco, CA | New York City, NY",
-        "closed": "2026-12-15"
+        "location": "San Francisco, CA | New York City, NY"
       },
       {
         "title": "Manager, Strategic Account Executive, Tech",
@@ -131446,7 +131483,8 @@
         "date": "N/A",
         "id": "ashby:9b596ab8-0df4-41aa-85da-e07578c082b2",
         "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2",
-        "location": "Toronto +9"
+        "location": "Toronto +9",
+        "closed": "2026-12-16"
       },
       {
         "title": "Software Engineer, Security",
@@ -132740,7 +132778,8 @@
         "date": "N/A",
         "id": "bytedance:7669700822370945333",
         "url": "https://lifeattiktok.com/search/7669700822370945333",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f POI Content Product Manager Intern (TikTok Local Services) - 2027 Start",
@@ -148848,7 +148887,8 @@
         "date": "N/A",
         "id": "tencent:2099609161070456832",
         "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Cyber-Security-Engineer-Intern_R108141-2",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Tencent Cloud CPaaS Product Management Intern 108019",
@@ -155079,6 +155119,13 @@
         "date": "2026-12-16",
         "id": "pinpoint:641736",
         "url": "https://impulsespace.pinpointhq.com/en/postings/7b4fd1d2-757d-4214-ae01-4b6faa44ca32",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Test Data Systems Engineer",
+        "date": "2026-12-16",
+        "id": "pinpoint:641973",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/817652b9-be18-4774-bc94-2b35eca41b13",
         "location": "Redondo Beach, CA"
       }
     ],
@@ -169127,34 +169174,6 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
-    },
-    "Unity": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
