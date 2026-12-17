@@ -846,6 +846,20 @@
         "id": "workday:JR2030499",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Marketing-Communications-Intern--Local-AI-Summer-2027_JR2030499",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f PhD Research Intern, Agentic Cybersecurity - Summer 2027",
+        "date": "2026-12-16",
+        "id": "workday:JR2031797",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027",
+        "date": "2026-12-16",
+        "id": "workday:JR2031938",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -1528,7 +1542,8 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053024",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer, Teamwork Experiences Internship Opportunities",
@@ -7546,7 +7561,8 @@
         "date": "2026-10-13",
         "id": "jibe:34316",
         "url": "https://careers.rivian.com/careers-home/jobs/34316",
-        "location": "Palo Alto, CA +4"
+        "location": "Palo Alto, CA +4",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - Design Automation (Spring 2027 Co-Op)",
@@ -11800,7 +11816,8 @@
         "date": "2026-10-13",
         "id": "tesla:281473",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-information-security-winter-spring-2027-281473",
-        "location": "Bellevue, WA"
+        "location": "Bellevue, WA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Internship, Software Integration Engineer, Optimus (Winter/Spring 2027)",
@@ -12245,7 +12262,8 @@
         "date": "2026-10-13",
         "id": "tesla:285085",
         "url": "https://www.tesla.com/careers/search/job/internship-si-software-engineer-core-infrastructure-winter-spring-2027-285085",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Advanced Automation Engineer Intern, Cell Engineering (Winter/Spring 2027)",
@@ -12876,6 +12894,34 @@
         "id": "tesla:292895",
         "url": "https://www.tesla.com/careers/search/job/internship-quality-engineer-manufacturing-summer-2027-292895",
         "location": "Fremont, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Electrical Systems Integration Engineer, New Programs Engineering (Summer 2027)",
+        "date": "2026-12-16",
+        "id": "tesla:293257",
+        "url": "https://www.tesla.com/careers/search/job/internship-electrical-systems-integration-engineer-new-programs-engineering-summer-2027-293257",
+        "location": "Hawthorne, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Cell Engineer, Cell Qualification (Summer 2027)",
+        "date": "2026-12-16",
+        "id": "tesla:293233",
+        "url": "https://www.tesla.com/careers/search/job/internship-cell-engineer-cell-qualification-summer-2027-293233",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Mechanical Test Equipment Design Engineer, Cell Qualification (Summer 2027)",
+        "date": "2026-12-16",
+        "id": "tesla:293228",
+        "url": "https://www.tesla.com/careers/search/job/internship-mechanical-test-equipment-design-engineer-cell-qualification-summer-2027-293228",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Embedded Software Engineer, Silicon Development (Summer 2027)",
+        "date": "2026-12-16",
+        "id": "tesla:289496",
+        "url": "https://www.tesla.com/careers/search/job/internship-embedded-software-engineer-silicon-development-summer-2027-289496",
+        "location": "Palo Alto, CA"
       }
     ],
     "Gecko Robotics": [
@@ -24942,6 +24988,13 @@
         "id": "ashby:a3f894dc-db2f-41bc-96a5-295ff1c37c6f",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/a3f894dc-db2f-41bc-96a5-295ff1c37c6f",
         "location": "Livonia, MI"
+      },
+      {
+        "title": "Manager, Government Relations (Midwest)",
+        "date": "2026-12-16",
+        "id": "ashby:a4631b19-fc08-4a2c-a28b-1fec6c472011",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/a4631b19-fc08-4a2c-a28b-1fec6c472011",
+        "location": "Remote - Illinois"
       }
     ],
     "Zoox": [
@@ -40210,7 +40263,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8767710002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern, Frontend (Summer 2027)",
@@ -57486,8 +57540,7 @@
         "date": "2026-11-24",
         "id": "google:127687090962866886",
         "url": "https://www.google.com/about/careers/applications/jobs/results/127687090962866886",
-        "location": "Mountain View, CA",
-        "closed": "2026-12-16"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Group Product Manager, Gemini on Devices, Gemini App, DeepMind",
@@ -57874,7 +57927,8 @@
         "date": "2026-12-16",
         "id": "google:113420402532721350",
         "url": "https://www.google.com/about/careers/applications/jobs/results/113420402532721350",
-        "location": "Mountain View, CA +2"
+        "location": "Mountain View, CA +2",
+        "closed": "2026-12-16"
       },
       {
         "title": "Research Scientist, AI Alignment, DeepMind",
@@ -77234,7 +77288,8 @@
         "date": "N/A",
         "id": "workday:JR00047119",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Trainer-Assembly-2nd-shift_JR00047119",
-        "location": "USA, NC, Mebane"
+        "location": "USA, NC, Mebane",
+        "closed": "2026-12-16"
       },
       {
         "title": "ELDS LV SWGR Wiring Harness Technician 1st shift",
@@ -77730,8 +77785,7 @@
         "date": "N/A",
         "id": "workday:JR00045844",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Project-Manufacturing-Engineer_JR00045844",
-        "location": "USA, MS, Senatobia",
-        "closed": "2026-12-14"
+        "location": "USA, MS, Senatobia"
       },
       {
         "title": "Blending Systems Regional Sales Manager",
@@ -79276,16 +79330,14 @@
         "date": "2026-11-13",
         "id": "workday:JR00024513",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Automation-Engineer_JR00024513",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-12"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "R&D Associate Engineer - Power Electronics",
         "date": "2026-11-13",
         "id": "workday:JR00050116",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/R-D-Associate-Engineer---Power-Electronics_JR00050116",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-12"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Elbows & Nipples Machine Operator 2nd Shift",
@@ -80730,8 +80782,7 @@
         "date": "2026-12-04",
         "id": "workday:JR00055617",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Athens-260-Dennis-St/Strut-Plater-Loader_JR00055617",
-        "location": "USA, TN, Athens, 260 Dennis St.",
-        "closed": "2026-12-08"
+        "location": "USA, TN, Athens, 260 Dennis St."
       },
       {
         "title": "Transportation & Logistics Specialist",
@@ -81518,6 +81569,55 @@
         "id": "workday:JR00056087",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Regional-Application-Engineer--HVACR-VFDs-_JR00056087",
         "location": "New Berlin, Wisconsin, United States of America"
+      },
+      {
+        "title": "Team Leader",
+        "date": "2026-12-16",
+        "id": "workday:JR00056849",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Team-Leader_JR00056849",
+        "location": "Ormond Beach, Florida, United States of America"
+      },
+      {
+        "title": "Team Leader",
+        "date": "2026-12-16",
+        "id": "workday:JR00056850",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Team-Leader_JR00056850",
+        "location": "Ormond Beach, Florida, United States of America"
+      },
+      {
+        "title": "\u2b50\ufe0f Lean Challenge Manufacturing Intern - Summer 2027",
+        "date": "2026-12-16",
+        "id": "workday:JR00056233-1",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Selmer-Tennessee-USA/Lean-Challenge-Manufacturing-Intern---Summer-2027_JR00056233-1",
+        "location": "Selmer, Tennessee, USA"
+      },
+      {
+        "title": "Mechanic Electrician-2",
+        "date": "2026-12-16",
+        "id": "workday:JR00056995",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Athens-260-Dennis-St/Mechanic-Electrician-2_JR00056995",
+        "location": "USA, TN, Athens, 260 Dennis St."
+      },
+      {
+        "title": "Warehouse/Material Operator",
+        "date": "2026-12-16",
+        "id": "workday:JR00056998",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Warehouse-Material-Operator_JR00056998",
+        "location": "Ormond Beach, Florida, United States of America"
+      },
+      {
+        "title": "ELDS LV SWGR Production Supervisor 2nd shift",
+        "date": "2026-12-16",
+        "id": "workday:JR00056309",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-LV-SWGR-Production-Supervisor-2nd-shift_JR00056309",
+        "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "Field Service Engineer MV Drives",
+        "date": "2026-12-16",
+        "id": "workday:JR00055919",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Texas-USA/Field-Service-Engineer-MV-Drives_JR00055919",
+        "location": "Remote, Texas, USA"
       }
     ],
     "Teradyne": [
@@ -89260,14 +89360,16 @@
         "date": "2026-11-03",
         "id": "greenhouse:4726889006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4726889006?gh_jid=4726889006",
-        "location": "Remote, USA"
+        "location": "Remote, USA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Program Manager, Operations Process",
         "date": "2026-11-03",
         "id": "greenhouse:4726644006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4726644006?gh_jid=4726644006",
-        "location": "Remote, USA"
+        "location": "Remote, USA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Program Manager, Operations Readiness",
@@ -104040,7 +104142,8 @@
         "date": "2026-12-02",
         "id": "ashby:00fdad34-20a7-4e8c-9471-afba29ebcbc4",
         "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "Corporate Security Program Manager, Office Technology & Design and Construction",
@@ -118798,6 +118901,20 @@
         "id": "greenhouse:5511966008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Geopolitics Analyst, Policy",
+        "date": "2026-12-16",
+        "id": "greenhouse:5477723008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477723008",
+        "location": "Washington, DC"
+      },
+      {
+        "title": "SOX and Internal Audit, Corporate Accounting",
+        "date": "2026-12-16",
+        "id": "greenhouse:5513054008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -131961,6 +132078,13 @@
         "id": "ashby:29bab568-2304-4119-8e32-ae24b76aa0e8",
         "url": "https://jobs.ashbyhq.com/cohere/29bab568-2304-4119-8e32-ae24b76aa0e8",
         "location": "Canada"
+      },
+      {
+        "title": "Forward Deployed Engineer - Product Infra",
+        "date": "2026-12-16",
+        "id": "ashby:4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+        "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+        "location": "Canada +3"
       }
     ],
     "Ramp": [
@@ -132162,7 +132286,8 @@
         "date": "N/A",
         "id": "atlassian:26847",
         "url": "https://www.atlassian.com/company/careers/details/26847",
-        "location": "San Francisco, CA +1"
+        "location": "San Francisco, CA +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Marketing Business Operations Intern, 2027 Summer U.S.",
@@ -132288,6 +132413,13 @@
         "date": "2026-12-15",
         "id": "atlassian:26002",
         "url": "https://www.atlassian.com/company/careers/details/26002",
+        "location": "San Francisco, CA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f AI Demand Marketing Intern (GDC AI Lab), 2027 Summer U.S.",
+        "date": "2026-12-16",
+        "id": "atlassian:26844",
+        "url": "https://www.atlassian.com/company/careers/details/26844",
         "location": "San Francisco, CA +1"
       }
     ],
@@ -168917,70 +169049,6 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
-    },
-    "ABB": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Bank of America": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Tesla": {
-      "since": "2026-12-16",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Honda Research Insitute": {
-      "since": "2026-12-16",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='usa.honda-ri.com', port=443): Max retries exceeded with url: /intern-positions (Caused by ConnectTimeoutError(<HTTPSConnection(host='usa.honda-ri.com', port=4"
-    },
-    "Nvidia": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Hugging Face": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    "Bose": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
-    },
-    "Pony.ai": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Realtime Robotics": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Origin": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
-    },
-    "Terabase Energy": {
-      "since": "2026-12-16",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
