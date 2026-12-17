@@ -877,7 +877,7 @@
 | <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | [Robotaxi Commercial Manager](<https://jobs.ashbyhq.com/wayve/642556b2-a8c3-4ad2-876e-0ee029436db9>) | N/A |
 | <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | [US - Technical Operations Manager](<https://jobs.ashbyhq.com/wayve/52393239-7fd8-437b-8877-b204f1a8e014>) | N/A |
 | <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | [Principal / Director, Technical Program Management — Driver Out](<https://jobs.ashbyhq.com/wayve/9c321168-ca9d-4ad2-aecf-9c9b399532a0>) | N/A |
-| <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | Senior Technical Program Manager | N/A |
+| <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | [Senior Technical Program Manager](<https://jobs.ashbyhq.com/wayve/b05bb793-6686-4b18-a057-5d91a9fe1fcb>) | N/A |
 | <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | Principal Vehicle Integration Lead | N/A |
 | <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | [Supply Chain Program Manager](<https://jobs.ashbyhq.com/wayve/ffe13397-c130-467f-a5e5-80ed7ace4625>) | N/A |
 | <img src="https://cdn.brandfetch.io/wayve.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="" height="16"> [Wayve][c3] | [Fleet Operations Training Lead - US & Japan](<https://jobs.ashbyhq.com/wayve/8b46de7d-06c9-4823-b42e-3b4c7f2ffbaa>) | N/A |

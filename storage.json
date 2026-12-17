@@ -3641,6 +3641,13 @@
         "id": "amazon:10631544",
         "url": "https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering",
         "location": "Seattle, WA +2"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Program Manager Intern 2027",
+        "date": "2026-12-17",
+        "id": "amazon:10589099",
+        "url": "https://www.amazon.jobs/en/jobs/10589099/technical-program-manager-intern-2027",
+        "location": "Seattle, WA"
       }
     ],
     "Meta": [
@@ -21201,6 +21208,13 @@
         "date": "2026-12-14",
         "id": "greenhouse:6292393004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6292393004?gh_jid=6292393004",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Senior Electrical Engineering Technician",
+        "date": "2026-12-17",
+        "id": "greenhouse:6298159004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6298159004?gh_jid=6298159004",
         "location": "Austin, TX"
       }
     ],
@@ -45415,7 +45429,8 @@
         "date": "N/A",
         "id": "ashby:0bf8386d-0c5a-4eb7-93fc-64645efc7420",
         "url": "https://jobs.ashbyhq.com/shield/0bf8386d-0c5a-4eb7-93fc-64645efc7420",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Flight Test Engineer, Senior (R6304)",
@@ -48457,7 +48472,8 @@
         "title": "Senior Technical Program Manager",
         "date": "N/A",
         "id": "ashby:b05bb793-6686-4b18-a057-5d91a9fe1fcb",
-        "closed": "N/A"
+        "url": "https://jobs.ashbyhq.com/wayve/b05bb793-6686-4b18-a057-5d91a9fe1fcb",
+        "location": "Sunnyvale, California USA +1"
       },
       {
         "title": "Principal Vehicle Integration Lead",
@@ -66522,7 +66538,8 @@
         "date": "2026-10-14",
         "id": "ashby:e8c6948b-7047-4aa2-95bd-268b08bf3626",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/e8c6948b-7047-4aa2-95bd-268b08bf3626",
-        "location": "Los Angeles, CA +2"
+        "location": "Los Angeles, CA +2",
+        "closed": "2026-12-17"
       },
       {
         "title": "IT Engineer",
@@ -75005,6 +75022,20 @@
         "id": "workday:2026-R377",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Wisconsin/Clinical-Specialist--Wisconsin--future-opportunity-_2026-R377",
         "location": "Wisconsin"
+      },
+      {
+        "title": "Clinical Specialist - Boise",
+        "date": "2026-12-17",
+        "id": "workday:2026-R373",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Idaho/Clinical-Specialist---Boise_2026-R373",
+        "location": "Idaho"
+      },
+      {
+        "title": "Clinical Specialist- Albuquerque/ El Paso",
+        "date": "2026-12-17",
+        "id": "workday:2026-R372",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/New-Mexico/Clinical-Specialist--Albuquerque--El-Paso_2026-R372",
+        "location": "New Mexico"
       }
     ],
     "Miso Robotics": [
@@ -79911,8 +79942,7 @@
         "date": "2026-11-17",
         "id": "workday:JR00053066-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Trade-Compliance-Analyst_JR00053066-1",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-12-08"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "Business Excellence Continuous Improvement",
@@ -79994,8 +80024,7 @@
         "date": "2026-11-18",
         "id": "workday:JR00052484-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-CT-Bloomfield/Agile-Coach-NAM-C-I_JR00052484-1",
-        "location": "3 Locations",
-        "closed": "2026-12-16"
+        "location": "3 Locations"
       },
       {
         "title": "Continuous Improvement Engineer \u2013 Contract Manufacturing",
@@ -80116,8 +80145,7 @@
         "date": "2026-11-20",
         "id": "workday:JR00047875",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MI-Auburn-Hills/Robotics-Aftermarket---Inside-Sales-Representative_JR00047875",
-        "location": "USA, MI, Auburn Hills",
-        "closed": "2026-12-04"
+        "location": "USA, MI, Auburn Hills"
       },
       {
         "title": "Robotics Business Development Manager, General Industries North West US",
@@ -81808,6 +81836,20 @@
         "id": "workday:JR00055076",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Global-Strategic-Pursuits-Director_JR00055076",
         "location": "5 Locations"
+      },
+      {
+        "title": "Communication Specialist - Electrification, US",
+        "date": "2026-12-17",
+        "id": "workday:JR00056703",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Communication-Specialist---Electrification--US_JR00056703",
+        "location": "USA, NC, Cary"
+      },
+      {
+        "title": "R&D Sr. Engineer",
+        "date": "2026-12-17",
+        "id": "workday:JR00052966",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pittsburgh-Pennsylvania-United-States-of-America/R-D-Sr-Engineer_JR00052966",
+        "location": "Pittsburgh, Pennsylvania, United States of America"
       }
     ],
     "Teradyne": [
@@ -85671,7 +85713,8 @@
         "date": "N/A",
         "id": "adp:572882",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=572882&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-17"
       },
       {
         "title": "Sr. Structural Dynamics Test Engineer",
@@ -86988,8 +87031,7 @@
         "date": "N/A",
         "id": "greenhouse:4401425009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4401425009",
-        "location": "Denver, CO. Remote - United States",
-        "closed": "2026-12-16"
+        "location": "Denver, CO. Remote - United States"
       },
       {
         "title": "Buyer II",
@@ -96102,7 +96144,8 @@
         "date": "2026-10-22",
         "id": "ashby:079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
         "url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-17"
       },
       {
         "title": "Growth - Digital Marketing (Consumer)",
@@ -97226,7 +97269,8 @@
         "date": "2026-10-22",
         "id": "ashby:5e5e7ff9-f733-418d-9188-75c988142a17",
         "url": "https://jobs.ashbyhq.com/openai/5e5e7ff9-f733-418d-9188-75c988142a17",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-17"
       },
       {
         "title": "Pricing Operations Lead",
@@ -105147,7 +105191,8 @@
         "date": "2026-12-11",
         "id": "ashby:07a194d1-c682-4159-90a7-d203caf0b9f1",
         "url": "https://jobs.ashbyhq.com/openai/07a194d1-c682-4159-90a7-d203caf0b9f1",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-17"
       },
       {
         "title": "Technical Program Manager, Cyber Preparedness",
@@ -105442,6 +105487,20 @@
         "id": "ashby:508164ae-7c60-4aec-bcc8-fca4db95c840",
         "url": "https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840",
         "location": "San Francisco"
+      },
+      {
+        "title": "Product Design Lead",
+        "date": "2026-12-17",
+        "id": "ashby:760746bd-8d4c-4972-9b59-4beefae05c8c",
+        "url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Enterprise Account Associate - EMEA (Arabic Speaking)",
+        "date": "2026-12-17",
+        "id": "ashby:2c97f0c7-203f-44da-a9ea-875e9a755a82",
+        "url": "https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82",
+        "location": "Dublin, Ireland"
       }
     ],
     "John Deere": [
@@ -148548,7 +148607,8 @@
         "date": "2026-12-03",
         "id": "workday:R-00198340",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Denver-CO/Gas-Utilities-Intern_R-00198340",
-        "location": "8 Locations"
+        "location": "8 Locations",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineering Intern",
@@ -152997,16 +153057,14 @@
         "date": "2026-11-30",
         "id": "jpmc:210811859",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210811859",
-        "location": "New York, NY",
-        "closed": "2026-12-12"
+        "location": "New York, NY"
       },
       {
         "title": "\u2b50\ufe0f 2027 Market Sales Analyst Internship \u2013 Emerging Talent Summer Experience Program",
         "date": "2026-11-30",
         "id": "jpmc:210811687",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210811687",
-        "location": "New York, NY",
-        "closed": "2026-12-12"
+        "location": "New York, NY"
       },
       {
         "title": "\u2b50\ufe0f 2027 Latin American Debt Capital Markets Analyst Internship \u2013 Emerging Talent Summer Experience Program",
@@ -153504,6 +153562,13 @@
         "id": "greenhouse:8225758003",
         "url": "https://boards.greenhouse.io/morsecorp/jobs/8225758003?gh_jid=8225758003",
         "location": "Cambridge, MA"
+      },
+      {
+        "title": "Systems Test Engineer",
+        "date": "2026-12-17",
+        "id": "greenhouse:8237758003",
+        "url": "https://boards.greenhouse.io/morsecorp/jobs/8237758003?gh_jid=8237758003",
+        "location": "Cambridge, MA, Arlington, VA"
       }
     ],
     "Navier": [],
@@ -156900,7 +156965,8 @@
         "date": "2026-11-11",
         "id": "ashby:a97539b5-add9-4dc2-856d-cee174efb4ea",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/a97539b5-add9-4dc2-856d-cee174efb4ea",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Finance Builder / Engineer",
@@ -159204,6 +159270,13 @@
         "date": "2026-12-16",
         "id": "successfactors:1459307400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-Experimentalist-MA-02420/1459307400/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Advanced Quantum Technologies (Group 09-98)",
+        "date": "2026-12-17",
+        "id": "successfactors:1459566700",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Advanced-Quantum-Technologies-%28Group-09-98%29-MA-02420/1459566700/",
         "location": "Lexington, MA"
       }
     ],
@@ -167091,7 +167164,8 @@
         "date": "2026-12-14",
         "id": "rippling:c9c21314-f989-4167-ac8b-2cb2c2cdbcbc",
         "url": "https://ats.rippling.com/luminarycloud/jobs/c9c21314-f989-4167-ac8b-2cb2c2cdbcbc",
-        "location": "San Mateo, CA"
+        "location": "San Mateo, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Sales Development Representative - Physics AI",
@@ -169070,8 +169144,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-16",
-      "message_id": "<179743947912.2230.9722644590647544436@phlux>"
+      "date": "2026-12-17",
+      "message_id": "<179752520915.2250.16318355590606426557@phlux>"
     },
     "internship_all": {
       "date": "2026-12-17",
@@ -169481,6 +169555,38 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
+    },
+    "Scheider Electric": {
+      "since": "2026-12-17",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=30)"
+    },
+    "AMD": {
+      "since": "2026-12-17",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?categories=Student+%2F+Intern+%2F+Temp&tags1=No&country=United+States&page=1&limit=100 ("
+    },
+    "Rivian": {
+      "since": "2026-12-17",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?sortBy=relevance&categories=Internships+%26+Early+Career&page=1&limit=100 (Caused by "
+    },
+    "Susquehanna": {
+      "since": "2026-12-17",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com',"
+    },
+    "Shure": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 520 Server Error: Unknown for url: https://careershub-shure.icims.com/jobs/search?ss=1&searchPositionType=8710&needsRedirect=false&mobile=false&in_iframe=1&pr=0"
+    },
+    "Github": {
+      "since": "2026-12-17",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.github.car"
+    },
+    "Joby Aviation": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 520 Server Error: Unknown for url: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern&needsRedirect=false&mobile=false&in_iframe=1&pr=0"
+    },
+    "Docusign": {
+      "since": "2026-12-17",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.docusign.com', port=443): Max retries exceeded with url: /api/jobs?tags1=Intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host="
     }
   },
   "closures_untracked": {
