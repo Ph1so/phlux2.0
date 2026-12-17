@@ -41187,6 +41187,13 @@
         "id": "greenhouse:8982324002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Claims Partner Manager",
+        "date": "2026-12-17",
+        "id": "greenhouse:8989760002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8989760002?gh_jid=8989760002",
+        "location": "Nashville, TN"
       }
     ],
     "Glydways": [
@@ -65170,6 +65177,20 @@
         "id": "ashby:dd29fe08-a8b7-4d81-b41c-7bd4475a0069",
         "url": "https://jobs.ashbyhq.com/saronic/dd29fe08-a8b7-4d81-b41c-7bd4475a0069",
         "location": "New Orleans, LA"
+      },
+      {
+        "title": "Lead Drafting & Design (Hardware)",
+        "date": "2026-12-17",
+        "id": "ashby:c534794d-40cd-49b4-95ca-8adf75132c8a",
+        "url": "https://jobs.ashbyhq.com/saronic/c534794d-40cd-49b4-95ca-8adf75132c8a",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Lead - Electrical Build Engineer",
+        "date": "2026-12-17",
+        "id": "ashby:87580307-bb31-4afd-b29a-28e2e0f79393",
+        "url": "https://jobs.ashbyhq.com/saronic/87580307-bb31-4afd-b29a-28e2e0f79393",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -74554,6 +74575,13 @@
         "id": "workday:R8497",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497",
         "location": "USA Wilmington, MA - ITC"
+      },
+      {
+        "title": "Senior Software Support Engineer",
+        "date": "2026-12-17",
+        "id": "workday:R8804",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Support-Engineer_R8804",
+        "location": "VNM Ho Chi Minh"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -79404,8 +79432,7 @@
         "date": "2026-11-12",
         "id": "workday:JR00052630-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Fort-Smith-Arkansas-United-States-of-America/Associate-Project-Engineer---Electrical_JR00052630-1",
-        "location": "Fort Smith, Arkansas, United States of America",
-        "closed": "2026-12-10"
+        "location": "Fort Smith, Arkansas, United States of America"
       },
       {
         "title": "CNC Machine Operator (2nd Shift 3pm -11pm)",
@@ -79698,8 +79725,7 @@
         "date": "2026-11-16",
         "id": "workday:JR00052454",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/CNC-Manufacturing-Engineer_JR00052454",
-        "location": "Ormond Beach, Florida, United States of America",
-        "closed": "2026-12-15"
+        "location": "Ormond Beach, Florida, United States of America"
       },
       {
         "title": "Business Development Manager, Commercial End-users",
@@ -85177,7 +85203,8 @@
         "date": "N/A",
         "id": "successfactors:1374576155",
         "url": "https://jobs.kuka.com/job/Redditch-Senior-Software-Engineer/1374576155/",
-        "location": "Redditch, United Kingdom"
+        "location": "Redditch, United Kingdom",
+        "closed": "2026-12-17"
       },
       {
         "title": "Controls Software Engineer -Commercial Point, OH",
@@ -88468,7 +88495,8 @@
         "date": "2026-10-14",
         "id": "adp:5001239384806",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001239384806",
-        "location": "Auburn Hills, MI"
+        "location": "Auburn Hills, MI",
+        "closed": "2026-12-17"
       },
       {
         "title": "IT Business Analyst",
@@ -106347,7 +106375,8 @@
         "date": "2026-10-22",
         "id": "lever:0540e217-a692-4847-8c81-46d1c9c02c6e",
         "url": "https://jobs.eu.lever.co/mobileye/0540e217-a692-4847-8c81-46d1c9c02c6e",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Embedded SW and Validation Developer",
@@ -144870,7 +144899,8 @@
         "date": "N/A",
         "id": "jibe:137747",
         "url": "https://careers.se.com/global/jobs/137747",
-        "location": "Middletown, PA"
+        "location": "Middletown, PA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Project Manager Spring Co-op",
@@ -152837,6 +152867,13 @@
         "id": "workday:JR003270",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contracts-Intern--Summer-2027-_JR003270",
         "location": "Cambridge, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Contested Environment Integration & Test Intern",
+        "date": "2026-12-17",
+        "id": "workday:JR003275",
+        "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275",
+        "location": "Cambridge, MA"
       }
     ],
     "JP Morgan Chase": [
@@ -157544,7 +157581,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1452306800",
         "url": "https://careers.ll.mit.edu/job/Lexington-AIML-Research-Scientist-MA-02420/1452306800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Technical Staff - Space Electronics Lead Engineer",
@@ -169443,70 +169481,6 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
-    },
-    "Nvidia": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
