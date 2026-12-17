@@ -23613,18 +23613,15 @@
         "date": "N/A",
         "id": "greenhouse:8755629002",
         "url": "https://job-boards.greenhouse.io/maymobility/jobs/8755629002",
-        "location": "Atlanta, GA - Onsite",
-        "closed": "2026-11-23"
+        "location": "Atlanta, GA - Onsite"
       },
       {
         "title": "Autonomous Vehicle Operations Specialist",
-        "date": "N/A",
-        "closed": "2026-11-23"
+        "date": "N/A"
       },
       {
         "title": "Autonomous Vehicle Operations Specialist",
-        "date": "N/A",
-        "closed": "2026-11-23"
+        "date": "N/A"
       },
       {
         "title": "Autonomous Vehicle Operations Specialist II",
@@ -25044,6 +25041,13 @@
         "id": "ashby:a4631b19-fc08-4a2c-a28b-1fec6c472011",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/a4631b19-fc08-4a2c-a28b-1fec6c472011",
         "location": "Remote - Illinois"
+      },
+      {
+        "title": "Customer Products Lead",
+        "date": "2026-12-17",
+        "id": "ashby:3edc3bdc-396f-455e-b2e4-4e9a2cfffd52",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/3edc3bdc-396f-455e-b2e4-4e9a2cfffd52",
+        "location": "San Francisco, CA +3"
       }
     ],
     "Zoox": [
@@ -46902,7 +46906,8 @@
         "date": "2026-12-05",
         "id": "ashby:fc9026d1-1ef0-4d96-ab60-c1a563d590b8",
         "url": "https://jobs.ashbyhq.com/shield/fc9026d1-1ef0-4d96-ab60-c1a563d590b8",
-        "location": "Seattle, WA, US +3"
+        "location": "Seattle, WA, US +3",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Staff Talent Sourcer - G&A",
@@ -58034,6 +58039,13 @@
         "id": "google:95119718683157190",
         "url": "https://www.google.com/about/careers/applications/jobs/results/95119718683157190",
         "location": "Mountain View, CA +2"
+      },
+      {
+        "title": "Staff UX Writer and Content Designer, DeepMind",
+        "date": "2026-12-17",
+        "id": "google:144072381533430470",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/144072381533430470",
+        "location": "San Francisco, CA +3"
       }
     ],
     "Wing": [
@@ -65151,6 +65163,13 @@
         "id": "ashby:f8b0eb49-b24a-48b9-b051-a82829180573",
         "url": "https://jobs.ashbyhq.com/saronic/f8b0eb49-b24a-48b9-b051-a82829180573",
         "location": "Austin, TX"
+      },
+      {
+        "title": "CONTRACTOR PROGRAM SECURITY OFFICER / FACILITY SECURITY OFFICER",
+        "date": "2026-12-17",
+        "id": "ashby:dd29fe08-a8b7-4d81-b41c-7bd4475a0069",
+        "url": "https://jobs.ashbyhq.com/saronic/dd29fe08-a8b7-4d81-b41c-7bd4475a0069",
+        "location": "New Orleans, LA"
       }
     ],
     "Built Robotics": [
@@ -69775,6 +69794,20 @@
         "date": "2026-12-10",
         "id": "bamboohr:805",
         "url": "https://berkshiregrey.bamboohr.com/careers/805",
+        "location": "Bedford, MA"
+      },
+      {
+        "title": "Engineering Manager \u2013 Electrical & Controls",
+        "date": "2026-12-17",
+        "id": "bamboohr:806",
+        "url": "https://berkshiregrey.bamboohr.com/careers/806",
+        "location": "Bedford, MA"
+      },
+      {
+        "title": "Senior/Principal Mechatronics Engineer",
+        "date": "2026-12-17",
+        "id": "bamboohr:807",
+        "url": "https://berkshiregrey.bamboohr.com/careers/807",
         "location": "Bedford, MA"
       }
     ],
@@ -86480,7 +86513,8 @@
         "date": "2026-12-07",
         "id": "phenom:13772",
         "url": "https://careers.zimmerbiomet.com/us/en/job/13772/Product-Surveillance-Assoc-Specialist",
-        "location": "Warsaw, IN"
+        "location": "Warsaw, IN",
+        "closed": "2026-12-17"
       },
       {
         "title": "Product Surveillance Assoc Analyst",
@@ -88398,7 +88432,8 @@
         "date": "2026-12-14",
         "id": "greenhouse:4539684009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4539684009",
-        "location": "Reno, NV"
+        "location": "Reno, NV",
+        "closed": "2026-12-17"
       },
       {
         "title": "Director of Engineering",
@@ -88413,6 +88448,13 @@
         "id": "greenhouse:4557136009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4557136009",
         "location": "Reno, NV"
+      },
+      {
+        "title": "Lead Electrical Hardware Engineer - Avionics",
+        "date": "2026-12-17",
+        "id": "greenhouse:4552588009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552588009",
+        "location": "Pittsburgh, PA"
       }
     ],
     "FANUC America": [
@@ -97083,7 +97125,8 @@
         "date": "2026-10-22",
         "id": "ashby:0681fa01-76c2-47da-9ebd-b4677521e049",
         "url": "https://jobs.ashbyhq.com/openai/0681fa01-76c2-47da-9ebd-b4677521e049",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-17"
       },
       {
         "title": "International Payroll Operations",
@@ -107896,7 +107939,8 @@
         "date": "2026-12-16",
         "id": "lever:759d73fc-b558-427e-821a-6858137efee7",
         "url": "https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-17"
       },
       {
         "title": "Execution Manager for 3D Perception",
@@ -119159,6 +119203,13 @@
         "id": "greenhouse:5513387008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008",
         "location": "Dublin, IE"
+      },
+      {
+        "title": "Head of International Public Sector",
+        "date": "2026-12-17",
+        "id": "greenhouse:5513212008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513212008",
+        "location": "London, UK"
       }
     ],
     "xAI": [
@@ -132331,6 +132382,13 @@
         "id": "ashby:4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
         "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
         "location": "Canada +3"
+      },
+      {
+        "title": "Analyst Relations Manager",
+        "date": "2026-12-17",
+        "id": "ashby:9a0abb63-0d77-404c-b6f5-1a7dec9944f1",
+        "url": "https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1",
+        "location": "Toronto +5"
       }
     ],
     "Ramp": [
@@ -144292,8 +144350,7 @@
         "date": "2026-11-25",
         "id": "eightfold:563602814004417",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602814004417",
-        "location": "Marlboro, MA",
-        "closed": "2026-12-12"
+        "location": "Marlboro, MA"
       },
       {
         "title": "\u2b50\ufe0f Quality Intern",
@@ -144914,7 +144971,8 @@
         "date": "2026-11-20",
         "id": "jibe:143232",
         "url": "https://careers.se.com/global/jobs/143232",
-        "location": "Morristown, NJ"
+        "location": "Morristown, NJ",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Quality Assurance Co-Op",
@@ -157295,7 +157353,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1423005300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-AeroMech-Co-Op-Group-77-MA-02420/1423005300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "G94 Technician A (Electronic)",
@@ -169384,6 +169443,70 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
+    },
+    "Nvidia": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
