@@ -5277,6 +5277,13 @@
         "id": "meta:2621256928341063",
         "url": "https://www.metacareers.com/profile/job_details/2621256928341063/",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+        "date": "2026-12-17",
+        "id": "meta:1559676779328422",
+        "url": "https://www.metacareers.com/profile/job_details/1559676779328422/",
+        "location": "Burlingame, CA"
       }
     ],
     "Apple": [
@@ -24493,7 +24500,8 @@
         "date": "N/A",
         "id": "ashby:b04203d5-7e24-46e3-bbed-908b9ca8aa39",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/b04203d5-7e24-46e3-bbed-908b9ca8aa39",
-        "location": "Pittsburgh, PA +2"
+        "location": "Pittsburgh, PA +2",
+        "closed": "2026-12-17"
       },
       {
         "title": "Staff Software Engineer - Core Services",
@@ -30858,7 +30866,8 @@
         "date": "N/A",
         "id": "greenhouse:7838576",
         "url": "https://nuro.ai/careersitem?gh_jid=7838576",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Radar Systems Engineer",
@@ -42312,7 +42321,8 @@
         "date": "N/A",
         "id": "ashby:e5c99382-cd53-4299-9b94-d98061196e0c",
         "url": "https://jobs.ashbyhq.com/shield/e5c99382-cd53-4299-9b94-d98061196e0c",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Systems Administrator (R5378)",
@@ -43834,7 +43844,8 @@
         "date": "N/A",
         "id": "ashby:61317c0a-a108-4c51-beeb-10137bedcef1",
         "url": "https://jobs.ashbyhq.com/shield/61317c0a-a108-4c51-beeb-10137bedcef1",
-        "location": "San Mateo, CA, US"
+        "location": "San Mateo, CA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Staff Engineer, Integration Advance Manufacturing (R5187)",
@@ -48161,7 +48172,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:8223735",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
-        "location": "San Francisco, CA, USA"
+        "location": "San Francisco, CA, USA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, MS/PhD, Machine Learning Engineer - Simulator Realism Evaluation",
@@ -114195,7 +114207,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5390952008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390952008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Hardware Lab Manager",
@@ -118851,7 +118864,8 @@
         "date": "2026-12-03",
         "id": "greenhouse:5497737008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Executive Services Program Manager",
@@ -119962,6 +119976,13 @@
         "date": "2026-12-17",
         "id": "greenhouse:5513899008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513899008",
+        "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Program Manager, Security GRC",
+        "date": "2026-12-17",
+        "id": "greenhouse:5513317008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
         "location": "San Francisco, CA | New York City, NY"
       }
     ],
@@ -140942,7 +140963,8 @@
         "date": "2026-12-03",
         "id": "oraclehcm:352731",
         "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352731",
-        "location": "Nashville, TN"
+        "location": "Nashville, TN",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Financial Analyst Intern-One Finance",
@@ -143691,6 +143713,13 @@
         "id": "phenom:R173610",
         "url": "https://careers.adobe.com/us/en/job/R173610/2027-Intern-Design-Research",
         "location": "San Jose, CA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern - User Researcher",
+        "date": "2026-12-17",
+        "id": "phenom:R174117",
+        "url": "https://careers.adobe.com/us/en/job/R174117/2027-Intern-User-Researcher",
+        "location": "San Jose, CA"
       }
     ],
     "Databricks": [
@@ -165172,6 +165201,13 @@
         "id": "ashby:72fffe1a-8425-451a-a630-8671eb2a4a3a",
         "url": "https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a",
         "location": "San Francisco +1"
+      },
+      {
+        "title": "Sovereign AI Lead, Europe & UK",
+        "date": "2026-12-17",
+        "id": "ashby:f047cb7c-f736-45fd-90fe-731ab61a8264",
+        "url": "https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264",
+        "location": "London"
       }
     ],
     "Ultra": [
@@ -170422,7 +170458,7 @@
     },
     "Scheider Electric": {
       "since": "2026-12-17",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=30)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?keywords=internship&sortBy=relevance&country=United+States&tags1=Intern&page=1&limit=100"
     },
     "AMD": {
       "since": "2026-12-17",
@@ -170464,9 +170500,65 @@
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Snap": {
+    "Tesla": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Nvidia": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Hugging Face": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+    },
+    "Origin": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
