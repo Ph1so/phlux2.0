@@ -1159,7 +1159,8 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -1249,7 +1250,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -1337,7 +1339,8 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -1665,35 +1668,40 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075490",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075490",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Software Systems",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075527",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Deep Learning Group",
         "date": "2026-11-19",
         "id": "eightfold:1970393557076095",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Safety, Alignment, and Post-Training",
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -1859,7 +1867,8 @@
         "date": "2026-12-10",
         "id": "eightfold:1970393557132582",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - OneDrive and SharePoint",
@@ -20282,6 +20291,13 @@
         "id": "greenhouse:8236986003",
         "url": "https://motional.com/open-positions/?gh_jid=8236986003#/8236986003",
         "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States; Remote U.S."
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Internship, Remote Vehicle Assistance (RVA)",
+        "date": "2026-12-16",
+        "id": "greenhouse:8236919003",
+        "url": "https://motional.com/open-positions/?gh_jid=8236919003#/8236919003",
+        "location": "Singapore, Central, Singapore"
       }
     ],
     "Apptronik": [
@@ -22673,6 +22689,20 @@
         "id": "greenhouse:5327138007",
         "url": "https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007",
         "location": "Amsterdam, NH"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, Associate HR Systems Functional Analyst, Summer 2027",
+        "date": "2026-12-16",
+        "id": "greenhouse:5290762007",
+        "url": "https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007",
+        "location": "Newark, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, IT Strategy Analyst, Summer 2027",
+        "date": "2026-12-16",
+        "id": "greenhouse:5290756007",
+        "url": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007",
+        "location": "Newark, CA"
       }
     ],
     "Avride": [
@@ -29498,7 +29528,8 @@
         "date": "N/A",
         "id": "ashby:0b9f3986-9ae6-4361-85b5-2e1edc6e10e2",
         "url": "https://jobs.ashbyhq.com/serverobotics/0b9f3986-9ae6-4361-85b5-2e1edc6e10e2",
-        "location": "USA (remote) +5"
+        "location": "USA (remote) +5",
+        "closed": "2026-12-16"
       },
       {
         "title": "Senior Environmental Health & Safety (EHS) Specialist",
@@ -110212,7 +110243,8 @@
         "date": "2026-10-27",
         "id": "mundane:https://mundane.co/careers/mechanical-engineer",
         "url": "https://mundane.co/careers/mechanical-engineer",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "Mechanical Engineering Co\u2011op, Robot HardwareCO\u2011OP",
@@ -110298,7 +110330,8 @@
         "date": "N/A",
         "id": "mundane:https://mundane.co/careers/mechanical-engineering-co-op",
         "url": "https://mundane.co/careers/mechanical-engineering-co-op",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-16"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Co-op, Teleoperation",
@@ -110312,6 +110345,27 @@
         "date": "N/A",
         "id": "mundane:https://mundane.co/careers/robot-learning-intern",
         "url": "https://mundane.co/careers/robot-learning-intern",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotic Controls Engineer Co-op",
+        "date": "2026-12-16",
+        "id": "mundane:https://mundane.co/careers/robotic-controls-engineer-co-op",
+        "url": "https://mundane.co/careers/robotic-controls-engineer-co-op",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechatronics Co-op - Test, Assembly & Integration",
+        "date": "2026-12-16",
+        "id": "mundane:https://mundane.co/careers/mechatronics-co-op",
+        "url": "https://mundane.co/careers/mechatronics-co-op",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Mechanical Design Co-op - Humanoid robotics",
+        "date": "2026-12-16",
+        "id": "mundane:https://mundane.co/careers/mechanical-design-co-op",
+        "url": "https://mundane.co/careers/mechanical-design-co-op",
         "location": "Palo Alto, CA"
       }
     ],
@@ -136200,6 +136254,13 @@
         "id": "bytedance:7720040770436843781",
         "url": "https://lifeattiktok.com/search/7720040770436843781",
         "location": "Seattle, WA"
+      },
+      {
+        "title": "Research Engineer Graduate (Privacy Innovation Lab) - 2027 Start (PhD)",
+        "date": "2026-12-16",
+        "id": "bytedance:7720069798315804933",
+        "url": "https://lifeattiktok.com/search/7720069798315804933",
+        "location": "San Jose, CA"
       }
     ],
     "MongoDB": [
@@ -169174,6 +169235,70 @@
     "Hyphen": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/usehyphen?mode=json"
+    },
+    "Bank of America": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Tesla": {
+      "since": "2026-12-16",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Nvidia": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Hugging Face": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Origin": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2026-12-16",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
