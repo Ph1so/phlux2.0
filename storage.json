@@ -9494,7 +9494,8 @@
         "date": "2026-12-17",
         "id": "workday:R3543",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543",
-        "location": "Waltham Office (POST)"
+        "location": "Waltham Office (POST)",
+        "closed": "2026-12-17"
       }
     ],
     "Skydio": [
@@ -11368,7 +11369,8 @@
         "id": "greenhouse:4736426005",
         "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
         "location": "San Francisco, CA",
-        "early": "As a New Grad Software Engineer on this team, you will own meaningful, mission-facing work from day one: shipping features, sitting with the government stakeholders who use them, and iterating fast."
+        "early": "As a New Grad Software Engineer on this team, you will own meaningful, mission-facing work from day one: shipping features, sitting with the government stakeholders who use them, and iterating fast.",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern (Summer 2027)",
@@ -11767,7 +11769,8 @@
         "date": "2026-10-13",
         "id": "tesla:282825",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-autonomy-systems-foundations-winter-spring-2027-282825",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Chemical Engineer, Cell Engineering (Winter/Spring 2027)",
@@ -11782,7 +11785,8 @@
         "date": "2026-10-13",
         "id": "tesla:282598",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-code-hardening-framework-resilience-robotaxi-winter-spring-2027-282598",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Materials Engineer, Cell Engineering (Winter/Spring 2027)",
@@ -11888,7 +11892,8 @@
         "date": "2026-10-13",
         "id": "tesla:282331",
         "url": "https://www.tesla.com/careers/search/job/internship-embedded-systems-software-engineer-si-platforms-winter-spring-2027-282331",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Audio & Sensor Software Engineer, Vehicle Engineering (Winter/Spring 2027)",
@@ -11901,14 +11906,16 @@
         "date": "2026-10-13",
         "id": "tesla:282292",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-si-data-infrastructure-winter-spring-2027-282292",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Fullstack Engineer, SI Tooling (Winter/Spring 2027)",
         "date": "2026-10-13",
         "id": "tesla:282291",
         "url": "https://www.tesla.com/careers/search/job/internship-fullstack-engineer-si-tooling-winter-spring-2027-282291",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Mechanical Engineer, Global Body Repair Business & Technical Operations (Winter/Spring 2027)",
@@ -12296,7 +12303,8 @@
         "date": "2026-10-13",
         "id": "tesla:285076",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-si-hardware-infrastructure-winter-spring-2027-285076",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Embedded Software Engineer, Silicon Development (Winter/Spring 2027)",
@@ -12479,7 +12487,8 @@
         "date": "2026-11-19",
         "id": "tesla:290756",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-si-hardware-architecture-simulation-winter-spring-2027-290756",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f START Optimus Service Technician (Spring 2027)",
@@ -12994,6 +13003,13 @@
         "id": "tesla:293402",
         "url": "https://www.tesla.com/careers/search/job/internship-mechanical-engineer-global-body-repair-business-technical-operations-summer-2027-293402",
         "location": "Austin, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Software Engineer, Cell Data Engineering (Summer 2027)",
+        "date": "2026-12-17",
+        "id": "tesla:293227",
+        "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-cell-data-engineering-summer-2027-293227",
+        "location": "Palo Alto, CA"
       }
     ],
     "Gecko Robotics": [
@@ -18842,7 +18858,8 @@
         "date": "2026-10-23",
         "id": "greenhouse:4724521006",
         "url": "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Integration & Test - Mechanical Engineering Intern [Winter 2027]",
@@ -21300,6 +21317,13 @@
         "date": "2026-12-17",
         "id": "greenhouse:6298159004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6298159004?gh_jid=6298159004",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Manufacturing Engineer - Electrical Assemblies",
+        "date": "2026-12-17",
+        "id": "greenhouse:6299367004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6299367004?gh_jid=6299367004",
         "location": "Austin, TX"
       }
     ],
@@ -28527,7 +28551,8 @@
         "date": "2026-10-23",
         "id": "lever:cc60a930-5343-4e56-8e13-b7bce71e9945",
         "url": "https://jobs.lever.co/zoox/cc60a930-5343-4e56-8e13-b7bce71e9945",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Financial Analyst, Robot Platform",
@@ -29381,6 +29406,13 @@
         "date": "2026-12-17",
         "id": "lever:aa14b0e1-2089-4ce8-b711-c737b8e980f4",
         "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Technical Program Manager, Manufacturing Operations",
+        "date": "2026-12-17",
+        "id": "lever:e7752a49-0a9f-42e0-a657-78e1c8c455f0",
+        "url": "https://jobs.lever.co/zoox/e7752a49-0a9f-42e0-a657-78e1c8c455f0",
         "location": "Foster City, CA"
       }
     ],
@@ -36579,6 +36611,13 @@
         "id": "rippling:5cd7c5fb-5774-4519-b9fa-f787489e44a7",
         "url": "https://ats.rippling.com/forterra/jobs/5cd7c5fb-5774-4519-b9fa-f787489e44a7",
         "location": "Clarksburg, MD"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern - Growth",
+        "date": "2026-12-17",
+        "id": "rippling:890061e7-3f20-4b67-9a7c-a795ca1bf3f4",
+        "url": "https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4",
+        "location": "Arlington, VA"
       }
     ],
     "Pickle Robot": [
@@ -42294,7 +42333,8 @@
         "date": "N/A",
         "id": "ashby:89298d9f-4d65-416b-b672-0e66bc7a15ad",
         "url": "https://jobs.ashbyhq.com/shield/89298d9f-4d65-416b-b672-0e66bc7a15ad",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Modelling and Simulation Lead (R4706)",
@@ -43010,7 +43050,8 @@
         "date": "N/A",
         "id": "ashby:1fc22498-8758-4db2-a124-f7ecec58b357",
         "url": "https://jobs.ashbyhq.com/shield/1fc22498-8758-4db2-a124-f7ecec58b357",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Engineer II, Applications (R4789)",
@@ -43339,7 +43380,8 @@
         "date": "N/A",
         "id": "ashby:907db26f-7ebb-48fb-9340-8988519cce70",
         "url": "https://jobs.ashbyhq.com/shield/907db26f-7ebb-48fb-9340-8988519cce70",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Director, Avionics Engineering, V-BAT",
@@ -43360,7 +43402,8 @@
         "date": "N/A",
         "id": "ashby:381c256f-a32d-4808-9636-0d46259844b7",
         "url": "https://jobs.ashbyhq.com/shield/381c256f-a32d-4808-9636-0d46259844b7",
-        "location": "Boston, MA, US"
+        "location": "Boston, MA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Talent Sourcer",
@@ -43624,7 +43667,8 @@
         "date": "N/A",
         "id": "ashby:60655e26-9dcb-4f73-a9f0-3a4d32f3ae93",
         "url": "https://jobs.ashbyhq.com/shield/60655e26-9dcb-4f73-a9f0-3a4d32f3ae93",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Sr. Staff Engineer, Supply Chain - Mechanical Commodities (6524)",
@@ -43653,7 +43697,8 @@
         "date": "N/A",
         "id": "ashby:8af34d75-cf1a-44c1-a11d-04607f875f49",
         "url": "https://jobs.ashbyhq.com/shield/8af34d75-cf1a-44c1-a11d-04607f875f49",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Lead Proposal Manager (R5816)",
@@ -43781,7 +43826,8 @@
         "date": "N/A",
         "id": "ashby:589675e2-0bbf-4b6a-87bd-93b0254b6062",
         "url": "https://jobs.ashbyhq.com/shield/589675e2-0bbf-4b6a-87bd-93b0254b6062",
-        "location": "San Mateo, CA, US"
+        "location": "San Mateo, CA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Staff Software Engineer, Autonomy Capabilities (R5368)",
@@ -47863,6 +47909,48 @@
         "id": "ashby:3bc77752-f5b9-43e4-893b-407b6a155f01",
         "url": "https://jobs.ashbyhq.com/shield/3bc77752-f5b9-43e4-893b-407b6a155f01",
         "location": "San Mateo, CA, US"
+      },
+      {
+        "title": "Staff Software Engineer, Autonomy Capabilities \u2013 Space",
+        "date": "2026-12-17",
+        "id": "ashby:69505095-707b-46f3-bc2f-0dc334710f7b",
+        "url": "https://jobs.ashbyhq.com/shield/69505095-707b-46f3-bc2f-0dc334710f7b",
+        "location": "Arlington, VA, US +2"
+      },
+      {
+        "title": "Staff Engineer, Autonomy Capabilities \u2013 Maritime",
+        "date": "2026-12-17",
+        "id": "ashby:f5aeab31-20b2-4385-8dd1-7e871f06f680",
+        "url": "https://jobs.ashbyhq.com/shield/f5aeab31-20b2-4385-8dd1-7e871f06f680",
+        "location": "Arlington, VA, US +2"
+      },
+      {
+        "title": "Senior Staff Engineer, Autonomy Capabilities \u2013 Maritime",
+        "date": "2026-12-17",
+        "id": "ashby:74131f26-7b59-4360-9478-df2b7cf99fb6",
+        "url": "https://jobs.ashbyhq.com/shield/74131f26-7b59-4360-9478-df2b7cf99fb6",
+        "location": "Arlington, VA, US +2"
+      },
+      {
+        "title": "Staff Software Engineer, Autonomous Pilot Integration \u2013 Expeditionary",
+        "date": "2026-12-17",
+        "id": "ashby:70412faa-8c9e-40d3-b7d8-3840d7c6f788",
+        "url": "https://jobs.ashbyhq.com/shield/70412faa-8c9e-40d3-b7d8-3840d7c6f788",
+        "location": "Arlington, VA, US +1"
+      },
+      {
+        "title": "Staff Software Engineer, Autonomous Pilot Integration \u2013 Weapons",
+        "date": "2026-12-17",
+        "id": "ashby:d0af533a-259e-4ea8-b0b6-82dc4e4d8521",
+        "url": "https://jobs.ashbyhq.com/shield/d0af533a-259e-4ea8-b0b6-82dc4e4d8521",
+        "location": "Arlington, VA, US"
+      },
+      {
+        "title": "Senior Staff Engineer, Autonomy Capabilities \u2013 Space",
+        "date": "2026-12-17",
+        "id": "ashby:654defd4-3fca-479e-9f42-233199f9b0ed",
+        "url": "https://jobs.ashbyhq.com/shield/654defd4-3fca-479e-9f42-233199f9b0ed",
+        "location": "Arlington, VA, US +1"
       }
     ],
     "Swarm Aero": [
@@ -49811,7 +49899,8 @@
         "date": "2026-11-25",
         "id": "ashby:1b0a1c72-4f0e-4912-a295-a4076511e81e",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/1b0a1c72-4f0e-4912-a295-a4076511e81e",
-        "location": "New York, NY +1"
+        "location": "New York, NY +1",
+        "closed": "2026-12-17"
       },
       {
         "title": "Data Scientist, Data Understanding",
@@ -56034,6 +56123,27 @@
         "date": "2026-12-17",
         "id": "ashby:77e89f80-3818-4329-a0a1-6eb2b421f70c",
         "url": "https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c",
+        "location": "London"
+      },
+      {
+        "title": "\u2b50\ufe0f PhD Localization Research Intern",
+        "date": "2026-12-17",
+        "id": "ashby:cb1e91f1-71a3-40a6-ae1e-72421847e81a",
+        "url": "https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a",
+        "location": "London"
+      },
+      {
+        "title": "\u2b50\ufe0f PhD Reconstruction Research Intern",
+        "date": "2026-12-17",
+        "id": "ashby:cda87be0-0484-4b78-ac5e-679a429df98d",
+        "url": "https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d",
+        "location": "London"
+      },
+      {
+        "title": "\u2b50\ufe0f PhD Research Intern",
+        "date": "2026-12-17",
+        "id": "ashby:ac1a9c83-9794-4247-9502-a4b04c394b0f",
+        "url": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f",
         "location": "London"
       }
     ],
@@ -65461,6 +65571,13 @@
         "id": "ashby:87580307-bb31-4afd-b29a-28e2e0f79393",
         "url": "https://jobs.ashbyhq.com/saronic/87580307-bb31-4afd-b29a-28e2e0f79393",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Workplace Director",
+        "date": "2026-12-17",
+        "id": "ashby:a748a3b0-2a04-41da-b030-7a5bffcde00c",
+        "url": "https://jobs.ashbyhq.com/saronic/a748a3b0-2a04-41da-b030-7a5bffcde00c",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -67886,7 +68003,8 @@
         "date": "N/A",
         "id": "ashby:bc1e5456-2f81-41c7-b8ab-df38cd7063f2",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/bc1e5456-2f81-41c7-b8ab-df38cd7063f2",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Manager, Purchasing",
@@ -70142,8 +70260,7 @@
         "date": "2026-10-21",
         "id": "bamboohr:112",
         "url": "https://plusonerobotics.bamboohr.com/careers/112",
-        "location": "San Antonio, TX",
-        "closed": "2026-11-23"
+        "location": "San Antonio, TX"
       },
       {
         "title": "\u2b50\ufe0f IT Intern",
@@ -85277,6 +85394,13 @@
         "id": "successfactors:1459722600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Scrum-Master-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459722600/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Analog and Mixed Signal ASIC Design Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
+        "date": "2026-12-17",
+        "id": "successfactors:1459757800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Analog-and-Mixed-Signal-ASIC-Design-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1459757800/",
+        "location": "Agoura Hills, CA"
       }
     ],
     "KUKA": [
@@ -97318,7 +97442,8 @@
         "date": "2026-10-22",
         "id": "ashby:393b88d7-1fbc-466a-9108-a7c1bafeb8d8",
         "url": "https://jobs.ashbyhq.com/openai/393b88d7-1fbc-466a-9108-a7c1bafeb8d8",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-17"
       },
       {
         "title": "Wireless Regulatory Engineer - SAR",
@@ -103363,7 +103488,8 @@
         "date": "2026-11-10",
         "id": "ashby:206bd77f-fdc1-438e-bb04-f226fa060637",
         "url": "https://jobs.ashbyhq.com/openai/206bd77f-fdc1-438e-bb04-f226fa060637",
-        "location": "New York City +1"
+        "location": "New York City +1",
+        "closed": "2026-12-17"
       },
       {
         "title": "Partner Director, Oracle North America",
@@ -105594,7 +105720,8 @@
         "date": "2026-12-11",
         "id": "ashby:cbda9e12-7087-4829-aa4a-41c8550e9564",
         "url": "https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
-        "location": "Seattle"
+        "location": "Seattle",
+        "closed": "2026-12-17"
       },
       {
         "title": "Workplace Business Partner",
@@ -110696,6 +110823,13 @@
         "id": "eightfold:996478573697",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478573697",
         "location": "Grand Prairie, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f Electrical Engineer (Power Design) - Intern",
+        "date": "2026-12-17",
+        "id": "eightfold:996477871472",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477871472",
+        "location": "Liverpool, NY"
       }
     ],
     "Vecna Robotics": [
@@ -124838,6 +124972,13 @@
         "id": "workday:JR101788-1",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-AZ/Sr-Director-of-IT-Operations_JR101788-1",
         "location": "Remote AZ"
+      },
+      {
+        "title": "Automotive Technician (Wrap) - Paid Training!",
+        "date": "2026-12-17",
+        "id": "workday:JR101733",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Plainfield-IN/Automotive-Technician--Wrap----Paid-Training-_JR101733",
+        "location": "Plainfield, IN"
       }
     ],
     "Beyond Reach Labs": [
@@ -138141,6 +138282,13 @@
         "date": "2026-12-16",
         "id": "dassault:550960",
         "url": "https://www.3ds.com/careers/jobs/internship-nam-edu-550960",
+        "location": "Waltham, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f INTERNSHIP: Government Affairs",
+        "date": "2026-12-17",
+        "id": "dassault:551144",
+        "url": "https://www.3ds.com/careers/jobs/internship-government-affairs-551144",
         "location": "Waltham, MA"
       }
     ],
@@ -163559,6 +163707,27 @@
         "id": "ashby:1b93d2e5-f95b-4c64-bd5f-6e9158d0990c",
         "url": "https://jobs.ashbyhq.com/mecka.ai/1b93d2e5-f95b-4c64-bd5f-6e9158d0990c",
         "location": "New York"
+      },
+      {
+        "title": "Robotics Simulation Engineer, Real-to-Sim",
+        "date": "2026-12-17",
+        "id": "ashby:8a5af5c9-ac3a-4d90-b673-74f1032b5548",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/8a5af5c9-ac3a-4d90-b673-74f1032b5548",
+        "location": "Toronto GTA"
+      },
+      {
+        "title": "Senior Robotics Engineer",
+        "date": "2026-12-17",
+        "id": "ashby:dcdbf35b-f8d6-4609-8f74-f4d601ca4779",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/dcdbf35b-f8d6-4609-8f74-f4d601ca4779",
+        "location": "Toronto GTA"
+      },
+      {
+        "title": "Head of Finance",
+        "date": "2026-12-17",
+        "id": "ashby:4ad99523-3001-416b-aa1a-a40fefd3ed21",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/4ad99523-3001-416b-aa1a-a40fefd3ed21",
+        "location": "Toronto GTA +1"
       }
     ],
     "Maven Robotics": [
@@ -164975,6 +165144,34 @@
         "id": "ashby:107abf86-a005-4dc5-adb0-6ee421098944",
         "url": "https://jobs.ashbyhq.com/Perplexity/107abf86-a005-4dc5-adb0-6ee421098944",
         "location": "San Francisco"
+      },
+      {
+        "title": "Head of Channel Partnerships, Resellers & SIs",
+        "date": "2026-12-17",
+        "id": "ashby:0205dea3-f7dd-4f16-81a0-34538b8390c8",
+        "url": "https://jobs.ashbyhq.com/Perplexity/0205dea3-f7dd-4f16-81a0-34538b8390c8",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Head of Fintech Partnerships",
+        "date": "2026-12-17",
+        "id": "ashby:1946c126-3af8-4a5d-8bac-f13f398f0e66",
+        "url": "https://jobs.ashbyhq.com/Perplexity/1946c126-3af8-4a5d-8bac-f13f398f0e66",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Technical Partnerships Lead",
+        "date": "2026-12-17",
+        "id": "ashby:c31bb807-030d-4e17-af7b-c9b03950a820",
+        "url": "https://jobs.ashbyhq.com/Perplexity/c31bb807-030d-4e17-af7b-c9b03950a820",
+        "location": "San Francisco"
+      },
+      {
+        "title": "AI Partnerships Lead",
+        "date": "2026-12-17",
+        "id": "ashby:72fffe1a-8425-451a-a630-8671eb2a4a3a",
+        "url": "https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a",
+        "location": "San Francisco +1"
       }
     ],
     "Ultra": [
@@ -170255,10 +170452,6 @@
       "since": "2026-12-17",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.docusign.com', port=443): Max retries exceeded with url: /api/jobs?tags1=Intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host="
     },
-    "Nvidia": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Samsung": {
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -170271,9 +170464,9 @@
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Oshkosh": {
+    "Snap": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     }
   },
   "closures_untracked": {
