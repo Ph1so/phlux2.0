@@ -1250,7 +1250,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -9563,6 +9564,20 @@
         "date": "2026-12-18",
         "id": "workday:R3546-1",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+        "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Intern, Controls \u2014 Logistics Robotics, Stretch Team",
+        "date": "2026-12-18",
+        "id": "workday:R3549",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
+        "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Intern, General Software - Logistics Robotics, Stretch Team",
+        "date": "2026-12-18",
+        "id": "workday:R3548",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
         "location": "Waltham Office (POST)"
       }
     ],
@@ -22935,6 +22950,13 @@
         "id": "greenhouse:5290756007",
         "url": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007",
         "location": "Newark, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f AME Intern - Powertrain",
+        "date": "2026-12-18",
+        "id": "greenhouse:5290822007",
+        "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+        "location": "Phoenix, AZ"
       }
     ],
     "Avride": [
@@ -31696,6 +31718,20 @@
         "date": "2026-12-08",
         "id": "greenhouse:8436230",
         "url": "https://nuro.ai/careersitem?gh_jid=8436230",
+        "location": "Mountain View, California (HQ)"
+      },
+      {
+        "title": "Senior Software Engineer, Software Updates",
+        "date": "2026-12-18",
+        "id": "greenhouse:8501193",
+        "url": "https://nuro.ai/careersitem?gh_jid=8501193",
+        "location": "Mountain View, California (HQ)"
+      },
+      {
+        "title": "Staff Software Engineer, C++ Onboard Infrastructure",
+        "date": "2026-12-18",
+        "id": "greenhouse:8501183",
+        "url": "https://nuro.ai/careersitem?gh_jid=8501183",
         "location": "Mountain View, California (HQ)"
       }
     ],
@@ -48105,6 +48141,13 @@
         "id": "ashby:39810d68-6ee5-4efc-87d7-a362c86bdeda",
         "url": "https://jobs.ashbyhq.com/shield/39810d68-6ee5-4efc-87d7-a362c86bdeda",
         "location": "Arlington, VA, US +2"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 - Flight Test Engineering Intern - 001",
+        "date": "2026-12-18",
+        "id": "ashby:7fba650d-8b90-4a60-a4f1-13e09126d12f",
+        "url": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -56057,6 +56100,13 @@
         "id": "ashby:33954c84-fbfe-46a4-a421-a45165ff858a",
         "url": "https://jobs.ashbyhq.com/humanoid/33954c84-fbfe-46a4-a421-a45165ff858a",
         "location": "Canada, Vancouver, BC"
+      },
+      {
+        "title": "Machining and Prototyping Specialist",
+        "date": "2026-12-18",
+        "id": "ashby:b511efdc-5691-4523-9188-4bcfd7d94e61",
+        "url": "https://jobs.ashbyhq.com/humanoid/b511efdc-5691-4523-9188-4bcfd7d94e61",
+        "location": "Canada, Vancouver, BC"
       }
     ],
     "Niantic Spatial": [
@@ -57351,7 +57401,8 @@
         "date": "N/A",
         "id": "google:132055864319058630",
         "url": "https://www.google.com/about/careers/applications/jobs/results/132055864319058630",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-18"
       },
       {
         "title": "Finance Expert Lead, Gemini Data, DeepMind",
@@ -65780,6 +65831,14 @@
         "id": "ashby:7d5af4a9-520e-48a9-b7d7-75e6fc964fe9",
         "url": "https://jobs.ashbyhq.com/saronic/7d5af4a9-520e-48a9-b7d7-75e6fc964fe9",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Junior Interior Designer",
+        "date": "2026-12-18",
+        "id": "ashby:252a61a3-4ae4-418f-82a8-d951cefc2c19",
+        "url": "https://jobs.ashbyhq.com/saronic/252a61a3-4ae4-418f-82a8-d951cefc2c19",
+        "location": "Austin, TX",
+        "early": "This is a hands-on, creative role for an early-career designer with strong taste and a drive to see their work built."
       }
     ],
     "Built Robotics": [
@@ -85716,6 +85775,20 @@
         "id": "successfactors:1459885100",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%29-CA-91301/1459885100/",
         "location": "Agoura Hills, CA"
+      },
+      {
+        "title": "Hardware Verification Engineer (Teradyne, Deer Park, IL)",
+        "date": "2026-12-18",
+        "id": "successfactors:1459954500",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-%28Teradyne%2C-Deer-Park%2C-IL%29-IL/1459954500/",
+        "location": "Deer Park, IL"
+      },
+      {
+        "title": "Hardware Verification Engineer (Teradyne, Deer Park, IL)",
+        "date": "2026-12-18",
+        "id": "successfactors:1459961700",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-%28Teradyne%2C-Deer-Park%2C-IL%29-IL/1459961700/",
+        "location": "Deer Park, IL"
       }
     ],
     "KUKA": [
@@ -89427,6 +89500,13 @@
         "date": "2026-12-18",
         "id": "greenhouse:4556806009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4556806009",
+        "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Propulsion Engineer - Lunar Systems",
+        "date": "2026-12-18",
+        "id": "greenhouse:4556320009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4556320009",
         "location": "Pittsburgh, PA"
       }
     ],
@@ -106673,6 +106753,13 @@
         "id": "ashby:60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
         "url": "https://jobs.ashbyhq.com/openai/60b4b0f0-c5f1-48af-ad9b-716f2b5ce040",
         "location": "San Francisco +2"
+      },
+      {
+        "title": "Account Director, LATAM",
+        "date": "2026-12-18",
+        "id": "ashby:9745f423-9048-48c0-8c57-639611b04abc",
+        "url": "https://jobs.ashbyhq.com/openai/9745f423-9048-48c0-8c57-639611b04abc",
+        "location": "S\u00e3o Paulo"
       }
     ],
     "John Deere": [
@@ -120186,7 +120273,8 @@
         "date": "2026-12-11",
         "id": "greenhouse:5508581008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508581008",
-        "location": "Bangalore, India"
+        "location": "Bangalore, India",
+        "closed": "2026-12-18"
       },
       {
         "title": "Applied AI Architect,Cybersecurity",
@@ -120567,6 +120655,13 @@
         "id": "greenhouse:5510700008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008",
         "location": "San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Cybersecurity Sales Specialist - India",
+        "date": "2026-12-18",
+        "id": "greenhouse:5508615008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508615008",
+        "location": "Bangalore, India"
       }
     ],
     "xAI": [
@@ -125585,6 +125680,20 @@
         "id": "workday:JR101733",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Plainfield-IN/Automotive-Technician--Wrap----Paid-Training-_JR101733",
         "location": "Plainfield, IN"
+      },
+      {
+        "title": "Fleet Title and Registration Specialist, Transaction Operations",
+        "date": "2026-12-18",
+        "id": "workday:JR101792",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-CA/Fleet-Title-and-Registration-Specialist--Transaction-Operations_JR101792",
+        "location": "4 Locations"
+      },
+      {
+        "title": "Director, Fleet Sales and Customer Success",
+        "date": "2026-12-18",
+        "id": "workday:JR101791",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-CA/Director--Fleet-Sales-and-Customer-Success_JR101791",
+        "location": "4 Locations"
       }
     ],
     "Beyond Reach Labs": [
@@ -127706,7 +127815,8 @@
         "date": "2026-11-12",
         "id": "lever:98157560-7993-41b4-addc-d3a9f7cc515a",
         "url": "https://jobs.lever.co/ispace-inc/98157560-7993-41b4-addc-d3a9f7cc515a",
-        "location": "Luxembourg"
+        "location": "Luxembourg",
+        "closed": "2026-12-18"
       }
     ],
     "Pinterest": [
@@ -138618,7 +138728,8 @@
         "date": "2026-12-15",
         "id": "oraclehcm:42616",
         "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
-        "location": "United States"
+        "location": "United States",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Nokia Bell Labs Thermal Research Intern",
@@ -139016,6 +139127,13 @@
         "id": "ashby:51d219e3-94fa-469e-a47a-5b5e485b9f81",
         "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
         "location": "Hub - Toronto +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer, Intern, Summer 2027",
+        "date": "2026-12-18",
+        "id": "ashby:e981057f-bde5-46fb-b86e-8654e8379e56",
+        "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e981057f-bde5-46fb-b86e-8654e8379e56",
+        "location": "Hub - Berlin"
       }
     ],
     "ByteDance": [
@@ -150033,8 +150151,7 @@
         "date": "2026-12-07",
         "id": "workday:R-00198479",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Systems-Engineering-Intern_R-00198479",
-        "location": "Huntsville, AL",
-        "closed": "2026-12-07"
+        "location": "Huntsville, AL"
       },
       {
         "title": "\u2b50\ufe0f Finance and Business Operations Intern",
@@ -160774,6 +160891,13 @@
         "id": "successfactors:1459629500",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-6-Space-Electronics-Lead-Engineer-MA-02420/1459629500/",
         "location": "Lexington, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
+        "date": "2026-12-18",
+        "id": "successfactors:1459971900",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1459971900/",
+        "location": "Lexington, MA"
       }
     ],
     "General Intuition": [
@@ -165918,6 +166042,13 @@
         "id": "ashby:cb38c5e7-b3ec-449c-ab4b-b749cc735863",
         "url": "https://jobs.ashbyhq.com/Perplexity/cb38c5e7-b3ec-449c-ab4b-b749cc735863",
         "location": "New York City"
+      },
+      {
+        "title": "Member of Technical Staff (Detection & Response Engineer)",
+        "date": "2026-12-18",
+        "id": "ashby:0449ca60-747a-4791-8c9b-75cd372c5938",
+        "url": "https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938",
+        "location": "Remote (United States) +4"
       }
     ],
     "Ultra": [
@@ -170797,12 +170928,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "ispace": {
-      "since": "2026-12-18T11:04-05:00",
-      "keys": [
-        "lever:98157560-7993-41b4-addc-d3a9f7cc515a"
-      ]
     }
   },
   "checked": {
@@ -171261,22 +171386,6 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "Snap": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
     "Samsung": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -171284,10 +171393,6 @@
     "General Motors": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     },
     "ABB": {
       "since": "2026-12-18",
