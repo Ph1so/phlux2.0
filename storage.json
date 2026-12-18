@@ -615,7 +615,8 @@
         "date": "2026-11-21",
         "id": "workday:JR2029456-1",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Intern--DGX-Products---Summer-2027_JR2029456-1",
-        "location": "US, CA, Santa Clara"
+        "location": "US, CA, Santa Clara",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Accounting AI Solution Engineer Intern - Summer 2027",
@@ -1129,6 +1130,20 @@
         "id": "eightfold:790319819644",
         "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
         "location": "Los Gatos, CA +2"
+      },
+      {
+        "title": "\u2b50\ufe0f Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027",
+        "date": "2026-12-17",
+        "id": "eightfold:790320171999",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+        "location": "Los Gatos, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Video Algorithms & Media Systems Intern, Spring/Summer 2027",
+        "date": "2026-12-17",
+        "id": "eightfold:790320138886",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+        "location": "Los Gatos, CA"
       }
     ],
     "Uber": [
@@ -11747,7 +11762,8 @@
         "date": "2026-10-13",
         "id": "tesla:283128",
         "url": "https://www.tesla.com/careers/search/job/internship-robotics-physics-modeling-engineer-model-based-design-optimus-winter-spring-2027-283128",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Software Engineer, Data Platforms (Winter/Spring 2027)",
@@ -12396,7 +12412,8 @@
         "date": "2026-10-29",
         "id": "tesla:288232",
         "url": "https://www.tesla.com/careers/search/job/internship-actuator-mechanical-design-engineer-optimus-summer-2027-288232",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Internship, Optimus Mechanical Design Engineer, Electronic Devices (Winter/Spring 2027)",
@@ -13016,6 +13033,13 @@
         "date": "2026-12-17",
         "id": "tesla:293227",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-cell-data-engineering-summer-2027-293227",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027)",
+        "date": "2026-12-17",
+        "id": "tesla:292290",
+        "url": "https://www.tesla.com/careers/search/job/internship-robotics-cae-mechanical-design-engineer-optimus-summer-2027-292290",
         "location": "Palo Alto, CA"
       }
     ],
@@ -16730,7 +16754,8 @@
         "date": "N/A",
         "id": "greenhouse:6208310004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6208310004",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-17"
       },
       {
         "title": "Firmware Manager",
@@ -17606,7 +17631,8 @@
         "date": "2026-09-28",
         "id": "ashby:a29470cd-18d2-40b0-bf85-47a3a038e980",
         "url": "https://jobs.ashbyhq.com/cobot/a29470cd-18d2-40b0-bf85-47a3a038e980",
-        "location": "Santa Clara"
+        "location": "Santa Clara",
+        "closed": "2026-12-17"
       },
       {
         "title": "Mechanical Engineer, AI Data Collection",
@@ -28951,7 +28977,8 @@
         "date": "2026-11-13",
         "id": "lever:2e4e91c3-f127-4c5b-9291-b93b8a340a2f",
         "url": "https://jobs.lever.co/zoox/2e4e91c3-f127-4c5b-9291-b93b8a340a2f",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Industrial Design Intern [Summer 2027]",
@@ -41393,6 +41420,13 @@
         "id": "greenhouse:8988738002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Customs Compliance Manager",
+        "date": "2026-12-17",
+        "id": "greenhouse:8989764002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002",
+        "location": "New York, NY"
       }
     ],
     "Glydways": [
@@ -42656,7 +42690,8 @@
         "date": "N/A",
         "id": "ashby:2ec82400-1e2b-4e89-b475-55ccf398c86e",
         "url": "https://jobs.ashbyhq.com/shield/2ec82400-1e2b-4e89-b475-55ccf398c86e",
-        "location": "Melbourne, Australia"
+        "location": "Melbourne, Australia",
+        "closed": "2026-12-17"
       },
       {
         "title": "Power Electronics - Principal Electrical Engineer (R4822)",
@@ -44165,14 +44200,16 @@
         "date": "N/A",
         "id": "ashby:257d81db-5eca-4f01-9ee1-e019a4d6a9f4",
         "url": "https://jobs.ashbyhq.com/shield/257d81db-5eca-4f01-9ee1-e019a4d6a9f4",
-        "location": "Melbourne, Australia"
+        "location": "Melbourne, Australia",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Engineer, C++ Software (R5848)",
         "date": "N/A",
         "id": "ashby:100dfe48-c752-4af6-ac8d-ac7ed283b963",
         "url": "https://jobs.ashbyhq.com/shield/100dfe48-c752-4af6-ac8d-ac7ed283b963",
-        "location": "Melbourne, Australia"
+        "location": "Melbourne, Australia",
+        "closed": "2026-12-17"
       },
       {
         "title": "Lead Program Finance (R5875)",
@@ -46613,7 +46650,8 @@
         "date": "N/A",
         "id": "ashby:75a64ecf-ab0f-48a9-aa86-e3e9ba37d659",
         "url": "https://jobs.ashbyhq.com/shield/75a64ecf-ab0f-48a9-aa86-e3e9ba37d659",
-        "location": "Melbourne, Australia"
+        "location": "Melbourne, Australia",
+        "closed": "2026-12-17"
       },
       {
         "title": "Staff Site Reliability Engineer",
@@ -52169,7 +52207,8 @@
         "id": "ashby:6971d533-1536-448b-96b8-544ad5383f44",
         "url": "https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44",
         "location": "Sunnyvale",
-        "early": "BS/BA, MS, or PhD in Computer Engineering, Computer Science, or related degree graduating by December 2026 or Summer 2027"
+        "early": "BS/BA, MS, or PhD in Computer Engineering, Computer Science, or related degree graduating by December 2026 or Summer 2027",
+        "closed": "2026-12-17"
       },
       {
         "title": "Embedded Test Engineer - New Grad (2027)",
@@ -52194,7 +52233,8 @@
         "id": "ashby:4c3cd892-2ef0-40b6-877a-39540a224a5c",
         "url": "https://jobs.ashbyhq.com/applied/4c3cd892-2ef0-40b6-877a-39540a224a5c",
         "location": "Sunnyvale",
-        "early": "Strong fundamentals in circuit design, digital/analog electronics, and PCB layout graduating by December 2026 or Summer 2027"
+        "early": "Strong fundamentals in circuit design, digital/analog electronics, and PCB layout graduating by December 2026 or Summer 2027",
+        "closed": "2026-12-17"
       },
       {
         "title": "OTA/Cloud Validation Engineer - New Grad (2027)",
@@ -66989,7 +67029,8 @@
         "date": "2026-10-14",
         "id": "ashby:574f43c3-9788-4538-8324-b4e005370691",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/574f43c3-9788-4538-8324-b4e005370691",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Product Manager",
@@ -104573,7 +104614,8 @@
         "date": "2026-11-23",
         "id": "ashby:aa22d0b6-38e9-4853-aff6-bc891ccc9747",
         "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747",
-        "location": "Washington, DC +1"
+        "location": "Washington, DC +1",
+        "closed": "2026-12-17"
       },
       {
         "title": "Channel Lead, Hardware",
@@ -106141,6 +106183,27 @@
         "id": "ashby:bc226545-baad-4178-9896-8a5c2f4c30aa",
         "url": "https://jobs.ashbyhq.com/openai/bc226545-baad-4178-9896-8a5c2f4c30aa",
         "location": "San Francisco"
+      },
+      {
+        "title": "Principal Full Stack Software Engineer, ChatSRE",
+        "date": "2026-12-17",
+        "id": "ashby:ee38846e-d933-4711-a406-892c3872833e",
+        "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
+        "location": "Mountain View"
+      },
+      {
+        "title": "Principal Applied AI Engineer, ChatSRE",
+        "date": "2026-12-17",
+        "id": "ashby:e9a498f6-957c-4a46-921f-da7353baeef1",
+        "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+        "location": "Mountain View"
+      },
+      {
+        "title": "Principal Software Engineer, ChatSRE",
+        "date": "2026-12-17",
+        "id": "ashby:bf959f6d-6542-45ca-9aee-44d51832b37a",
+        "url": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
+        "location": "Mountain View"
       }
     ],
     "John Deere": [
@@ -119984,6 +120047,13 @@
         "id": "greenhouse:5513317008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "OT Security Engineer, Physical Security and Building Systems",
+        "date": "2026-12-17",
+        "id": "greenhouse:5513121008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+        "location": "Remote-Friendly (Travel Required), United States"
       }
     ],
     "xAI": [
@@ -128212,7 +128282,8 @@
         "date": "N/A",
         "id": "ibm:141091",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=141091",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern 2027",
@@ -130138,7 +130209,8 @@
         "date": "2026-12-02",
         "id": "ibm:138636",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=138636",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-17"
       },
       {
         "title": "Technical Support - Hardware and Software Products ELH Tucson - 2027",
@@ -130310,7 +130382,8 @@
         "date": "2026-12-09",
         "id": "ibm:133139",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139",
-        "location": "San Jose"
+        "location": "San Jose",
+        "closed": "2026-12-17"
       },
       {
         "title": "Confluent Entry Level Software Engineer 2027 - Bellevue",
@@ -130408,6 +130481,13 @@
         "id": "ibm:132701",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132701",
         "location": "Tucson"
+      },
+      {
+        "title": "Quantum Error Correction Theorist",
+        "date": "2026-12-17",
+        "id": "ibm:149512",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149512",
+        "location": "Cambridge"
       }
     ],
     "Bank of America": [
@@ -132335,8 +132415,7 @@
         "date": "N/A",
         "id": "ashby:e906188a-e089-4b86-85b9-aad0d4413c68",
         "url": "https://jobs.ashbyhq.com/cohere/e906188a-e089-4b86-85b9-aad0d4413c68",
-        "location": "Toronto +1",
-        "closed": "2026-11-12"
+        "location": "Toronto +1"
       },
       {
         "title": "Senior Director, Solutions Architecture, APAC",
@@ -160461,6 +160540,13 @@
         "url": "https://jobs.ashbyhq.com/odysseyml/73afb5fc-3cbc-4682-a9b2-76c9a95a15af",
         "location": "Palo Alto",
         "closed": "2026-12-11"
+      },
+      {
+        "title": "Member of Technical Staff, TLM: Forward Deployed Machine Learning",
+        "date": "2026-12-17",
+        "id": "ashby:8711e404-da01-483e-91c5-a97b19d69693",
+        "url": "https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693",
+        "location": "Palo Alto +2"
       }
     ],
     "Zeromatter": [
@@ -170458,7 +170544,7 @@
     },
     "Scheider Electric": {
       "since": "2026-12-17",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.se.com/api/jobs?keywords=internship&sortBy=relevance&country=United+States&tags1=Intern&page=1&limit=100"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=30)"
     },
     "AMD": {
       "since": "2026-12-17",
@@ -170488,10 +170574,6 @@
       "since": "2026-12-17",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.docusign.com', port=443): Max retries exceeded with url: /api/jobs?tags1=Intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host="
     },
-    "Samsung": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -170500,65 +170582,45 @@
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Tesla": {
+    "Forterra": {
       "since": "2026-12-17",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/forterra/jobs?page=0&pageSize=100"
     },
-    "Nvidia": {
+    "Mytra": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/mytra/jobs?page=0&pageSize=100"
     },
-    "Unity": {
+    "Overland AI": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/overland-ai/jobs?page=0&pageSize=100"
     },
-    "Boston Dynamics": {
+    "Walden Robotics": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/walden-robotics/jobs?page=0&pageSize=100"
     },
-    "Hugging Face": {
+    "Dusty Robotics": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/dusty-robotics-inc/jobs?page=0&pageSize=100"
     },
-    "Leidos": {
+    "Bonsai Robotics": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/bonsairoboticsmain/jobs?page=0&pageSize=100"
     },
-    "Razer": {
+    "Lyte": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/lyte/jobs?page=0&pageSize=100"
     },
-    "Target": {
+    "Luminary Cloud": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/luminarycloud/jobs?page=0&pageSize=100"
     },
-    "T-Mobile": {
+    "Formant": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/formant-careers/jobs?page=0&pageSize=100"
     },
-    "Medtronic": {
+    "Sight Machine": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Pony.ai": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Realtime Robotics": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
-    },
-    "Origin": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
-    },
-    "Terabase Energy": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     }
   },
   "closures_untracked": {
