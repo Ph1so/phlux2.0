@@ -1256,7 +1256,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -18025,7 +18026,8 @@
         "date": "2026-12-11",
         "id": "teamio:2001582832",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001582832",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-12-18"
       },
       {
         "title": "Strategic HR & Organization Partner",
@@ -66599,7 +66601,8 @@
         "date": "2026-11-19",
         "id": "lever:9cf13987-8abc-4678-a0f0-c524dcf08c3e",
         "url": "https://jobs.lever.co/anybotics/9cf13987-8abc-4678-a0f0-c524dcf08c3e",
-        "location": "Zurich, Switzerland"
+        "location": "Zurich, Switzerland",
+        "closed": "2026-12-18"
       },
       {
         "title": "IT Security & Systems Specialist",
@@ -86109,6 +86112,13 @@
         "id": "successfactors:1329784455",
         "url": "https://jobs.kuka.com/job/Denver-Senior-Region-Sales-Director%2C-Northeast-Region-TransLogic%2C-Construction-Sales-NY-12421/1329784455/",
         "location": "Denver"
+      },
+      {
+        "title": "Operational Procurement Administrator",
+        "date": "2026-12-18",
+        "id": "successfactors:1381556755",
+        "url": "https://jobs.kuka.com/job/Redditch-Operational-Procurement-Administrator/1381556755/",
+        "location": "Redditch, United Kingdom"
       }
     ],
     "Intuitive Machines": [
@@ -106440,6 +106450,13 @@
         "date": "2026-12-18",
         "id": "ashby:54d62cf0-405f-4436-9400-dccf783a8673",
         "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673",
+        "location": "Singapore"
+      },
+      {
+        "title": "Executive Recruiter, APAC & Japan",
+        "date": "2026-12-18",
+        "id": "ashby:cd843946-276d-47ef-a188-f33266c64955",
+        "url": "https://jobs.ashbyhq.com/openai/cd843946-276d-47ef-a188-f33266c64955",
         "location": "Singapore"
       }
     ],
@@ -152861,14 +152878,16 @@
         "date": "N/A",
         "id": "workday:REQ380917",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380917",
-        "location": "Bellevue, Washington"
+        "location": "Bellevue, Washington",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380768",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380768",
-        "location": "Bellevue, Washington"
+        "location": "Bellevue, Washington",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Data Engineering Internship",
@@ -152883,28 +152902,32 @@
         "date": "N/A",
         "id": "workday:REQ380757",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380757",
-        "location": "Bellevue, Washington"
+        "location": "Bellevue, Washington",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380739",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380739",
-        "location": "Overland Park, Kansas"
+        "location": "Overland Park, Kansas",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380734",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380734",
-        "location": "Overland Park, Kansas"
+        "location": "Overland Park, Kansas",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Software Engineering Internship",
         "date": "N/A",
         "id": "workday:REQ380650",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650",
-        "location": "Atlanta, Georgia"
+        "location": "Atlanta, Georgia",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Digital Marketing Internship",
@@ -153031,7 +153054,8 @@
         "date": "2026-11-23",
         "id": "workday:REQ380923",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923",
-        "location": "Atlanta, Georgia"
+        "location": "Atlanta, Georgia",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Database Platform Engineering Site Reliability Engineering | SRE| Internship",
@@ -153149,28 +153173,32 @@
         "date": "2026-12-11",
         "id": "workday:REQ383621",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621",
-        "location": "Atlanta, Georgia"
+        "location": "Atlanta, Georgia",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 FinTech Platforms Software Engineer Internship",
         "date": "2026-12-11",
         "id": "workday:REQ383594",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
-        "location": "Frisco, Texas"
+        "location": "Frisco, Texas",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Project Manager, Development Internship",
         "date": "2026-12-11",
         "id": "workday:REQ385506",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Norton-Massachusetts/Summer-2027-Project-Manager--Development-Internship_REQ385506",
-        "location": "Norton, Massachusetts"
+        "location": "Norton, Massachusetts",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Network Build Standards & Vendor Management Internship",
         "date": "2026-12-11",
         "id": "workday:REQ385246",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Network-Build-Standards---Vendor-Management-Internship_REQ385246",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 AI Engineering Intern",
@@ -161389,6 +161417,14 @@
         "id": "ashby:1d21dcec-2d9c-4f12-9edf-56c76e3d4573",
         "url": "https://jobs.ashbyhq.com/microagi/1d21dcec-2d9c-4f12-9edf-56c76e3d4573",
         "location": "Munich"
+      },
+      {
+        "title": "Founders Associate (Shift)",
+        "date": "2026-12-18",
+        "id": "ashby:8b1b180c-8803-4b73-8bea-1a8f696b7e0d",
+        "url": "https://jobs.ashbyhq.com/microagi/8b1b180c-8803-4b73-8bea-1a8f696b7e0d",
+        "location": "Munich",
+        "early": "New graduates are very welcome."
       }
     ],
     "SE3": [
@@ -170494,22 +170530,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "T-Mobile": {
-      "since": "2026-12-18T06:14-05:00",
-      "keys": [
-        "workday:REQ380650",
-        "workday:REQ380734",
-        "workday:REQ380739",
-        "workday:REQ380757",
-        "workday:REQ380768",
-        "workday:REQ380917",
-        "workday:REQ380923",
-        "workday:REQ383594",
-        "workday:REQ383621",
-        "workday:REQ385246",
-        "workday:REQ385506"
-      ]
     }
   },
   "checked": {
@@ -170967,6 +170987,94 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
+    },
+    "Nvidia": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Target": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
