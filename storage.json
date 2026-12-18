@@ -1742,8 +1742,7 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079445",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079445",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-17"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Memory Pathfinding",
@@ -1909,6 +1908,13 @@
         "date": "2026-12-16",
         "id": "eightfold:1970393557114594",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+        "location": "United States, Washington, Redmond"
+      },
+      {
+        "title": "\u2b50\ufe0f Program Manager, Intern Skilling & Mentorship",
+        "date": "2026-12-17",
+        "id": "eightfold:1970393557114733",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
         "location": "United States, Washington, Redmond"
       }
     ],
@@ -53269,6 +53275,13 @@
         "url": "https://jobs.ashbyhq.com/applied/d07fc782-4685-45c7-bed0-68f06a490cc1",
         "location": "Sunnyvale",
         "early": "Internship, academic, or early-career experience in HR, project coordination, operations, or a related field."
+      },
+      {
+        "title": "Engineering Manager - Dana Platform",
+        "date": "2026-12-17",
+        "id": "ashby:4bb80e2f-8d64-4b88-bdb4-afe715e2ab90",
+        "url": "https://jobs.ashbyhq.com/applied/4bb80e2f-8d64-4b88-bdb4-afe715e2ab90",
+        "location": "Sunnyvale"
       }
     ],
     "FieldAI": [
@@ -85490,6 +85503,13 @@
         "id": "successfactors:1459757800",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Analog-and-Mixed-Signal-ASIC-Design-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1459757800/",
         "location": "Agoura Hills, CA"
+      },
+      {
+        "title": "Senior Software Engineer (Tualatin, OR)",
+        "date": "2026-12-17",
+        "id": "successfactors:1459806800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Senior-Software-Engineer-%28Tualatin%2C-OR%29-OR/1459806800/",
+        "location": "Tualatin, OR"
       }
     ],
     "KUKA": [
@@ -93146,6 +93166,13 @@
         "id": "lever:1219ec29-c2a2-497b-a6b1-1cb66eae95be",
         "url": "https://jobs.lever.co/woven-by-toyota/1219ec29-c2a2-497b-a6b1-1cb66eae95be",
         "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics Electrical System Design Engineer, Robot PF Hardware (Internship)",
+        "date": "2026-12-17",
+        "id": "lever:0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
+        "url": "https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
+        "location": "Tokyo"
       }
     ],
     "Generalist AI": [
@@ -102822,8 +102849,7 @@
         "date": "2026-10-30",
         "id": "ashby:36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
         "url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
-        "location": "Washington, DC +1",
-        "closed": "2026-11-12"
+        "location": "Washington, DC +1"
       },
       {
         "title": "Manufacturing Quality Engineer, Data Center Equipment",
@@ -105251,7 +105277,8 @@
         "date": "2026-12-03",
         "id": "ashby:77cb72c4-04ad-448e-bc1f-836c314f13e8",
         "url": "https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8",
-        "location": "San Francisco +3"
+        "location": "San Francisco +3",
+        "closed": "2026-12-17"
       },
       {
         "title": "Creative Strategy and Operations Manager",
@@ -106240,6 +106267,27 @@
         "id": "ashby:bf959f6d-6542-45ca-9aee-44d51832b37a",
         "url": "https://jobs.ashbyhq.com/openai/bf959f6d-6542-45ca-9aee-44d51832b37a",
         "location": "Mountain View"
+      },
+      {
+        "title": "Sales Manager, Enterprise l Korea",
+        "date": "2026-12-17",
+        "id": "ashby:cf9a13db-d145-4177-8f9b-2078b1554b5b",
+        "url": "https://jobs.ashbyhq.com/openai/cf9a13db-d145-4177-8f9b-2078b1554b5b",
+        "location": "Seoul, South Korea"
+      },
+      {
+        "title": "Sales Manager, Digital Natives l Korea",
+        "date": "2026-12-17",
+        "id": "ashby:247afa9c-48ee-4b89-a2ba-6005c92f5e3e",
+        "url": "https://jobs.ashbyhq.com/openai/247afa9c-48ee-4b89-a2ba-6005c92f5e3e",
+        "location": "Seoul, South Korea"
+      },
+      {
+        "title": "Workday Integrations Engineer",
+        "date": "2026-12-17",
+        "id": "ashby:e7562d50-063b-498e-a834-a8ff067e3b3e",
+        "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -119276,7 +119324,8 @@
         "date": "2026-12-07",
         "id": "greenhouse:5041174008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5041174008",
-        "location": "Remote-Friendly, United States"
+        "location": "Remote-Friendly, United States",
+        "closed": "2026-12-17"
       },
       {
         "title": "Supplier Industrialization Engineer",
@@ -120090,6 +120139,13 @@
         "id": "greenhouse:5513121008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
         "location": "Remote-Friendly (Travel Required), United States"
+      },
+      {
+        "title": "Incentive Operations Manager",
+        "date": "2026-12-17",
+        "id": "greenhouse:5491596008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -123482,7 +123538,8 @@
         "date": "2026-10-27",
         "id": "ashby:8db05c24-7751-4923-a6d7-05bbfcebf069",
         "url": "https://jobs.ashbyhq.com/thinkingmachines/8db05c24-7751-4923-a6d7-05bbfcebf069",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-17"
       },
       {
         "title": "GTM Recruiter",
@@ -125753,6 +125810,13 @@
         "date": "2026-12-07",
         "id": "lever:d244762d-26c7-46c8-a065-a73ae69939d0",
         "url": "https://jobs.lever.co/pyka/d244762d-26c7-46c8-a065-a73ae69939d0",
+        "location": "Alameda HQ"
+      },
+      {
+        "title": "Logistics Coordinator / Material Handler (Multiple Levels)",
+        "date": "2026-12-17",
+        "id": "lever:812001c5-2b31-451f-8a9f-2d579b2763a0",
+        "url": "https://jobs.lever.co/pyka/812001c5-2b31-451f-8a9f-2d579b2763a0",
         "location": "Alameda HQ"
       }
     ],
@@ -132247,8 +132311,7 @@
         "date": "N/A",
         "id": "ashby:52a2b83b-7537-4e88-af7b-e4e9630a96e0",
         "url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
-        "location": "Ottawa +1",
-        "closed": "2026-12-01"
+        "location": "Ottawa +1"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Intern/Co-op (Winter 2027)",
@@ -170659,6 +170722,38 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
+    },
+    "Snap": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-17",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
