@@ -1742,7 +1742,8 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079445",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079445",
-        "location": "United States, California, Mountain View"
+        "location": "United States, California, Mountain View",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Memory Pathfinding",
@@ -8225,6 +8226,13 @@
         "url": "https://careers.roblox.com/jobs/8435829?gh_jid=8435829",
         "location": "Vancouver, British Columbia, Canada",
         "early": "As an Early Career Software Engineer on our Canadian Rendering & Graphics team, you will launch your career alongside top engineers from the video game and real-time technology industries."
+      },
+      {
+        "title": "\u2b50\ufe0f [2027] Analytics Data Product Intern",
+        "date": "2026-12-17",
+        "id": "greenhouse:8347779",
+        "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+        "location": "San Mateo, CA, United States"
       }
     ],
     "SpaceX": [
@@ -29449,6 +29457,13 @@
         "id": "lever:e7752a49-0a9f-42e0-a657-78e1c8c455f0",
         "url": "https://jobs.lever.co/zoox/e7752a49-0a9f-42e0-a657-78e1c8c455f0",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Director, Supplier Quality and Industrialization",
+        "date": "2026-12-17",
+        "id": "lever:1a8361c4-350b-404e-9205-c1400ed3f2d9",
+        "url": "https://jobs.lever.co/zoox/1a8361c4-350b-404e-9205-c1400ed3f2d9",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -43663,7 +43678,8 @@
         "date": "N/A",
         "id": "ashby:ec28dc9a-0977-4bbc-a13d-f834b3b182aa",
         "url": "https://jobs.ashbyhq.com/shield/ec28dc9a-0977-4bbc-a13d-f834b3b182aa",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-17"
       },
       {
         "title": "Staff Engineer - Test Integration, Modelling and Simulation",
@@ -48000,6 +48016,13 @@
         "id": "ashby:654defd4-3fca-479e-9f42-233199f9b0ed",
         "url": "https://jobs.ashbyhq.com/shield/654defd4-3fca-479e-9f42-233199f9b0ed",
         "location": "Arlington, VA, US +1"
+      },
+      {
+        "title": "Manager, Configuration Management (6665)",
+        "date": "2026-12-17",
+        "id": "ashby:e287edc3-eced-461c-ae59-20b8c00c824f",
+        "url": "https://jobs.ashbyhq.com/shield/e287edc3-eced-461c-ae59-20b8c00c824f",
+        "location": "Remote"
       }
     ],
     "Swarm Aero": [
@@ -65630,6 +65653,13 @@
         "id": "ashby:a748a3b0-2a04-41da-b030-7a5bffcde00c",
         "url": "https://jobs.ashbyhq.com/saronic/a748a3b0-2a04-41da-b030-7a5bffcde00c",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Integration Scheduler & Coordinator",
+        "date": "2026-12-17",
+        "id": "ashby:7d5af4a9-520e-48a9-b7d7-75e6fc964fe9",
+        "url": "https://jobs.ashbyhq.com/saronic/7d5af4a9-520e-48a9-b7d7-75e6fc964fe9",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -76082,8 +76112,7 @@
         "date": "2026-10-15",
         "id": "workday:JR00044376",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Process-Engineer_JR00044376",
-        "location": "New Berlin, Wisconsin, United States of America",
-        "closed": "2026-12-07"
+        "location": "New Berlin, Wisconsin, United States of America"
       },
       {
         "title": "Production Supervisor - Weekend Shift",
@@ -78294,7 +78323,8 @@
         "date": "N/A",
         "id": "workday:JR00050266",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Kansas-United-States-of-America/Sales-Specialist_JR00050266",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-17"
       },
       {
         "title": "2027 Discovery Health, Safety and Environment (HSE) Rotational Program",
@@ -80256,8 +80286,7 @@
         "date": "2026-11-16",
         "id": "workday:JR00043953",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-GA-Flowery-Branch/Armature-Mfg-Frame-Mfg--2nd-Shift_JR00043953",
-        "location": "USA, GA, Flowery Branch",
-        "closed": "2026-12-11"
+        "location": "USA, GA, Flowery Branch"
       },
       {
         "title": "Assembly-Line Load",
@@ -80371,8 +80400,7 @@
         "date": "2026-11-17",
         "id": "workday:JR00053731",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Operations-Controller_JR00053731",
-        "location": "New Berlin, Wisconsin, United States of America",
-        "closed": "2026-12-15"
+        "location": "New Berlin, Wisconsin, United States of America"
       },
       {
         "title": "Renewables Field Service Manager",
@@ -80914,7 +80942,8 @@
         "date": "2026-11-24",
         "id": "workday:JR00054516",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/New-Berlin-Wisconsin-United-States-of-America/Senior-Talent-Partner--Motion_JR00054516",
-        "location": "New Berlin, Wisconsin, United States of America"
+        "location": "New Berlin, Wisconsin, United States of America",
+        "closed": "2026-12-17"
       },
       {
         "title": "Senior Technical Consultant",
@@ -82367,6 +82396,13 @@
         "id": "workday:JR00056517",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MI-Auburn-Hills/Executive-Assistant_JR00056517",
         "location": "USA, MI, Auburn Hills"
+      },
+      {
+        "title": "Field Service Manager",
+        "date": "2026-12-17",
+        "id": "workday:JR00056867",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Field-Service-Manager_JR00056867",
+        "location": "2 Locations"
       }
     ],
     "Teradyne": [
@@ -137781,7 +137817,8 @@
         "date": "N/A",
         "id": "talentbrew:24476",
         "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-mba-marketing-intern-out-market-investment-diagnostic-nttf/27595/101999313376",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027: MBA Product Strategy & Business Operations Intern, SMB and Business Platform",
@@ -155455,7 +155492,8 @@
         "date": "N/A",
         "id": "pinpoint:588935",
         "url": "https://impulsespace.pinpointhq.com/en/postings/07cea035-142a-4406-90a4-67212111f699",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Precision Inspector (2nd Shift)",
@@ -160546,7 +160584,15 @@
         "date": "2026-12-17",
         "id": "ashby:8711e404-da01-483e-91c5-a97b19d69693",
         "url": "https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693",
-        "location": "Palo Alto +2"
+        "location": "Palo Alto +2",
+        "closed": "2026-12-17"
+      },
+      {
+        "title": "People Generalist, UK & EU",
+        "date": "2026-12-17",
+        "id": "ashby:39a916b7-8794-4a5d-9e77-76e762202761",
+        "url": "https://jobs.ashbyhq.com/odysseyml/39a916b7-8794-4a5d-9e77-76e762202761",
+        "location": "London"
       }
     ],
     "Zeromatter": [
@@ -170573,14 +170619,6 @@
     "Docusign": {
       "since": "2026-12-17",
       "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.docusign.com', port=443): Max retries exceeded with url: /api/jobs?tags1=Intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host="
-    },
-    "General Motors": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
     "Forterra": {
       "since": "2026-12-17",
