@@ -49296,7 +49296,8 @@
         "date": "2026-10-26",
         "id": "ashby:6fd80c71-b139-41b9-8ecd-1c5d939fdc6e",
         "url": "https://jobs.ashbyhq.com/wayve/6fd80c71-b139-41b9-8ecd-1c5d939fdc6e",
-        "location": "Sunnyvale, California USA"
+        "location": "Sunnyvale, California USA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Purchasing Manager",
@@ -93173,6 +93174,27 @@
         "id": "lever:0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
         "url": "https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
         "location": "Tokyo"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics Mechanical Engineer, Robot PF Hardware (Internship)",
+        "date": "2026-12-17",
+        "id": "lever:ab01e5d9-3959-4948-b942-3a42e53747c0",
+        "url": "https://jobs.lever.co/woven-by-toyota/ab01e5d9-3959-4948-b942-3a42e53747c0",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u30ed\u30dc\u30c3\u30c8\u6a5f\u69cb\u8a2d\u8a08\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbRobot PF Hardware (\u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-17",
+        "id": "lever:26e27448-44ad-42c5-bce6-5daf7e580c49",
+        "url": "https://jobs.lever.co/woven-by-toyota/26e27448-44ad-42c5-bce6-5daf7e580c49",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u30ed\u30dc\u30c6\u30a3\u30af\u30b9\u96fb\u6c17\u30b7\u30b9\u30c6\u30e0\u8a2d\u8a08\u30a8\u30f3\u30b8\u30cb\u30a2 \u30fbRobot PF Hardware (\u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-17",
+        "id": "lever:21890477-6351-43e4-869d-e51e9aac7565",
+        "url": "https://jobs.lever.co/woven-by-toyota/21890477-6351-43e4-869d-e51e9aac7565",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
       }
     ],
     "Generalist AI": [
@@ -126818,7 +126840,8 @@
         "date": "2026-11-02",
         "id": "workday:R49830-1",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Systems--Summer-2027-_R49830-1",
-        "location": "Dodge Center, Minnesota, United States"
+        "location": "Dodge Center, Minnesota, United States",
+        "closed": "2026-12-17"
       },
       {
         "title": "\u2b50\ufe0f Pricing Analyst Intern (Summer 2027)",
@@ -157508,7 +157531,8 @@
         "date": "2026-11-11",
         "id": "ashby:d8e838ab-75fd-44e3-8f89-3ad690a1a6c0",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/d8e838ab-75fd-44e3-8f89-3ad690a1a6c0",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Head of Marketing",
@@ -157530,7 +157554,8 @@
         "date": "2026-11-11",
         "id": "ashby:adb34953-89b8-4030-9134-e54f2351696c",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/adb34953-89b8-4030-9134-e54f2351696c",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Head of Technical Operations (Manufacturing, Supply Chain, Field)",
@@ -157604,7 +157629,8 @@
         "date": "2026-11-11",
         "id": "ashby:11badc6b-23b6-4d2f-9c49-35ce72c2ec58",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/11badc6b-23b6-4d2f-9c49-35ce72c2ec58",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Production Engineer - Manufacturing Process and ECO Implementation",
@@ -157905,7 +157931,8 @@
         "date": "2026-11-11",
         "id": "ashby:8663ccd7-5c27-406d-84e6-dfb85160d1b5",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/8663ccd7-5c27-406d-84e6-dfb85160d1b5",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-17"
       },
       {
         "title": "Technical Customer Engineer",
@@ -163575,7 +163602,8 @@
         "date": "2026-12-01",
         "id": "ashby:144dfc68-0ebb-417c-ba22-5735d8a07e6a",
         "url": "https://jobs.ashbyhq.com/mecka.ai/144dfc68-0ebb-417c-ba22-5735d8a07e6a",
-        "location": "New York"
+        "location": "New York",
+        "closed": "2026-12-17"
       },
       {
         "title": "Technical Product Manager (TPM), Delivery Ops",
@@ -170723,10 +170751,6 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "Snap": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Samsung": {
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -170735,25 +170759,13 @@
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "ABB": {
       "since": "2026-12-17",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Caterpillar": {
+    "Unity": {
       "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-17",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     }
   },
   "closures_untracked": {
