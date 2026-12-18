@@ -881,6 +881,13 @@
         "id": "workday:JR2031587",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587",
         "location": "3 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Program Management Intern, Nemotron - Summer 2027",
+        "date": "2026-12-18",
+        "id": "workday:JR2031578",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -3684,7 +3691,8 @@
         "date": "2026-10-09",
         "id": "meta:1600772061108369",
         "url": "https://www.metacareers.com/profile/job_details/1600772061108369/",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern",
@@ -3728,7 +3736,8 @@
         "date": "2026-10-12",
         "id": "meta:1950497786328676",
         "url": "https://www.metacareers.com/profile/job_details/1950497786328676/",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern, Systems and Infrastructure (PhD)",
@@ -3805,7 +3814,8 @@
         "date": "2026-10-13",
         "id": "meta:4536253699919879",
         "url": "https://www.metacareers.com/profile/job_details/4536253699919879/",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Thermal Engineering Intern",
@@ -4409,7 +4419,8 @@
         "date": "2026-10-24",
         "id": "meta:1464655882214150",
         "url": "https://www.metacareers.com/profile/job_details/1464655882214150/",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern - Content Seal - FAIR",
@@ -5155,7 +5166,8 @@
         "date": "2026-12-03",
         "id": "meta:2145755106044175",
         "url": "https://www.metacareers.com/profile/job_details/2145755106044175/",
-        "location": "Redmond, WA"
+        "location": "Redmond, WA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Robotics Sim-to-Real Learning (PhD)",
@@ -5305,6 +5317,13 @@
         "id": "meta:1559676779328422",
         "url": "https://www.metacareers.com/profile/job_details/1559676779328422/",
         "location": "Burlingame, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+        "date": "2026-12-18",
+        "id": "meta:1584010830440215",
+        "url": "https://www.metacareers.com/profile/job_details/1584010830440215/",
+        "location": "Zurich, Switzerland"
       }
     ],
     "Apple": [
@@ -13339,6 +13358,13 @@
         "id": "ashby:4fdea71f-4824-4598-b0d8-0bc2d3eae3ae",
         "url": "https://jobs.ashbyhq.com/gecko-robotics/4fdea71f-4824-4598-b0d8-0bc2d3eae3ae",
         "location": "New York City"
+      },
+      {
+        "title": "Field Services Manager | Manufacturing",
+        "date": "2026-12-18",
+        "id": "ashby:59bd6de8-bb3a-4e39-a8b0-5314da16b701",
+        "url": "https://jobs.ashbyhq.com/gecko-robotics/59bd6de8-bb3a-4e39-a8b0-5314da16b701",
+        "location": "Pittsburgh"
       }
     ],
     "Intuitive Surgical": [
@@ -25060,8 +25086,7 @@
         "date": "2026-11-13",
         "id": "ashby:1997597a-5dc8-4a19-b630-423ac5ec643c",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/1997597a-5dc8-4a19-b630-423ac5ec643c",
-        "location": "Phoenix, AZ",
-        "closed": "2026-11-23"
+        "location": "Phoenix, AZ"
       },
       {
         "title": "\u2b50\ufe0f Embedded Software Engineer Intern \u2014 Lidar",
@@ -56518,7 +56543,8 @@
         "date": "N/A",
         "id": "google:123744396079178438",
         "url": "https://www.google.com/about/careers/applications/jobs/results/77707715106742982",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-18"
       },
       {
         "title": "Technical Program Manager, Sustainability, DeepMind",
@@ -58530,6 +58556,13 @@
         "id": "google:74755045349827270",
         "url": "https://www.google.com/about/careers/applications/jobs/results/74755045349827270",
         "location": "Mountain View, CA +1"
+      },
+      {
+        "title": "Research Scientist, Frontier Speech and Multimodal Conversational AI, Multilingual and Multicultural, DeepMind",
+        "date": "2026-12-18",
+        "id": "google:77707715106742982",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/77707715106742982",
+        "location": "Tokyo, Japan"
       }
     ],
     "Wing": [
@@ -76759,8 +76792,7 @@
         "date": "2026-10-20",
         "id": "workday:JR00041157",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pinetops-North-Carolina-United-States-of-America/Project-Manager---Operations_JR00041157",
-        "location": "Pinetops, North Carolina, United States of America",
-        "closed": "2026-12-18"
+        "location": "Pinetops, North Carolina, United States of America"
       },
       {
         "title": "Test Supervisor",
@@ -76934,8 +76966,7 @@
         "date": "2026-10-21",
         "id": "workday:JR00047575",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NJ-Hackettstown/Molding-Production-Manager_JR00047575",
-        "location": "USA, NJ, Hackettstown",
-        "closed": "2026-12-17"
+        "location": "USA, NJ, Hackettstown"
       },
       {
         "title": "Strut Plater Loader C-2-3",
@@ -77330,8 +77361,7 @@
         "date": "N/A",
         "id": "workday:JR00037598",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Warehouse-Shipping-Coordinator_JR00037598",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-08"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Health, Safety & Environment Specialist",
@@ -79868,8 +79898,7 @@
         "date": "N/A",
         "id": "workday:JR00040115",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Test-Engineer---Electrical_JR00040115",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-12-18"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Vice-President, Sales & Channel Strategy, Motion Drive Products",
@@ -80039,8 +80068,7 @@
         "date": "2026-11-12",
         "id": "workday:JR00052425",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MI-Auburn-Hills/Local-Business-Line-Manager-Service-Robotics_JR00052425",
-        "location": "USA, MI, Auburn Hills",
-        "closed": "2026-11-26"
+        "location": "USA, MI, Auburn Hills"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineering Co-op- Summer 2027",
@@ -80176,7 +80204,8 @@
         "date": "2026-11-13",
         "id": "workday:JR00053480",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-AR-Jonesboro/XMLNAME-2nd-Shift-CNC-Operator_JR00053480",
-        "location": "USA, AR, Jonesboro"
+        "location": "USA, AR, Jonesboro",
+        "closed": "2026-12-18"
       },
       {
         "title": "1st Shift Ocal Fittings Set Up/Operator",
@@ -80300,8 +80329,7 @@
         "date": "2026-11-16",
         "id": "workday:JR00051192",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Maintenance-PLC-Programmer_JR00051192",
-        "location": "USA, MS, Senatobia",
-        "closed": "2026-12-14"
+        "location": "USA, MS, Senatobia"
       },
       {
         "title": "1st Shift Elbows Team Lead",
@@ -80590,8 +80618,7 @@
         "date": "2026-11-18",
         "id": "workday:JR00047818",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Arizona-USA/Hoisting-Service-Engineer_JR00047818",
-        "location": "2 Locations",
-        "closed": "2026-12-17"
+        "location": "2 Locations"
       },
       {
         "title": "Process Quality Engineer",
@@ -80643,8 +80670,7 @@
         "date": "2026-11-18",
         "id": "workday:JR00052631",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-UT-Salt-Lake-City/Mechanical-Service-Engineer---GMD-Hoisting_JR00052631",
-        "location": "2 Locations",
-        "closed": "2026-12-17"
+        "location": "2 Locations"
       },
       {
         "title": "Connecting Tester-Connecting Team (2nd Shift)",
@@ -80797,7 +80823,8 @@
         "date": "2026-11-20",
         "id": "workday:JR00054333",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator---Molding_JR00054333",
-        "location": "Ormond Beach, Florida, United States of America"
+        "location": "Ormond Beach, Florida, United States of America",
+        "closed": "2026-12-18"
       },
       {
         "title": "Corporate Account Manager, PowerGen",
@@ -82534,6 +82561,20 @@
         "id": "workday:JR00056867",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Field-Service-Manager_JR00056867",
         "location": "2 Locations"
+      },
+      {
+        "title": "Machine Operator - CNC 3",
+        "date": "2026-12-18",
+        "id": "workday:JR00057132",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator---CNC-3_JR00057132",
+        "location": "Ormond Beach, Florida, United States of America"
+      },
+      {
+        "title": "Channel Account Manager - Central Florida",
+        "date": "2026-12-18",
+        "id": "workday:JR00047526",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Florida-United-States-of-America/Channel-Account-Manager---Central-Florida_JR00047526",
+        "location": "Remote, Florida, United States of America"
       }
     ],
     "Teradyne": [
@@ -86737,14 +86778,16 @@
         "date": "N/A",
         "id": "adp:567818",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=567818&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-18"
       },
       {
         "title": "Propulsion Engineer \u2013 Lunar Lander Programs (Nova-C & Nova-D)",
         "date": "N/A",
         "id": "adp:567692",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=567692&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-18"
       },
       {
         "title": "Propulsion Systems Lead \u2013 IM-5 (Nova-D)",
@@ -89892,6 +89935,14 @@
         "id": "teamtailor:8881762",
         "url": "https://starship.teamtailor.com/jobs/8881762-operations-manager",
         "location": "Milton Keynes, United Kingdom"
+      },
+      {
+        "title": "Talent Acquisition & People Development Partner",
+        "date": "2026-12-18",
+        "id": "teamtailor:8913378",
+        "url": "https://starship.teamtailor.com/jobs/8913378-talent-acquisition-people-development-partner",
+        "location": "Tallinn, Estonia",
+        "early": "Your main responsibilities are: Own end-to-end recruitment across international markets (primarily Finland, the UK, Germany, and Estonia) for technical and non-technical roles, from entry-level to senior, representing\u2026"
       }
     ],
     "Gatik": [
@@ -106539,6 +106590,20 @@
         "id": "ashby:5bc13791-4083-4ad9-98a3-db868876ddec",
         "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
         "location": "San Francisco"
+      },
+      {
+        "title": "Strategic Sourcing Manager \u2013 ASICs",
+        "date": "2026-12-18",
+        "id": "ashby:2b03dcd0-e75e-4212-ab2e-f00e024049af",
+        "url": "https://jobs.ashbyhq.com/openai/2b03dcd0-e75e-4212-ab2e-f00e024049af",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Strategic Sourcing Manager \u2013 EDA, Third-Party IP, and Emulation",
+        "date": "2026-12-18",
+        "id": "ashby:97295baa-ca7e-4650-bffb-cf18bd74b9a8",
+        "url": "https://jobs.ashbyhq.com/openai/97295baa-ca7e-4650-bffb-cf18bd74b9a8",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -120419,6 +120484,20 @@
         "id": "greenhouse:5412724008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412724008",
         "location": "Sydney, Australia"
+      },
+      {
+        "title": "Infrastructure Capex Accounting",
+        "date": "2026-12-18",
+        "id": "greenhouse:5510545008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510545008",
+        "location": "San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Infrastructure Supply Chain Accounting",
+        "date": "2026-12-18",
+        "id": "greenhouse:5510700008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008",
+        "location": "San Francisco, CA; Seattle, WA"
       }
     ],
     "xAI": [
@@ -124759,7 +124838,8 @@
         "date": "2026-10-27",
         "id": "workday:JR100786",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manager-of-IT-Infrastructure_JR100786",
-        "location": "Warsaw, Indiana"
+        "location": "Warsaw, Indiana",
+        "closed": "2026-12-18"
       },
       {
         "title": "Manager, IT Technical Support",
@@ -129136,7 +129216,8 @@
         "date": "N/A",
         "id": "ibm:132699",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132699",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f 2027 Finance Summer Intern",
@@ -133285,8 +133366,7 @@
         "date": "2026-11-13",
         "id": "ashby:2dc422bb-6759-4867-afb6-dc074af9ae58",
         "url": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
-        "location": "San Francisco +5",
-        "closed": "2026-11-27"
+        "location": "San Francisco +5"
       },
       {
         "title": "Staff Software Engineer, Data Infrastructure",
@@ -151314,14 +151394,16 @@
         "date": "N/A",
         "id": "workday:R0000446889",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/201-Sunrise-Blvd-ExtonPA-19341-2336/Store-Executive-Intern--Store-Leadership-Intern----Southeastern-Pennsylvania---Delaware--Starting-Summer-2027-_R0000446889",
-        "location": "14 Locations"
+        "location": "14 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - Philadelphia, PA (Starting Summer 2027)",
         "date": "N/A",
         "id": "workday:R0000446877",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1-Mifflin-St-PhiladelphiaPA-19148-2017/Store-Executive-Intern--Store-Leadership-Intern----Philadelphia--PA--Starting-Summer-2027-_R0000446877",
-        "location": "25 Locations"
+        "location": "25 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 Moreno Valley / Inland Empire, CA, CA (Starting Summer 2027)",
@@ -151396,21 +151478,24 @@
         "date": "N/A",
         "id": "workday:R0000446886",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/153-Sierra-Dr-AltoonaPA-16601-9341/Store-Executive-Intern--Store-Leadership-Intern----Greater-Pittsburgh---Central-Pennsylvania--Starting-Summer-2027-_R0000446886",
-        "location": "25 Locations"
+        "location": "25 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - South Alabama & Florida Panhandle (Starting Summer 2027)",
         "date": "N/A",
         "id": "workday:R0000446942",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/4711-Bayou-Blvd-PensacolaFL-32503-2607/Store-Executive-Intern--Store-Leadership-Intern----South-Alabama---Florida-Panhandle--Starting-Summer-2027-_R0000446942",
-        "location": "12 Locations"
+        "location": "12 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - Memphis, TN (Starting Summer 2027)",
         "date": "N/A",
         "id": "workday:R0000446938",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/601-Colonial-Rd-MemphisTN-38117-5132/Store-Executive-Intern--Store-Leadership-Intern----Memphis--TN--Starting-Summer-2027-_R0000446938",
-        "location": "9 Locations"
+        "location": "9 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - Boston, MA (Starting Summer 2027)",
@@ -151424,7 +151509,8 @@
         "date": "N/A",
         "id": "workday:R0000446940-1",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/6275-University-Dr-NW-HuntsvilleAL-35806-1776/Store-Executive-Intern--Store-Leadership-Intern----North---Central-Alabama--Starting-Summer-2027-_R0000446940-1",
-        "location": "13 Locations"
+        "location": "13 Locations",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Associate Buyer Internship - Minneapolis, MN (Starting Summer, 2027)",
@@ -165869,8 +165955,7 @@
         "date": "2026-12-01",
         "id": "greenhouse:5990250",
         "url": "https://www.hubspot.com/careers/jobs/5990250?gh_jid=5990250",
-        "location": "Remote - USA",
-        "closed": "2026-12-11"
+        "location": "Remote - USA"
       },
       {
         "title": "Account Executive, Enterprise - North Asia",
@@ -171069,94 +171154,6 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
-    },
-    "Nvidia": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     }
   },
   "closures_untracked": {
