@@ -1256,8 +1256,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-18"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -24564,8 +24563,7 @@
         "date": "N/A",
         "id": "ashby:b04203d5-7e24-46e3-bbed-908b9ca8aa39",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/b04203d5-7e24-46e3-bbed-908b9ca8aa39",
-        "location": "Pittsburgh, PA +2",
-        "closed": "2026-12-17"
+        "location": "Pittsburgh, PA +2"
       },
       {
         "title": "Staff Software Engineer - Core Services",
@@ -24592,7 +24590,8 @@
         "date": "N/A",
         "id": "ashby:2ec0909b-6edb-4e63-9877-b850ae46b983",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/2ec0909b-6edb-4e63-9877-b850ae46b983",
-        "location": "Pittsburgh, PA +2"
+        "location": "Pittsburgh, PA +2",
+        "closed": "2026-12-18"
       },
       {
         "title": "Staff Software Engineer, Online Maps",
@@ -40242,7 +40241,8 @@
         "date": "N/A",
         "id": "greenhouse:8657497002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8657497002?gh_jid=8657497002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-18"
       },
       {
         "title": "Senior Software Engineer, Community Safety",
@@ -66439,8 +66439,7 @@
         "date": "2026-10-14",
         "id": "lever:f687dc6d-d6d4-4111-a564-ae3369cca6b4",
         "url": "https://jobs.lever.co/anybotics/f687dc6d-d6d4-4111-a564-ae3369cca6b4",
-        "location": "Zurich +1",
-        "closed": "2026-12-16"
+        "location": "Zurich +1"
       },
       {
         "title": "VP Sales, North America",
@@ -66455,7 +66454,8 @@
         "date": "2026-10-14",
         "id": "lever:2d9fe888-4fdb-45e7-8aa7-6e85d1248c03",
         "url": "https://jobs.lever.co/anybotics/2d9fe888-4fdb-45e7-8aa7-6e85d1248c03",
-        "location": "United States"
+        "location": "United States",
+        "closed": "2026-12-18"
       },
       {
         "title": "Senior Sales Manager - Power & Utilities",
@@ -66668,6 +66668,20 @@
         "id": "lever:c5f50297-bf3c-423a-b2f8-f22a65f1e7f2",
         "url": "https://jobs.lever.co/anybotics/c5f50297-bf3c-423a-b2f8-f22a65f1e7f2",
         "location": "Zurich +1"
+      },
+      {
+        "title": "Key Account Manager - Metals, Minerals & Paper",
+        "date": "2026-12-18",
+        "id": "lever:c4bf4a03-34ff-47d0-9ef0-e01d0dadd92d",
+        "url": "https://jobs.lever.co/anybotics/c4bf4a03-34ff-47d0-9ef0-e01d0dadd92d",
+        "location": "Zurich"
+      },
+      {
+        "title": "Senior Enterprise Account Executive, Heavy Industry",
+        "date": "2026-12-18",
+        "id": "lever:b0208225-ba37-4018-8494-6cb84478d533",
+        "url": "https://jobs.lever.co/anybotics/b0208225-ba37-4018-8494-6cb84478d533",
+        "location": "Midwest / Great Lakes"
       }
     ],
     "Viam": [
@@ -75133,6 +75147,20 @@
         "id": "workday:R8804",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Support-Engineer_R8804",
         "location": "VNM Ho Chi Minh"
+      },
+      {
+        "title": "Senior Process & Systems Specialist",
+        "date": "2026-12-18",
+        "id": "workday:R8811",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Senior-Process---Systems-Specialist_R8811",
+        "location": "USA Remote & Travel"
+      },
+      {
+        "title": "Team Lead, Commissioning Services Specialist",
+        "date": "2026-12-18",
+        "id": "workday:R8806",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Team-Lead--Commissioning-Services-Specialist_R8806",
+        "location": "USA Remote & Travel"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -75202,7 +75230,9 @@
       {
         "title": "Clinical Specialist- Chicago, IL",
         "date": "2026-10-14",
-        "closed": "N/A"
+        "id": "workday:2026-R375",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Illinois/Clinical-Specialist--Chicago--IL_2026-R375",
+        "location": "Illinois"
       },
       {
         "title": "SEC Reporting and Technical Accounting Manager",
@@ -75591,6 +75621,13 @@
         "id": "workday:2026-R370",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Puerto-Rico/Clinical-Specialist---Puerto-Rico_2026-R370",
         "location": "Puerto Rico"
+      },
+      {
+        "title": "Clinical Specialist - Mobile, AL",
+        "date": "2026-12-18",
+        "id": "workday:2026-R376",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Alabama/Clinical-Specialist---Mobile--AL_2026-R376",
+        "location": "Alabama"
       }
     ],
     "Miso Robotics": [
@@ -85591,6 +85628,20 @@
         "id": "successfactors:1459806800",
         "url": "https://jobs.teradyne.com/Teradyne/job/Tualatin-Senior-Software-Engineer-%28Tualatin%2C-OR%29-OR/1459806800/",
         "location": "Tualatin, OR"
+      },
+      {
+        "title": "Software Systems Architect (Power Semi, North Reading)",
+        "date": "2026-12-18",
+        "id": "successfactors:1459882600",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Systems-Architect-%28Power-Semi%2C-North-Reading%29-MA/1459882600/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "Software Engineer (Compute Test, Agoura Hills)",
+        "date": "2026-12-18",
+        "id": "successfactors:1459885100",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%29-CA-91301/1459885100/",
+        "location": "Agoura Hills, CA"
       }
     ],
     "KUKA": [
@@ -86489,7 +86540,8 @@
         "date": "N/A",
         "id": "adp:572626",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=572626&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-18"
       },
       {
         "title": "Weld Inspector, Aerospace Level II",
@@ -86663,7 +86715,8 @@
         "date": "N/A",
         "id": "adp:569709",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=569709&lang=en_US",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-18"
       },
       {
         "title": "Radiation Test Engineer",
@@ -106458,6 +106511,34 @@
         "id": "ashby:cd843946-276d-47ef-a188-f33266c64955",
         "url": "https://jobs.ashbyhq.com/openai/cd843946-276d-47ef-a188-f33266c64955",
         "location": "Singapore"
+      },
+      {
+        "title": "Solutions Engineer, Ads Solutions",
+        "date": "2026-12-18",
+        "id": "ashby:c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+        "url": "https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+        "location": "Dublin, Ireland"
+      },
+      {
+        "title": "Analog Design Engineer, AI for Chip Design",
+        "date": "2026-12-18",
+        "id": "ashby:d40e865d-d400-4ff6-a0d1-4b621689723a",
+        "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
+        "date": "2026-12-18",
+        "id": "ashby:a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+        "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Technical Program Manager, AI for Chip Design",
+        "date": "2026-12-18",
+        "id": "ashby:5bc13791-4083-4ad9-98a3-db868876ddec",
+        "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -112579,7 +112660,8 @@
         "date": "2026-11-06",
         "id": "greenhouse:4480337009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4480337009",
-        "location": "San Francisco, CA USA"
+        "location": "San Francisco, CA USA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Co-Op, IT/OT Security Analyst",
@@ -170992,10 +171074,6 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Intel": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
     "Autodesk": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
@@ -171003,10 +171081,6 @@
     "Snap": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
     },
     "Rockwell Automation": {
       "since": "2026-12-18",
@@ -171036,10 +171110,6 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Medtronic": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -171064,10 +171134,6 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Caterpillar": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
     "Northrop Grumman": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
@@ -171075,6 +171141,22 @@
     "Oshkosh": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     }
   },
   "closures_untracked": {
