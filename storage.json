@@ -1743,7 +1743,8 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079428",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - CXL Memory",
@@ -1844,7 +1845,8 @@
         "date": "2026-12-07",
         "id": "eightfold:1970393557114913",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Product Design INTERN",
@@ -4296,7 +4298,8 @@
         "date": "2026-10-22",
         "id": "meta:2615214025585454",
         "url": "https://www.metacareers.com/profile/job_details/2615214025585454/",
-        "location": "Bellevue, WA +2"
+        "location": "Bellevue, WA +2",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, FAIR - Video Generation (PhD)",
@@ -10709,7 +10712,8 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740640",
         "url": "https://careers.qualcomm.com/careers/job/446720740640",
-        "location": "San Diego, CA +1"
+        "location": "San Diego, CA +1",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
@@ -11520,7 +11524,8 @@
         "date": "2026-10-13",
         "id": "tesla:279600",
         "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-si-inference-co-design-winter-spring-2027-279600",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Internship, RL Engineer, Tesla SI (Fall 2026/Winter 2027)",
@@ -13399,6 +13404,13 @@
         "id": "ashby:59bd6de8-bb3a-4e39-a8b0-5314da16b701",
         "url": "https://jobs.ashbyhq.com/gecko-robotics/59bd6de8-bb3a-4e39-a8b0-5314da16b701",
         "location": "Pittsburgh"
+      },
+      {
+        "title": "Head of Inspection Operations | Middle East",
+        "date": "2026-12-18",
+        "id": "ashby:448ab439-d51c-44d2-bab9-3dd050f9c7ab",
+        "url": "https://jobs.ashbyhq.com/gecko-robotics/448ab439-d51c-44d2-bab9-3dd050f9c7ab",
+        "location": "Abu Dhabi"
       }
     ],
     "Intuitive Surgical": [
@@ -18892,6 +18904,13 @@
         "id": "greenhouse:8989324002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8989324002?gh_jid=8989324002",
         "location": "Columbus, OH"
+      },
+      {
+        "title": "Manufacturing Supervisor, Data Manipulation",
+        "date": "2026-12-18",
+        "id": "greenhouse:8993115002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8993115002?gh_jid=8993115002",
+        "location": "Columbus, Ohio"
       }
     ],
     "Figure AI": [
@@ -20534,6 +20553,13 @@
         "id": "greenhouse:8238191003",
         "url": "https://motional.com/open-positions/?gh_jid=8238191003#/8238191003",
         "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States"
+      },
+      {
+        "title": "Staff AV Test Engineer, HIL",
+        "date": "2026-12-18",
+        "id": "greenhouse:8238964003",
+        "url": "https://motional.com/open-positions/?gh_jid=8238964003#/8238964003",
+        "location": "Pittsburgh, Pennsylvania, United States"
       }
     ],
     "Apptronik": [
@@ -21455,6 +21481,13 @@
         "date": "2026-12-17",
         "id": "greenhouse:6299367004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6299367004?gh_jid=6299367004",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Talent Acquisition Partner",
+        "date": "2026-12-18",
+        "id": "greenhouse:6301354004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6301354004?gh_jid=6301354004",
         "location": "Austin, TX"
       }
     ],
@@ -27466,7 +27499,8 @@
         "date": "N/A",
         "id": "lever:3311fa70-55d1-4b38-9aef-295a0cbb460d",
         "url": "https://jobs.lever.co/zoox/3311fa70-55d1-4b38-9aef-295a0cbb460d",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "Manufacturing Quality Supervisor",
@@ -28546,14 +28580,16 @@
         "date": "N/A",
         "id": "lever:ec1de483-ebd5-4b87-96b7-d749f077aefb",
         "url": "https://jobs.lever.co/zoox/ec1de483-ebd5-4b87-96b7-d749f077aefb",
-        "location": "San Diego, CA +1"
+        "location": "San Diego, CA +1",
+        "closed": "2026-12-18"
       },
       {
         "title": "System Test Engineer",
         "date": "N/A",
         "id": "lever:f10acec0-4887-4e3b-b6dc-2fd351ae2ca5",
         "url": "https://jobs.lever.co/zoox/f10acec0-4887-4e3b-b6dc-2fd351ae2ca5",
-        "location": "San Diego, CA +1"
+        "location": "San Diego, CA +1",
+        "closed": "2026-12-18"
       },
       {
         "title": "System Verification and Validation Engineer - Fail Operational Systems",
@@ -34361,7 +34397,8 @@
         "date": "2026-12-08",
         "id": "smartrecruiters:744000166045809",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166045809",
-        "location": "Atlanta, GA"
+        "location": "Atlanta, GA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Scalable Firmware Update Systems Intern",
@@ -47020,7 +47057,8 @@
         "date": "2026-11-30",
         "id": "ashby:87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
         "url": "https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
-        "location": "Seattle, WA, US +1"
+        "location": "Seattle, WA, US +1",
+        "closed": "2026-12-18"
       },
       {
         "title": "Senior Bid Manager",
@@ -47901,7 +47939,8 @@
         "date": "2026-12-15",
         "id": "ashby:03e3f32e-a99f-48a1-b381-2110475d1009",
         "url": "https://jobs.ashbyhq.com/shield/03e3f32e-a99f-48a1-b381-2110475d1009",
-        "location": "San Mateo, CA, US"
+        "location": "San Mateo, CA, US",
+        "closed": "2026-12-18"
       },
       {
         "title": "Staff Tools Engineer",
@@ -48190,6 +48229,13 @@
         "url": "https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc",
         "location": "Seattle, WA, US",
         "early": "This role is ideal for engineers with 0-2 years of experience looking to gain expertise in finite element analysis (FEA), composite materials, mechanical testing, and aircraft loads analysis in a fast-paced, high-tech\u2026"
+      },
+      {
+        "title": "Manager of Engineering - Autonomous Pilot Integration - Emerging Domains",
+        "date": "2026-12-18",
+        "id": "ashby:4a4415b4-2691-4cbb-ae9e-2cbfc0a0a32e",
+        "url": "https://jobs.ashbyhq.com/shield/4a4415b4-2691-4cbb-ae9e-2cbfc0a0a32e",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -58217,8 +58263,7 @@
         "date": "2026-11-24",
         "id": "google:86879541531681478",
         "url": "https://www.google.com/about/careers/applications/jobs/results/86879541531681478",
-        "location": "Mountain View, CA +1",
-        "closed": "2026-12-18"
+        "location": "Mountain View, CA +1"
       },
       {
         "title": "Technical Program Manager, Gemini Large-Scale Reinforcement Learning, DeepMind",
@@ -70998,8 +71043,7 @@
         "date": "N/A",
         "id": "workday:R572768",
         "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768",
-        "location": "Salt Lake City, Utah",
-        "closed": "2026-11-20"
+        "location": "Salt Lake City, Utah"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Internship - Finance - Texas",
@@ -89567,6 +89611,34 @@
         "id": "greenhouse:4558091009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4558091009",
         "location": "Mojave, CA; Long Beach, CA; El Segundo, CA"
+      },
+      {
+        "title": "Flight Dynamicist \u2013 Launch Systems",
+        "date": "2026-12-18",
+        "id": "greenhouse:4523632009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4523632009",
+        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote"
+      },
+      {
+        "title": "GNC Engineer \u2013 Launch Systems",
+        "date": "2026-12-18",
+        "id": "greenhouse:4523609009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4523609009",
+        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote"
+      },
+      {
+        "title": "Propulsion Engineering Manager (Hall Thrusters)",
+        "date": "2026-12-18",
+        "id": "greenhouse:4545717009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4545717009",
+        "location": "Littleton, CO"
+      },
+      {
+        "title": "Thermal Engineer \u2013 Launch Systems",
+        "date": "2026-12-18",
+        "id": "greenhouse:4524224009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4524224009",
+        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; Remote"
       }
     ],
     "FANUC America": [
@@ -94562,7 +94634,8 @@
         "date": "2026-10-22",
         "id": "ashby:eb6661bd-13ba-4d91-aea7-7920f9bc0cfd",
         "url": "https://jobs.ashbyhq.com/mindrobotics/eb6661bd-13ba-4d91-aea7-7920f9bc0cfd",
-        "location": "Palo Alto"
+        "location": "Palo Alto",
+        "closed": "2026-12-18"
       },
       {
         "title": "Mechanical Design Engineer, Plastics",
@@ -95076,6 +95149,13 @@
         "id": "workday:R0000409025-1",
         "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1",
         "location": "4 Locations"
+      },
+      {
+        "title": "High School Trainee - Technical Manufacturing",
+        "date": "2026-12-18",
+        "id": "workday:R0000410471",
+        "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
+        "location": "Griffin, Georgia"
       }
     ],
     "Ocado": [
@@ -106827,6 +106907,13 @@
         "id": "ashby:cfcc95dd-5d4b-4564-999f-5e51e09a24ff",
         "url": "https://jobs.ashbyhq.com/openai/cfcc95dd-5d4b-4564-999f-5e51e09a24ff",
         "location": "London, UK"
+      },
+      {
+        "title": "DACH Policy & Partnerships Lead",
+        "date": "2026-12-18",
+        "id": "ashby:b71316b6-2084-46bc-a68c-3c3b22188c0c",
+        "url": "https://jobs.ashbyhq.com/openai/b71316b6-2084-46bc-a68c-3c3b22188c0c",
+        "location": "Berlin, Germany"
       }
     ],
     "John Deere": [
@@ -111600,6 +111687,13 @@
         "date": "2026-12-08",
         "id": "paycor:8a7885aca1f5f45201a214aa38455290",
         "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d066998dd60166a3122fb873a0&id=8a7885aca1f5f45201a214aa38455290",
+        "location": "Waltham, MA"
+      },
+      {
+        "title": "VP of Software Engineering",
+        "date": "2026-12-18",
+        "id": "paycor:8a78839ea2397fdc01a2571fa88b73e8",
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d066998dd60166a3122fb873a0&id=8a78839ea2397fdc01a2571fa88b73e8",
         "location": "Waltham, MA"
       }
     ],
@@ -120745,6 +120839,13 @@
         "id": "greenhouse:5514376008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008",
         "location": "New York City, NY; San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "Applied AI Architect, Cyber Partnerships",
+        "date": "2026-12-18",
+        "id": "greenhouse:5515203008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
+        "location": "San Francisco, CA | New York City, NY"
       }
     ],
     "xAI": [
@@ -126010,8 +126111,7 @@
         "date": "2026-11-01",
         "id": "greenhouse:5287168008",
         "url": "https://job-boards.greenhouse.io/icarus/jobs/5287168008",
-        "location": "El Segundo",
-        "closed": "2026-11-15"
+        "location": "El Segundo"
       },
       {
         "title": "Flight Operations Generalist",
@@ -131219,6 +131319,13 @@
         "id": "ibm:149512",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=149512",
         "location": "Cambridge"
+      },
+      {
+        "title": "Entry Level Hardware Developer 2027 -New York",
+        "date": "2026-12-18",
+        "id": "ibm:131201",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=131201",
+        "location": "Multiple Cities"
       }
     ],
     "Bank of America": [
@@ -156837,8 +156944,7 @@
         "date": "2026-11-12",
         "id": "pinpoint:568599",
         "url": "https://impulsespace.pinpointhq.com/en/postings/2b03cd5d-4a58-48a0-81f4-ea8c8c7bcd2a",
-        "location": "Redondo Beach, CA",
-        "closed": "2026-11-13"
+        "location": "Redondo Beach, CA"
       },
       {
         "title": "Senior Digital Signal Processing Engineer",
@@ -157103,7 +157209,8 @@
         "date": "2026-12-04",
         "id": "pinpoint:631939",
         "url": "https://impulsespace.pinpointhq.com/en/postings/7d043c9d-a30e-42ab-ab28-3f25017f7700",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "Supply Chain Planner (All Levels)",
@@ -170137,7 +170244,8 @@
         "date": "2026-12-14",
         "id": "ashby:39a4dc33-d4a9-4191-9daa-7712e1fb9bc4",
         "url": "https://jobs.ashbyhq.com/encord/39a4dc33-d4a9-4191-9daa-7712e1fb9bc4",
-        "location": "London"
+        "location": "London",
+        "closed": "2026-12-18"
       },
       {
         "title": "Forward Deployed Software Engineer",
@@ -171537,33 +171645,13 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
     "Razer": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Stryker": {
+    "Bank of America": {
       "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
     }
   },
   "closures_untracked": {
