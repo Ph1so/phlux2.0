@@ -1825,15 +1825,15 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113289",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Crypto Agility for Hardware Root of Trust",
         "date": "2026-12-01",
         "id": "eightfold:1970393557113294",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-19"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Cryptography",
@@ -1854,8 +1854,7 @@
         "date": "2026-12-07",
         "id": "eightfold:1970393557114913",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-19"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Product Design INTERN",
@@ -1892,7 +1891,8 @@
         "date": "2026-12-10",
         "id": "eightfold:1970393557132582",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - OneDrive and SharePoint",
@@ -13897,6 +13897,20 @@
         "id": "smartrecruiters:744000167741019",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000167741019",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Brand and Creative Studio Editor Intern",
+        "date": "2026-12-19",
+        "id": "smartrecruiters:744000168004689",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000168004689",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Brand and Content Strategy Intern",
+        "date": "2026-12-19",
+        "id": "smartrecruiters:744000168004679",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000168004679",
+        "location": "Sunnyvale, CA"
       }
     ],
     "Stoke Space": [
@@ -19034,6 +19048,13 @@
         "date": "2026-12-18",
         "id": "greenhouse:8993115002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8993115002?gh_jid=8993115002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Robotic Cell Operators",
+        "date": "2026-12-19",
+        "id": "greenhouse:8994637002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8994637002?gh_jid=8994637002",
         "location": "Columbus, Ohio"
       }
     ],
@@ -154554,6 +154575,13 @@
         "id": "workday:REQ385135",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
         "location": "Bellevue, Washington"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 CSOC Internship",
+        "date": "2026-12-19",
+        "id": "workday:REQ386277",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277",
+        "location": "3 Locations"
       }
     ],
     "Akuna Capital": [
@@ -171980,12 +172008,12 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-18",
-      "message_id": "<179759272530.2243.12408524615151572495@phlux>"
+      "date": "2026-12-19",
+      "message_id": "<179771095030.2369.8595496035573350140@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-18",
-      "message_id": "<179759272695.2243.1600466852911328300@phlux>"
+      "date": "2026-12-19",
+      "message_id": "<179771095133.2369.9612996781680181057@phlux>"
     }
   },
   "pending_closures": {
@@ -172463,6 +172491,22 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
+    },
+    "Unity": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
