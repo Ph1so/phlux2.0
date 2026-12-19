@@ -10723,8 +10723,7 @@
         "date": "2026-10-09",
         "id": "eightfold:446720740912",
         "url": "https://careers.qualcomm.com/careers/job/446720740912",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
@@ -10773,8 +10772,7 @@
         "date": "2026-10-10",
         "id": "eightfold:446721346084",
         "url": "https://careers.qualcomm.com/careers/job/446721346084",
-        "location": "San Diego, CA",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
@@ -10795,8 +10793,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740637",
         "url": "https://careers.qualcomm.com/careers/job/446720740637",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f Multimedia Engineering Internship \u2013 Summer 2027",
@@ -10845,8 +10842,7 @@
         "date": "2026-12-11",
         "id": "eightfold:446721161553",
         "url": "https://careers.qualcomm.com/careers/job/446721161553",
-        "location": "San Diego, CA",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA"
       }
     ],
     "Toyota Research Insitute": [
@@ -106076,7 +106072,8 @@
         "date": "2026-12-02",
         "id": "ashby:e0bc98d6-a079-4821-89a2-0dedd9a6082d",
         "url": "https://jobs.ashbyhq.com/openai/e0bc98d6-a079-4821-89a2-0dedd9a6082d",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-19"
       },
       {
         "title": "Software Engineer, Workload Validation",
@@ -172426,10 +172423,6 @@
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     },
-    "Snap": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Unity": {
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
@@ -172438,9 +172431,29 @@
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     },
-    "Cisco": {
+    "RedHat": {
       "since": "2026-12-19",
-      "error": "ValueError: No eagerLoadRefineSearch in the page: not a Phenom search page"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
