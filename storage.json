@@ -10736,7 +10736,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
@@ -10785,7 +10786,8 @@
         "date": "2026-10-13",
         "id": "eightfold:446721246663",
         "url": "https://careers.qualcomm.com/careers/job/446721246663",
-        "location": "Los Altos, CA"
+        "location": "Los Altos, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "\u2b50\ufe0f Wireless Systems Engineering Internship - Summer 2027",
@@ -13240,6 +13242,13 @@
         "date": "2026-12-18",
         "id": "tesla:293236",
         "url": "https://www.tesla.com/careers/search/job/internship-computer-vision-engineer-cell-qualification-summer-2027-293236",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027)",
+        "date": "2026-12-18",
+        "id": "tesla:293527",
+        "url": "https://www.tesla.com/careers/search/job/internship-data-engineer-fleet-data-self-driving-summer-2027-293527",
         "location": "Palo Alto, CA"
       }
     ],
@@ -138764,6 +138773,20 @@
         "id": "bytedance:7720069798315804933",
         "url": "https://lifeattiktok.com/search/7720069798315804933",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Business Analyst - Intern (GBS) - 2027 Start",
+        "date": "2026-12-18",
+        "id": "bytedance:7720498522928187701",
+        "url": "https://lifeattiktok.com/search/7720498522928187701",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Business Analyst - Intern (GBS) - 2027 Start",
+        "date": "2026-12-18",
+        "id": "bytedance:7720497777400137989",
+        "url": "https://lifeattiktok.com/search/7720497777400137989",
+        "location": "San Jose, CA"
       }
     ],
     "MongoDB": [
@@ -157349,7 +157372,8 @@
         "id": "pinpoint:605149",
         "url": "https://impulsespace.pinpointhq.com/en/postings/98959847-94be-4124-a38e-daa1261b607c",
         "location": "Redondo Beach, CA",
-        "early": "Bachelor\u2019s degree in a technical field 0\u20132+ years of professional or hands-on academic/internship experience in systems engineering, mission integration, or complex technical project execution Foundational understandin\u2026"
+        "early": "Bachelor\u2019s degree in a technical field 0\u20132+ years of professional or hands-on academic/internship experience in systems engineering, mission integration, or complex technical project execution Foundational understandin\u2026",
+        "closed": "2026-12-18"
       },
       {
         "title": "Senior Mission Integration Engineer (National Security)",
@@ -172370,17 +172394,9 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Visa": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     },
     "Caterpillar": {
       "since": "2026-12-18",
@@ -172389,6 +172405,66 @@
     "Northrop Grumman": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Bose": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
     }
   },
   "closures_untracked": {
