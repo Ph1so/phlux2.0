@@ -10723,8 +10723,7 @@
         "date": "2026-10-09",
         "id": "eightfold:446720740912",
         "url": "https://careers.qualcomm.com/careers/job/446720740912",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
@@ -10794,8 +10793,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740637",
         "url": "https://careers.qualcomm.com/careers/job/446720740637",
-        "location": "San Diego, CA +3",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA +3"
       },
       {
         "title": "\u2b50\ufe0f Multimedia Engineering Internship \u2013 Summer 2027",
@@ -147943,14 +147941,16 @@
         "date": "N/A",
         "id": "talentbrew:100341360912",
         "url": "https://www.capitalonecareers.com/job/new-york/current-phd-ai-engineering-internship-program-summer-2027/31238/100341360912",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Current Master's, AI Engineering Internship Program - Summer 2027",
         "date": "N/A",
         "id": "talentbrew:100341360880",
         "url": "https://www.capitalonecareers.com/job/new-york/current-master-s-ai-engineering-internship-program-summer-2027/31238/100341360880",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Current PhD - Data Science Internship - Summer 2027",
@@ -156989,7 +156989,8 @@
         "date": "N/A",
         "id": "pinpoint:616463",
         "url": "https://impulsespace.pinpointhq.com/en/postings/b43e4d36-93dd-4cfa-849d-20977d8f9f61",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-19"
       },
       {
         "title": "Facilities Construction Superintendent",
@@ -172498,10 +172499,6 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
-    },
-    "Samsung": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
     "General Motors": {
       "since": "2026-12-19",
