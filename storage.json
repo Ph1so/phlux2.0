@@ -1172,6 +1172,13 @@
         "url": "https://jobs.uber.com/en/jobs/302523/",
         "location": "San Francisco, CA",
         "closed": "2026-11-13"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Intern (PhD)",
+        "date": "2026-12-18",
+        "id": "uber:306243",
+        "url": "https://jobs.uber.com/en/jobs/306243/",
+        "location": "San Francisco, CA +2"
       }
     ],
     "Microsoft": [
@@ -100147,7 +100154,8 @@
         "date": "2026-10-22",
         "id": "ashby:90cf64cc-4276-433f-bdf0-7cf69309bbd2",
         "url": "https://jobs.ashbyhq.com/openai/90cf64cc-4276-433f-bdf0-7cf69309bbd2",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-12-18"
       },
       {
         "title": "Partner Solutions Engineer, Ads Solutions - San Francisco",
@@ -119174,7 +119182,8 @@
         "date": "2026-11-06",
         "id": "greenhouse:5473862008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473862008",
-        "location": "Seoul, South Korea"
+        "location": "Seoul, South Korea",
+        "closed": "2026-12-18"
       },
       {
         "title": "Recruiter, GTM - Singapore",
@@ -156891,7 +156900,8 @@
         "date": "N/A",
         "id": "pinpoint:588067",
         "url": "https://impulsespace.pinpointhq.com/en/postings/4836ccf5-7960-48a1-848b-a02fa4fcb12b",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-18"
       },
       {
         "title": "Chief Engineer (Lunar Landers)",
@@ -158495,6 +158505,13 @@
         "id": "lever:7e2cffd4-3518-4bf5-a187-98efa94b4662",
         "url": "https://jobs.lever.co/SimbeRobotics/7e2cffd4-3518-4bf5-a187-98efa94b4662",
         "location": "France"
+      },
+      {
+        "title": "Senior/Staff Electrical Engineer, Hardware and Firmware",
+        "date": "2026-12-18",
+        "id": "lever:1315afd9-e5e0-4917-85aa-2edf123fb9bb",
+        "url": "https://jobs.lever.co/SimbeRobotics/1315afd9-e5e0-4917-85aa-2edf123fb9bb",
+        "location": "San Francisco Bay Area"
       }
     ],
     "Medra": [
@@ -161962,7 +161979,8 @@
         "date": "2026-11-27",
         "id": "ashby:6f9b8424-f48d-4515-8ddc-3d99c0d2ddd1",
         "url": "https://jobs.ashbyhq.com/ami/6f9b8424-f48d-4515-8ddc-3d99c0d2ddd1",
-        "location": "Montreal"
+        "location": "Montreal",
+        "closed": "2026-12-18"
       },
       {
         "title": "Robot Operator",
@@ -161991,6 +162009,13 @@
         "id": "ashby:7aceca43-278d-4363-9949-ca88253ae2c1",
         "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1",
         "location": "Montreal"
+      },
+      {
+        "title": "Group Financial Controller",
+        "date": "2026-12-18",
+        "id": "ashby:f303d825-d788-450a-9d08-5026a2c9f9bb",
+        "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb",
+        "location": "Paris"
       }
     ],
     "Odyssey": [
@@ -164599,6 +164624,13 @@
         "id": "greenhouse:8991379002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8991379002",
         "location": "Bogot\u00e1, COL"
+      },
+      {
+        "title": "Senior Backend Software Engineer",
+        "date": "2026-12-18",
+        "id": "greenhouse:8971752002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8971752002",
+        "location": "Los Angeles, CA"
       }
     ],
     "Embo": [
@@ -165008,6 +165040,13 @@
         "id": "greenhouse:8990961002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8990961002",
         "location": "Parauapebas, Brazil"
+      },
+      {
+        "title": "Staff Electrical PCB Design Engineer",
+        "date": "2026-12-18",
+        "id": "greenhouse:8994290002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/8994290002",
+        "location": "San Francisco, CA"
       }
     ],
     "Ixian Robotics": [
@@ -172317,18 +172356,6 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Medtronic": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Nvidia": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
@@ -172361,13 +172388,37 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Northrop Grumman": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-18",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     }
   },
   "closures_untracked": {
