@@ -10779,8 +10779,7 @@
         "date": "2026-10-13",
         "id": "eightfold:446720740636",
         "url": "https://careers.qualcomm.com/careers/job/446720740636",
-        "location": "San Diego, CA",
-        "closed": "2026-12-19"
+        "location": "San Diego, CA"
       },
       {
         "title": "\u2b50\ufe0f Modular Engineering Internship \u2013 Summer 2027",
@@ -70998,7 +70997,8 @@
         "date": "2026-11-30",
         "id": "paylocity:4697992",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697992",
-        "location": "Philadelphia, PA"
+        "location": "Philadelphia, PA",
+        "closed": "2026-12-19"
       }
     ],
     "Stryker": [
