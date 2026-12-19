@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-44.5k-475467?style=flat-square" alt="44,453 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-44.5k-475467?style=flat-square" alt="44,454 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 592 most recent of 44,453 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 592 most recent of 44,454 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -1180,6 +1180,13 @@ Showing the 592 most recent of 44,453 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/0419fd73-4f3d-4e5e-bb19-95f43b5f65c6">Engineering Manager, Agentic Platform</a></div></td>
+  <td>2026-12-18</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/cohere/"><img src="https://cdn.brandfetch.io/cohere.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Cohere" height="20" style="vertical-align:middle; margin-right:6px;"> Cohere</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb">Senior Account Executive, US Federal Defense and Intelligence</a></div></td>
   <td>2026-12-18</td>
 </tr>
   <tr>
@@ -4169,13 +4176,6 @@ Showing the 592 most recent of 44,453 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/multiplylabs"><img src="https://cdn.brandfetch.io/multiplylabs.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Multiply Labs" height="20" style="vertical-align:middle; margin-right:6px;"> Multiply Labs</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198">Software Engineer, Planning</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/robust-ai"><img src="https://cdn.brandfetch.io/robust.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Robust.AI" height="20" style="vertical-align:middle; margin-right:6px;"> Robust.AI</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/robust-ai/a3550965-2c52-45aa-9896-a1d162edda8f">Robot Technician</a></div></td>
   <td>2026-12-16</td>
 </tr>
 
