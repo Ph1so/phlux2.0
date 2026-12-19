@@ -76166,7 +76166,8 @@
         "date": "2026-10-14",
         "id": "jazzhr:xWoufwUdo4",
         "url": "https://misorobotics.applytojob.com/apply/xWoufwUdo4/Join-Team-Miso",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-19"
       },
       {
         "title": "Mechanical Engineer",
@@ -76181,21 +76182,24 @@
         "date": "2026-10-14",
         "id": "jazzhr:2nJI8vPa8z",
         "url": "https://misorobotics.applytojob.com/apply/2nJI8vPa8z/Robotics-Controls-Engineer",
-        "location": "Los Angeles"
+        "location": "Los Angeles",
+        "closed": "2026-12-19"
       },
       {
         "title": "Robotics Systems Engineer",
         "date": "2026-10-14",
         "id": "jazzhr:o1NbU3Wd0G",
         "url": "https://misorobotics.applytojob.com/apply/o1NbU3Wd0G/Robotics-Systems-Engineer",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-19"
       },
       {
         "title": "SQA Engineer \u2013 Automation and AI",
         "date": "2026-10-14",
         "id": "jazzhr:peOI9BaowK",
         "url": "https://misorobotics.applytojob.com/apply/peOI9BaowK/SQA-Engineer-Automation-And-AI",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-19"
       }
     ],
     "ABB": [
@@ -171936,15 +171940,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Miso Robotics": {
-      "since": "2026-12-19T07:02-05:00",
-      "keys": [
-        "jazzhr:2nJI8vPa8z",
-        "jazzhr:o1NbU3Wd0G",
-        "jazzhr:peOI9BaowK",
-        "jazzhr:xWoufwUdo4"
-      ]
     }
   },
   "checked": {
@@ -172216,7 +172211,7 @@
     "Hadrian": "2026-12-19",
     "Saildrone": "2026-12-19",
     "Johnson & Johnson": "2026-12-18",
-    "Stryker": "2026-12-18",
+    "Stryker": "2026-12-19",
     "PROCEPT BioRobotics": "2026-12-19",
     "Berkshire Grey": "2026-12-19",
     "Teradyne": "2026-12-19",
@@ -172419,10 +172414,6 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "Johnson & Johnson": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
@@ -172438,6 +172429,54 @@
     "Zillow": {
       "since": "2026-12-19",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-19",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
