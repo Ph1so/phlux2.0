@@ -1366,7 +1366,8 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557027387",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI Software Systems",
@@ -119089,7 +119090,8 @@
         "date": "2026-11-04",
         "id": "greenhouse:5386214008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5386214008",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-19"
       },
       {
         "title": "Google Cloud GTM Partnerships Lead, EMEA",
@@ -132913,14 +132915,16 @@
         "date": "2026-11-20",
         "id": "phenom:2032666",
         "url": "https://careers.cisco.com/global/en/job/2032666/Technical-Sales-I-Intern-United-States",
-        "location": "Research Triangle Park, NC"
+        "location": "Research Triangle Park, NC",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Field Sales I (Intern) - United States",
         "date": "2026-11-20",
         "id": "phenom:2032668",
         "url": "https://careers.cisco.com/global/en/job/2032668/Field-Sales-I-Intern-United-States",
-        "location": "Research Triangle Park, NC"
+        "location": "Research Triangle Park, NC",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f AI Cybersecurity Engineer I (Intern) \u2013 United States",
@@ -146863,14 +146867,16 @@
         "date": "2026-12-11",
         "id": "eightfold:563602813639456",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813639456",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Electrophysiology R&D Engineering Intern",
         "date": "2026-12-11",
         "id": "eightfold:563602813686577",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813686577",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Project Management Business Process Intern (IO&E)",
@@ -146900,7 +146906,8 @@
         "date": "2026-12-16",
         "id": "eightfold:563602814129935",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602814129935",
-        "location": "Maple Grove, MN"
+        "location": "Maple Grove, MN",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Software Test Engineer Intern",
@@ -153954,7 +153961,8 @@
         "date": "N/A",
         "id": "workday:R78501-1",
         "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
-        "location": "50 Locations"
+        "location": "50 Locations",
+        "closed": "2026-12-19"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Corporate Development Intern (MBA)",
@@ -157075,7 +157083,8 @@
         "date": "N/A",
         "id": "pinpoint:472866",
         "url": "https://impulsespace.pinpointhq.com/en/postings/fcf6a28e-3d40-4b3d-ad54-32a779f754b3",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-19"
       },
       {
         "title": "Thermal Engineer",
@@ -171927,35 +171936,44 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Miso Robotics": {
+      "since": "2026-12-19T07:02-05:00",
+      "keys": [
+        "jazzhr:2nJI8vPa8z",
+        "jazzhr:o1NbU3Wd0G",
+        "jazzhr:peOI9BaowK",
+        "jazzhr:xWoufwUdo4"
+      ]
     }
   },
   "checked": {
-    "Google": "2026-12-18",
-    "Meta": "2026-12-18",
+    "Google": "2026-12-19",
+    "Meta": "2026-12-19",
     "Nvidia": "2026-12-18",
     "AWS": "2026-12-02",
-    "Amazon": "2026-12-18",
-    "Netflix": "2026-12-18",
-    "Autodesk": "2026-12-18",
-    "Apple": "2026-12-18",
-    "Optiver": "2026-12-18",
+    "Amazon": "2026-12-19",
+    "Netflix": "2026-12-19",
+    "Autodesk": "2026-12-19",
+    "Apple": "2026-12-19",
+    "Optiver": "2026-12-19",
     "Citadel": "2026-11-12",
-    "Blue Origin": "2026-12-18",
-    "Hudson River Trading": "2026-12-18",
-    "Riot Games": "2026-12-18",
-    "DE Shaws": "2026-12-18",
-    "Doordash": "2026-12-18",
+    "Blue Origin": "2026-12-19",
+    "Hudson River Trading": "2026-12-19",
+    "Riot Games": "2026-12-19",
+    "DE Shaws": "2026-12-19",
+    "Doordash": "2026-12-19",
     "Amazon Robotics": "2026-12-02",
     "Rivian": "2026-12-17",
-    "Roblox": "2026-12-18",
-    "Jane Street": "2026-12-18",
-    "SpaceX": "2026-12-18",
+    "Roblox": "2026-12-19",
+    "Jane Street": "2026-12-19",
+    "SpaceX": "2026-12-19",
     "Neuralink": "2026-12-19",
     "Zipline": "2026-12-19",
-    "Boston Dynamics": "2026-12-18",
+    "Boston Dynamics": "2026-12-19",
     "Scale AI": "2026-12-19",
     "Relativity": "2026-12-19",
-    "Palantir": "2026-12-18",
+    "Palantir": "2026-12-19",
     "Skydio": "2026-12-19",
     "Kodiak Robotics": "2026-12-19",
     "XPENG": "2026-12-19",
@@ -171964,7 +171982,7 @@
     "Qualcomm": "2026-12-19",
     "Mitsubishi Electric Research Laboratories": "2026-12-19",
     "Mujin": "2026-12-19",
-    "Microsoft": "2026-12-18",
+    "Microsoft": "2026-12-19",
     "Intuitive Surgical": "2026-12-19",
     "Onward Robotics": "2026-12-19",
     "Agility Robotics": "2026-12-19",
@@ -172056,7 +172074,7 @@
     "Humble Robotics": "2026-12-19",
     "Rhoda AI": "2026-12-19",
     "Walden Robotics": "2026-12-17",
-    "Symbotic": "2026-12-18",
+    "Symbotic": "2026-12-19",
     "Generalist AI": "2026-12-19",
     "Genesis AI": "2026-12-19",
     "Mind Robotics": "2026-12-19",
@@ -172077,7 +172095,7 @@
     "Slate Auto": "2026-12-19",
     "Ford": "2026-12-19",
     "Mundane": "2026-12-19",
-    "Uber": "2026-12-18",
+    "Uber": "2026-12-19",
     "Anywhere Robotics": "2026-11-01",
     "Tesla": "2026-12-19",
     "Beyond Reach Labs": "2026-12-19",
@@ -172091,49 +172109,49 @@
     "General Robotics": "2026-12-19",
     "Eka Robotics": "2026-12-19",
     "Bonsai Robotics": "2026-12-17",
-    "Welch's": "2026-12-18",
-    "ispace": "2026-12-18",
-    "Pinterest": "2026-12-18",
+    "Welch's": "2026-12-19",
+    "ispace": "2026-12-19",
+    "Pinterest": "2026-12-19",
     "Intel": "2026-12-19",
-    "LinkedIn": "2026-12-18",
-    "Liberty Mutual": "2026-12-18",
-    "Salesforce": "2026-12-18",
-    "PayPal": "2026-12-18",
-    "IBM": "2026-12-18",
-    "Bank of America": "2026-12-18",
-    "Airbnb": "2026-12-18",
-    "Spotify": "2026-12-18",
-    "Morgan Stanley": "2026-12-18",
-    "Cisco": "2026-12-18",
-    "TwoSigma": "2026-12-18",
-    "Snap": "2026-12-18",
-    "Workday": "2026-12-18",
-    "Stripe": "2026-12-18",
-    "Cohere": "2026-12-18",
-    "Ramp": "2026-12-18",
-    "Slack": "2026-12-18",
-    "Datadog": "2026-12-18",
-    "Atlassian": "2026-12-18",
-    "Splunk": "2026-12-18",
-    "TikTok": "2026-12-18",
-    "MongoDB": "2026-12-18",
-    "Robinhood": "2026-12-18",
-    "Intuit": "2026-12-18",
-    "Nokia": "2026-12-18",
-    "Expedia": "2026-12-18",
-    "EA": "2026-12-18",
-    "Dassault Systems": "2026-12-18",
-    "Asana": "2026-12-18",
-    "Grammarly": "2026-12-18",
-    "ByteDance": "2026-12-18",
-    "Oracle": "2026-12-18",
+    "LinkedIn": "2026-12-19",
+    "Liberty Mutual": "2026-12-19",
+    "Salesforce": "2026-12-19",
+    "PayPal": "2026-12-19",
+    "IBM": "2026-12-19",
+    "Bank of America": "2026-12-19",
+    "Airbnb": "2026-12-19",
+    "Spotify": "2026-12-19",
+    "Morgan Stanley": "2026-12-19",
+    "Cisco": "2026-12-19",
+    "TwoSigma": "2026-12-19",
+    "Snap": "2026-12-19",
+    "Workday": "2026-12-19",
+    "Stripe": "2026-12-19",
+    "Cohere": "2026-12-19",
+    "Ramp": "2026-12-19",
+    "Slack": "2026-12-19",
+    "Datadog": "2026-12-19",
+    "Atlassian": "2026-12-19",
+    "Splunk": "2026-12-19",
+    "TikTok": "2026-12-19",
+    "MongoDB": "2026-12-19",
+    "Robinhood": "2026-12-19",
+    "Intuit": "2026-12-19",
+    "Nokia": "2026-12-19",
+    "Expedia": "2026-12-19",
+    "EA": "2026-12-19",
+    "Dassault Systems": "2026-12-19",
+    "Asana": "2026-12-19",
+    "Grammarly": "2026-12-19",
+    "ByteDance": "2026-12-19",
+    "Oracle": "2026-12-19",
     "Susquehanna": "2026-12-17",
-    "Adobe": "2026-12-18",
-    "Databricks": "2026-12-18",
+    "Adobe": "2026-12-19",
+    "Databricks": "2026-12-19",
     "Rockwell Automation": "2026-12-19",
-    "Siemens": "2026-12-18",
-    "TSMC": "2026-12-18",
-    "Boston Scientific": "2026-12-18",
+    "Siemens": "2026-12-19",
+    "TSMC": "2026-12-19",
+    "Boston Scientific": "2026-12-19",
     "Cloudflare": "2026-12-19",
     "Scheider Electric": "2026-12-17",
     "Roku": "2026-12-19",
@@ -172142,7 +172160,7 @@
     "RedHat": "2026-12-19",
     "Capital One": "2026-12-19",
     "Twitch": "2026-12-19",
-    "Visa": "2026-12-18",
+    "Visa": "2026-12-19",
     "Replit": "2026-12-19",
     "Github": "2026-12-17",
     "Epic Games": "2026-12-19",
@@ -172163,19 +172181,19 @@
     "Sentry": "2026-12-19",
     "Tencent": "2026-12-19",
     "Point72": "2026-12-19",
-    "Sony": "2026-12-18",
+    "Sony": "2026-12-19",
     "Comcast": "2026-12-19",
     "HP": "2026-12-19",
     "UKG": "2026-12-19",
-    "Target": "2026-12-18",
+    "Target": "2026-12-19",
     "DRW": "2026-12-19",
     "Amentum": "2026-12-19",
     "Mercedes Benz": "2026-12-19",
     "Boeing": "2026-12-19",
     "Mosaic": "2026-12-19",
     "Samsung": "2026-12-18",
-    "Medtronic": "2026-12-18",
-    "T-Mobile": "2026-12-18",
+    "Medtronic": "2026-12-19",
+    "T-Mobile": "2026-12-19",
     "Akuna Capital": "2026-12-19",
     "Bose": "2026-12-19",
     "Stoke Space": "2026-12-19",
@@ -172183,7 +172201,7 @@
     "Northwood Space": "2026-12-19",
     "Zillow": "2026-12-19",
     "Mitre": "2026-12-19",
-    "Draper": "2026-12-18",
+    "Draper": "2026-12-19",
     "Lyft": "2026-12-19",
     "Glydways": "2026-12-19",
     "JP Morgan Chase": "2026-12-19",
@@ -172209,7 +172227,7 @@
     "FANUC America": "2026-12-19",
     "Starship Technologies": "2026-12-19",
     "Shure": "2026-12-17",
-    "Northrop Grumman": "2026-12-18",
+    "Northrop Grumman": "2026-12-19",
     "ABB": "2026-12-18",
     "Exotec": "2026-12-19",
     "Lockheed Martin": "2026-12-19",
@@ -172220,7 +172238,7 @@
     "Lightwheel": "2026-12-10",
     "Tutor Intelligence": "2026-12-19",
     "AMD": "2026-12-17",
-    "Unity": "2026-12-18",
+    "Unity": "2026-12-19",
     "Konrad": "2026-12-19",
     "MIT Lincoln Laboratory": "2026-12-19",
     "General Intuition": "2026-12-19",
@@ -172393,41 +172411,13 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Snap": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
-    "Northrop Grumman": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     },
     "Stryker": {
       "since": "2026-12-18",
@@ -172437,21 +172427,17 @@
       "since": "2026-12-18",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Symbotic": {
-      "since": "2026-12-18",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
-    },
-    "Boston Dynamics": {
+    "Nvidia": {
       "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Visa": {
+    "Rockwell Automation": {
       "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
-    "T-Mobile": {
+    "Zillow": {
       "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     }
   },
   "closures_untracked": {
