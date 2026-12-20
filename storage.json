@@ -1259,8 +1259,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1933,8 +1932,7 @@
         "date": "2026-12-17",
         "id": "eightfold:1970393557114733",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Systems Architecture & Codesign",
@@ -132495,7 +132493,8 @@
         "date": "N/A",
         "id": "morganstanley:22191",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22191",
-        "location": "Milan, Italy"
+        "location": "Milan, Italy",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Global Sales (Amsterdam)",
@@ -159540,7 +159539,8 @@
         "date": "2026-11-11",
         "id": "ashby:b30be5b1-6c26-414a-89ee-940f7dc07689",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/b30be5b1-6c26-414a-89ee-940f7dc07689",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Software Engineer, Robotics Infrastructure",
@@ -172565,7 +172565,7 @@
     },
     "Tesla": {
       "since": "2026-12-20",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: HTTP 403; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
     "Samsung": {
       "since": "2026-12-20",
@@ -172579,10 +172579,6 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Razer": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
@@ -172591,17 +172587,25 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Nvidia": {
+    "Snap": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Leidos": {
+    "Sony": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
     },
-    "Johnson & Johnson": {
+    "Zillow": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
