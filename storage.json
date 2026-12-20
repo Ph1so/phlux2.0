@@ -1259,7 +1259,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1932,7 +1933,8 @@
         "date": "2026-12-17",
         "id": "eightfold:1970393557114733",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Systems Architecture & Codesign",
@@ -116308,7 +116310,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5418748008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418748008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-20"
       },
       {
         "title": "Partner Success Lead",
@@ -159245,7 +159248,8 @@
         "date": "2026-11-11",
         "id": "ashby:3fdfb3cc-2ca2-4cf4-b4b7-e734a0ab6540",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/3fdfb3cc-2ca2-4cf4-b4b7-e734a0ab6540",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Manufacturing Test Engineer \u2013 Robotics",
@@ -159477,7 +159481,8 @@
         "date": "2026-11-11",
         "id": "ashby:231ab92c-a125-4821-a081-116170e975b1",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/231ab92c-a125-4821-a081-116170e975b1",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Senior Software Engineer, Robotics",
@@ -159512,7 +159517,8 @@
         "date": "2026-11-11",
         "id": "ashby:ba145cb6-3f74-432f-b287-ec65744018e5",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/ba145cb6-3f74-432f-b287-ec65744018e5",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Senior/Staff Software Engineer, Robotics",
@@ -172577,29 +172583,25 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Snap": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
     },
     "Target": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Oshkosh": {
+    "Nvidia": {
       "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
