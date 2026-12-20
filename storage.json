@@ -1187,8 +1187,7 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -159132,14 +159131,16 @@
         "date": "2026-11-11",
         "id": "ashby:ab5f1a3b-7f46-4776-a109-0b3a20a000fe",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/ab5f1a3b-7f46-4776-a109-0b3a20a000fe",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Engineering Manager, Robotics, Fleet",
         "date": "2026-11-11",
         "id": "ashby:a4161516-4615-4a50-a374-d5f945ea16ab",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/a4161516-4615-4a50-a374-d5f945ea16ab",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Enterprise Sales Director",
@@ -159547,7 +159548,8 @@
         "date": "2026-11-11",
         "id": "ashby:05146f63-7917-4103-b89f-5f8d156ad71c",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/05146f63-7917-4103-b89f-5f8d156ad71c",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Strategic Accounts Development Manager",
@@ -159749,6 +159751,20 @@
         "date": "2026-12-17",
         "id": "ashby:479504ab-9055-418c-aa93-10afce6a3456",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/479504ab-9055-418c-aa93-10afce6a3456",
+        "location": "Watertown, MA"
+      },
+      {
+        "title": "Mechanical Engineer, Robotics",
+        "date": "2026-12-20",
+        "id": "ashby:e735c679-a9da-4b3b-acf1-59e92e30a6d8",
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/e735c679-a9da-4b3b-acf1-59e92e30a6d8",
+        "location": "Watertown, MA"
+      },
+      {
+        "title": "Electrical Engineer, Robotics",
+        "date": "2026-12-20",
+        "id": "ashby:ce897be6-e6e5-417f-990f-1021f2e534e1",
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1",
         "location": "Watertown, MA"
       }
     ],
@@ -172560,6 +172576,30 @@
     "Razer": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Target": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
