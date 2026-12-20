@@ -1279,7 +1279,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -83159,6 +83160,20 @@
         "id": "workday:JR00057279",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/BWS-Operator_JR00057279",
         "location": "USA, MS, Columbus, Home Office"
+      },
+      {
+        "title": "Corporate Account Manager - Pulp & Paper",
+        "date": "2026-12-20",
+        "id": "workday:JR00056501",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Ohio-United-States-of-America/Corporate-Account-Manager---Pulp---Paper_JR00056501",
+        "location": "5 Locations"
+      },
+      {
+        "title": "Robotics Applications Engineer - Electronics and Assembly",
+        "date": "2026-12-20",
+        "id": "workday:JR00051649",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Dallas-Texas-United-States-of-America/Robotics-Applications-Engineer---Electronics-and-Assembly_JR00051649",
+        "location": "Dallas, Texas, United States of America"
       }
     ],
     "Teradyne": [
@@ -159539,8 +159554,7 @@
         "date": "2026-11-11",
         "id": "ashby:b30be5b1-6c26-414a-89ee-940f7dc07689",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/b30be5b1-6c26-414a-89ee-940f7dc07689",
-        "location": "Watertown, MA",
-        "closed": "2026-12-20"
+        "location": "Watertown, MA"
       },
       {
         "title": "Software Engineer, Robotics Infrastructure",
@@ -172565,47 +172579,7 @@
     },
     "Tesla": {
       "since": "2026-12-20",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: HTTP 403; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Samsung": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
