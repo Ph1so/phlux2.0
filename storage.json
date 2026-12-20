@@ -78994,7 +78994,8 @@
         "date": "N/A",
         "id": "workday:JR00049421",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Selmer-Tennessee-USA/XMLNAME-2027-Discovery-HSE--Health--Safety-and-Environment--_JR00049421",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-20"
       },
       {
         "title": "Resident Service Technician-Longview WA",
@@ -82333,7 +82334,8 @@
         "date": "2026-12-08",
         "id": "workday:JR00041259",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Untersiggenthal-Aargau-Switzerland/Head-of-Innovation_JR00041259",
-        "location": "5 Locations"
+        "location": "5 Locations",
+        "closed": "2026-12-20"
       },
       {
         "title": "Proposals Specialist \u2013 Industrial / EPC / Data Center",
@@ -83150,6 +83152,13 @@
         "id": "workday:JR00056337",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-CT-Bloomfield/R-D-Engineer---Lighting-Panels-Care-Engineer_JR00056337",
         "location": "2 Locations"
+      },
+      {
+        "title": "BWS Operator",
+        "date": "2026-12-20",
+        "id": "workday:JR00057279",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/BWS-Operator_JR00057279",
+        "location": "USA, MS, Columbus, Home Office"
       }
     ],
     "Teradyne": [
@@ -172157,7 +172166,7 @@
     "FieldAI": "2026-12-20",
     "Humanoid": "2026-12-20",
     "World Labs": "2026-12-20",
-    "General Motors": "2026-12-19",
+    "General Motors": "2026-12-20",
     "Niantic Spatial": "2026-12-20",
     "Wing": "2026-12-20",
     "Physical Intelligence": "2026-12-20",
@@ -172340,7 +172349,7 @@
     "Starship Technologies": "2026-12-20",
     "Shure": "2026-12-17",
     "Northrop Grumman": "2026-12-20",
-    "ABB": "2026-12-19",
+    "ABB": "2026-12-20",
     "Exotec": "2026-12-20",
     "Lockheed Martin": "2026-12-20",
     "Simbe Robotics": "2026-12-20",
@@ -172515,65 +172524,9 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "General Motors": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-19",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
     "Tesla": {
       "since": "2026-12-20",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Bank of America": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Intel": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Target": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
