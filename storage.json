@@ -1225,8 +1225,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1",
-        "closed": "2026-12-20"
+        "location": "United States, Massachusetts, Cambridge +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -1273,16 +1272,14 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -1412,8 +1409,7 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -1494,8 +1490,7 @@
         "date": "2026-10-23",
         "id": "eightfold:1970393557045963",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045963",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN (CO+I Exec)",
@@ -1510,16 +1505,14 @@
         "date": "2026-10-28",
         "id": "eightfold:1970393557049981",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Systems Research Group - Redmond",
         "date": "2026-10-28",
         "id": "eightfold:1970393557050039",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557050039",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Applied Scientist: Internship Opportunities, Turing",
@@ -1555,8 +1548,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557043712",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043712",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Explore Program Engineering Internship Opportunities: First-Year Students, Redmond",
@@ -1847,8 +1839,7 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114581",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -108226,26 +108217,31 @@
         "date": "2026-10-22",
         "id": "lever:89b5d584-1a18-4087-a8ca-46172fdf9c29",
         "url": "https://jobs.eu.lever.co/mobileye/89b5d584-1a18-4087-a8ca-46172fdf9c29",
-        "location": "Jerusalem, Israel +1"
+        "location": "Jerusalem, Israel +1",
+        "closed": "2026-12-20"
       },
       {
         "title": "Cyber Security Solution Architect",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-20"
       },
       {
         "title": "Senior Embedded System Architect",
         "date": "2026-10-22",
         "id": "lever:2465ade2-5473-448c-a9ee-0b09e8ec9e58",
         "url": "https://jobs.eu.lever.co/mobileye/2465ade2-5473-448c-a9ee-0b09e8ec9e58",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Senior Embedded System Architect",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-20"
       },
       {
         "title": "Senior Embedded System Architect",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-20"
       },
       {
         "title": "Senior System Architect",
@@ -108259,11 +108255,13 @@
         "date": "2026-10-22",
         "id": "lever:5d23dc1d-fc84-427d-96cf-cd151087561d",
         "url": "https://jobs.eu.lever.co/mobileye/5d23dc1d-fc84-427d-96cf-cd151087561d",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Solution Architect for Embedded Autonomous Vehicle System",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-20"
       },
       {
         "title": "Experienced Backend Developer for Cloud Infrastructure",
@@ -108582,7 +108580,8 @@
         "date": "2026-10-22",
         "id": "lever:2c8dbb83-2f6d-4e2a-a393-770d2a27e679",
         "url": "https://jobs.eu.lever.co/mobileye/2c8dbb83-2f6d-4e2a-a393-770d2a27e679",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Embedded C++ Software Developer",
@@ -108597,7 +108596,8 @@
         "date": "2026-10-22",
         "id": "lever:62f6ee02-6f82-4044-819e-c7207995cd24",
         "url": "https://jobs.eu.lever.co/mobileye/62f6ee02-6f82-4044-819e-c7207995cd24",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Embedded Linux OS Architect",
@@ -108756,7 +108756,8 @@
         "date": "2026-10-22",
         "id": "lever:b4e3c136-e73c-4cd0-9005-bdcf1877d692",
         "url": "https://jobs.eu.lever.co/mobileye/b4e3c136-e73c-4cd0-9005-bdcf1877d692",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-20"
       },
       {
         "title": "Software Algorithms RT Engineer - Active Sensor Group",
@@ -109287,14 +109288,16 @@
         "date": "2026-11-09",
         "id": "lever:ac5edc03-9478-4fef-ae4a-20d2609ca6da",
         "url": "https://jobs.eu.lever.co/mobileye/ac5edc03-9478-4fef-ae4a-20d2609ca6da",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Embedded Systems Software Architect - OS Group",
         "date": "2026-11-09",
         "id": "lever:cbb56190-180f-4d21-8a21-95418a3eb8a5",
         "url": "https://jobs.eu.lever.co/mobileye/cbb56190-180f-4d21-8a21-95418a3eb8a5",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Experience Python Developer",
@@ -109762,7 +109765,8 @@
         "date": "2026-11-29",
         "id": "lever:a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
         "url": "https://jobs.eu.lever.co/mobileye/a26d63ee-55ae-4e81-b7c7-a600e723e8d2",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Experienced Python Developer- Temporary Position",
@@ -109919,14 +109923,16 @@
         "date": "2026-12-08",
         "id": "lever:e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
         "url": "https://jobs.eu.lever.co/mobileye/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Experienced Software Integrator",
         "date": "2026-12-08",
         "id": "lever:fec448b2-aa0a-47c3-ab5d-69f039d5839c",
         "url": "https://jobs.eu.lever.co/mobileye/fec448b2-aa0a-47c3-ab5d-69f039d5839c",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-20"
       },
       {
         "title": "Reinforcement Learning Researcher (RL)",
@@ -167243,7 +167249,8 @@
         "date": "2026-12-01",
         "id": "gem:am9icG9zdDpepWR-_X6fJXbF9-c6IIGl",
         "url": "https://jobs.gem.com/ultra/am9icG9zdDpepWR-_X6fJXbF9-c6IIGl",
-        "location": "Brooklyn"
+        "location": "Brooklyn",
+        "closed": "2026-12-20"
       },
       {
         "title": "Product Engineer, AI Enablement",
@@ -172479,7 +172486,7 @@
     },
     "Shure": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careershub-shure.icims.com/jobs/search?ss=1&searchPositionType=8710&needsRedirect=false&mobile=false&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careershub-shure.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchPositionType=8710&needsRedirect=false&mobile=false&in_iframe=1"
     },
     "Github": {
       "since": "2026-12-17",
@@ -172487,7 +172494,7 @@
     },
     "Joby Aviation": {
       "since": "2026-12-17",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchKeyword=intern&needsRedirect=false&mobile=false&in_iframe=1&pr=0"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careers-jobyaviation.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=intern&needsRedirect=false&mobile=false&in_iframe="
     },
     "Docusign": {
       "since": "2026-12-17",
@@ -172537,10 +172544,6 @@
       "since": "2026-12-20",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Intel": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
     "Nvidia": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
@@ -172549,61 +172552,33 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
     "Samsung": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
     },
     "General Motors": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "ABB": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Caterpillar": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-20",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
