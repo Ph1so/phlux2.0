@@ -121,6 +121,12 @@ class TestJobId:
         assert job_id({"title": "Intern"}) is None
 
 
+@pytest.fixture(autouse=True)
+def no_page_delay():
+    with patch("phlux.adapters.base.time.sleep") as sleep:
+        yield sleep
+
+
 class TestFetch:
     URL = (f"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobs"
            f"?workerSubType={INTERN}&locationHierarchy1={US}")
@@ -263,3 +269,17 @@ class TestRegistration:
         assert titles == ["⭐️ Software Intern"]
         assert ids == ["workday:JR0001"]
         assert locations == ["US, CA, Santa Clara"]
+
+
+def test_pages_are_spaced_and_a_429_is_not_retried(no_page_delay):
+    from phlux.adapters.workday import PAGE_DELAY_SECONDS
+    mock, calls = board([job(n) for n in range(45)])
+    with mock:
+        fetch(TestFetch.URL)
+    assert no_page_delay.call_args_list and all(c.args == (PAGE_DELAY_SECONDS,) for c in no_page_delay.call_args_list)
+    with patch("phlux.adapters.workday.post", side_effect=lambda *a, **k: (_ for _ in ()).throw(AssertionError)) as post:
+        try:
+            fetch(TestFetch.URL)
+        except AssertionError:
+            pass
+    assert post.call_args.kwargs["retries_429"] == 0
