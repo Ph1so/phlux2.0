@@ -860,7 +860,68 @@ class TestTrackFailures:
              patch("phlux.scraping.scrape_company", side_effect=scrape):
             data = ScrapeManager().scrape_companies([Company(n, f"https://{n}", "@workday") for n in names],
                                                     storage_path=str(path), max_workers=1)["data"]
-        # Each company once in the pool, then two retries before giving up.
-        assert len(calls) == len(names) + 2
+        # Two tried one at a time before the rest are skipped, then two retries before giving up.
+        assert calls == ["A", "B", "A", "B"]
         assert sorted(data["failing"]) == names
         assert all("429" in data["failing"][n]["error"] for n in names)
+        assert data["failing"]["C"]["error"].startswith("Not tried")
+
+
+def test_workday_boards_never_run_at_the_same_time(tmp_path):
+    import json
+    import threading
+    import time as real_time
+    from concurrent.futures import ThreadPoolExecutor
+
+    from phlux.scraping import ScrapeManager
+
+    path = tmp_path / "storage.json"
+    path.write_text(json.dumps({"companies": {}}))
+    lock = threading.Lock()
+    running = {"workday": 0, "other": 0}
+    most = {"workday": 0, "other": 0}
+
+    def scrape(company):
+        kind = "workday" if company.selector == "@workday" else "other"
+        with lock:
+            running[kind] += 1
+            most[kind] = max(most[kind], running[kind])
+        real_time.sleep(0.02)
+        with lock:
+            running[kind] -= 1
+        return ScrapeResult(company.name, ["Planner"], company.link, [f"x:{company.name}"])
+
+    companies = ([Company(f"W{i}", f"https://w{i}", "@workday") for i in range(6)]
+                 + [Company(f"G{i}", f"https://g{i}", "@greenhouse") for i in range(6)])
+    with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
+         patch("phlux.config.load_config", return_value={}), \
+         patch("phlux.scraping.scrape_company", side_effect=scrape):
+        data = ScrapeManager().scrape_companies(companies, storage_path=str(path), max_workers=4)["data"]
+    assert most["workday"] == 1
+    assert most["other"] > 1
+    assert sorted(data["companies"]) == sorted(c.name for c in companies)
+
+
+def test_one_at_a_time_lane_resets_after_a_success():
+    from concurrent.futures import ThreadPoolExecutor
+
+    from phlux.scraping import scrape_one_at_a_time
+
+    too_many = "HTTPError: 429 Client Error: Too Many Requests for url: https://x"
+    refuse = {"A", "C", "D"}
+    calls = []
+
+    def scrape(company):
+        calls.append(company.name)
+        if company.name in refuse:
+            raise RuntimeError(too_many)
+        return ScrapeResult(company.name, ["Planner"], company.link, [f"x:{company.name}"])
+
+    companies = [Company(n, f"https://{n}", "@workday") for n in "ABCDEF"]
+    with patch("phlux.scraping.scrape_company", side_effect=scrape), ThreadPoolExecutor(1) as pool:
+        outcomes = scrape_one_at_a_time(pool, companies)
+    # A refused, B worked (count resets), C and D refused: E and F are skipped.
+    assert calls == ["A", "B", "C", "D"]
+    assert [c.name for c, _, _ in outcomes] == list("ABCDEF")
+    assert outcomes[1][1] is not None and outcomes[1][2] is None
+    assert all("429" in str(e) for _, _, e in outcomes[4:])

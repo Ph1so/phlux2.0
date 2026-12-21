@@ -5,7 +5,7 @@ import json
 import logging
 import os
 import time
-from concurrent.futures import ProcessPoolExecutor, as_completed
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Collection, Dict, Iterable, List, Tuple
@@ -92,6 +92,10 @@ FAILING_KEY = "failing"
 # as ABB's (~28 pages) failed every run for days while the pool kept 4 workers
 # busy.
 RATE_LIMIT_PAUSE_SECONDS = 90
+# Boards whose sites rate-limit this runner as a whole rather than per company:
+# from Nov 19 to Dec 21 about 8 of 36 Workday boards answered 429 on an
+# average run, across every Workday data center at once.
+ONE_AT_A_TIME = {"workday"}
 # Retries stop after this many in a row are refused again: a refused retry
 # waits out ~2 minutes of backoff, and on 12-01 eight in a row stretched a run
 # to 36 minutes.
@@ -445,6 +449,39 @@ def scrape_company(company: Company) -> ScrapeResult:
         raise RuntimeError(f"{type(cause).__name__}: {cause}") from None
 
 
+def scrape_one_at_a_time(executor, companies: List[Company]
+                         ) -> List[Tuple[Company, ScrapeResult | None, Exception | None]]:
+    """Scrape *companies* one after another in *executor*, for sites that share a rate limit.
+
+    Once :data:`RATE_LIMIT_GIVE_UP_AFTER` in a row answer 429, the rest are not
+    tried: each refusal costs about two minutes of backoff, and they all share
+    the same limit. They come back as rate-limited instead, so the end-of-run
+    retry gets its turn at them.
+
+    Returns:
+        ``(company, result, error)`` for each company, in order; one of
+        *result* and *error* is None.
+    """
+    outcomes: List[Tuple[Company, ScrapeResult | None, Exception | None]] = []
+    refused = 0
+    skipped = RuntimeError(f"Not tried: the {RATE_LIMIT_GIVE_UP_AFTER} boards before it on the same site "
+                           "answered 429 Client Error: Too Many Requests")
+    for company in companies:
+        if refused >= RATE_LIMIT_GIVE_UP_AFTER:
+            outcomes.append((company, None, skipped))
+            continue
+        try:
+            outcomes.append((company, executor.submit(scrape_company, company).result(), None))
+            refused = 0
+        except Exception as e:
+            if is_rate_limited(e):
+                refused += 1
+            else:
+                refused = 0
+            outcomes.append((company, None, e))
+    return outcomes
+
+
 def is_rate_limited(error: Exception) -> bool:
     """Whether a :func:`scrape_company` error is a site answering 429 Too Many Requests."""
     return "429 Client Error" in str(error)
@@ -777,19 +814,32 @@ class ScrapeManager:
                 track_closures(data, result, trust_empty=trust_empty)
 
         rate_limited: List[Tuple[Company, Exception]] = []
-        with ProcessPoolExecutor(max_workers=max_workers) as executor:
-            futures = {executor.submit(scrape_company, c): c for c in companies}
+        # Boards that share one rate limit (every Workday tenant answers 429
+        # together) go one at a time in a worker of their own, beside the pool.
+        one_at_a_time = [c for c in companies if board_of(c.selector) in ONE_AT_A_TIME]
+        rest = [c for c in companies if board_of(c.selector) not in ONE_AT_A_TIME]
+
+        def handle(company: Company, result: ScrapeResult | None, error: Exception | None) -> None:
+            if error is not None and is_rate_limited(error):
+                rate_limited.append((company, error))
+            else:
+                record(company, result, error)
+
+        with ProcessPoolExecutor(max_workers=max_workers) as executor, \
+                ProcessPoolExecutor(max_workers=1) as serial, \
+                ThreadPoolExecutor(max_workers=1) as lane_thread:
+            lane = lane_thread.submit(scrape_one_at_a_time, serial, one_at_a_time)
+            futures = {executor.submit(scrape_company, c): c for c in rest}
             for future in as_completed(futures):
                 company = futures[future]
                 try:
                     result = future.result()
                 except Exception as e:
-                    if is_rate_limited(e):
-                        rate_limited.append((company, e))
-                    else:
-                        record(company, None, e)
+                    handle(company, None, e)
                 else:
-                    record(company, result, None)
+                    handle(company, result, None)
+            for company, result, error in lane.result():
+                handle(company, result, error)
 
         if rate_limited:
             logger.info("Retrying %d rate-limited companies one at a time in %ds: %s", len(rate_limited),

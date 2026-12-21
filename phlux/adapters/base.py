@@ -42,6 +42,8 @@ HEADERS = {"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"}
 # Rate-limited sites answer 429; wait this long, doubling, before each retry.
 BACKOFF_SECONDS = 5
 RETRIES_429 = 3
+# A 429 may ask for a longer wait; honor it up to this many seconds.
+MAX_RETRY_AFTER = 60
 # A guard against a site whose paging never ends.
 MAX_PAGES = 200
 
@@ -74,11 +76,19 @@ def request(method: str, url: str, session: Optional[requests.Session] = None, *
         response = send(method, url, **kwargs)
         if response.status_code != 429 or attempt == RETRIES_429:
             break
-        logger.info("429 from %s; retrying in %ss", urlsplit(url).netloc, wait)
-        time.sleep(wait)
+        pause = max(wait, retry_after(response))
+        logger.info("429 from %s; retrying in %ss", urlsplit(url).netloc, pause)
+        time.sleep(pause)
         wait *= 2
     response.raise_for_status()
     return response
+
+
+def retry_after(response: requests.Response) -> int:
+    """Return the seconds a 429's ``Retry-After`` header asks for, at most
+    :data:`MAX_RETRY_AFTER`, or 0 when it gives none (or gives a date)."""
+    value = (response.headers.get("Retry-After") or "").strip()
+    return min(int(value), MAX_RETRY_AFTER) if value.isdigit() else 0
 
 
 def get(url: str, **kwargs) -> requests.Response:
