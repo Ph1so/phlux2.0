@@ -24,12 +24,6 @@ from phlux.scraping import (
 from phlux.boards import Posting
 
 
-@pytest.fixture(autouse=True)
-def no_lane_pause():
-    with patch("phlux.scraping.ONE_AT_A_TIME_PAUSE_SECONDS", 0):
-        yield
-
-
 # ── Actions ───────────────────────────────────────────────────────────────────
 
 class FakeButton:
@@ -819,8 +813,7 @@ class TestTrackFailures:
                 storage_path=str(path), max_workers=2)
         data = result["data"]
         assert calls.count("Acme") == 2 and calls.count("Beta") == 1 and calls.count("Gamma") == 2
-        from phlux.scraping import RATE_LIMIT_PAUSE_SECONDS
-        assert [c.args for c in sleep.call_args_list].count((RATE_LIMIT_PAUSE_SECONDS,)) == 1
+        sleep.assert_called_once()
         # Acme's retry worked: stored, alerted, checked, not failing. Gamma's didn't.
         assert [j["title"] for j in data["companies"]["Acme"]] == ["Planner"]
         assert set(result["new_jobs"]["companies"]) == {"Acme", "Beta"}
@@ -926,38 +919,9 @@ def test_one_at_a_time_lane_resets_after_a_success():
 
     companies = [Company(n, f"https://{n}", "@workday") for n in "ABCDEF"]
     with patch("phlux.scraping.scrape_company", side_effect=scrape), ThreadPoolExecutor(1) as pool:
-        outcomes = scrape_one_at_a_time(pool, companies, pause=0)
+        outcomes = scrape_one_at_a_time(pool, companies)
     # A refused, B worked (count resets), C and D refused: E and F are skipped.
     assert calls == ["A", "B", "C", "D"]
     assert [c.name for c, _, _ in outcomes] == list("ABCDEF")
     assert outcomes[1][1] is not None and outcomes[1][2] is None
     assert all("429" in str(e) for _, _, e in outcomes[4:])
-
-
-def test_least_recently_read_workday_boards_go_first_and_are_stamped(tmp_path):
-    import json
-    from concurrent.futures import ThreadPoolExecutor
-
-    from phlux.scraping import LAST_READ_KEY, ScrapeManager
-
-    path = tmp_path / "storage.json"
-    path.write_text(json.dumps({"companies": {}, LAST_READ_KEY: {
-        "A": "2026-12-21T10:00-05:00", "B": "2026-12-21T09:00-05:00"}}))
-    order = []
-
-    def scrape(company):
-        order.append(company.name)
-        if company.name == "A":
-            raise RuntimeError("HTTPError: 429 Client Error: Too Many Requests for url: https://a")
-        return ScrapeResult(company.name, ["Planner"], company.link, [f"x:{company.name}"])
-
-    with patch("phlux.scraping.ProcessPoolExecutor", ThreadPoolExecutor), \
-         patch("phlux.config.load_config", return_value={}), \
-         patch("phlux.scraping.time.sleep"), \
-         patch("phlux.scraping.scrape_company", side_effect=scrape):
-        data = ScrapeManager().scrape_companies(
-            [Company(n, f"https://{n}", "@workday") for n in "ABC"], storage_path=str(path), max_workers=1)["data"]
-    # C was never read, B before A; A's end-of-run retry comes last.
-    assert order == ["C", "B", "A", "A"]
-    assert data[LAST_READ_KEY]["A"] == "2026-12-21T10:00-05:00"
-    assert data[LAST_READ_KEY]["B"] > "2026-12-21T09:00-05:00" and "C" in data[LAST_READ_KEY]

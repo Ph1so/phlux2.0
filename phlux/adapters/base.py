@@ -62,12 +62,8 @@ def adapter(name: str):
     return register
 
 
-def request(method: str, url: str, session: Optional[requests.Session] = None,
-            retries_429: int = RETRIES_429, **kwargs) -> requests.Response:
+def request(method: str, url: str, session: Optional[requests.Session] = None, **kwargs) -> requests.Response:
     """Send a request with browser-like headers, retrying 429s with backoff.
-
-    *retries_429* is how many times a 429 is retried; 0 gives up at once, for
-    sites whose limit outlasts any backoff here.
 
     Raises:
         requests.HTTPError: For any other error status, or a 429 that outlasts the retries.
@@ -76,13 +72,9 @@ def request(method: str, url: str, session: Optional[requests.Session] = None,
     kwargs["headers"] = {**HEADERS, **kwargs.get("headers", {})}
     send = (session or requests).request
     wait = BACKOFF_SECONDS
-    for attempt in range(retries_429 + 1):
+    for attempt in range(RETRIES_429 + 1):
         response = send(method, url, **kwargs)
-        if response.status_code == 429:
-            # Logged at warning level so the run log shows the site's own wait.
-            logger.warning("429 from %s (Retry-After: %s)", urlsplit(url).netloc,
-                           response.headers.get("Retry-After") or "none")
-        if response.status_code != 429 or attempt == retries_429:
+        if response.status_code != 429 or attempt == RETRIES_429:
             break
         pause = max(wait, retry_after(response))
         logger.info("429 from %s; retrying in %ss", urlsplit(url).netloc, pause)

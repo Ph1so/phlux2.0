@@ -15,7 +15,7 @@ from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
-from tenacity import RetryError, retry, retry_if_exception, stop_after_attempt, wait_fixed
+from tenacity import RetryError, retry, stop_after_attempt, wait_fixed
 
 from .boards import BOARDS, board_postings, keyword_in
 from .early_career import early_career_lines
@@ -96,11 +96,6 @@ RATE_LIMIT_PAUSE_SECONDS = 90
 # from Nov 19 to Dec 21 about 8 of 36 Workday boards answered 429 on an
 # average run, across every Workday data center at once.
 ONE_AT_A_TIME = {"workday"}
-# Seconds between two of those boards.
-ONE_AT_A_TIME_PAUSE_SECONDS = 3
-# storage.json key: when each of those boards was last read, so the boards a
-# refusal left unread go first next run instead of being skipped every run.
-LAST_READ_KEY = "last_read"
 # Retries stop after this many in a row are refused again: a refused retry
 # waits out ~2 minutes of backoff, and on 12-01 eight in a row stretched a run
 # to 36 minutes.
@@ -399,9 +394,7 @@ def board_of(instructions: str) -> str | None:
     return _board_token(instructions)[0]
 
 
-# A 429 is not retried here: request() already backs off, and the run retries
-# rate-limited companies at its end.
-@retry(wait=wait_fixed(5), stop=stop_after_attempt(3), retry=retry_if_exception(lambda e: not is_rate_limited(e)))
+@retry(wait=wait_fixed(5), stop=stop_after_attempt(3))
 def get_board_jobs(name: str, urls: str, instructions: str
                    ) -> Tuple[List[str], List[str], List[str], List[str], List[str]]:
     """Read a company's postings from its job board's API.
@@ -456,11 +449,9 @@ def scrape_company(company: Company) -> ScrapeResult:
         raise RuntimeError(f"{type(cause).__name__}: {cause}") from None
 
 
-def scrape_one_at_a_time(executor, companies: List[Company], pause: float = ONE_AT_A_TIME_PAUSE_SECONDS
+def scrape_one_at_a_time(executor, companies: List[Company]
                          ) -> List[Tuple[Company, ScrapeResult | None, Exception | None]]:
     """Scrape *companies* one after another in *executor*, for sites that share a rate limit.
-
-    *pause* seconds are slept between companies.
 
     Once :data:`RATE_LIMIT_GIVE_UP_AFTER` in a row answer 429, the rest are not
     tried: each refusal costs about two minutes of backoff, and they all share
@@ -475,12 +466,10 @@ def scrape_one_at_a_time(executor, companies: List[Company], pause: float = ONE_
     refused = 0
     skipped = RuntimeError(f"Not tried: the {RATE_LIMIT_GIVE_UP_AFTER} boards before it on the same site "
                            "answered 429 Client Error: Too Many Requests")
-    for i, company in enumerate(companies):
+    for company in companies:
         if refused >= RATE_LIMIT_GIVE_UP_AFTER:
             outcomes.append((company, None, skipped))
             continue
-        if i and pause:
-            time.sleep(pause)
         try:
             outcomes.append((company, executor.submit(scrape_company, company).result(), None))
             refused = 0
@@ -804,9 +793,6 @@ class ScrapeManager:
             nonlocal no_jobs_count
             if error is None:
                 track_failures(data, company.name)
-                if board_of(company.selector) in ONE_AT_A_TIME:
-                    data.setdefault(LAST_READ_KEY, {})[company.name] = (
-                        datetime.now(EASTERN).isoformat(timespec="minutes"))
             else:
                 logger.error("Error scraping %s: %s", company.name, error)
                 result = ScrapeResult(company.name, [], company.link)
@@ -830,10 +816,7 @@ class ScrapeManager:
         rate_limited: List[Tuple[Company, Exception]] = []
         # Boards that share one rate limit (every Workday tenant answers 429
         # together) go one at a time in a worker of their own, beside the pool.
-        # Least recently read first, so none is left unread run after run.
-        last_read = data.setdefault(LAST_READ_KEY, {})
-        one_at_a_time = sorted((c for c in companies if board_of(c.selector) in ONE_AT_A_TIME),
-                               key=lambda c: last_read.get(c.name, ""))
+        one_at_a_time = [c for c in companies if board_of(c.selector) in ONE_AT_A_TIME]
         rest = [c for c in companies if board_of(c.selector) not in ONE_AT_A_TIME]
 
         def handle(company: Company, result: ScrapeResult | None, error: Exception | None) -> None:
@@ -845,7 +828,7 @@ class ScrapeManager:
         with ProcessPoolExecutor(max_workers=max_workers) as executor, \
                 ProcessPoolExecutor(max_workers=1) as serial, \
                 ThreadPoolExecutor(max_workers=1) as lane_thread:
-            lane = lane_thread.submit(scrape_one_at_a_time, serial, one_at_a_time, ONE_AT_A_TIME_PAUSE_SECONDS)
+            lane = lane_thread.submit(scrape_one_at_a_time, serial, one_at_a_time)
             futures = {executor.submit(scrape_company, c): c for c in rest}
             for future in as_completed(futures):
                 company = futures[future]
