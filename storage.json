@@ -1695,7 +1695,8 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
@@ -1883,8 +1884,7 @@
         "date": "2026-12-09",
         "id": "eightfold:1970393557132215",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Compiler and Runtime Optimization of LLM Inference",
@@ -24438,7 +24438,8 @@
         "date": "N/A",
         "id": "ashby:60b9d1e2-8295-4346-990d-4f6c7c794cc8",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/60b9d1e2-8295-4346-990d-4f6c7c794cc8",
-        "location": "Mountain View, CA +5"
+        "location": "Mountain View, CA +5",
+        "closed": "2026-12-20"
       },
       {
         "title": "Staff Security Software Engineer",
@@ -163640,7 +163641,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8930256002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8930256002",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Counsel - Employment",
@@ -172589,18 +172591,6 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
-    },
-    "Samsung": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
