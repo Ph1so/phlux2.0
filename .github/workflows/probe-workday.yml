@@ -18,4 +18,4 @@ jobs:
       - name: Runner's public address
         run: curl -s https://api.ipify.org; echo
       - name: Probe
-        run: python probe/workday_probe.py
+        run: PYTHONPATH=. python probe/workday_probe.py
