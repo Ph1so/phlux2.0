@@ -1,0 +1,21 @@
+name: Probe Workday
+# One-off, on this branch only: six first-page requests to Workday boards.
+on:
+  push:
+    branches: [probe/workday-limits]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pytz
+      - name: Runner's public address
+        run: curl -s https://api.ipify.org; echo
+      - name: Probe
+        run: python probe/workday_probe.py
