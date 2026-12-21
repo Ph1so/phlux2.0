@@ -1226,8 +1226,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040502",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
-        "location": "United States, Massachusetts, Cambridge +1",
-        "closed": "2026-12-21"
+        "location": "United States, Massachusetts, Cambridge +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Audio and Acoustics",
@@ -1274,8 +1273,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -1377,16 +1375,14 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1414,8 +1410,7 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -1511,16 +1506,14 @@
         "date": "2026-10-28",
         "id": "eightfold:1970393557049981",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Systems Research Group - Redmond",
         "date": "2026-10-28",
         "id": "eightfold:1970393557050039",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557050039",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Applied Scientist: Internship Opportunities, Turing",
@@ -1660,8 +1653,7 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073455",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Marketing MBA Internship Opportunities, United States",
@@ -1718,8 +1710,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075527",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Deep Learning Group",
@@ -4260,7 +4251,8 @@
         "date": "2026-10-21",
         "id": "meta:1445807477756644",
         "url": "https://www.metacareers.com/profile/job_details/1445807477756644/",
-        "location": "Redmond, WA"
+        "location": "Redmond, WA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Foundational Models for Robotics Research (PhD)",
@@ -10530,7 +10522,8 @@
         "date": "N/A",
         "id": "greenhouse:4360216009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4360216009",
-        "location": "Lancaster, TX"
+        "location": "Lancaster, TX",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Field Truck Technician",
@@ -17578,7 +17571,8 @@
         "date": "2026-10-29",
         "id": "greenhouse:6236104004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6236104004",
-        "location": "Onsite- Salem, OR"
+        "location": "Onsite- Salem, OR",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Mfg Test Engineer (SW/MECH/Limbs/Links)",
@@ -19269,7 +19263,8 @@
         "date": "N/A",
         "id": "gem:am9icG9zdDpMDCihE7nfOeKA-TZPjRCW",
         "url": "https://jobs.gem.com/chef-robotics/am9icG9zdDpMDCihE7nfOeKA-TZPjRCW",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Systems Reliability Engineer",
@@ -20609,7 +20604,8 @@
         "date": "2026-11-06",
         "id": "greenhouse:8197883003",
         "url": "https://motional.com/open-positions/?gh_jid=8197883003#/8197883003",
-        "location": "Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States"
+        "location": "Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States",
+        "closed": "2026-12-21"
       },
       {
         "title": "Principal Engineer, Autonomy Systems Engineering, ODD Definition & Risk",
@@ -20795,6 +20791,13 @@
         "id": "greenhouse:8240655003",
         "url": "https://motional.com/open-positions/?gh_jid=8240655003#/8240655003",
         "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States; Remote U.S."
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Research Engineering Intern \u2013 PhD \u2013 Infrastructure (Data Mining)",
+        "date": "2026-12-21",
+        "id": "greenhouse:8240747003",
+        "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+        "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States"
       }
     ],
     "Apptronik": [
@@ -25646,6 +25649,13 @@
         "id": "ashby:00ee6ca2-f953-4190-b6bc-7052b5912e1a",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/00ee6ca2-f953-4190-b6bc-7052b5912e1a",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "Hardware Systems Applications Engineer",
+        "date": "2026-12-21",
+        "id": "ashby:5a620814-0584-4205-9019-510122e15438",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/5a620814-0584-4205-9019-510122e15438",
+        "location": "Coppell, TX"
       }
     ],
     "Zoox": [
@@ -38261,6 +38271,13 @@
         "id": "ashby:c34b7c6b-5c1b-4689-a02c-f0b2c94bd961",
         "url": "https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961",
         "location": "Remote +20"
+      },
+      {
+        "title": "Director of Autonomy",
+        "date": "2026-12-21",
+        "id": "ashby:1ac68f32-16e2-4aed-b807-210b1dca3211",
+        "url": "https://jobs.ashbyhq.com/AeroVect/1ac68f32-16e2-4aed-b807-210b1dca3211",
+        "location": "South San Francisco - Hybrid +4"
       }
     ],
     "Gather AI": [
@@ -46555,7 +46572,8 @@
         "date": "N/A",
         "id": "ashby:5b29a5c8-c3ac-4733-b0c3-6946ceb08a41",
         "url": "https://jobs.ashbyhq.com/shield/5b29a5c8-c3ac-4733-b0c3-6946ceb08a41",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Recruiter, University and Alternative Channels",
@@ -48911,8 +48929,7 @@
         "date": "2026-10-13",
         "id": "greenhouse:8224729",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8224729",
-        "location": "Mountain View, California",
-        "closed": "2026-11-30"
+        "location": "Mountain View, California"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, MS/PhD, Software Engineer, Eval Data Infra",
@@ -49666,7 +49683,8 @@
         "date": "N/A",
         "id": "ashby:643e2bcf-ee19-4b9c-8b13-fa65c8069fc9",
         "url": "https://jobs.ashbyhq.com/wayve/643e2bcf-ee19-4b9c-8b13-fa65c8069fc9",
-        "location": "Sunnyvale, California USA"
+        "location": "Sunnyvale, California USA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Machine Learning Scientist/Engineer",
@@ -55519,7 +55537,8 @@
         "date": "N/A",
         "id": "ashby:80880185-8453-4bcd-9677-9d7c04ac7514",
         "url": "https://jobs.ashbyhq.com/humanoid/80880185-8453-4bcd-9677-9d7c04ac7514",
-        "location": "Canada, Vancouver, BC"
+        "location": "Canada, Vancouver, BC",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Low-level Control Engineer - End-Effectors",
@@ -67704,11 +67723,13 @@
         "date": "2026-10-14",
         "id": "ashby:9409862e-d981-4b8a-9cb8-fe6586206d91",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/9409862e-d981-4b8a-9cb8-fe6586206d91",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-21"
       },
       {
         "title": "CNC Applications Engineer",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-21"
       },
       {
         "title": "CNC Controls Engineer",
@@ -86112,7 +86133,8 @@
         "date": "2026-12-01",
         "id": "successfactors:1454943300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Arden-Hills-Senior-Electrical-Design-Engineer-%28Compute-Test%2C-Arden-Hills%2C-MN%29-MN-55112/1454943300/",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2026-12-21"
       },
       {
         "title": "Field Applications Team Leader (SEG; San Jose, CA)",
@@ -90400,6 +90422,13 @@
         "id": "greenhouse:4518899009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518899009",
         "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote"
+      },
+      {
+        "title": "Electrical Integration and Test Engineer I",
+        "date": "2026-12-21",
+        "id": "greenhouse:4555390009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4555390009",
+        "location": "Pittsburgh, PA"
       }
     ],
     "FANUC America": [
@@ -97958,7 +97987,8 @@
         "date": "2026-10-22",
         "id": "ashby:6fbb72e6-1d69-4863-aaf3-3c5830e49e8a",
         "url": "https://jobs.ashbyhq.com/openai/6fbb72e6-1d69-4863-aaf3-3c5830e49e8a",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Engineering Manager, Identity Platform",
@@ -100693,7 +100723,8 @@
         "date": "2026-10-22",
         "id": "ashby:12d722f9-79da-4d92-a34b-52619146f5da",
         "url": "https://jobs.ashbyhq.com/openai/12d722f9-79da-4d92-a34b-52619146f5da",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Counsel, Commercial (Infrastructure)",
@@ -107307,7 +107338,8 @@
         "date": "2026-12-14",
         "id": "ashby:61614ae8-33be-49f5-8608-6ddd017472ac",
         "url": "https://jobs.ashbyhq.com/openai/61614ae8-33be-49f5-8608-6ddd017472ac",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Data Engineer, Capacity Analysis & Tooling",
@@ -107808,6 +107840,20 @@
         "id": "ashby:0caa7bd9-94f8-4d42-bc63-16b3059ad306",
         "url": "https://jobs.ashbyhq.com/openai/0caa7bd9-94f8-4d42-bc63-16b3059ad306",
         "location": "Tokyo, Japan"
+      },
+      {
+        "title": "Accounts Payable Senior Manager \u2014 Invoices",
+        "date": "2026-12-21",
+        "id": "ashby:c819f25d-cba3-4568-bfbf-570cf4ed5256",
+        "url": "https://jobs.ashbyhq.com/openai/c819f25d-cba3-4568-bfbf-570cf4ed5256",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Senior Sourcer, High Value Talent",
+        "date": "2026-12-21",
+        "id": "ashby:88782cf7-0f8e-4d43-b90f-23d919d1749a",
+        "url": "https://jobs.ashbyhq.com/openai/88782cf7-0f8e-4d43-b90f-23d919d1749a",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -116494,7 +116540,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5426631008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426631008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-21"
       },
       {
         "title": "Manager, Technical Deployment (Financial Services)",
@@ -121902,6 +121949,13 @@
         "id": "greenhouse:5511175008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008",
         "location": "Dublin, IE"
+      },
+      {
+        "title": "Applied AI Architect, Public Sector (National Laboratories)",
+        "date": "2026-12-21",
+        "id": "greenhouse:5515594008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
       }
     ],
     "xAI": [
@@ -130183,15 +130237,15 @@
         "date": "N/A",
         "id": "ibm:133503",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133503",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Applied Scientist \u2013 R&D Internship \u2013 2027",
         "date": "N/A",
         "id": "ibm:141091",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=141091",
-        "location": "Multiple Cities",
-        "closed": "2026-12-17"
+        "location": "Multiple Cities"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern 2027",
@@ -130962,7 +131016,8 @@
         "date": "N/A",
         "id": "ibm:130088",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130088",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Delivery Consultant Intern - Entry Level Sales Program 2027",
@@ -132141,8 +132196,7 @@
         "date": "2026-12-02",
         "id": "ibm:146916",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=146916",
-        "location": "Multiple Cities",
-        "closed": "2026-12-03"
+        "location": "Multiple Cities"
       },
       {
         "title": "Entry Level Hardware Developer 2027 -Poughkeepsie, NY",
@@ -133536,6 +133590,13 @@
         "url": "https://careers.cisco.com/global/en/job/2025924/Software-Engineer-Full-Stack-Backend-I-Intern-United-States",
         "location": "San Jose, CA +3",
         "closed": "2026-12-20"
+      },
+      {
+        "title": "\u2b50\ufe0f Site Reliability Engineer I (Intern) - United States",
+        "date": "2026-12-21",
+        "id": "phenom:2029867",
+        "url": "https://careers.cisco.com/global/en/job/2029867/Site-Reliability-Engineer-I-Intern-United-States",
+        "location": "Research Triangle Park, NC"
       }
     ],
     "TwoSigma": [
@@ -157674,8 +157735,7 @@
         "date": "N/A",
         "id": "pinpoint:472866",
         "url": "https://impulsespace.pinpointhq.com/en/postings/fcf6a28e-3d40-4b3d-ad54-32a779f754b3",
-        "location": "Redondo Beach, CA",
-        "closed": "2026-12-19"
+        "location": "Redondo Beach, CA"
       },
       {
         "title": "Thermal Engineer",
@@ -164386,7 +164446,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8730485002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8730485002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f MBA Technical Strategy and Operations Intern",
@@ -173064,6 +173125,34 @@
     "Caterpillar": {
       "since": "2026-12-21",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Target": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
