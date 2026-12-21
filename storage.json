@@ -1933,8 +1933,7 @@
         "date": "2026-12-17",
         "id": "eightfold:1970393557114733",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Systems Architecture & Codesign",
@@ -3767,6 +3766,13 @@
         "id": "amazon:10629594",
         "url": "https://www.amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Software Development Engineer, Ads AI Core Infra",
+        "date": "2026-12-21",
+        "id": "amazon:10634297",
+        "url": "https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra",
+        "location": "Seattle, WA"
       }
     ],
     "Meta": [
@@ -20325,7 +20331,8 @@
         "date": "N/A",
         "id": "greenhouse:8034559003",
         "url": "https://motional.com/open-positions/?gh_jid=8034559003#/8034559003",
-        "location": "Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States"
+        "location": "Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior/Staff Software Engineer, Motion Planning",
@@ -20727,6 +20734,13 @@
         "date": "2026-12-21",
         "id": "greenhouse:8238532003",
         "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+        "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Research Engineering Intern \u2013 PhD \u2013 Actions (Motion Planning)",
+        "date": "2026-12-21",
+        "id": "greenhouse:8240164003",
+        "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
         "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States"
       }
     ],
@@ -21415,7 +21429,8 @@
         "date": "2026-10-30",
         "id": "greenhouse:6239334004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6239334004?gh_jid=6239334004",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-21"
       },
       {
         "title": "Sr. Software Systems Safety Engineer",
@@ -23517,7 +23532,8 @@
         "id": "greenhouse:4421756009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4421756009",
         "location": "Wilmington, North Carolina",
-        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment."
+        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Robot Service Technician \u2013 Full Time/Contract (Monday-Friday PM)",
@@ -23709,7 +23725,8 @@
         "id": "greenhouse:4414528009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4414528009",
         "location": "Davie, Florida",
-        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment."
+        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Robot Service Technician Assistant (Part Time Weekdays)",
@@ -23788,7 +23805,8 @@
         "id": "greenhouse:4414491009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4414491009",
         "location": "Tempe, Arizona",
-        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment."
+        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Robot Service Technician Assistant (Part Time evenings, Monday-Sunday)",
@@ -23796,7 +23814,8 @@
         "id": "greenhouse:4508527009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4508527009",
         "location": "Charlotte, North Carolina",
-        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment."
+        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Robot Service Technician Assistant (Part Time Weekend PM)",
@@ -23804,7 +23823,8 @@
         "id": "greenhouse:4508521009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4508521009",
         "location": "Bowling Green, Ohio",
-        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment."
+        "early": "and we are hiring a motivated, entry-level Robot Service Technician Assistant to support this exciting deployment.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Robot Service Technician Assistant (Part Time Weekends AM shift)",
@@ -23841,7 +23861,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:4508920009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4508920009",
-        "location": "Charlotte, North Carolina"
+        "location": "Charlotte, North Carolina",
+        "closed": "2026-12-21"
       },
       {
         "title": "Robot Service Technician \u2013 Full Time Weekday PM - Contract",
@@ -23894,7 +23915,8 @@
         "id": "greenhouse:4540902009",
         "url": "https://job-boards.greenhouse.io/avride/jobs/4540902009",
         "location": "Jersey City, New Jersey",
-        "early": "About the Role We are hiring motivated, entry-level Robot Service Technician Assistants to support this delivery robot operations at our Jersey City location."
+        "early": "About the Role We are hiring motivated, entry-level Robot Service Technician Assistants to support this delivery robot operations at our Jersey City location.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Electrical Design Engineer",
@@ -39925,7 +39947,8 @@
         "date": "N/A",
         "id": "greenhouse:8750763002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8750763002?gh_jid=8750763002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-21"
       },
       {
         "title": "Sr. Associate, Compassionate Care",
@@ -62984,7 +63007,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:8651134002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8651134002",
-        "location": "Remote - US, Ann Arbor, MI"
+        "location": "Remote - US, Ann Arbor, MI",
+        "closed": "2026-12-21"
       },
       {
         "title": "Staff, Software Engineer - Simulation Vehicle Modeling",
@@ -63301,14 +63325,16 @@
         "date": "2026-11-17",
         "id": "greenhouse:8944598002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8944598002",
-        "location": "Montreal, Canada, Remote - Canada"
+        "location": "Montreal, Canada, Remote - Canada",
+        "closed": "2026-12-21"
       },
       {
         "title": "Superviseur(e), Annotation de donn\u00e9es",
         "date": "2026-11-17",
         "id": "greenhouse:8947559002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8947559002",
-        "location": "Montreal, Canada, Remote - Canada"
+        "location": "Montreal, Canada, Remote - Canada",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior, Systems Engineer - Functional Safety & Safety Architecture (Unstructured Environments)",
@@ -76095,7 +76121,8 @@
         "date": "2026-11-24",
         "id": "workday:2026-R352",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Florida/Clinical-Specialist----Central-Florida_2026-R352",
-        "location": "Florida"
+        "location": "Florida",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Clinical Specialist - Connecticut",
@@ -76260,6 +76287,13 @@
         "id": "workday:2026-R390",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Colorado/Territory-Development-Representative--Denver_2026-R390",
         "location": "Colorado"
+      },
+      {
+        "title": "Territory Development Representative- Florida",
+        "date": "2026-12-21",
+        "id": "workday:2026-R389",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Florida/Territory-Development-Representative--Florida_2026-R389",
+        "location": "Florida"
       }
     ],
     "Miso Robotics": [
@@ -96210,8 +96244,7 @@
         "date": "2026-11-02",
         "id": "greenhouse:5012151101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5012151101&gh_jid=5012151101",
-        "location": "Hatfield, United Kingdom",
-        "closed": "2026-12-02"
+        "location": "Hatfield, United Kingdom"
       },
       {
         "title": "General ledger, Projects and Assets Accountant",
@@ -109637,7 +109670,8 @@
         "date": "2026-11-15",
         "id": "lever:d1b15808-b89c-4b61-b329-438963133015",
         "url": "https://jobs.eu.lever.co/mobileye/d1b15808-b89c-4b61-b329-438963133015",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-21"
       },
       {
         "title": "System Integration and Testing Expert (m/w/d)",
@@ -110752,12 +110786,14 @@
         "date": "2026-10-22",
         "id": "eightfold:996477222848",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656",
-        "location": "Hanover, MD"
+        "location": "Hanover, MD",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer (Cyber) - Intern",
         "date": "2026-10-22",
-        "id": "eightfold:996477222668"
+        "id": "eightfold:996477222668",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer (Infrastructure)-INTERN",
@@ -113030,7 +113066,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4420035009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4420035009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Director / Senior Director, Origins",
@@ -113090,7 +113127,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4205624009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4205624009",
-        "location": "Cambridge, MA USA; San Francisco, CA USA"
+        "location": "Cambridge, MA USA; San Francisco, CA USA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Join Our Talent Community",
@@ -113629,7 +113667,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4031328009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4031328009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Specialist / Senior Procurement Specialist",
@@ -135119,6 +135158,13 @@
         "id": "ashby:5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
         "url": "https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d",
         "location": "Japan +1"
+      },
+      {
+        "title": "Senior Specialist, Events - 6 Month Contract",
+        "date": "2026-12-21",
+        "id": "ashby:32d0783e-0d80-48c0-ba11-2a470f86a15f",
+        "url": "https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f",
+        "location": "Berlin +6"
       }
     ],
     "Ramp": [
@@ -139670,7 +139716,8 @@
         "date": "N/A",
         "id": "talentbrew:24615",
         "url": "https://jobs.intuit.com/job/toronto/software-developer-1/27595/102521439744",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-21"
       },
       {
         "title": "Software Engineer 2",
@@ -146549,6 +146596,13 @@
         "id": "workday:R26-5759",
         "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Brampton-Ontario-Canada/EDGE-Program--Technical-Sales-and-Consulting--Account-Manager--Canada-_R26-5759",
         "location": "7 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f FY27 Intern",
+        "date": "2026-12-21",
+        "id": "workday:R26-9500",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Shanghai-China/FY27-Intern_R26-9500",
+        "location": "2 Locations"
       }
     ],
     "Siemens": [
@@ -152817,6 +152871,13 @@
         "url": "https://apply.ukg.com/careers/job/893398050384",
         "location": "Sunrise, FL",
         "closed": "2026-11-23"
+      },
+      {
+        "title": "\u2b50\ufe0f Sales Internship - Summer 2027",
+        "date": "2026-12-21",
+        "id": "eightfold:893399044001",
+        "url": "https://apply.ukg.com/careers/job/893399044001",
+        "location": "United States"
       }
     ],
     "Target": [
@@ -154880,6 +154941,13 @@
         "id": "workday:REQ386277",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277",
         "location": "3 Locations"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Product Manager, AI Consumer Services Internship",
+        "date": "2026-12-21",
+        "id": "workday:REQ385137",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+        "location": "Bellevue, Washington"
       }
     ],
     "Akuna Capital": [
@@ -162631,8 +162699,7 @@
         "date": "2026-12-17",
         "id": "ashby:8711e404-da01-483e-91c5-a97b19d69693",
         "url": "https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693",
-        "location": "Palo Alto +2",
-        "closed": "2026-12-17"
+        "location": "Palo Alto +2"
       },
       {
         "title": "People Generalist, UK & EU",
@@ -166259,6 +166326,13 @@
         "id": "ashby:b7c37299-3079-4c04-aef2-5aaa87ccf028",
         "url": "https://jobs.ashbyhq.com/sunrise/b7c37299-3079-4c04-aef2-5aaa87ccf028",
         "location": "CET +/- 3"
+      },
+      {
+        "title": "Robotics Field Engineer",
+        "date": "2026-12-21",
+        "id": "ashby:2686c36c-ec84-4499-9c30-fa849fc7bd71",
+        "url": "https://jobs.ashbyhq.com/sunrise/2686c36c-ec84-4499-9c30-fa849fc7bd71",
+        "location": "CET +/- 3 +1"
       }
     ],
     "Perplexity": [
@@ -172821,6 +172895,82 @@
     "Tesla": {
       "since": "2026-12-21",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Bank of America": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
+    },
+    "Nvidia": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
