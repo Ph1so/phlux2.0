@@ -1382,8 +1382,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1550,8 +1549,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557043712",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043712",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Explore Program Engineering Internship Opportunities: First-Year Students, Redmond",
@@ -1740,8 +1738,7 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -1936,16 +1933,14 @@
         "date": "2026-12-17",
         "id": "eightfold:1970393557114733",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Systems Architecture & Codesign",
         "date": "2026-12-18",
         "id": "eightfold:1970393557140508",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-21"
+        "location": "United States, California, Mountain View +1"
       }
     ],
     "Amazon": [
@@ -73782,7 +73777,8 @@
         "date": "2026-12-07",
         "id": "workday:R-114755",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Istanbul-Turkey/HEMAR-Intern_R-114755",
-        "location": "Istanbul, Turkey"
+        "location": "Istanbul, Turkey",
+        "closed": "2026-12-21"
       },
       {
         "title": "Stagiaire en Affaires Medicales - Uro-Oncologie",
@@ -108094,15 +108090,18 @@
         "date": "2026-10-22",
         "id": "lever:1beaa9a2-6edd-468a-a719-d2f320c7ee70",
         "url": "https://jobs.eu.lever.co/mobileye/1beaa9a2-6edd-468a-a719-d2f320c7ee70",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-21"
       },
       {
         "title": "Technical PM",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-21"
       },
       {
         "title": "Technical PM",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-21"
       },
       {
         "title": "Technical Program Manager",
@@ -109741,7 +109740,8 @@
         "date": "2026-11-19",
         "id": "lever:a1fbc8e5-2ec7-4a30-b699-dc940e22e259",
         "url": "https://jobs.eu.lever.co/mobileye/a1fbc8e5-2ec7-4a30-b699-dc940e22e259",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Student for Technical Project Management Team",
@@ -119110,7 +119110,8 @@
         "date": "2026-10-30",
         "id": "greenhouse:5462040008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462040008",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-21"
       },
       {
         "title": "Research Operations Lead, Biology",
@@ -172763,6 +172764,10 @@
     "Tesla": {
       "since": "2026-12-21",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "ABB": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
