@@ -9630,7 +9630,8 @@
         "date": "2026-12-09",
         "id": "workday:R3494",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Quality-Intern_R3494",
-        "location": "Waltham Office (POST)"
+        "location": "Waltham Office (POST)",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Systems Test Engineer Intern",
@@ -37713,7 +37714,8 @@
         "date": "N/A",
         "id": "ashby:3ec683eb-c391-4554-b12e-2637507c33b6",
         "url": "https://jobs.ashbyhq.com/AeroVect/3ec683eb-c391-4554-b12e-2637507c33b6",
-        "location": "Remote +20"
+        "location": "Remote +20",
+        "closed": "2026-12-21"
       },
       {
         "title": "Mapping Engineer",
@@ -38140,6 +38142,13 @@
         "id": "ashby:e8507f58-dcad-493d-897a-4a3c2ffd93f5",
         "url": "https://jobs.ashbyhq.com/AeroVect/e8507f58-dcad-493d-897a-4a3c2ffd93f5",
         "location": "Atlanta - Hybrid +5"
+      },
+      {
+        "title": "Staff Full Stack Engineer, Infrastructure",
+        "date": "2026-12-21",
+        "id": "ashby:c34b7c6b-5c1b-4689-a02c-f0b2c94bd961",
+        "url": "https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961",
+        "location": "Remote +20"
       }
     ],
     "Gather AI": [
@@ -53456,7 +53465,8 @@
         "date": "2026-11-06",
         "id": "ashby:1593a478-6c36-44b5-8c84-b2184380c14a",
         "url": "https://jobs.ashbyhq.com/applied/1593a478-6c36-44b5-8c84-b2184380c14a",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-21"
       },
       {
         "title": "Network and Security Engineer, Defense",
@@ -58438,7 +58448,8 @@
         "date": "2026-11-18",
         "id": "google:79472586961887942",
         "url": "https://www.google.com/about/careers/applications/jobs/results/79472586961887942",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Software Engineer, AI/ML, GeminiApp, DeepMind",
@@ -76111,7 +76122,8 @@
         "date": "2026-12-08",
         "id": "workday:2026-R360",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Florida/Clinical-Specialist---West-Palm-Beach_2026-R360",
-        "location": "Florida"
+        "location": "Florida",
+        "closed": "2026-12-21"
       },
       {
         "title": "Regional Business Director- Southern California",
@@ -76132,7 +76144,8 @@
         "date": "2026-12-08",
         "id": "workday:2026-R365",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/District-of-Columbia/Territory-Development-Representative---Multiple-Locations_2026-R365",
-        "location": "10 Locations"
+        "location": "10 Locations",
+        "closed": "2026-12-21"
       },
       {
         "title": "Clinical Specialist - Dallas, TX",
@@ -76856,8 +76869,7 @@
         "date": "2026-10-15",
         "id": "workday:JR00049012",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/R-D-Engineer-II----Electromechanical-Design_JR00049012",
-        "location": "Richmond, Virginia, United States of America",
-        "closed": "2026-11-12"
+        "location": "Richmond, Virginia, United States of America"
       },
       {
         "title": "Industrial Account Manager",
@@ -81073,8 +81085,7 @@
         "date": "2026-11-17",
         "id": "workday:JR00053073",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-FL-Lake-Mary/Sales-Support-Manager_JR00053073",
-        "location": "USA, FL, Lake Mary",
-        "closed": "2026-12-17"
+        "location": "USA, FL, Lake Mary"
       },
       {
         "title": "Operations Data Engineering Specialist",
@@ -83887,7 +83898,8 @@
         "date": "2026-10-20",
         "id": "successfactors:1421436600",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Training-Developer-%28Teradyne%2C-N_-Reading-MA-Agoura-Hills-CA-Deer-Park-IL%29-MA/1421436600/",
-        "location": "North Reading, MA +2"
+        "location": "North Reading, MA +2",
+        "closed": "2026-12-21"
       },
       {
         "title": "Mechanical Engineer, New College Graduate, (Teradyne, North Reading, MA)",
@@ -84191,7 +84203,8 @@
         "date": "N/A",
         "id": "successfactors:1429168100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Release-Technical-Lead-IGXL-%28Compute-Test%2C-North-Reading%29-MA/1429168100/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "NPI Materials Planner (Teradyne, Agoura Hills, CA",
@@ -85707,7 +85720,8 @@
         "date": "2026-11-19",
         "id": "successfactors:1452400800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Staff-Systems-Engineer-Platform-%28Compute-Test%2C-North-Reading%29-MA/1452400800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Sr. Analyst, Corporate FP&A (Teradyne, North Reading, MA)",
@@ -90371,7 +90385,8 @@
         "date": "N/A",
         "id": "adp:5001236248006",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001236248006",
-        "location": "Hoffman Estates, IL"
+        "location": "Hoffman Estates, IL",
+        "closed": "2026-12-21"
       },
       {
         "title": "Customer Service Representative",
@@ -96355,8 +96370,7 @@
         "date": "2026-11-24",
         "id": "greenhouse:5042387101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5042387101&gh_jid=5042387101",
-        "location": "Hatfield, United Kingdom",
-        "closed": "2026-12-21"
+        "location": "Hatfield, United Kingdom"
       },
       {
         "title": "Personal Assistant - 6 months FTC",
@@ -99455,14 +99469,16 @@
         "date": "2026-10-22",
         "id": "ashby:d9696b77-5b11-49c5-8d0b-b1826bb6115c",
         "url": "https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-21"
       },
       {
         "title": "Account Associate - Singapore (Korean-speaking)",
         "date": "2026-10-22",
         "id": "ashby:974fff14-f2d7-4a99-8740-eb8dc5300d82",
         "url": "https://jobs.ashbyhq.com/openai/974fff14-f2d7-4a99-8740-eb8dc5300d82",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-21"
       },
       {
         "title": "Account Associate, Japan",
@@ -104739,7 +104755,8 @@
         "date": "2026-11-10",
         "id": "ashby:1da72072-cf6e-4f5c-acbf-d4f2a2a74612",
         "url": "https://jobs.ashbyhq.com/openai/1da72072-cf6e-4f5c-acbf-d4f2a2a74612",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2026-12-21"
       },
       {
         "title": "Partner Director, KPMG Global",
@@ -113736,7 +113753,8 @@
         "date": "2026-10-30",
         "id": "greenhouse:4469148009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469148009",
-        "location": "Cambridge, MA USA; San Francisco, CA USA"
+        "location": "Cambridge, MA USA; San Francisco, CA USA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Co-Op, Editorial Content",
@@ -132585,7 +132603,8 @@
         "date": "N/A",
         "id": "morganstanley:22260",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22260",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f 2027 Technology Summer Analyst Program (Calgary)",
@@ -145549,14 +145568,16 @@
         "date": "2026-11-17",
         "id": "phenom:R173219",
         "url": "https://careers.adobe.com/us/en/job/R173219/2027-Intern-Marketing-Research-Insights-Assistant",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - Marketing Operations",
         "date": "2026-11-17",
         "id": "phenom:R173217",
         "url": "https://careers.adobe.com/us/en/job/R173217/2027-Intern-Marketing-Operations",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - International Sports Partnerships Intern",
@@ -145600,7 +145621,8 @@
         "date": "2026-12-01",
         "id": "phenom:R173220",
         "url": "https://careers.adobe.com/us/en/job/R173220/2027-Intern-PR-Communications-Intern",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
@@ -145798,7 +145820,8 @@
         "date": "N/A",
         "id": "greenhouse:6866534002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
-        "location": "Amsterdam, Netherlands"
+        "location": "Amsterdam, Netherlands",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern (2027 Start) - Belgrade",
@@ -155751,7 +155774,8 @@
         "date": "2026-12-17",
         "id": "workday:JR003275",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-21"
       }
     ],
     "JP Morgan Chase": [
@@ -172764,10 +172788,6 @@
     "Tesla": {
       "since": "2026-12-21",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "ABB": {
-      "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
