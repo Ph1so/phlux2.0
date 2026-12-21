@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: '0 14 * * 1'
   workflow_dispatch:
+    inputs:
+      save:
+        description: "Commit the results to main (false: only upload them as an artifact)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -20,11 +25,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      # The default token: its push does not trigger the job scraper, so this
-      # commit never starts a scrape (and never sends email).
+      # The same token as the job scraper: main takes pushes only from a pull
+      # request or from its bypass list, and GitHub's default token is on
+      # neither. A push with this token would start the job scraper, so the
+      # commit says [skip ci].
       - uses: actions/checkout@v3
         with:
           ref: main
+          token: ${{ secrets.GH_ACTIONS_TOKEN }}
 
       - uses: actions/setup-python@v4
         with:
@@ -45,7 +53,14 @@ jobs:
       - name: Discover companies
         run: .venv/bin/python -m phlux.discovery
 
+      - name: Keep the results as an artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery
+          path: discovery/
+
       - name: Commit results
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.save }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -53,7 +68,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Update discovered companies [bot]"
+            git commit -m "Update discovered companies [bot] [skip ci]"
             # The job scraper pushes to main many times a day.
             git pull --rebase origin main
             git push
