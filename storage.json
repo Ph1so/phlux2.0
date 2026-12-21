@@ -1187,8 +1187,7 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -1207,8 +1206,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1390,16 +1388,14 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1",
-        "closed": "2026-12-20"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
         "date": "2026-10-16",
         "id": "eightfold:1970393557042156",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms Group: Generative Modeling",
@@ -1692,8 +1688,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075136",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-20"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Center and AI Networking",
@@ -1764,8 +1759,7 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079445",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079445",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-20"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Memory Pathfinding",
@@ -1889,7 +1883,8 @@
         "date": "2026-12-09",
         "id": "eightfold:1970393557132215",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Compiler and Runtime Optimization of LLM Inference",
@@ -75687,6 +75682,13 @@
         "id": "workday:R8816",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/UK-Remote--Travel/Staff-Implementation-Engineer_R8816",
         "location": "UK Remote & Travel"
+      },
+      {
+        "title": "Robotics Controls Engineer",
+        "date": "2026-12-20",
+        "id": "workday:R8807",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807",
+        "location": "USA Wilmington, MA - HQ"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -132528,7 +132530,8 @@
         "date": "N/A",
         "id": "morganstanley:22373",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22373",
-        "location": "Madrid, Spain"
+        "location": "Madrid, Spain",
+        "closed": "2026-12-20"
       },
       {
         "title": "2027 Global Capital Markets Full-Time Analyst Program (Sydney)",
@@ -132636,7 +132639,8 @@
         "date": "N/A",
         "id": "morganstanley:22377",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22377",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-Cycle Internship Global Sales, Consultant Relations (London)",
@@ -132651,14 +132655,16 @@
         "date": "N/A",
         "id": "morganstanley:22414",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22414",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Liquidity (London)",
         "date": "N/A",
         "id": "morganstanley:22345",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22345",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Institutional Sales (Milan)",
@@ -132686,7 +132692,8 @@
         "date": "N/A",
         "id": "morganstanley:22413",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22413",
-        "location": "London, United Kingdom"
+        "location": "London, United Kingdom",
+        "closed": "2026-12-20"
       },
       {
         "title": "\u2b50\ufe0f 2027 Sales & Trading Industrial Placement Internship (London)",
@@ -163656,7 +163663,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8858749002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8858749002",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-20"
       },
       {
         "title": "Data Annotation Analyst",
@@ -172582,34 +172590,6 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "Tesla": {
-      "since": "2026-12-20",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Bank of America": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Hugging Face": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
     "Samsung": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -172618,33 +172598,9 @@
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Pony.ai": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "ABB": {
       "since": "2026-12-20",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Realtime Robotics": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Origin": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
-    },
-    "Terabase Energy": {
-      "since": "2026-12-20",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
