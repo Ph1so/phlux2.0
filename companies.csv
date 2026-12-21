@@ -5,7 +5,6 @@ Google,https://www.google.com/about/careers/applications/jobs/results/?category=
 Nvidia,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobs?workerSubType=0c40f6bd1d8f10adf6dae42e46d44a17&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8,@workday
 Meta,https://www.metacareers.com/jobsearch/?roles[0]=Internship->https://www.metacareers.com/jobsearch/?q=university%20grad,@meta
 Netflix,https://explore.jobs.netflix.net/careers?domain=netflix.com&query=%22internship%22%20-intern&pid=790299250747&sort_by=relevance,@eightfold
-AWS,https://amazon.jobs/content/en/teams/amazon-web-services/internships?country%5B%5D=US,@amazon
 Pinterest,https://job-boards.greenhouse.io/pinterest?departments%5B%5D=71442,@greenhouse
 Amazon,https://www.amazon.jobs/en/search?base_query=intern&country%5B%5D=USA&sort=recent->https://www.amazon.jobs/en/search?base_query=early%20career&country%5B%5D=USA&sort=recent,@amazon
 ispace,https://jobs.lever.co/ispace-inc,@lever->FILTER:intern|new grad|early career|entry|junior|university grad|college grad
@@ -41,7 +40,6 @@ Doordash,https://job-boards.greenhouse.io/embed/job_board?for=doordashusa&keywor
 MongoDB,https://job-boards.greenhouse.io/mongodb,@greenhouse->FILTER:intern|new grad|early career|entry|junior|university grad|college grad
 Slack,https://salesforce.wd12.myworkdayjobs.com/Slack,@workday->FILTER:intern|new grad|early career|entry|junior|university grad|college grad
 Splunk,https://careers.cisco.com/global/en/splunk/search-page?keywords=intern,@phenom->FILTER:intern
-Amazon Robotics,https://www.amazon.jobs/content/en/teams/ftr/amazon-robotics?country%5B%5D=US&employment-type%5B%5D=Intern,@amazon
 AMD,https://careers.amd.com/careers-home/jobs?categories=Student%20%2F%20Intern%20%2F%20Temp&tags1=No&country=United%20States,@jibe
 TikTok,https://lifeattiktok.com/search?keyword=&recruitment_id_list=202%2C301&job_category_id_list=&subject_id_list=7459985269216905480%2C7459988146945116434%2C7602165694751705397%2C7602166391986194741%2C7602165701485299973%2C7602165694713678133&location_code_list=CT_247%2CCT_94%2CCT_243%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_157%2CCT_233&limit=12&offset=0->https://lifeattiktok.com/search?keyword=&recruitment_id_list=201&job_category_id_list=&subject_id_list=7459985269216905480%2C7459988146945116434%2C7602165694751705397%2C7602166391986194741%2C7602165701485299973%2C7602165694713678133&location_code_list=CT_247%2CCT_94%2CCT_243%2CCT_104%2CCT_114%2CCT_75%2CCT_1103355%2CCT_157%2CCT_233&limit=12&offset=0,@bytedance
 Robinhood,https://job-boards.greenhouse.io/robinhood,@greenhouse->FILTER:intern|new grad|early career|entry|junior|university grad|college grad
