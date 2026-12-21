@@ -1933,7 +1933,8 @@
         "date": "2026-12-17",
         "id": "eightfold:1970393557114733",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Systems Architecture & Codesign",
@@ -17509,8 +17510,7 @@
         "date": "2026-10-21",
         "id": "greenhouse:6230265004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6230265004",
-        "location": "Hybrid- Fremont, CA; Hybrid- Pittsburgh, PA",
-        "closed": "2026-11-23"
+        "location": "Hybrid- Fremont, CA; Hybrid- Pittsburgh, PA"
       },
       {
         "title": "Maintenance & Repair Technician",
@@ -20714,6 +20714,20 @@
         "id": "greenhouse:8238964003",
         "url": "https://motional.com/open-positions/?gh_jid=8238964003#/8238964003",
         "location": "Pittsburgh, Pennsylvania, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Engineering Intern \u2013 MS/PhD \u2013 Infrastructure (Data Foundry)",
+        "date": "2026-12-21",
+        "id": "greenhouse:8238599003",
+        "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+        "location": "Pittsburgh, Pennsylvania, United States"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Research Engineering Intern \u2013 PhD \u2013 Behaviors",
+        "date": "2026-12-21",
+        "id": "greenhouse:8238532003",
+        "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+        "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States"
       }
     ],
     "Apptronik": [
@@ -21029,7 +21043,8 @@
         "date": "N/A",
         "id": "greenhouse:6161701004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6161701004?gh_jid=6161701004",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-21"
       },
       {
         "title": "Principal People Analytics Specialist",
@@ -37256,7 +37271,8 @@
         "date": "2026-11-17",
         "id": "lever:64500145-17f2-49fa-81aa-90799f26d85b",
         "url": "https://jobs.lever.co/picklerobot/64500145-17f2-49fa-81aa-90799f26d85b",
-        "location": "Greenville, SC"
+        "location": "Greenville, SC",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Software Quality Assurance Engineer",
@@ -46542,7 +46558,8 @@
         "date": "N/A",
         "id": "ashby:0c4ae889-a403-407b-9ef2-45b010b44253",
         "url": "https://jobs.ashbyhq.com/shield/0c4ae889-a403-407b-9ef2-45b010b44253",
-        "location": "London, UK"
+        "location": "London, UK",
+        "closed": "2026-12-21"
       },
       {
         "title": "Director, V-BAT Middle East & Asia-Pacific Programs (R6512)",
@@ -75400,8 +75417,7 @@
         "date": "2026-11-16",
         "id": "workday:R8392",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392",
-        "location": "USA Wilmington, MA - HQ",
-        "closed": "2026-11-17"
+        "location": "USA Wilmington, MA - HQ"
       },
       {
         "title": "Senior Manager, Tier 3 Deployment and Support",
@@ -81426,8 +81442,7 @@
         "date": "2026-11-20",
         "id": "workday:JR00054333",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator---Molding_JR00054333",
-        "location": "Ormond Beach, Florida, United States of America",
-        "closed": "2026-12-18"
+        "location": "Ormond Beach, Florida, United States of America"
       },
       {
         "title": "Corporate Account Manager, PowerGen",
@@ -83320,7 +83335,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1439669200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Engineer%2C-%28Defense-&-Aerospace%2C-North-Reading%2C-MA%29-MA/1439669200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Lab Manager (Teradyne, North Reading, MA)",
@@ -83654,7 +83670,8 @@
         "date": "2026-10-16",
         "id": "successfactors:1431031700",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1431031700/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Field Application Engineer (SEG; Arizona)",
@@ -86442,6 +86459,13 @@
         "date": "2026-12-20",
         "id": "successfactors:1458414200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Lab-Automation-Manager-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1458414200/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Logic Design Intern, Summer 2027 (North Reading, MA)",
+        "date": "2026-12-21",
+        "id": "successfactors:1460298500",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Logic-Design-Intern%2C-Summer-2027-%28North-Reading%2C-MA%29-MA/1460298500/",
         "location": "North Reading, MA"
       }
     ],
@@ -105015,7 +105039,8 @@
         "date": "2026-11-12",
         "id": "ashby:1b62655e-87e5-4dfb-ad92-03dabeb8304f",
         "url": "https://jobs.ashbyhq.com/openai/1b62655e-87e5-4dfb-ad92-03dabeb8304f",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Regional Client Partner, Ads Solutions",
@@ -105928,7 +105953,8 @@
         "date": "2026-11-24",
         "id": "ashby:f772d873-6bfb-4ed1-bfae-af9fafc3e561",
         "url": "https://jobs.ashbyhq.com/openai/f772d873-6bfb-4ed1-bfae-af9fafc3e561",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Global Head of Applied AI Engineering, SMB / Mid-Market",
@@ -108225,7 +108251,8 @@
         "date": "2026-10-22",
         "id": "lever:e8c3725e-4403-4982-a458-587c6fa25b8f",
         "url": "https://jobs.eu.lever.co/mobileye/e8c3725e-4403-4982-a458-587c6fa25b8f",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-21"
       },
       {
         "title": "Experienced Control Algorithms Engineer",
@@ -108331,7 +108358,8 @@
         "date": "2026-10-22",
         "id": "lever:aed812a3-0f66-4ec1-baf9-a0bbb4e9c8d2",
         "url": "https://jobs.eu.lever.co/mobileye/aed812a3-0f66-4ec1-baf9-a0bbb4e9c8d2",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-21"
       },
       {
         "title": "Sensor Calibration Engineer",
@@ -109411,7 +109439,8 @@
         "date": "2026-11-05",
         "id": "lever:3e606a90-02b2-4449-959d-e9a12ce7cd53",
         "url": "https://jobs.eu.lever.co/mobileye/3e606a90-02b2-4449-959d-e9a12ce7cd53",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-21"
       },
       {
         "title": "Autonomous Vehicle Validation Field Engineer",
@@ -127910,7 +127939,8 @@
         "date": "2026-11-02",
         "id": "workday:R50654-1",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Electrification-Engineer-Intern_R50654-1",
-        "location": "Oshkosh, Wisconsin, United States"
+        "location": "Oshkosh, Wisconsin, United States",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Digital Technology Business Analyst Intern",
@@ -131308,7 +131338,8 @@
         "date": "N/A",
         "id": "ibm:128341",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128341",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-21"
       },
       {
         "title": "Associate Employee Experience Specialist \u2013 2027",
@@ -132202,14 +132233,16 @@
         "date": "2026-12-17",
         "id": "ibm:132701",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132701",
-        "location": "Tucson"
+        "location": "Tucson",
+        "closed": "2026-12-21"
       },
       {
         "title": "Quantum Error Correction Theorist",
         "date": "2026-12-17",
         "id": "ibm:149512",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=149512",
-        "location": "Cambridge"
+        "location": "Cambridge",
+        "closed": "2026-12-21"
       },
       {
         "title": "Entry Level Hardware Developer 2027 -New York",
@@ -134360,8 +134393,7 @@
         "date": "N/A",
         "id": "ashby:9b596ab8-0df4-41aa-85da-e07578c082b2",
         "url": "https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2",
-        "location": "Toronto +9",
-        "closed": "2026-12-16"
+        "location": "Toronto +9"
       },
       {
         "title": "Software Engineer, Security",
@@ -151312,7 +151344,8 @@
         "date": "2026-11-24",
         "id": "workday:R-00195265",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00195265",
-        "location": "Huntsville, AL"
+        "location": "Huntsville, AL",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Signal Processing Intern",
@@ -172301,8 +172334,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-19",
-      "message_id": "<179771095030.2369.8595496035573350140@phlux>"
+      "date": "2026-12-21",
+      "message_id": "<179786674051.2249.16466732259574848332@phlux>"
     },
     "internship_all": {
       "date": "2026-12-21",
