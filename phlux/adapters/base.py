@@ -72,13 +72,23 @@ def request(method: str, url: str, session: Optional[requests.Session] = None, *
     wait = BACKOFF_SECONDS
     for attempt in range(RETRIES_429 + 1):
         response = send(method, url, **kwargs)
-        if response.status_code != 429 or attempt == RETRIES_429:
+        if response.status_code != 429 or attempt == RETRIES_429 or is_bot_check(response):
             break
         logger.info("429 from %s; retrying in %ss", urlsplit(url).netloc, wait)
         time.sleep(wait)
         wait *= 2
     response.raise_for_status()
     return response
+
+
+def is_bot_check(response: requests.Response) -> bool:
+    """Whether a 429 is Cloudflare challenging this client rather than rate-limiting it.
+
+    Workday's wd1, wd3 and wd5 data centers sit behind Cloudflare, which answers
+    a client it wants to check with 429 and ``cf-mitigated: challenge``. Waiting
+    does not clear that, so such a 429 is not retried.
+    """
+    return response.headers.get("cf-mitigated", "").lower() == "challenge"
 
 
 def get(url: str, **kwargs) -> requests.Response:

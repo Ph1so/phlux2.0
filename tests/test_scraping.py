@@ -864,3 +864,34 @@ class TestTrackFailures:
         assert len(calls) == len(names) + 2
         assert sorted(data["failing"]) == names
         assert all("429" in data["failing"][n]["error"] for n in names)
+
+
+def test_board_api_429_is_not_retried_by_the_scrape():
+    import requests as rq
+    from phlux.scraping import get_board_jobs
+    calls = []
+
+    def postings(*args, **kwargs):
+        calls.append(1)
+        raise rq.HTTPError("429 Client Error: Too Many Requests for url: https://x")
+
+    with patch("phlux.scraping.board_postings", side_effect=postings):
+        with pytest.raises(rq.HTTPError):
+            get_board_jobs("X", "https://x", "@workday")
+    assert len(calls) == 1
+
+
+def test_board_api_other_errors_are_still_retried():
+    import requests as rq
+    import tenacity
+    from phlux.scraping import get_board_jobs
+    calls = []
+
+    def postings(*args, **kwargs):
+        calls.append(1)
+        raise rq.HTTPError("500 Server Error")
+
+    with patch("phlux.scraping.board_postings", side_effect=postings):
+        with pytest.raises(tenacity.RetryError):
+            get_board_jobs.retry_with(wait=tenacity.wait_none())("X", "https://x", "@workday")
+    assert len(calls) == 3

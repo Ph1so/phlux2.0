@@ -15,7 +15,7 @@ from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
-from tenacity import RetryError, retry, stop_after_attempt, wait_fixed
+from tenacity import RetryError, retry, retry_if_exception, stop_after_attempt, wait_fixed
 
 from .boards import BOARDS, board_postings, keyword_in
 from .early_career import early_career_lines
@@ -390,7 +390,9 @@ def board_of(instructions: str) -> str | None:
     return _board_token(instructions)[0]
 
 
-@retry(wait=wait_fixed(5), stop=stop_after_attempt(3))
+# A 429 is not retried here: request() already backs off where waiting helps,
+# and the run retries rate-limited companies once more at its end.
+@retry(wait=wait_fixed(5), stop=stop_after_attempt(3), retry=retry_if_exception(lambda e: not is_rate_limited(e)))
 def get_board_jobs(name: str, urls: str, instructions: str
                    ) -> Tuple[List[str], List[str], List[str], List[str], List[str]]:
     """Read a company's postings from its job board's API.

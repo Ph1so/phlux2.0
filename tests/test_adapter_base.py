@@ -73,3 +73,34 @@ def test_lookups():
     assert is_us("United States of America") and is_us(" usa ") and not is_us("CA")
     assert us_state("California") == us_state("ca") == "CA" and us_state("Ontario") == ""
     assert country_name("GB") == "United Kingdom" and country_name("Slovensko") == "Slovensko"
+
+
+class TestBotCheck:
+    @staticmethod
+    def response(status, headers=None):
+        from unittest.mock import MagicMock
+        return MagicMock(status_code=status, headers=headers or {})
+
+    def test_a_cloudflare_challenge_is_not_retried(self):
+        from unittest.mock import patch
+        import requests as rq
+        from phlux.adapters import base
+        challenged = self.response(429, {"cf-mitigated": "challenge"})
+        challenged.raise_for_status.side_effect = rq.HTTPError("429 Client Error: Too Many Requests")
+        with patch("phlux.adapters.base.requests.request", return_value=challenged) as send, \
+             patch("phlux.adapters.base.time.sleep") as sleep:
+            try:
+                base.get("https://x.wd5.myworkdayjobs.com")
+            except rq.HTTPError:
+                pass
+        assert send.call_count == 1
+        sleep.assert_not_called()
+
+    def test_a_plain_429_is_still_retried(self):
+        from unittest.mock import patch
+        from phlux.adapters import base
+        replies = [self.response(429), self.response(200)]
+        with patch("phlux.adapters.base.requests.request", side_effect=replies) as send, \
+             patch("phlux.adapters.base.time.sleep"):
+            base.get("https://x.example")
+        assert send.call_count == 2
