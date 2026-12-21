@@ -35,6 +35,10 @@ API = "https://{host}/wday/cxs/{tenant}/{site}/jobs"
 PAGE_SIZE = 20
 # Requests per company per run; a scope bigger than this many pages is cut short.
 MAX_PAGES = 50
+# Workday refuses this scraper's runner for long stretches with 429s, across
+# every tenant at once: a 429 ends the board's read at once (backing off and
+# retrying only kept the limit tripped), and pages are spaced out.
+PAGE_DELAY_SECONDS = 2
 # The board's search box, kept in the URL as ``?q=``.
 SEARCH_PARAM = "q"
 # Query parameters a board link may carry that are not facets; the board
@@ -92,7 +96,7 @@ def parse_board(url: str) -> Board:
 def _page(board_api: str, facets: Dict[str, List[str]], search: str, offset: int, referer: str) -> dict:
     body = {"appliedFacets": facets, "limit": PAGE_SIZE, "offset": offset, "searchText": search}
     headers = {"Accept": "application/json", "Referer": referer}
-    return post(board_api, json=body, headers=headers).json()
+    return post(board_api, json=body, headers=headers, retries_429=0).json()
 
 
 def facet_names(facets: list) -> Set[str]:
@@ -162,7 +166,7 @@ def fetch(url: str, arg: str = "") -> List[Posting]:
             jobs = _page(board.api, facets, board.search, page * PAGE_SIZE, url).get("jobPostings", [])
         return [to_posting(j, board.page) for j in jobs if j.get("title")]
 
-    postings = paged(fetch_page, max_pages=MAX_PAGES)
+    postings = paged(fetch_page, delay=PAGE_DELAY_SECONDS, max_pages=MAX_PAGES)
     if total > MAX_PAGES * PAGE_SIZE:
         logger.warning("%s lists %d jobs; read only the first %d", url, total, MAX_PAGES * PAGE_SIZE)
     return unique(postings)
