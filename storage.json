@@ -1738,8 +1738,7 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-21"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -10723,6 +10722,27 @@
         "id": "greenhouse:4560035009",
         "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560035009",
         "location": "Mountain View, CA"
+      },
+      {
+        "title": "CDL Driver - General Application",
+        "date": "2026-12-21",
+        "id": "greenhouse:4560057009",
+        "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560057009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "G&A - General Application",
+        "date": "2026-12-21",
+        "id": "greenhouse:4560039009",
+        "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560039009",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Hardware - General Application",
+        "date": "2026-12-21",
+        "id": "greenhouse:4560023009",
+        "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560023009",
+        "location": "Mountain View, CA"
       }
     ],
     "XPENG": [
@@ -13933,7 +13953,8 @@
         "date": "2026-12-01",
         "id": "smartrecruiters:744000164668929",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Embedded Software Engineering Intern",
@@ -19921,6 +19942,13 @@
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
         "location": "Long Beach, CA",
         "closed": "2026-12-16"
+      },
+      {
+        "title": "Early Careers Lead",
+        "date": "2026-12-21",
+        "id": "greenhouse:8240925003",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240925003",
+        "location": "Auckland, NZ"
       }
     ],
     "Motional": [
@@ -20261,7 +20289,8 @@
         "date": "N/A",
         "id": "greenhouse:7788600003",
         "url": "https://motional.com/open-positions/?gh_jid=7788600003#/7788600003",
-        "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States; Remote U.S."
+        "location": "Boston, Massachusetts, United States; Las Vegas, Nevada, United States; Pittsburgh, Pennsylvania, United States; Remote U.S.",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Engineer - Perception Modeling",
@@ -20856,6 +20885,13 @@
         "date": "2026-12-21",
         "id": "greenhouse:8238992003",
         "url": "https://motional.com/open-positions/?gh_jid=8238992003#/8238992003",
+        "location": "Las Vegas, Nevada, United States"
+      },
+      {
+        "title": "Validation Performance Analyst",
+        "date": "2026-12-21",
+        "id": "greenhouse:8238937003",
+        "url": "https://motional.com/open-positions/?gh_jid=8238937003#/8238937003",
         "location": "Las Vegas, Nevada, United States"
       }
     ],
@@ -48749,6 +48785,13 @@
         "id": "ashby:3a39191b-caa6-45b0-bc43-471d7cabcac5",
         "url": "https://jobs.ashbyhq.com/shield/3a39191b-caa6-45b0-bc43-471d7cabcac5",
         "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Staff Engineer, Mechanical (R6583)",
+        "date": "2026-12-21",
+        "id": "ashby:617ee3a0-50f1-4060-a068-df0168f2562c",
+        "url": "https://jobs.ashbyhq.com/shield/617ee3a0-50f1-4060-a068-df0168f2562c",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -66582,6 +66625,34 @@
         "id": "ashby:7a447fe4-aa6b-4444-8d6e-15d2c7c0825e",
         "url": "https://jobs.ashbyhq.com/saronic/7a447fe4-aa6b-4444-8d6e-15d2c7c0825e",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Default TemplateWire Harness Design Engineer - EWIS Ships (Associate - Principal)",
+        "date": "2026-12-21",
+        "id": "ashby:dadeb04a-3932-4f72-9a46-2de9317c7f3f",
+        "url": "https://jobs.ashbyhq.com/saronic/dadeb04a-3932-4f72-9a46-2de9317c7f3f",
+        "location": "Brownsville, TX +2"
+      },
+      {
+        "title": "Naval Architect \u2013 Ships (Associate - Principal)",
+        "date": "2026-12-21",
+        "id": "ashby:a37ea8e3-6043-47df-956e-9b1d92157133",
+        "url": "https://jobs.ashbyhq.com/saronic/a37ea8e3-6043-47df-956e-9b1d92157133",
+        "location": "Brownsville, TX +2"
+      },
+      {
+        "title": "Structures Engineer Manager \u2013 Ships",
+        "date": "2026-12-21",
+        "id": "ashby:51769996-bbfa-41d9-af5b-6c410dd0631a",
+        "url": "https://jobs.ashbyhq.com/saronic/51769996-bbfa-41d9-af5b-6c410dd0631a",
+        "location": "New Orleans, LA"
+      },
+      {
+        "title": "Structures Engineer \u2013 Ships (Associate - Principal)",
+        "date": "2026-12-21",
+        "id": "ashby:e5020fe7-b200-48d9-a08e-33dc3df1ff0f",
+        "url": "https://jobs.ashbyhq.com/saronic/e5020fe7-b200-48d9-a08e-33dc3df1ff0f",
+        "location": "Brownsville, TX +2"
       }
     ],
     "Built Robotics": [
@@ -88354,6 +88425,13 @@
         "id": "adp:577277",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=577277&lang=en_US",
         "location": "Houston, TX"
+      },
+      {
+        "title": "Service Software Lead",
+        "date": "2026-12-21",
+        "id": "adp:577241",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=577241&lang=en_US",
+        "location": "Houston, TX"
       }
     ],
     "Zimmer Biomet": [
@@ -90655,6 +90733,13 @@
         "date": "2026-12-21",
         "id": "greenhouse:4558158009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4558158009",
+        "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Mechanical Designer",
+        "date": "2026-12-21",
+        "id": "greenhouse:4558189009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4558189009",
         "location": "Pittsburgh, PA"
       }
     ],
@@ -129720,7 +129805,8 @@
         "date": "N/A",
         "id": "workday:JR0287661",
         "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Driven-Physical-Design-Engineering--PhD-Intern-_JR0287661",
-        "location": "5 Locations"
+        "location": "5 Locations",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f System Technology Research Engineer - (PhD Intern)",
@@ -130604,7 +130690,8 @@
         "date": "N/A",
         "id": "ibm:128929",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128929",
-        "location": "Armonk"
+        "location": "Armonk",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f IBM System Test SW Developer Intern - Poughkeepsie, NY - 2027",
@@ -130884,8 +130971,7 @@
         "date": "N/A",
         "id": "ibm:134473",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=134473",
-        "location": "Yorktown Heights",
-        "closed": "2026-12-16"
+        "location": "Yorktown Heights"
       },
       {
         "title": "\u2b50\ufe0f Co-Op Package Consultant - SAP 2027",
@@ -131835,7 +131921,8 @@
         "date": "N/A",
         "id": "ibm:138954",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=138954",
-        "location": "Raleigh"
+        "location": "Raleigh",
+        "closed": "2026-12-21"
       },
       {
         "title": "Integration Strategy Consultant \u2013 2027 Full Time ELH",
@@ -132723,6 +132810,13 @@
         "id": "ibm:131201",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=131201",
         "location": "Multiple Cities"
+      },
+      {
+        "title": "\u2b50\ufe0f P-TECH at IBM Part-Time University Co-op \u2013 Technical Systems Support",
+        "date": "2026-12-21",
+        "id": "ibm:149152",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=149152",
+        "location": "Multiple Cities"
       }
     ],
     "Bank of America": [
@@ -133198,8 +133292,7 @@
         "date": "N/A",
         "id": "morganstanley:22191",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22191",
-        "location": "Milan, Italy",
-        "closed": "2026-12-20"
+        "location": "Milan, Italy"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Global Sales (Amsterdam)",
@@ -133213,8 +133306,7 @@
         "date": "N/A",
         "id": "morganstanley:22373",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22373",
-        "location": "Madrid, Spain",
-        "closed": "2026-12-20"
+        "location": "Madrid, Spain"
       },
       {
         "title": "2027 Global Capital Markets Full-Time Analyst Program (Sydney)",
@@ -133322,8 +133414,7 @@
         "date": "N/A",
         "id": "morganstanley:22377",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22377",
-        "location": "London, United Kingdom",
-        "closed": "2026-12-20"
+        "location": "London, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-Cycle Internship Global Sales, Consultant Relations (London)",
@@ -133338,8 +133429,7 @@
         "date": "N/A",
         "id": "morganstanley:22414",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22414",
-        "location": "London, United Kingdom",
-        "closed": "2026-12-20"
+        "location": "London, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-cycle Internship - Liquidity (London)",
@@ -140022,7 +140112,8 @@
         "date": "N/A",
         "id": "talentbrew:24074",
         "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ms-fraud-and-risk-intern/27595/100620927744",
-        "location": "Multiple Locations"
+        "location": "Multiple Locations",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027: MBA Product Marketing Intern, Payments",
@@ -151927,8 +152018,7 @@
         "date": "2026-12-03",
         "id": "workday:R-00198340",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Denver-CO/Gas-Utilities-Intern_R-00198340",
-        "location": "8 Locations",
-        "closed": "2026-12-17"
+        "location": "8 Locations"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineering Intern",
@@ -154868,6 +154958,13 @@
         "id": "workday:R122859",
         "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
         "location": "6625 Excellence Way, Plano, TX, USA"
+      },
+      {
+        "title": "\u2b50\ufe0f Business Innovation Intern",
+        "date": "2026-12-21",
+        "id": "workday:R122891",
+        "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891",
+        "location": "6625 Excellence Way, Plano, TX, USA"
       }
     ],
     "Medtronic": [
@@ -156646,6 +156743,13 @@
         "id": "greenhouse:8497296",
         "url": "https://www.bluerivertechnology.com/job/?gh_jid=8497296",
         "location": "Remote-US"
+      },
+      {
+        "title": "IT Support Manager",
+        "date": "2026-12-21",
+        "id": "greenhouse:8507170",
+        "url": "https://www.bluerivertechnology.com/job/?gh_jid=8507170",
+        "location": "Santa Clara, CA"
       }
     ],
     "Lodestar": [
@@ -168880,8 +168984,7 @@
         "date": "2026-12-02",
         "id": "greenhouse:8044961",
         "url": "https://careers.hubspot.com/en/jobs/8044961?gh_jid=8044961",
-        "location": "Remote - USA",
-        "closed": "2026-12-15"
+        "location": "Remote - USA"
       },
       {
         "title": "Principal Software Engineer- Observability",
@@ -173390,10 +173493,6 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "Samsung": {
-      "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-21",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -173404,19 +173503,39 @@
     },
     "ABB": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
     "Oshkosh": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
     "Caterpillar": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
-    "Autodesk": {
+    "Nvidia": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Target": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "PROCEPT BioRobotics": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Slate Auto": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     }
   },
   "closures_untracked": {
