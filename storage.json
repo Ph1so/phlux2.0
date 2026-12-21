@@ -3073,7 +3073,8 @@
         "date": "N/A",
         "id": "amazon:10491475",
         "url": "https://www.amazon.jobs/en/jobs/10491475/workplace-health-and-safety-specialist-early-career-2027-east",
-        "location": "North Haven, CT +9"
+        "location": "North Haven, CT +9",
+        "closed": "2026-12-21"
       },
       {
         "title": "Area Manager, Early Career - (2027) - Indiana",
@@ -21617,7 +21618,8 @@
         "date": "2026-11-04",
         "id": "greenhouse:6248659004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6248659004?gh_jid=6248659004",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-21"
       },
       {
         "title": "Mechanical Engineer - Actuation",
@@ -38241,7 +38243,8 @@
         "date": "2026-10-09",
         "id": "ashby:c39381a9-09cc-4975-82a8-8cc8a3b5fe05",
         "url": "https://jobs.ashbyhq.com/AeroVect/c39381a9-09cc-4975-82a8-8cc8a3b5fe05",
-        "location": "Atlanta - Hybrid"
+        "location": "Atlanta - Hybrid",
+        "closed": "2026-12-21"
       },
       {
         "title": "Operations Supervisor, Autonomous GSE Operators",
@@ -48792,6 +48795,13 @@
         "id": "ashby:617ee3a0-50f1-4060-a068-df0168f2562c",
         "url": "https://jobs.ashbyhq.com/shield/617ee3a0-50f1-4060-a068-df0168f2562c",
         "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Communications Manager, Go-To-Market",
+        "date": "2026-12-21",
+        "id": "ashby:0caa2a33-9ff4-4b8d-98a4-8751d4bee0ff",
+        "url": "https://jobs.ashbyhq.com/shield/0caa2a33-9ff4-4b8d-98a4-8751d4bee0ff",
+        "location": "Alexandria, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -86218,7 +86228,8 @@
         "date": "2026-11-23",
         "id": "successfactors:1453019100",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Application-Engineer-%28Defense-&-Aerospace-TX%2C-NC%2C-SC%2C-GA%2C-FL%2C-MA%2C-NJ%29-MA/1453019100/",
-        "location": "North Reading, MA +5"
+        "location": "North Reading, MA +5",
+        "closed": "2026-12-21"
       },
       {
         "title": "Strategic Account Manager (Semi Sales, San Jose, CA)",
@@ -92669,7 +92680,8 @@
         "date": "2026-11-12",
         "id": "lever:d69d730d-c201-4a31-9d5d-4d763dc003ae",
         "url": "https://jobs.lever.co/humble-robotics/d69d730d-c201-4a31-9d5d-4d763dc003ae",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Autonomy Engineer, Data - 2027 Internship",
@@ -96036,7 +96048,8 @@
         "date": "2026-12-01",
         "id": "ashby:9c9bcfac-3ee9-4b5a-b34c-4ae75989b0d6",
         "url": "https://jobs.ashbyhq.com/mindrobotics/9c9bcfac-3ee9-4b5a-b34c-4ae75989b0d6",
-        "location": "Palo Alto"
+        "location": "Palo Alto",
+        "closed": "2026-12-21"
       },
       {
         "title": "Actuation Engineer, Motor Design",
@@ -112949,6 +112962,20 @@
         "id": "eightfold:996478561980",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
         "location": "Orlando, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f AI Factory Apps team-Intern",
+        "date": "2026-12-21",
+        "id": "eightfold:996478549532",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478549532",
+        "location": "Virtual Three, GA +3"
+      },
+      {
+        "title": "\u2b50\ufe0f AI Factory Apps Team-Intern",
+        "date": "2026-12-21",
+        "id": "eightfold:996478497993",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993",
+        "location": "Virtual Three, GA"
       }
     ],
     "Vecna Robotics": [
@@ -114568,6 +114595,27 @@
         "date": "2026-12-17",
         "id": "greenhouse:4548664009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4548664009",
+        "location": "Cambridge, MA USA"
+      },
+      {
+        "title": "Director, Lila Foundries",
+        "date": "2026-12-21",
+        "id": "greenhouse:4552349009",
+        "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4552349009",
+        "location": "Cambridge, MA USA"
+      },
+      {
+        "title": "Scientist I, Characterization",
+        "date": "2026-12-21",
+        "id": "greenhouse:4557326009",
+        "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4557326009",
+        "location": "Cambridge, MA USA"
+      },
+      {
+        "title": "Sr. Director, Translational Science",
+        "date": "2026-12-21",
+        "id": "greenhouse:4555606009",
+        "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4555606009",
         "location": "Cambridge, MA USA"
       }
     ],
@@ -122296,6 +122344,13 @@
         "id": "greenhouse:5468890008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
         "location": "San Francisco, CA | New York City, NY"
+      },
+      {
+        "title": "Applied AI Architect, Healthcare & Life Sciences",
+        "date": "2026-12-21",
+        "id": "greenhouse:5345085008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC"
       }
     ],
     "xAI": [
@@ -132817,6 +132872,13 @@
         "id": "ibm:149152",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=149152",
         "location": "Multiple Cities"
+      },
+      {
+        "title": "Entry Level Product Experience Designer/Engineer - Austin, TX - 2027",
+        "date": "2026-12-21",
+        "id": "ibm:131040",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=131040",
+        "location": "Austin"
       }
     ],
     "Bank of America": [
@@ -135283,7 +135345,8 @@
         "date": "2026-11-13",
         "id": "ashby:2dc422bb-6759-4867-afb6-dc074af9ae58",
         "url": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
-        "location": "San Francisco +5"
+        "location": "San Francisco +5",
+        "closed": "2026-12-21"
       },
       {
         "title": "Staff Software Engineer, Data Infrastructure",
@@ -159954,6 +160017,14 @@
         "id": "ashby:5817150f-e2c9-4a3a-8832-d3600ce5505e",
         "url": "https://jobs.ashbyhq.com/lightwheel/5817150f-e2c9-4a3a-8832-d3600ce5505e",
         "location": "Mountain View"
+      },
+      {
+        "title": "Strategic Product Manager, GTM",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Strategic Projects Manager, Global Operation",
+        "date": "2026-12-21"
       }
     ],
     "Tutor Intelligence": [
@@ -160682,7 +160753,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1444569600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Department-Business-Manager-MA-02420/1444569600/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, Space Tactics and Test (Group 09-93)",
@@ -161968,21 +162040,24 @@
         "date": "2026-11-27",
         "id": "successfactors:1439633800",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-&-Analysis-%28Group-10-09%29-MA-02420/1439633800/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Intern 2027, - RF, Radar, and Signal Processing (Group 10-07)",
         "date": "2026-11-27",
         "id": "successfactors:1439640600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-RF%2C-Radar%2C-and-Signal-Processing-%28Group-10-07%29-MA-02420/1439640600/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Program Graduate Intern 2027, Integrated Missile Defense Technology (Group 03-36)",
         "date": "2026-11-27",
         "id": "successfactors:1439751400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027%2C-Integrated-Missile-Defense-Technology-%28Group-03-36%29-MA-02420/1439751400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Machinist A",
@@ -161996,42 +162071,48 @@
         "date": "2026-11-27",
         "id": "successfactors:1449397400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant%2C-Computational-ScientistEngineer-%28Supercomputing-Center-Group-05-99%29-MA-02420/1449397400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "UAV/Sensor Development, Prototyping, and Testing-Assistant Staff",
         "date": "2026-11-27",
         "id": "successfactors:1449336400",
         "url": "https://careers.ll.mit.edu/job/Lexington-UAVSensor-Development%2C-Prototyping%2C-and-Testing-Assistant-Staff-MA-02420/1449336400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Summer Research Program 2027, Cyber-Physical Systems (Group 05-51)",
         "date": "2026-11-27",
         "id": "successfactors:1449398400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-2027%2C-Cyber-Physical-Systems-%28Group-05-51%29-MA-02420/1449398400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "UAV/Sensor Development, Prototyping, and Testing-Associate Staff",
         "date": "2026-11-27",
         "id": "successfactors:1449338400",
         "url": "https://careers.ll.mit.edu/job/Lexington-UAVSensor-Development%2C-Prototyping%2C-and-Testing-Associate-Staff-MA-02420/1449338400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "UAV/Sensor Development, Prototyping, and Testing-Technical Staff",
         "date": "2026-11-27",
         "id": "successfactors:1449334000",
         "url": "https://careers.ll.mit.edu/job/Lexington-UAVSensor-Development%2C-Prototyping%2C-and-Testing-Technical-Staff-MA-02420/1449334000/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Full Spectrum Cyber Capability and Operations Expert",
         "date": "2026-11-27",
         "id": "successfactors:1449559700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Full-Spectrum-Cyber-Capability-and-Operations-Expert-MA-02420/1449559700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Systems Administrator-IT-IC3, Group 95 (Top Secret)",
@@ -162075,7 +162156,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1448914400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-34-Engineering-MA-02420/1448914400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Real-Time C/C++ Software Engineer",
@@ -162103,14 +162185,16 @@
         "date": "2026-11-27",
         "id": "successfactors:1449003300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Trapped-ion-Experimentalist-%28Assistant-Staff-12%29-MA-02420/1449003300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Trapped-ion Experimental Physicist (Technical Staff 5/6)",
         "date": "2026-11-27",
         "id": "successfactors:1449003700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Trapped-ion-Experimental-Physicist-%28Technical-Staff-56%29-MA-02420/1449003700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Cyber Systems Exploitation Researcher ( Fort Meade, MD)",
@@ -162138,7 +162222,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1449104100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Cyber-Systems-Exploitation-Researcher-MA-02420/1449104100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "PCB Process Engineer - Specialist II",
@@ -162742,70 +162827,80 @@
         "date": "2026-12-09",
         "id": "successfactors:1457158100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-%28Space-Tactics-and-Test%29-MA-02420/1457158100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Associate Staff 3/4 (Space Tactics and Test)",
         "date": "2026-12-09",
         "id": "successfactors:1457162400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Associate-Staff-34-%28Space-Tactics-and-Test%29-MA-02420/1457162400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Technical Staff 5/6 (Space Tactics and Test)",
         "date": "2026-12-09",
         "id": "successfactors:1457169300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-%28Space-Tactics-and-Test%29-MA-02420/1457169300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Assistant Staff 1/2 - Quantum Science",
         "date": "2026-12-09",
         "id": "successfactors:1457200400",
         "url": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Quantum-Science-MA-02420/1457200400/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Multi-Modal AI Researcher",
         "date": "2026-12-09",
         "id": "successfactors:1457221300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Multi-Modal-AI-Researcher-MA-02420/1457221300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Technical Staff 5/6 - Senior Software Engineer",
         "date": "2026-12-09",
         "id": "successfactors:1457261100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-Senior-Software-Engineer-MA-02420/1457261100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "HRIS Application & Integration Developer",
         "date": "2026-12-09",
         "id": "successfactors:1457289700",
         "url": "https://careers.ll.mit.edu/job/Lexington-HRIS-Application-&-Integration-Developer-MA-02420/1457289700/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Supervisor of Subcontracts",
         "date": "2026-12-09",
         "id": "successfactors:1457329100",
         "url": "https://careers.ll.mit.edu/job/Lexington-Supervisor-of-Subcontracts-MA-02420/1457329100/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Security Systems Analyst",
         "date": "2026-12-09",
         "id": "successfactors:1457370900",
         "url": "https://careers.ll.mit.edu/job/Lexington-Security-Systems-Analyst-MA-02420/1457370900/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Circuit Layout Designer",
         "date": "2026-12-10",
         "id": "successfactors:1457539200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Circuit-Layout-Designer-MA-02420/1457539200/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-21"
       },
       {
         "title": "Project Controls Specialist",
@@ -162896,6 +162991,27 @@
         "date": "2026-12-18",
         "id": "successfactors:1459974600",
         "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Transportation-Safety-and-Resilience-%28Group-04-42%29-MA-02420/1459974600/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Multi-Level: Associate Staff 3/4",
+        "date": "2026-12-21",
+        "id": "successfactors:1460503400",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Multi-Level-Associate-Staff-34-MA-02420/1460503400/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Assistant Staff - Aerodynamics Engineer",
+        "date": "2026-12-21",
+        "id": "successfactors:1460517800",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-Aerodynamics-Engineer-MA-02420/1460517800/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "Photonic Integrated Circuit Fabrication",
+        "date": "2026-12-21",
+        "id": "successfactors:1460516700",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Photonic-Integrated-Circuit-Fabrication-MA-02420/1460516700/",
         "location": "Lexington, MA"
       }
     ],
@@ -169104,8 +169220,7 @@
         "date": "2026-12-14",
         "id": "greenhouse:8409809",
         "url": "https://careers.hubspot.com/en/jobs/8409809?gh_jid=8409809",
-        "location": "Remote - USA",
-        "closed": "2026-12-17"
+        "location": "Remote - USA"
       },
       {
         "title": "Solutions Engineer, Small Business | ANZ",
@@ -173035,6 +173150,18 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Lightwheel": {
+      "since": "2026-12-21T16:42-05:00",
+      "keys": [
+        "ashby:198adf65-db97-4092-80ae-8989731688dc",
+        "ashby:463d235e-2c49-4aed-add6-dde1c7f8ebeb",
+        "ashby:5817150f-e2c9-4a3a-8832-d3600ce5505e",
+        "ashby:97c66f2c-e3f0-495e-9635-f079bd0918ef",
+        "ashby:c33bc9c4-b738-4d87-82bd-105d61ff7870",
+        "ashby:c7667815-c601-425f-887e-118211684b94",
+        "ashby:e22363b9-9c4f-4991-8de3-339b8e9399df"
+      ]
     }
   },
   "checked": {
@@ -173325,7 +173452,7 @@
     "Medra": "2026-12-21",
     "RoboForce": "2026-12-21",
     "OpenMind": "2026-12-21",
-    "Lightwheel": "2026-12-10",
+    "Lightwheel": "2026-12-21",
     "Tutor Intelligence": "2026-12-21",
     "AMD": "2026-12-17",
     "Unity": "2026-12-21",
@@ -173405,10 +173532,6 @@
       "since": "2026-12-02",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://atoz.amazon/api/jobs/search?is_als=true"
     },
-    "Lightwheel": {
-      "since": "2026-12-10",
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lightwheel"
-    },
     "Navier AI": {
       "since": "2026-12-14",
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/navierai/jobs?content=true"
@@ -173451,7 +173574,7 @@
     },
     "Docusign": {
       "since": "2026-12-17",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.docusign.com', port=443): Max retries exceeded with url: /api/jobs?tags1=Intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host="
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     "Forterra": {
       "since": "2026-12-17",
@@ -173495,11 +173618,11 @@
     },
     "General Motors": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
     "Johnson & Johnson": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
     "ABB": {
       "since": "2026-12-21",
@@ -173519,11 +173642,11 @@
     },
     "Target": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
     "Symbotic": {
       "since": "2026-12-21",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     },
     "PROCEPT BioRobotics": {
       "since": "2026-12-21",
@@ -173536,6 +173659,106 @@
     "Slate Auto": {
       "since": "2026-12-21",
       "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Tesla": {
+      "since": "2026-12-21",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Intel": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Snap": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Workday": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Slack": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Expedia": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Unity": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "RedHat": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Visa": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Verizon": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Leidos": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Razer": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Sony": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Mosaic": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "T-Mobile": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Samsung": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Medtronic": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Bose": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Zillow": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Draper": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
+    },
+    "Stryker": {
+      "since": "2026-12-21",
+      "error": "Not tried: the 2 boards before it on the same site answered 429 Client Error: Too Many Requests"
     }
   },
   "closures_untracked": {
@@ -173543,5 +173766,8 @@
     "TSMC": "2026-11-11",
     "Amentum": "2026-11-11",
     "Exotec": "2026-11-11"
+  },
+  "last_read": {
+    "Salesforce": "2026-12-21T16:43-05:00"
   }
 }
