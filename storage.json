@@ -1255,8 +1255,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-22"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -16755,7 +16754,8 @@
         "date": "2026-10-28",
         "id": "greenhouse:5268347007",
         "url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5268347007",
-        "location": "Wilmington, MA"
+        "location": "Wilmington, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Social and Multimedia Content Manager",
@@ -82643,8 +82643,7 @@
         "date": "2026-12-01",
         "id": "workday:JR00053778",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/NAM-COE-Electrical-Operations-Manager_JR00053778",
-        "location": "2 Locations",
-        "closed": "2026-12-21"
+        "location": "2 Locations"
       },
       {
         "title": "Advisory Inspection Sales Manager",
@@ -83825,8 +83824,7 @@
         "date": "2026-12-17",
         "id": "workday:JR00052966",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Pittsburgh-Pennsylvania-United-States-of-America/R-D-Sr-Engineer_JR00052966",
-        "location": "Pittsburgh, Pennsylvania, United States of America",
-        "closed": "2026-12-21"
+        "location": "Pittsburgh, Pennsylvania, United States of America"
       },
       {
         "title": "Team Leader 2nd Shift Carlon",
@@ -97085,7 +97083,8 @@
         "date": "2026-11-03",
         "id": "greenhouse:5026642101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5026642101&gh_jid=5026642101",
-        "location": "Remote, United States of America"
+        "location": "Remote, United States of America",
+        "closed": "2026-12-22"
       },
       {
         "title": "Field Service Technician- Columbus, Ohio",
@@ -109375,7 +109374,8 @@
         "date": "2026-10-22",
         "id": "lever:e0c886ae-e178-4c78-b59c-4a20a70a1048",
         "url": "https://jobs.eu.lever.co/mobileye/e0c886ae-e178-4c78-b59c-4a20a70a1048",
-        "location": "Tel-Aviv, Israel"
+        "location": "Tel-Aviv, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "ASIC Design Engineer",
@@ -109711,7 +109711,8 @@
         "date": "2026-10-22",
         "id": "lever:5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
         "url": "https://jobs.eu.lever.co/mobileye/5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Experienced Software Engineer - Data Systems & Tools",
@@ -109880,15 +109881,18 @@
         "date": "2026-10-22",
         "id": "lever:999d5e75-7d50-42f1-879b-18035226641f",
         "url": "https://jobs.eu.lever.co/mobileye/999d5e75-7d50-42f1-879b-18035226641f",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Software Group Manager - OS Integration & Automation",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-22"
       },
       {
         "title": "Software Group Manager - OS Integration & Automation",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-22"
       },
       {
         "title": "Software Team Lead - Data Infrastructure & Algorithm",
@@ -110741,7 +110745,8 @@
         "date": "2026-11-22",
         "id": "lever:476f6623-79ac-4aa5-9e63-a49375e16df6",
         "url": "https://jobs.eu.lever.co/mobileye/476f6623-79ac-4aa5-9e63-a49375e16df6",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Image Quality Verification and Validation Engineer",
@@ -111075,7 +111080,8 @@
         "date": "2026-12-10",
         "id": "lever:a74942f9-c906-4a98-84ed-7ddb35b8acab",
         "url": "https://jobs.eu.lever.co/mobileye/a74942f9-c906-4a98-84ed-7ddb35b8acab",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Data Engineering Developer",
@@ -146718,8 +146724,7 @@
         "date": "2026-11-12",
         "id": "phenom:R173562",
         "url": "https://careers.adobe.com/us/en/job/R173562/Adobe-Intern-FY27",
-        "location": "Bangalore, India",
-        "closed": "2026-11-12"
+        "location": "Bangalore, India"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - Product Design Intern",
@@ -174219,42 +174224,6 @@
     "Tesla": {
       "since": "2026-12-21",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Nvidia": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
