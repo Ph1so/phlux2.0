@@ -1255,7 +1255,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -109118,11 +109119,13 @@
         "date": "2026-10-22",
         "id": "lever:331ce77a-8179-444a-924c-189f131afd50",
         "url": "https://jobs.eu.lever.co/mobileye/c14fbc4f-8047-421b-968f-a3b5bd2c5146",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Algorithm Developer for Radar/Lidar Group",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-22"
       },
       {
         "title": "Algorithm Engineer Senior Technical Expert - Objects Perception",
@@ -109393,7 +109396,8 @@
         "date": "2026-10-22",
         "id": "lever:3846fe0f-fb31-4502-ab36-bcf7d404f973",
         "url": "https://jobs.eu.lever.co/mobileye/3846fe0f-fb31-4502-ab36-bcf7d404f973",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Electrical Engineer - Motor Controller (PCB)",
@@ -109408,7 +109412,8 @@
         "date": "2026-10-22",
         "id": "lever:8ff038b2-d755-4a6c-8c52-0da314ad932e",
         "url": "https://jobs.eu.lever.co/mobileye/8ff038b2-d755-4a6c-8c52-0da314ad932e",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Experienced DFT Engineer",
@@ -110970,7 +110975,8 @@
         "date": "2026-12-03",
         "id": "lever:e91cf083-32b9-4cfa-8573-2dcbf698cb55",
         "url": "https://jobs.eu.lever.co/mobileye/e91cf083-32b9-4cfa-8573-2dcbf698cb55",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Student",
@@ -112099,8 +112105,7 @@
         "date": "N/A",
         "id": "eightfold:996477720890",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477720890",
-        "location": "Stratford, CT",
-        "closed": "2026-12-16"
+        "location": "Stratford, CT"
       },
       {
         "title": "\u2b50\ufe0f Cyber Intelligence Intern - Summer 2027",
@@ -112233,8 +112238,7 @@
         "date": "N/A",
         "id": "eightfold:996477567827",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477567827",
-        "location": "Stratford, CT",
-        "closed": "2026-12-16"
+        "location": "Stratford, CT"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Intern",
@@ -112434,8 +112438,7 @@
         "date": "N/A",
         "id": "eightfold:996477500693",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477500693",
-        "location": "Stratford, CT",
-        "closed": "2026-12-16"
+        "location": "Stratford, CT"
       },
       {
         "title": "\u2b50\ufe0f Radio Frequency Engineering Intern",
@@ -120831,7 +120834,8 @@
         "date": "2026-11-14",
         "id": "greenhouse:5473344008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473344008",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-22"
       },
       {
         "title": "Engineering Manager, Billing Platform",
@@ -174215,6 +174219,42 @@
     "Tesla": {
       "since": "2026-12-21",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Nvidia": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
