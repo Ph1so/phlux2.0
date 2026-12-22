@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-44.7k-475467?style=flat-square" alt="44,669 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-44.7k-475467?style=flat-square" alt="44,679 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 597 most recent of 44,679 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -39,6 +39,13 @@ Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobs?workerSubType=0c40f6bd1d8f10adf6dae42e46d44a17&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8"><img src="https://cdn.brandfetch.io/nvidia.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Nvidia" height="20" style="vertical-align:middle; margin-right:6px;"> Nvidia</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Construction-Project-Management-Intern--Data-Center---Summer-2027_JR2031509">⭐️ Construction Project Management Intern, Data Center – Summer 2027</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/?workerSubType=fbfd99a3c13201ab06a11542991f9208"><img src="https://cdn.brandfetch.io/bostondynamics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Boston Dynamics" height="20" style="vertical-align:middle; margin-right:6px;"> Boston Dynamics</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555">⭐️ Quality Management System Intern</a></div></td>
   <td>2026-12-22</td>
 </tr>
   <tr>
@@ -162,6 +169,34 @@ Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002">Recruiting Coordinator (m/f/d)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8996620002?gh_jid=8996620002">Senior Product Manager - Invoicing and Partner Payouts (m/f/d)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8996593002?gh_jid=8996593002">Senior Product Manager - Invoicing and Partner Payouts (m/f/d)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8996621002?gh_jid=8996621002">Senior Product Manager - Invoicing and Partner Payouts (m/f/d)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/73204287278064326">Senior Research Scientist \| Professional Intelligence, Antigravity, DeepMind</a></div></td>
@@ -169,9 +204,37 @@ Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.google.com/about/careers/applications/jobs/results?company=DeepMind"><img src="https://cdn.brandfetch.io/deepmind.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="DeepMind" height="20" style="vertical-align:middle; margin-right:6px;"> DeepMind</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.google.com/about/careers/applications/jobs/results/122954989411672774">Program Manager, Gemini Post-Training, Legal, DeepMind (Fixed-Term Contract)</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jj.wd5.myworkdayjobs.com/en-US/JJ?workerSubType=ca32b336cc4a472a863c62c03f6e63b6&workerSubType=c8cdc206cb91013d31d96bb30f801468"><img src="https://cdn.brandfetch.io/jnj.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Johnson & Johnson" height="20" style="vertical-align:middle; margin-right:6px;"> Johnson & Johnson</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Issy-les-Moulineaux-France/Stagiaire--Responsable-Scientifique-produit-et-RWE-H-F_R-117370">Stagiaire- Responsable Scientifique produit et RWE H/F</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page?locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/abb.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="ABB" height="20" style="vertical-align:middle; margin-right:6px;"> ABB</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-USA/Global-Technical-Sales-Manager---APM--Digital_JR00056952">Global Technical Sales Manager - APM, Digital</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc"><img src="https://cdn.brandfetch.io/voyagertechnologies.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Voyager Technologies" height="20" style="vertical-align:middle; margin-right:6px;"> Voyager Technologies</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4546719009">Sr. Aerospace Systems Engineer</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers?workerSubType=3ff971b74e64011c93bf033b6e160342&workerSubType=3ff971b74e6401249eea21076716572f&locationCountry=bc33aa3152ec42d4995f4791a106ed09"><img src="https://cdn.brandfetch.io/caterpillar.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Caterpillar" height="20" style="vertical-align:middle; margin-right:6px;"> Caterpillar</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/USA---TX---Seguin---Engine-Assembly-Plant-Bldg-2/Intern---Part-Time-Commercial_R0000410468">⭐️ Intern – Part-Time Commercial</a></div></td>
   <td>2026-12-22</td>
 </tr>
   <tr>
@@ -200,6 +263,13 @@ Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/openai"><img src="https://cdn.brandfetch.io/openai.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="OpenAI" height="20" style="vertical-align:middle; margin-right:6px;"> OpenAI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/openai/d283d659-3317-4e8a-9042-19ec4c9fe126">Customer Success Manager, Enterprise Ads Solutions</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lilasciences/"><img src="https://cdn.brandfetch.io/lila.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lila Sciences" height="20" style="vertical-align:middle; margin-right:6px;"> Lila Sciences</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/lilasciences/jobs/4562631009">Associate Director, Physical Science Product, Domain AI</a></div></td>
   <td>2026-12-22</td>
 </tr>
   <tr>
@@ -235,6 +305,20 @@ Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/verkada"><img src="https://cdn.brandfetch.io/verkada.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Verkada" height="20" style="vertical-align:middle; margin-right:6px;"> Verkada</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/verkada/jobs/5331169007">⭐️ Supply Chain Internship - Taiwan</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://tmobile.wd1.myworkdayjobs.com/External?Job_Family_Group=426b19690b7b1036f85c59a787b10a19"><img src="https://cdn.brandfetch.io/t-mobile.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="T-Mobile" height="20" style="vertical-align:middle; margin-right:6px;"> T-Mobile</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505">⭐️ Summer 2027 CyberSecurity Engineer Internship</a></div></td>
+  <td>2026-12-22</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.ll.mit.edu/search/?q=&sortColumn=referencedate&sortDirection=desc"><img src="https://www.google.com/s2/favicons?domain=www.ll.mit.edu&sz=128" alt="MIT Lincoln Laboratory" height="20" style="vertical-align:middle; margin-right:6px;"> MIT Lincoln Laboratory</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.ll.mit.edu/job/Lexington-Co-Op%2C-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/">⭐️ Co-Op, Student-Applied AI Engineer - Group 11-80</a></div></td>
   <td>2026-12-22</td>
 </tr>
   <tr>
@@ -4128,111 +4212,6 @@ Showing the 600 most recent of 44,669 roles tracked across 352 companies. ⭐️
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://careers.ll.mit.edu/job/Lexington-Technical-Staff-6-Space-Electronics-Lead-Engineer-MA-02420/1459629500/">Technical Staff 6 - Space Electronics Lead Engineer</a></div></td>
   <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/odysseyml"><img src="https://www.google.com/s2/favicons?domain=odyssey.ml&sz=128" alt="Odyssey" height="20" style="vertical-align:middle; margin-right:6px;"> Odyssey</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693">Member of Technical Staff, TLM: Forward Deployed Machine Learning</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/odysseyml"><img src="https://www.google.com/s2/favicons?domain=odyssey.ml&sz=128" alt="Odyssey" height="20" style="vertical-align:middle; margin-right:6px;"> Odyssey</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/odysseyml/39a916b7-8794-4a5d-9e77-76e762202761">People Generalist, UK & EU</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8981273002">HRIS Configuration Analyst - Workday HCM</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8991379002">Utility & Energization Analyst</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/pronto"><img src="https://www.google.com/s2/favicons?domain=pronto.ai&sz=128" alt="Pronto" height="20" style="vertical-align:middle; margin-right:6px;"> Pronto</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/pronto/jobs/8990961002">Engenheiro(a) de Performance de Mina</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/8a5af5c9-ac3a-4d90-b673-74f1032b5548">Robotics Simulation Engineer, Real-to-Sim</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/dcdbf35b-f8d6-4609-8f74-f4d601ca4779">Senior Robotics Engineer</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/4ad99523-3001-416b-aa1a-a40fefd3ed21">Head of Finance</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/0205dea3-f7dd-4f16-81a0-34538b8390c8">Head of Channel Partnerships, Resellers & SIs</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/1946c126-3af8-4a5d-8bac-f13f398f0e66">Head of Fintech Partnerships</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/c31bb807-030d-4e17-af7b-c9b03950a820">Technical Partnerships Lead</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a">AI Partnerships Lead</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264">Sovereign AI Lead, Europe & UK</a></div></td>
-  <td>2026-12-17</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobs?workerSubType=0c40f6bd1d8f10adf6dae42e46d44a17&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8"><img src="https://cdn.brandfetch.io/nvidia.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Nvidia" height="20" style="vertical-align:middle; margin-right:6px;"> Nvidia</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797">⭐️ PhD Research Intern, Agentic Cybersecurity - Summer 2027</a></div></td>
-  <td>2026-12-16</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/jobs?workerSubType=0c40f6bd1d8f10adf6dae42e46d44a17&locationHierarchy1=2fcb99c455831013ea52fb338f2932d8"><img src="https://cdn.brandfetch.io/nvidia.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Nvidia" height="20" style="vertical-align:middle; margin-right:6px;"> Nvidia</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938">⭐️ Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027</a></div></td>
-  <td>2026-12-16</td>
 </tr>
 
   </tbody>

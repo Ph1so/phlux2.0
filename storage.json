@@ -4566,7 +4566,8 @@
         "date": "2026-10-26",
         "id": "meta:938682979075854",
         "url": "https://www.metacareers.com/profile/job_details/938682979075854/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Research Intern, Embedded AI on Wearables (PhD)",
@@ -9719,6 +9720,13 @@
         "date": "2026-12-18",
         "id": "workday:R3548",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
+        "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Quality Management System Intern",
+        "date": "2026-12-22",
+        "id": "workday:R3555",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555",
         "location": "Waltham Office (POST)"
       }
     ],
@@ -15738,7 +15746,9 @@
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern \u2013 Manufacturing Industrial Engineer",
         "date": "N/A",
-        "closed": "N/A"
+        "id": "workday:JR-202619456",
+        "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456",
+        "location": "Spring Hill, Tennessee, United States of America"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern \u2013 Manufacturing Supply Chain",
@@ -42375,6 +42385,34 @@
         "id": "greenhouse:8995120002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8995120002?gh_jid=8995120002",
         "location": "London, United Kingdom"
+      },
+      {
+        "title": "Recruiting Coordinator (m/f/d)",
+        "date": "2026-12-22",
+        "id": "greenhouse:8996624002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002",
+        "location": "Barcelona, Spain"
+      },
+      {
+        "title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
+        "date": "2026-12-22",
+        "id": "greenhouse:8996620002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8996620002?gh_jid=8996620002",
+        "location": "Barcelona, Spain"
+      },
+      {
+        "title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
+        "date": "2026-12-22",
+        "id": "greenhouse:8996593002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8996593002?gh_jid=8996593002",
+        "location": "Hamburg, Germany"
+      },
+      {
+        "title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
+        "date": "2026-12-22",
+        "id": "greenhouse:8996621002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8996621002?gh_jid=8996621002",
+        "location": "Berlin, Germany"
       }
     ],
     "Glydways": [
@@ -46112,7 +46150,8 @@
         "date": "N/A",
         "id": "ashby:0632a8c6-598d-48d4-ab6a-0ceed6284d16",
         "url": "https://jobs.ashbyhq.com/shield/0632a8c6-598d-48d4-ab6a-0ceed6284d16",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-22"
       },
       {
         "title": "Perception Engineer - Multimodal & Embodied AI (R6022)",
@@ -59610,6 +59649,13 @@
         "date": "2026-12-22",
         "id": "google:73204287278064326",
         "url": "https://www.google.com/about/careers/applications/jobs/results/73204287278064326",
+        "location": "Mountain View, CA"
+      },
+      {
+        "title": "Program Manager, Gemini Post-Training, Legal, DeepMind (Fixed-Term Contract)",
+        "date": "2026-12-22",
+        "id": "google:122954989411672774",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/122954989411672774",
         "location": "Mountain View, CA"
       }
     ],
@@ -75059,7 +75105,8 @@
         "date": "2026-10-14",
         "id": "workday:R7963",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-22"
       },
       {
         "title": "Cell Operator",
@@ -75494,7 +75541,8 @@
         "date": "2026-10-22",
         "id": "workday:R7964",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior Software Engineer (C#, React)",
@@ -80223,7 +80271,8 @@
         "date": "N/A",
         "id": "workday:JR00051790",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/ELDS-MV-SWGR-Team-Leader-1st-shift_JR00051790",
-        "location": "USA, NC, Mebane"
+        "location": "USA, NC, Mebane",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f R&D Intern Mebane- Summer 2027",
@@ -81183,8 +81232,7 @@
         "date": "N/A",
         "id": "workday:JR00035590",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-United-States-of-America/Technical-Solutions-Manager---Life-Sciences_JR00035590",
-        "location": "Remote, North Carolina, United States of America",
-        "closed": "2026-11-19"
+        "location": "Remote, North Carolina, United States of America"
       },
       {
         "title": "Commissioning Engineer",
@@ -81214,8 +81262,7 @@
         "date": "N/A",
         "id": "workday:JR00044961-1",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Bartlesville-Oklahoma-United-States-of-America/R-D-Manager---Instrumentation-Products_JR00044961-1",
-        "location": "Bartlesville, Oklahoma, United States of America",
-        "closed": "2026-12-17"
+        "location": "Bartlesville, Oklahoma, United States of America"
       },
       {
         "title": "Portfolio Manager",
@@ -82665,7 +82712,8 @@
         "date": "2026-12-01",
         "id": "workday:JR00053764",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-North-Carolina-United-States-of-America/Technical-Product-Manager---LV-Busway_JR00053764",
-        "location": "Remote, North Carolina, United States of America"
+        "location": "Remote, North Carolina, United States of America",
+        "closed": "2026-12-22"
       },
       {
         "title": "ELDS LV SWGR Production Scheduler 2nd shift",
@@ -82904,7 +82952,8 @@
         "date": "2026-12-03",
         "id": "workday:JR00055470",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator-CNC---2nd-Shift_JR00055470",
-        "location": "Ormond Beach, Florida, United States of America"
+        "location": "Ormond Beach, Florida, United States of America",
+        "closed": "2026-12-22"
       },
       {
         "title": "Brazer - Weekend",
@@ -83124,7 +83173,8 @@
         "date": "2026-12-07",
         "id": "workday:JR00055735",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS--Columbus-Home-Office/Assembly-Pack---2nd-Shift-3_JR00055735",
-        "location": "USA, MS, Columbus, Home Office"
+        "location": "USA, MS, Columbus, Home Office",
+        "closed": "2026-12-22"
       },
       {
         "title": "ELSP-Associate Project Manager",
@@ -83290,7 +83340,8 @@
         "date": "2026-12-09",
         "id": "workday:JR00055931",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-GA-Athens/Winding-Tech-C--3rd-Shift---Colbert-_JR00055931",
-        "location": "USA, GA, Athens"
+        "location": "USA, GA, Athens",
+        "closed": "2026-12-22"
       },
       {
         "title": "Assembly Tech C (2nd Shift - Peek)",
@@ -84079,6 +84130,13 @@
         "id": "workday:JR00056858",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Mebane/Environment---sustainability---Summer_JR00056858",
         "location": "USA, NC, Mebane"
+      },
+      {
+        "title": "Global Technical Sales Manager - APM, Digital",
+        "date": "2026-12-22",
+        "id": "workday:JR00056952",
+        "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-USA/Global-Technical-Sales-Manager---APM--Digital_JR00056952",
+        "location": "6 Locations"
       }
     ],
     "Teradyne": [
@@ -84341,7 +84399,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1430158900",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Data-Governance-Analyst-%28Teradyne%2C-North-Reading%29-MA/1430158900/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "ASIC Verification Engineer (TERADYNE, North Reading, MA)",
@@ -91156,6 +91215,13 @@
         "id": "greenhouse:4558189009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4558189009",
         "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Sr. Aerospace Systems Engineer",
+        "date": "2026-12-22",
+        "id": "greenhouse:4546719009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4546719009",
+        "location": "Littleton, CO"
       }
     ],
     "FANUC America": [
@@ -96686,6 +96752,13 @@
         "id": "workday:R0000410471",
         "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
         "location": "Griffin, Georgia"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern \u2013 Part-Time Commercial",
+        "date": "2026-12-22",
+        "id": "workday:R0000410468",
+        "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/USA---TX---Seguin---Engine-Assembly-Plant-Bldg-2/Intern---Part-Time-Commercial_R0000410468",
+        "location": "USA - TX - Seguin - Engine Assembly Plant Bldg 2"
       }
     ],
     "Ocado": [
@@ -105218,7 +105291,8 @@
         "date": "2026-11-04",
         "id": "ashby:e183d73c-4eeb-4b75-9b69-435591bb535a",
         "url": "https://jobs.ashbyhq.com/openai/e183d73c-4eeb-4b75-9b69-435591bb535a",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-22"
       },
       {
         "title": "Silicon Design Lead",
@@ -110135,7 +110209,8 @@
         "date": "2026-10-27",
         "id": "lever:9495066e-ebcc-49ed-bac5-0480be15753f",
         "url": "https://jobs.eu.lever.co/mobileye/9495066e-ebcc-49ed-bac5-0480be15753f",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Production Quality Engineer",
@@ -115094,6 +115169,13 @@
         "date": "2026-12-21",
         "id": "greenhouse:4555606009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4555606009",
+        "location": "Cambridge, MA USA"
+      },
+      {
+        "title": "Associate Director, Physical Science Product, Domain AI",
+        "date": "2026-12-22",
+        "id": "greenhouse:4562631009",
+        "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4562631009",
         "location": "Cambridge, MA USA"
       }
     ],
@@ -141325,7 +141407,8 @@
         "date": "N/A",
         "id": "avature:216186",
         "url": "https://jobs.ea.com/en_US/careers/JobDetail/Business-Technology-Efficiency-Intern-Summer-2027/216186",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Customer Experience & Operations Intern - Summer 2027",
@@ -149590,7 +149673,8 @@
         "date": "N/A",
         "id": "workday:REF089917W-1",
         "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/ES---Madrid-Spain/Consulting---Analytics-Summer-Intern_REF089917W-1",
-        "location": "ES - Madrid, Spain"
+        "location": "ES - Madrid, Spain",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Marketing Intern",
@@ -155654,8 +155738,7 @@
         "date": "N/A",
         "id": "workday:R78501-1",
         "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1",
-        "location": "50 Locations",
-        "closed": "2026-12-19"
+        "location": "50 Locations"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Corporate Development Intern (MBA)",
@@ -156195,6 +156278,13 @@
         "id": "workday:REQ385137",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
         "location": "Bellevue, Washington"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 CyberSecurity Engineer Internship",
+        "date": "2026-12-22",
+        "id": "workday:REQ386505",
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505",
+        "location": "Atlanta, Georgia"
       }
     ],
     "Akuna Capital": [
@@ -163619,6 +163709,13 @@
         "date": "2026-12-21",
         "id": "successfactors:1460516700",
         "url": "https://careers.ll.mit.edu/job/Lexington-Photonic-Integrated-Circuit-Fabrication-MA-02420/1460516700/",
+        "location": "Lexington, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Co-Op, Student-Applied AI Engineer - Group 11-80",
+        "date": "2026-12-22",
+        "id": "successfactors:1460668900",
+        "url": "https://careers.ll.mit.edu/job/Lexington-Co-Op%2C-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/",
         "location": "Lexington, MA"
       }
     ],
@@ -174291,6 +174388,10 @@
     "Tesla": {
       "since": "2026-12-21",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Bank of America": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
     }
   },
   "closures_untracked": {
