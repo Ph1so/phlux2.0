@@ -911,6 +911,13 @@
         "id": "workday:JR2031675",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
         "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Technical Marketing Engineering Intern, DGX - Summer 2027",
+        "date": "2026-12-22",
+        "id": "workday:JR2032252",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--DGX---Summer-2027_JR2032252",
+        "location": "US, CA, Santa Clara"
       }
     ],
     "Google": [
@@ -1675,8 +1682,7 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073455",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-22"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Marketing MBA Internship Opportunities, United States",
@@ -1856,7 +1862,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113294",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Cryptography",
@@ -3251,7 +3258,8 @@
         "date": "N/A",
         "id": "amazon:10485994",
         "url": "https://www.amazon.jobs/en/jobs/10485994/area-manager-early-career-2027-ga-ky-tn",
-        "location": "Memphis, TN +8"
+        "location": "Memphis, TN +8",
+        "closed": "2026-12-22"
       },
       {
         "title": "Area Manager, Early Career - (2027) - Kansas",
@@ -3832,6 +3840,13 @@
         "id": "amazon:10635439",
         "url": "https://www.amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link",
         "location": "Redmond, WA"
+      },
+      {
+        "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+        "date": "2026-12-22",
+        "id": "amazon:10636036",
+        "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+        "location": "Seattle, WA +4"
       }
     ],
     "Meta": [
@@ -11065,7 +11080,8 @@
         "date": "2026-10-29",
         "id": "lever:3e69a8d4-6286-4d00-8677-7597e98fdb56",
         "url": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56",
-        "location": "Los Altos, CA"
+        "location": "Los Altos, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Human Interactive Driving Research Intern, Learning-Based Control for Safe Autonomous Driving",
@@ -17031,7 +17047,8 @@
         "date": "N/A",
         "id": "ashby:02452707-28f3-4fb3-a61d-b9c8c371b1c6",
         "url": "https://jobs.ashbyhq.com/graymatter-robotics/02452707-28f3-4fb3-a61d-b9c8c371b1c6",
-        "location": "Los Angeles - HQ"
+        "location": "Los Angeles - HQ",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior Robotics Engineer: Perception",
@@ -30364,6 +30381,34 @@
         "id": "lever:138d07c2-4b2f-46bc-af99-905d9cedf6e1",
         "url": "https://jobs.lever.co/zoox/138d07c2-4b2f-46bc-af99-905d9cedf6e1",
         "location": "Phoenix, AZ"
+      },
+      {
+        "title": "Electrical Integration Engineer - Diagnostic and System Validation",
+        "date": "2026-12-22",
+        "id": "lever:96b83ac2-8729-4b0b-af38-a865725a68b7",
+        "url": "https://jobs.lever.co/zoox/96b83ac2-8729-4b0b-af38-a865725a68b7",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Electrical Integration Engineer - Diagnostics Development",
+        "date": "2026-12-22",
+        "id": "lever:3df75a6f-5655-4054-bbe2-686c82b18659",
+        "url": "https://jobs.lever.co/zoox/3df75a6f-5655-4054-bbe2-686c82b18659",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Motion Systems Integration Engineer",
+        "date": "2026-12-22",
+        "id": "lever:bef1c31e-bdab-4d37-8aac-38dc4ecc88ed",
+        "url": "https://jobs.lever.co/zoox/bef1c31e-bdab-4d37-8aac-38dc4ecc88ed",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior System Integration Engineer",
+        "date": "2026-12-22",
+        "id": "lever:8e75e23e-8c31-4f55-ba19-8ad834540df9",
+        "url": "https://jobs.lever.co/zoox/8e75e23e-8c31-4f55-ba19-8ad834540df9",
+        "location": "Foster City, CA"
       }
     ],
     "Pony.ai": [
@@ -40616,7 +40661,8 @@
         "date": "N/A",
         "id": "greenhouse:8811738002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8811738002?gh_jid=8811738002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-22"
       },
       {
         "title": "Data Scientist",
@@ -43707,7 +43753,8 @@
         "date": "N/A",
         "id": "ashby:990ea6c7-a9d7-4826-ab1d-59076c1fb225",
         "url": "https://jobs.ashbyhq.com/shield/990ea6c7-a9d7-4826-ab1d-59076c1fb225",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior V-BAT Air Vehicle Operator, Deployed Operations Site Lead",
@@ -49349,6 +49396,20 @@
         "id": "ashby:dd0a7336-a142-4a3c-a715-5f602b3d1fa9",
         "url": "https://jobs.ashbyhq.com/shield/dd0a7336-a142-4a3c-a715-5f602b3d1fa9",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Manager, Enterprise Systems",
+        "date": "2026-12-22",
+        "id": "ashby:c0a297ba-b9a5-4fe5-91bb-6e41f8032201",
+        "url": "https://jobs.ashbyhq.com/shield/c0a297ba-b9a5-4fe5-91bb-6e41f8032201",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Manager, Technical Services (ERP)",
+        "date": "2026-12-22",
+        "id": "ashby:231f6999-f5fe-4623-9ea4-e2ac7ac38f27",
+        "url": "https://jobs.ashbyhq.com/shield/231f6999-f5fe-4623-9ea4-e2ac7ac38f27",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -64197,7 +64258,8 @@
         "date": "2026-11-09",
         "id": "greenhouse:8926863002",
         "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8926863002",
-        "location": "Ann Arbor, MI; Remote - US"
+        "location": "Ann Arbor, MI; Remote - US",
+        "closed": "2026-12-22"
       },
       {
         "title": "Safety Behaviors Engineer",
@@ -86803,7 +86865,8 @@
         "date": "2026-11-12",
         "id": "successfactors:1450343300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-New-Product-Master-Scheduler-%28Teradyne%2C-N_-Reading-MA%29-MA/1450343300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Project Manager (Semi Test, North Reading, MA)",
@@ -86948,7 +87011,8 @@
         "date": "2026-11-19",
         "id": "successfactors:1452453200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Sr_-Analyst%2C-Corporate-FP&A-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1452453200/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Field Application Engineer (Product Test; Plano, TX)",
@@ -92840,6 +92904,13 @@
         "date": "2026-12-18",
         "id": "greenhouse:4737583006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4737583006?gh_jid=4737583006",
+        "location": "Santa Clara, CA"
+      },
+      {
+        "title": "Executive Assistant, Office of the CEO",
+        "date": "2026-12-22",
+        "id": "greenhouse:4738300006",
+        "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4738300006?gh_jid=4738300006",
         "location": "Santa Clara, CA"
       }
     ],
@@ -112380,16 +112451,14 @@
         "date": "N/A",
         "id": "eightfold:996477642584",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
-        "location": "Herndon, VA",
-        "closed": "2026-11-27"
+        "location": "Herndon, VA"
       },
       {
         "title": "\u2b50\ufe0f Cyber Software Engineer Intern - Summer 2027",
         "date": "N/A",
         "id": "eightfold:996477645419",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
-        "location": "Herndon, VA",
-        "closed": "2026-11-27"
+        "location": "Herndon, VA"
       },
       {
         "title": "\u2b50\ufe0f Network Infrastructure Engineer - Intern",
@@ -120550,7 +120619,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5446069008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446069008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Warehouse and Logistics Capability Manager",
@@ -141017,6 +141087,20 @@
         "id": "greenhouse:8313416",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
         "location": "Dublin"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 - Sales Intern, US",
+        "date": "2026-12-22",
+        "id": "greenhouse:8446166",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+        "location": "Austin; New York City"
+      },
+      {
+        "title": "\u2b50\ufe0f Sales Intern",
+        "date": "2026-12-22",
+        "id": "greenhouse:8446170",
+        "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+        "location": "Toronto"
       }
     ],
     "Robinhood": [
@@ -141201,6 +141285,13 @@
         "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
         "location": "Menlo Park, CA; New York, NY",
         "closed": "2026-12-21"
+      },
+      {
+        "title": "\u2b50\ufe0f Security Risk Management Intern (Summer 2027)",
+        "date": "2026-12-22",
+        "id": "greenhouse:8207970",
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+        "location": "Menlo Park, CA"
       }
     ],
     "Intuit": [
@@ -155600,7 +155691,8 @@
         "date": "2026-12-01",
         "id": "workday:R0000450423-1",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1",
-        "location": "4333 Power Way, Midlothian,TX 76065-8800"
+        "location": "4333 Power Way, Midlothian,TX 76065-8800",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 South Bay Area, CA (Starting Summer 2027)",
@@ -155924,6 +156016,14 @@
       {
         "title": "\u2b50\ufe0f Propulsion Structures Summer Intern",
         "date": "2026-12-17"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Software Engineer Summer Intern",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern - Systems & Digital Engineering Support Graduate Spring Intern",
+        "date": "2026-12-22"
       }
     ],
     "Mercedes Benz": [],
@@ -169141,7 +169241,8 @@
         "date": "2026-12-01",
         "id": "ashby:446ec593-aa8d-4ae4-a2c1-859b8373e1d5",
         "url": "https://jobs.ashbyhq.com/Perplexity/446ec593-aa8d-4ae4-a2c1-859b8373e1d5",
-        "location": "New York City +2"
+        "location": "New York City +2",
+        "closed": "2026-12-22"
       },
       {
         "title": "Commercial Sales Manager",
@@ -174990,10 +175091,6 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "Samsung": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -175006,61 +175103,13 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Snap": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
