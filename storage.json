@@ -20281,7 +20281,8 @@
         "date": "N/A",
         "id": "greenhouse:7742404003",
         "url": "https://motional.com/open-positions/?gh_jid=7742404003#/7742404003",
-        "location": "Singapore, Central, Singapore"
+        "location": "Singapore, Central, Singapore",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Data Scientist, Systems Performance",
@@ -57148,7 +57149,8 @@
         "date": "N/A",
         "id": "ashby:28be7eae-7b7d-448e-8131-3e87d4e139fc",
         "url": "https://jobs.ashbyhq.com/worldlabs/28be7eae-7b7d-448e-8131-3e87d4e139fc",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Business Development & Ops Lead, Robotics & Physical AI",
@@ -57161,7 +57163,8 @@
         "date": "N/A",
         "id": "ashby:207875a2-d8d9-4b9c-ba9f-a19358c07575",
         "url": "https://jobs.ashbyhq.com/worldlabs/207875a2-d8d9-4b9c-ba9f-a19358c07575",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Product Engineer",
@@ -57174,7 +57177,8 @@
         "date": "N/A",
         "id": "ashby:a377b6b8-f335-452c-82f9-8cdb9d08a745",
         "url": "https://jobs.ashbyhq.com/worldlabs/a377b6b8-f335-452c-82f9-8cdb9d08a745",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Senior Product Engineer (Tech Lead)",
@@ -57187,35 +57191,40 @@
         "date": "N/A",
         "id": "ashby:36cfefe5-8d34-4782-866e-7f5114c637b8",
         "url": "https://jobs.ashbyhq.com/worldlabs/36cfefe5-8d34-4782-866e-7f5114c637b8",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Research Engineer / Scientist (3D Tech Lead)",
         "date": "N/A",
         "id": "ashby:5c52f4ca-4fee-489b-83a7-88455fb832fd",
         "url": "https://jobs.ashbyhq.com/worldlabs/5c52f4ca-4fee-489b-83a7-88455fb832fd",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Research Engineer / Scientist (Robot Learning)",
         "date": "N/A",
         "id": "ashby:85994fa5-c44c-48b4-84fc-aece7934c2cb",
         "url": "https://jobs.ashbyhq.com/worldlabs/85994fa5-c44c-48b4-84fc-aece7934c2cb",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Research Engineer / Scientist (SLAM)",
         "date": "N/A",
         "id": "ashby:c379f1c2-4d49-439c-ad41-98790498428b",
         "url": "https://jobs.ashbyhq.com/worldlabs/c379f1c2-4d49-439c-ad41-98790498428b",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       },
       {
         "title": "Research Scientist (Generative Modeling)",
         "date": "N/A",
         "id": "ashby:bbeed7cd-ba6b-4a3b-a02b-0e1744a0ec94",
         "url": "https://jobs.ashbyhq.com/worldlabs/bbeed7cd-ba6b-4a3b-a02b-0e1744a0ec94",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-21"
       }
     ],
     "DeepMind": [
@@ -87103,6 +87112,13 @@
         "id": "successfactors:1460542300",
         "url": "https://jobs.teradyne.com/Teradyne/job/Austin-Project-Manager-%28Global-Customer-Services%29-Austin%2C-TX-TX-73301/1460542300/",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Sales Engineer (Defense & Aerospace, MA)",
+        "date": "2026-12-21",
+        "id": "successfactors:1460576100",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Sales-Engineer-%28Defense-&-Aerospace%2C-MA%29-MA/1460576100/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -173520,19 +173536,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "World Labs": {
-      "since": "2026-12-21T20:40-05:00",
-      "keys": [
-        "ashby:207875a2-d8d9-4b9c-ba9f-a19358c07575",
-        "ashby:28be7eae-7b7d-448e-8131-3e87d4e139fc",
-        "ashby:36cfefe5-8d34-4782-866e-7f5114c637b8",
-        "ashby:5c52f4ca-4fee-489b-83a7-88455fb832fd",
-        "ashby:85994fa5-c44c-48b4-84fc-aece7934c2cb",
-        "ashby:a377b6b8-f335-452c-82f9-8cdb9d08a745",
-        "ashby:bbeed7cd-ba6b-4a3b-a02b-0e1744a0ec94",
-        "ashby:c379f1c2-4d49-439c-ad41-98790498428b"
-      ]
     }
   },
   "checked": {
@@ -173989,11 +173992,19 @@
     },
     "Tesla": {
       "since": "2026-12-21",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: HTTP 403; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Siemens": {
+    "Samsung": {
       "since": "2026-12-21",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=4"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-21",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
