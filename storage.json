@@ -1862,8 +1862,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113294",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-22"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Cryptography",
@@ -20090,21 +20089,24 @@
         "date": "N/A",
         "id": "greenhouse:7986954003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986954003",
-        "location": "Long Beach, CA"
+        "location": "Long Beach, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Security Analyst Intern Spring 2027",
         "date": "N/A",
         "id": "greenhouse:7986872003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986872003",
-        "location": "Albuquerque, NM"
+        "location": "Albuquerque, NM",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Security Analyst Intern Spring 2027",
         "date": "N/A",
         "id": "greenhouse:7986965003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986965003",
-        "location": "Middle River, MD"
+        "location": "Middle River, MD",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Security Analyst Intern Summer 2027",
@@ -20225,7 +20227,8 @@
         "date": "N/A",
         "id": "greenhouse:7694178003",
         "url": "https://motional.com/open-positions/?gh_jid=7694178003#/7694178003",
-        "location": "Las Vegas, Nevada, United States"
+        "location": "Las Vegas, Nevada, United States",
+        "closed": "2026-12-22"
       },
       {
         "title": "Director of Data Science",
@@ -29910,7 +29913,8 @@
         "date": "2026-11-18",
         "id": "lever:895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
         "url": "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
-        "location": "Foster City, CA"
+        "location": "Foster City, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior Clay Modeling Lead, Robot Industrial Design",
@@ -30409,6 +30413,13 @@
         "id": "lever:8e75e23e-8c31-4f55-ba19-8ad834540df9",
         "url": "https://jobs.lever.co/zoox/8e75e23e-8c31-4f55-ba19-8ad834540df9",
         "location": "Foster City, CA"
+      },
+      {
+        "title": "Service Center Manager",
+        "date": "2026-12-22",
+        "id": "lever:3b81d348-80e3-4b68-8246-fc2bb432fa3b",
+        "url": "https://jobs.lever.co/zoox/3b81d348-80e3-4b68-8246-fc2bb432fa3b",
+        "location": "Santa Monica, CA"
       }
     ],
     "Pony.ai": [
@@ -40481,6 +40492,13 @@
         "id": "greenhouse:5331424007",
         "url": "https://www.neros.tech/role?gh_jid=5331424007",
         "location": "Torrance, California, United States"
+      },
+      {
+        "title": "Director of Growth, APAC",
+        "date": "2026-12-22",
+        "id": "greenhouse:5334058007",
+        "url": "https://www.neros.tech/role?gh_jid=5334058007",
+        "location": "Remote"
       }
     ],
     "Lyft": [
@@ -43377,7 +43395,8 @@
         "date": "N/A",
         "id": "ashby:02169a0d-3ea3-48ff-a667-b4cfd8e89ae3",
         "url": "https://jobs.ashbyhq.com/shield/02169a0d-3ea3-48ff-a667-b4cfd8e89ae3",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Staff Mechanical Engineer - BlueSky (R5825)",
@@ -67370,6 +67389,13 @@
         "id": "ashby:e93f8c13-61ed-4bb4-8a83-80787d803aaf",
         "url": "https://jobs.ashbyhq.com/saronic/e93f8c13-61ed-4bb4-8a83-80787d803aaf",
         "location": "Austin, TX"
+      },
+      {
+        "title": "Operational Technology Manager",
+        "date": "2026-12-22",
+        "id": "ashby:4042f026-bc8a-4267-a0db-d527c2c70340",
+        "url": "https://jobs.ashbyhq.com/saronic/4042f026-bc8a-4267-a0db-d527c2c70340",
+        "location": "Austin, TX"
       }
     ],
     "Built Robotics": [
@@ -67658,7 +67684,8 @@
         "date": "2026-10-14",
         "id": "ashby:07243e65-78c0-44d3-b180-662ec4a58ba4",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/07243e65-78c0-44d3-b180-662ec4a58ba4",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Fullstack Software Engineer",
@@ -70261,6 +70288,13 @@
         "id": "ashby:8b10b3b4-f473-4f89-a3e7-3e33fe831a2e",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/8b10b3b4-f473-4f89-a3e7-3e33fe831a2e",
         "location": "Kutztown, PA"
+      },
+      {
+        "title": "\u2b50\ufe0f Strategy & Operations Intern",
+        "date": "2026-12-22",
+        "id": "ashby:5925a75f-1022-4ea0-8564-9a5ebbbe9210",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210",
+        "location": "Los Angeles, CA"
       }
     ],
     "Saildrone": [
@@ -87766,6 +87800,13 @@
         "id": "successfactors:1460747200",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Engineering-Intern%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460747200/",
         "location": "Agoura Hills, CA"
+      },
+      {
+        "title": "Field Application Engineer (San Jose, CA)",
+        "date": "2026-12-22",
+        "id": "successfactors:1460888600",
+        "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Field-Application-Engineer-%28San-Jose%2C-CA%29-CA-94085/1460888600/",
+        "location": "Sunnyvale, CA"
       }
     ],
     "KUKA": [
@@ -92699,8 +92740,7 @@
         "date": "N/A",
         "id": "greenhouse:4682970006",
         "url": "https://boards.greenhouse.io/gatikaiinc/jobs/4682970006?gh_jid=4682970006",
-        "location": "Ajax, Ontario, Canada",
-        "closed": "2026-12-16"
+        "location": "Ajax, Ontario, Canada"
       },
       {
         "title": "Fleet Dispatcher (Dallas Metroplex)",
@@ -118972,7 +119012,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5432425008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432425008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Safeguards Enforcement Analyst, Access Controls & Identity",
@@ -147864,14 +147905,16 @@
         "date": "2026-12-15",
         "id": "greenhouse:8326570002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326570002",
-        "location": "Seattle, Washington"
+        "location": "Seattle, Washington",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager, Databricks Repos",
         "date": "2026-12-15",
         "id": "greenhouse:8326513002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326513002",
-        "location": "San Francisco, California"
+        "location": "San Francisco, California",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager, Lakebase/Lakehouse",
@@ -175110,6 +175153,90 @@
     "Unity": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
