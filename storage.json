@@ -18432,6 +18432,13 @@
         "id": "teamio:2001602764",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001602764",
         "location": "Bratislava-Ru\u017einov, Slovensko"
+      },
+      {
+        "title": "Junior ICT technik/\u010dka",
+        "date": "2026-12-22",
+        "id": "teamio:2001604036",
+        "url": "https://brightpick.ai/careers/?r=detail&id=2001604036",
+        "location": "Bratislava-Ru\u017einov, Slovensko"
       }
     ],
     "Ambi Robotics": [
@@ -19237,6 +19244,13 @@
         "id": "greenhouse:8994637002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8994637002?gh_jid=8994637002",
         "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Account-Based Marketing Manager",
+        "date": "2026-12-22",
+        "id": "greenhouse:8996704002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8996704002?gh_jid=8996704002",
+        "location": "Columbus, Ohio, United States"
       }
     ],
     "Figure AI": [
@@ -21900,6 +21914,13 @@
         "date": "2026-12-21",
         "id": "greenhouse:6303179004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6303179004?gh_jid=6303179004",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Payroll Manager",
+        "date": "2026-12-22",
+        "id": "greenhouse:6304129004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6304129004?gh_jid=6304129004",
         "location": "Austin, TX"
       }
     ],
@@ -34991,6 +35012,13 @@
         "id": "smartrecruiters:744000168328399",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineering Intern \u2013 Agentic AI Platform",
+        "date": "2026-12-22",
+        "id": "smartrecruiters:744000168532854",
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+        "location": "Sunnyvale, CA"
       }
     ],
     "Intrinsic": [
@@ -38620,7 +38648,8 @@
         "date": "2026-12-18",
         "id": "greenhouse:5329153007",
         "url": "https://job-boards.greenhouse.io/gatherai/jobs/5329153007",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-22"
       }
     ],
     "Carbon Robotics": [
@@ -42332,6 +42361,20 @@
         "id": "greenhouse:8995335002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002",
         "location": "Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom"
+      },
+      {
+        "title": "(Senior) IT Support Specialist",
+        "date": "2026-12-22",
+        "id": "greenhouse:8995092002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8995092002?gh_jid=8995092002",
+        "location": "London, United Kingdom"
+      },
+      {
+        "title": "Senior Operations Manager",
+        "date": "2026-12-22",
+        "id": "greenhouse:8995120002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8995120002?gh_jid=8995120002",
+        "location": "London, United Kingdom"
       }
     ],
     "Glydways": [
@@ -71405,7 +71448,8 @@
         "date": "2026-10-14",
         "id": "bamboohr:777",
         "url": "https://berkshiregrey.bamboohr.com/careers/777",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Construction Project Manager (Industrial Automation)",
@@ -85889,7 +85933,8 @@
         "date": "N/A",
         "id": "successfactors:1444529800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Technical-Writer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1444529800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior Robotics Software Engineer (Integrated System Test, North Reading)",
@@ -88814,7 +88859,8 @@
         "date": "2026-10-14",
         "id": "phenom:12675",
         "url": "https://careers.zimmerbiomet.com/us/en/job/12675/Intern",
-        "location": "Bogota, Colombia"
+        "location": "Bogota, Colombia",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Warehouse Intern",
@@ -108578,6 +108624,13 @@
         "id": "ashby:e168a834-152f-4e02-a028-7d153685e782",
         "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
         "location": "Seoul, South Korea"
+      },
+      {
+        "title": "Customer Success Manager, Enterprise Ads Solutions",
+        "date": "2026-12-22",
+        "id": "ashby:d283d659-3317-4e8a-9042-19ec4c9fe126",
+        "url": "https://jobs.ashbyhq.com/openai/d283d659-3317-4e8a-9042-19ec4c9fe126",
+        "location": "Dublin, Ireland"
       }
     ],
     "John Deere": [
@@ -110211,7 +110264,8 @@
         "date": "2026-11-01",
         "id": "lever:a2369d4c-e0ef-41e7-bf8a-db12cc46c79e",
         "url": "https://jobs.eu.lever.co/mobileye/a2369d4c-e0ef-41e7-bf8a-db12cc46c79e",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior IC Test Engineer",
@@ -129020,7 +129074,8 @@
         "date": "2026-11-02",
         "id": "workday:R49471",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greencastle-Pennsylvania-United-States/R-D-Engineering-Intern_R49471",
-        "location": "Greencastle, Pennsylvania, United States"
+        "location": "Greencastle, Pennsylvania, United States",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Manufacturing Simulation Intern",
@@ -129270,7 +129325,8 @@
         "date": "2026-11-02",
         "id": "workday:R49491",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/R-D-Engineering-Intern_R49491",
-        "location": "McConnellsburg, Pennsylvania, United States"
+        "location": "McConnellsburg, Pennsylvania, United States",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Materials Intern",
@@ -129329,7 +129385,8 @@
         "date": "2026-11-02",
         "id": "workday:R50270",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Global-Procurement---Supply-Chain-Intern_R50270",
-        "location": "Oshkosh, Wisconsin, United States"
+        "location": "Oshkosh, Wisconsin, United States",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Cyber Security Intern",
@@ -129402,7 +129459,8 @@
         "date": "2026-11-02",
         "id": "workday:R49786",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Software--Summer-2026-_R49786",
-        "location": "Dodge Center, Minnesota, United States"
+        "location": "Dodge Center, Minnesota, United States",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Design Intern - Electrical (Year Round)",
@@ -129430,7 +129488,8 @@
         "date": "2026-11-02",
         "id": "workday:R49745",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Engineer-Intern---Software--Summer-2027-_R49745",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern (Summer 2027)",
@@ -134245,6 +134304,13 @@
         "id": "morganstanley:21772",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21772",
         "location": "Milan, Italy"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Equity Research Off-Cycle Internship (London)",
+        "date": "2026-12-22",
+        "id": "morganstanley:21517",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21517",
+        "location": "London, United Kingdom"
       }
     ],
     "Cisco": [
@@ -152616,7 +152682,8 @@
         "date": "2026-12-03",
         "id": "workday:R-00198340",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Denver-CO/Gas-Utilities-Intern_R-00198340",
-        "location": "8 Locations"
+        "location": "8 Locations",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineering Intern",
