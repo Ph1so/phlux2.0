@@ -60092,6 +60092,13 @@
         "id": "google:134697773596320454",
         "url": "https://www.google.com/about/careers/applications/jobs/results/134697773596320454",
         "location": "Mountain View, CA +2"
+      },
+      {
+        "title": "Senior Staff Software Engineer, Gemini Product Foundations, DeepMind",
+        "date": "2026-12-23",
+        "id": "google:97723052980085446",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/97723052980085446",
+        "location": "New York, NY"
       }
     ],
     "Wing": [
@@ -92366,8 +92373,7 @@
         "date": "2026-11-20",
         "id": "teamtailor:8775802",
         "url": "https://starship.teamtailor.com/jobs/8775802-field-assistant",
-        "location": "Jyvaskyla, Finland",
-        "closed": "2026-12-04"
+        "location": "Jyvaskyla, Finland"
       },
       {
         "title": "Integrations Software Engineer",
@@ -92397,6 +92403,13 @@
         "url": "https://starship.teamtailor.com/jobs/8913378-talent-acquisition-people-development-partner",
         "location": "Tallinn, Estonia",
         "early": "Your main responsibilities are: Own end-to-end recruitment across international markets (primarily Finland, the UK, Germany, and Estonia) for technical and non-technical roles, from entry-level to senior, representing\u2026"
+      },
+      {
+        "title": "Manufacturing Technician",
+        "date": "2026-12-23",
+        "id": "teamtailor:8940992",
+        "url": "https://starship.teamtailor.com/jobs/8940992-manufacturing-technician",
+        "location": "Tallinn, Estonia"
       }
     ],
     "Gatik": [
@@ -107803,8 +107816,7 @@
         "date": "2026-11-30",
         "id": "ashby:6acf26c2-3d22-42a4-8e32-f39a958673d7",
         "url": "https://jobs.ashbyhq.com/openai/6acf26c2-3d22-42a4-8e32-f39a958673d7",
-        "location": "Tokyo, Japan",
-        "closed": "2026-12-11"
+        "location": "Tokyo, Japan"
       },
       {
         "title": "Researcher, Safety Training Evals",
@@ -111476,7 +111488,8 @@
         "date": "2026-11-16",
         "id": "lever:7de4df6f-46b4-4804-8ab3-08811de2e99b",
         "url": "https://jobs.eu.lever.co/mobileye/7de4df6f-46b4-4804-8ab3-08811de2e99b",
-        "location": "Detroit, USA"
+        "location": "Detroit, USA",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f NPI Logistic and Operations Student - Radar",
@@ -175501,21 +175514,41 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     },
-    "Oshkosh": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
     "Sony": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
     },
-    "Mosaic": {
+    "Nvidia": {
       "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Symbotic": {
+    "Intel": {
       "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
