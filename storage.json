@@ -1433,7 +1433,8 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043740",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Extended Perception Interaction Cognition (EPIC)",
@@ -3096,15 +3097,15 @@
         "date": "N/A",
         "id": "amazon:10500045",
         "url": "https://www.amazon.jobs/en/jobs/10500045/workplace-health-and-safety-specialist-early-career-2027-west",
-        "location": "Phoenix, AZ +9"
+        "location": "Phoenix, AZ +9",
+        "closed": "2026-12-23"
       },
       {
         "title": "Workplace Health and Safety Specialist, Early Career \u2013 (2027) \u2013 East",
         "date": "N/A",
         "id": "amazon:10491475",
         "url": "https://www.amazon.jobs/en/jobs/10491475/workplace-health-and-safety-specialist-early-career-2027-east",
-        "location": "North Haven, CT +9",
-        "closed": "2026-12-21"
+        "location": "North Haven, CT +9"
       },
       {
         "title": "Area Manager, Early Career - (2027) - Indiana",
@@ -4603,7 +4604,8 @@
         "date": "2026-10-24",
         "id": "meta:1463189352436520",
         "url": "https://www.metacareers.com/profile/job_details/1463189352436520/",
-        "location": "Paris, France"
+        "location": "Paris, France",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Battery Engineering Intern, Cell Engineering (PhD)",
@@ -32685,6 +32687,13 @@
         "id": "greenhouse:8172372",
         "url": "https://nuro.ai/careersitem?gh_jid=8172372",
         "location": "California - LA"
+      },
+      {
+        "title": "Director of Product, Autonomy",
+        "date": "2026-12-23",
+        "id": "greenhouse:8510370",
+        "url": "https://nuro.ai/careersitem?gh_jid=8510370",
+        "location": "Mountain View, California (HQ)"
       }
     ],
     "Aeva": [
@@ -49518,6 +49527,13 @@
         "id": "ashby:3072783c-0230-49a3-8460-59d6d5ba837e",
         "url": "https://jobs.ashbyhq.com/shield/3072783c-0230-49a3-8460-59d6d5ba837e",
         "location": "Melbourne, Australia"
+      },
+      {
+        "title": "Senior Technician, Harness - Hardware Test",
+        "date": "2026-12-23",
+        "id": "ashby:c92ad82a-5d63-4e64-9cb7-d88ad637fb14",
+        "url": "https://jobs.ashbyhq.com/shield/c92ad82a-5d63-4e64-9cb7-d88ad637fb14",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -57417,7 +57433,8 @@
         "date": "2026-11-19",
         "id": "ashby:d0ba93a2-2286-4466-bc55-5c3ac11951d2",
         "url": "https://jobs.ashbyhq.com/humanoid/d0ba93a2-2286-4466-bc55-5c3ac11951d2",
-        "location": "US (Remote)"
+        "location": "US (Remote)",
+        "closed": "2026-12-23"
       },
       {
         "title": "Receptionist",
@@ -85689,7 +85706,8 @@
         "date": "N/A",
         "id": "successfactors:1428349700",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Software-Engineer-%28Integrated-System-Test%2C-Sunnyvale%29-CA-94085/1428349700/",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Hardware/Software Integration Engineer (Compute Test, North Reading)",
@@ -88473,7 +88491,8 @@
         "date": "2026-12-16",
         "id": "successfactors:1329784455",
         "url": "https://jobs.kuka.com/job/Denver-Senior-Region-Sales-Director%2C-Northeast-Region-TransLogic%2C-Construction-Sales-NY-12421/1329784455/",
-        "location": "Denver"
+        "location": "Denver",
+        "closed": "2026-12-23"
       },
       {
         "title": "Operational Procurement Administrator",
@@ -90615,7 +90634,8 @@
         "date": "N/A",
         "id": "greenhouse:4398857009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4398857009",
-        "location": "Pueblo, CO"
+        "location": "Pueblo, CO",
+        "closed": "2026-12-23"
       },
       {
         "title": "Principal Guidance, Navigation, and Control Engineer",
@@ -91387,7 +91407,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:4521941009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4521941009",
-        "location": "Remote - United States"
+        "location": "Remote - United States",
+        "closed": "2026-12-23"
       },
       {
         "title": "Facilities Technician Assistant",
@@ -91486,14 +91507,16 @@
         "date": "2026-12-03",
         "id": "greenhouse:4530709009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530709009",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-23"
       },
       {
         "title": "Vulnerability Management Lead",
         "date": "2026-12-03",
         "id": "greenhouse:4530646009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4530646009",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Director, Advanced Technology",
@@ -91570,7 +91593,8 @@
         "date": "2026-12-08",
         "id": "greenhouse:4531015009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531015009",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Cyber Incident Response Lead",
@@ -109450,6 +109474,13 @@
         "id": "ashby:a419f833-613c-4530-9c34-bcd578cd27c3",
         "url": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3",
         "location": "Singapore"
+      },
+      {
+        "title": "Sales Enablement, EMEA",
+        "date": "2026-12-23",
+        "id": "ashby:86b35d0d-8475-4a51-8feb-f07c18251f12",
+        "url": "https://jobs.ashbyhq.com/openai/86b35d0d-8475-4a51-8feb-f07c18251f12",
+        "location": "Dublin, Ireland"
       }
     ],
     "John Deere": [
@@ -137347,6 +137378,13 @@
         "id": "ashby:d4503b09-8e9b-4628-a574-f69cab777572",
         "url": "https://jobs.ashbyhq.com/cohere/d4503b09-8e9b-4628-a574-f69cab777572",
         "location": "Germany"
+      },
+      {
+        "title": "Field Marketing Manager, APAC",
+        "date": "2026-12-23",
+        "id": "ashby:4a474c87-abfd-4b1b-b486-2791226a45a0",
+        "url": "https://jobs.ashbyhq.com/cohere/4a474c87-abfd-4b1b-b486-2791226a45a0",
+        "location": "Singapore +3"
       }
     ],
     "Ramp": [
@@ -153844,7 +153882,8 @@
         "date": "2026-12-07",
         "id": "workday:R-00198479",
         "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Systems-Engineering-Intern_R-00198479",
-        "location": "Huntsville, AL"
+        "location": "Huntsville, AL",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Finance and Business Operations Intern",
@@ -156158,7 +156197,8 @@
         "date": "2026-12-14",
         "id": "workday:R0000450143",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/300-Creekview-Ave-Bldg-H-Logan-TownshipNJ-08085-2597/Operations-Manager-Intern--Starting-Summer-2027--Flow-Distribution-Center--Logan-Township--NJ_R0000450143",
-        "location": "300 Creekview Ave, Bldg H, Logan Township,NJ 08085-2597"
+        "location": "300 Creekview Ave, Bldg H, Logan Township,NJ 08085-2597",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027)",
@@ -160914,6 +160954,13 @@
         "date": "2026-12-22",
         "id": "pinpoint:645120",
         "url": "https://impulsespace.pinpointhq.com/en/postings/dc3500b6-fbc5-47f4-bc39-ed6b2ce0e523",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Welder",
+        "date": "2026-12-23",
+        "id": "pinpoint:645175",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/64e312b7-c4e1-4480-b8a0-81295ddd29c3",
         "location": "Redondo Beach, CA"
       }
     ],
@@ -168092,7 +168139,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8868518002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8868518002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Technical Program Manager - Hardware & Manufacturing",
@@ -168171,6 +168219,20 @@
         "date": "2026-12-18",
         "id": "greenhouse:8994290002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8994290002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Field Engineer",
+        "date": "2026-12-23",
+        "id": "greenhouse:8998937002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/8998937002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Technical Program Manager - Electrical & Firmware",
+        "date": "2026-12-23",
+        "id": "greenhouse:8980411002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/8980411002",
         "location": "San Francisco, CA"
       }
     ],
@@ -175344,7 +175406,7 @@
     "Mercedes Benz": "2026-12-23",
     "Boeing": "2026-12-23",
     "Mosaic": "2026-12-23",
-    "Samsung": "2026-12-22",
+    "Samsung": "2026-12-23",
     "Medtronic": "2026-12-23",
     "T-Mobile": "2026-12-23",
     "Akuna Capital": "2026-12-23",
@@ -175560,17 +175622,45 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Oshkosh": {
+    "Autodesk": {
       "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
