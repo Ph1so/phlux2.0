@@ -1270,7 +1270,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -1565,7 +1566,8 @@
         "date": "2026-10-30",
         "id": "eightfold:1970393557051409",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Security & Identity Intern Opportunities for University Students, Redmond",
@@ -17459,7 +17461,8 @@
         "date": "N/A",
         "id": "greenhouse:6139687004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6139687004",
-        "location": "Onsite- Salem, OR"
+        "location": "Onsite- Salem, OR",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Assembly Technician I",
@@ -20228,6 +20231,13 @@
         "date": "2026-12-21",
         "id": "greenhouse:8240925003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240925003",
+        "location": "Auckland, NZ"
+      },
+      {
+        "title": "\u2b50\ufe0f Spacecraft Operations Automation Intern",
+        "date": "2026-12-23",
+        "id": "greenhouse:8241098003",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003",
         "location": "Auckland, NZ"
       }
     ],
@@ -49484,7 +49494,8 @@
         "date": "2026-12-18",
         "id": "ashby:7fba650d-8b90-4a60-a4f1-13e09126d12f",
         "url": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-23"
       },
       {
         "title": "Engineer I, Structural Analysis (R5164)",
@@ -49696,7 +49707,8 @@
         "date": "2026-10-09",
         "id": "greenhouse:8257006",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006",
-        "location": "Mountain View, CA, USA: San Francisco, CA, USA"
+        "location": "Mountain View, CA, USA: San Francisco, CA, USA",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, PhD, Research, World Modeling Evaluation",
@@ -54341,7 +54353,8 @@
         "date": "2026-10-16",
         "id": "ashby:38d0bed5-e6b0-43ca-be2b-abf831b77396",
         "url": "https://jobs.ashbyhq.com/applied/38d0bed5-e6b0-43ca-be2b-abf831b77396",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-23"
       },
       {
         "title": "Head of Drone Hardware",
@@ -62413,6 +62426,27 @@
         "id": "ashby:4d44e5b1-ed77-491b-a5b0-546484f2544f",
         "url": "https://jobs.ashbyhq.com/StandardBots/4d44e5b1-ed77-491b-a5b0-546484f2544f",
         "location": "US (Remote) +2"
+      },
+      {
+        "title": "Events Project Manager",
+        "date": "2026-12-23",
+        "id": "ashby:4aed48bd-f26f-44f2-ae9c-e8ae843d59ca",
+        "url": "https://jobs.ashbyhq.com/StandardBots/4aed48bd-f26f-44f2-ae9c-e8ae843d59ca",
+        "location": "US (Remote)"
+      },
+      {
+        "title": "Senior Brand Designer",
+        "date": "2026-12-23",
+        "id": "ashby:3ec4141c-1b85-462c-8dfd-661570185457",
+        "url": "https://jobs.ashbyhq.com/StandardBots/3ec4141c-1b85-462c-8dfd-661570185457",
+        "location": "New York City, NY"
+      },
+      {
+        "title": "Head of Supply Chain",
+        "date": "2026-12-23",
+        "id": "ashby:ca8b887b-5932-471f-aad2-11bd9b78c7dc",
+        "url": "https://jobs.ashbyhq.com/StandardBots/ca8b887b-5932-471f-aad2-11bd9b78c7dc",
+        "location": "Glen Cove, NY"
       }
     ],
     "Bright Machines": [
@@ -67659,6 +67693,27 @@
         "date": "2026-12-23",
         "id": "ashby:37154a0a-f19c-4a3a-89e8-a33daca4f6fe",
         "url": "https://jobs.ashbyhq.com/saronic/37154a0a-f19c-4a3a-89e8-a33daca4f6fe",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Senior Workday Developer - PATT",
+        "date": "2026-12-23",
+        "id": "ashby:3afd7bf4-9f07-4645-ad1c-7b9a5524b81c",
+        "url": "https://jobs.ashbyhq.com/saronic/3afd7bf4-9f07-4645-ad1c-7b9a5524b81c",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "IT Logistics Specialist",
+        "date": "2026-12-23",
+        "id": "ashby:2dbd1c94-02f6-480c-a8d9-7d97caa685c5",
+        "url": "https://jobs.ashbyhq.com/saronic/2dbd1c94-02f6-480c-a8d9-7d97caa685c5",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Automation Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
+        "url": "https://jobs.ashbyhq.com/saronic/4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
         "location": "Austin, TX"
       }
     ],
@@ -90220,15 +90275,18 @@
         "date": "2026-10-14",
         "id": "greenhouse:4250293009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4250293009",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Electrical Engineer",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Electrical Engineer",
-        "date": "2026-10-14"
+        "date": "2026-10-14",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Electrical Hardware Engineer (Avionics)",
@@ -100971,8 +101029,7 @@
         "date": "2026-10-22",
         "id": "ashby:0681fa01-76c2-47da-9ebd-b4677521e049",
         "url": "https://jobs.ashbyhq.com/openai/0681fa01-76c2-47da-9ebd-b4677521e049",
-        "location": "San Francisco",
-        "closed": "2026-12-17"
+        "location": "San Francisco"
       },
       {
         "title": "International Payroll Operations",
@@ -113385,8 +113442,7 @@
         "date": "N/A",
         "id": "eightfold:996477449180",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477449180",
-        "location": "Palmdale, CA",
-        "closed": "2026-12-19"
+        "location": "Palmdale, CA"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Intern",
@@ -113641,8 +113697,7 @@
         "date": "N/A",
         "id": "eightfold:996477335771",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477335771",
-        "location": "Sunnyvale, CA",
-        "closed": "2026-12-19"
+        "location": "Sunnyvale, CA"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer (Simulation and Training) - Intern",
@@ -115999,7 +116054,8 @@
         "date": "2026-11-09",
         "id": "greenhouse:4477308009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477308009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Co-op, Software, Applied AI Platform Engineer",
@@ -175852,6 +175908,18 @@
     "ABB": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
