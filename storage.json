@@ -1726,14 +1726,16 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075490",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075490",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Software Systems",
@@ -9826,7 +9828,8 @@
         "date": "N/A",
         "id": "ashby:3eb06d6e-b6f0-4814-a80a-f1c43075873b",
         "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-        "location": "San Mateo, California, United States"
+        "location": "San Mateo, California, United States",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Hardware Test & Reliability Intern - Fall 2026/Winter 2027",
@@ -11989,7 +11992,8 @@
         "date": "2026-10-13",
         "id": "tesla:284436",
         "url": "https://www.tesla.com/careers/search/job/internship-robotics-modeling-simulation-engineer-optimus-winter-spring-2027-284436",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "\u2b50\ufe0f Internship, Grid Compliance Test Engineer, Energy Engineering (Winter/Spring 2027)",
@@ -18364,6 +18368,13 @@
         "id": "ashby:cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
         "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
         "location": "Santa Clara"
+      },
+      {
+        "title": "Build Technician",
+        "date": "2026-12-22",
+        "id": "ashby:490f3ea5-b356-4026-b226-07483693a574",
+        "url": "https://jobs.ashbyhq.com/cobot/490f3ea5-b356-4026-b226-07483693a574",
+        "location": "Santa Clara"
       }
     ],
     "Brightpick": [
@@ -22112,6 +22123,13 @@
         "date": "2026-12-22",
         "id": "greenhouse:6304941004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6304941004?gh_jid=6304941004",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Senior Robot Platform Software Engineer",
+        "date": "2026-12-22",
+        "id": "greenhouse:6304956004",
+        "url": "https://boards.greenhouse.io/apptronik/jobs/6304956004?gh_jid=6304956004",
         "location": "Austin, TX"
       }
     ],
@@ -67734,8 +67752,7 @@
         "date": "2026-10-14",
         "id": "ashby:07243e65-78c0-44d3-b180-662ec4a58ba4",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/07243e65-78c0-44d3-b180-662ec4a58ba4",
-        "location": "Mountain View, CA",
-        "closed": "2026-12-22"
+        "location": "Mountain View, CA"
       },
       {
         "title": "Sr. Fullstack Software Engineer",
@@ -87310,7 +87327,8 @@
         "date": "2026-11-30",
         "id": "successfactors:1454603300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28CTD-North-Reading%2C-MA%29-MA/1454603300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Engineering Director - Software & Hardware (Teradyne, North Reading)",
@@ -87860,6 +87878,20 @@
         "id": "successfactors:1460888600",
         "url": "https://jobs.teradyne.com/Teradyne/job/Sunnyvale-Field-Application-Engineer-%28San-Jose%2C-CA%29-CA-94085/1460888600/",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Electrical / Electro-Mechanical Engineer (Memory Test Division) - San Jose, CA",
+        "date": "2026-12-22",
+        "id": "successfactors:1460905100",
+        "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Electrical-Electro-Mechanical-Engineer-%28Memory-Test-Division%29-San-Jose%2C-CA-CA-95101/1460905100/",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Service Engineer (Product Test; North Reading, MA)",
+        "date": "2026-12-22",
+        "id": "successfactors:1460905000",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Service-Engineer-%28Product-Test-North-Reading%2C-MA%29-MA/1460905000/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -159587,7 +159619,8 @@
         "date": "N/A",
         "id": "pinpoint:523421",
         "url": "https://impulsespace.pinpointhq.com/en/postings/618ce9d2-5fe2-495e-b775-5a6fa81a8221",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Senior Guidance, Navigation, & Controls (GNC) Engineer",
@@ -168355,6 +168388,13 @@
         "id": "ashby:a755cf72-d792-47e5-b1e2-23df54541d8e",
         "url": "https://jobs.ashbyhq.com/mecka.ai/a755cf72-d792-47e5-b1e2-23df54541d8e",
         "location": "Toronto GTA"
+      },
+      {
+        "title": "Senior Design Lead",
+        "date": "2026-12-22",
+        "id": "ashby:faaa11ca-a551-41b2-a640-5c310c6f14a3",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/faaa11ca-a551-41b2-a640-5c310c6f14a3",
+        "location": "San Francisco +2"
       }
     ],
     "Maven Robotics": [
@@ -175281,6 +175321,78 @@
     "Medtronic": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Leidos": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Bose": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
