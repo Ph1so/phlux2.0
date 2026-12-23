@@ -13509,6 +13509,13 @@
         "id": "tesla:293429",
         "url": "https://www.tesla.com/careers/search/job/internship-cell-engineer-cell-qualification-fleet-analysis-summer-2027-293429",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027)",
+        "date": "2026-12-22",
+        "id": "tesla:293800",
+        "url": "https://www.tesla.com/careers/search/job/internship-electric-motor-mechanical-modeling-engineer-motor-design-summer-2027-293800",
+        "location": "Palo Alto, CA"
       }
     ],
     "Gecko Robotics": [
@@ -47139,7 +47146,8 @@
         "date": "N/A",
         "id": "ashby:38125295-85f7-4ed7-89d6-69f18db7a588",
         "url": "https://jobs.ashbyhq.com/shield/38125295-85f7-4ed7-89d6-69f18db7a588",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr Manager, HR Systems Administration (R6368)",
@@ -147929,21 +147937,24 @@
         "date": "2026-12-02",
         "id": "greenhouse:8716192002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002",
-        "location": "San Francisco, California"
+        "location": "San Francisco, California",
+        "closed": "2026-12-22"
       },
       {
         "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
         "date": "2026-12-02",
         "id": "greenhouse:8716730002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716730002",
-        "location": "Seattle, Washington"
+        "location": "Seattle, Washington",
+        "closed": "2026-12-22"
       },
       {
         "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
         "date": "2026-12-02",
         "id": "greenhouse:8716187002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716187002",
-        "location": "San Francisco, California"
+        "location": "San Francisco, California",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager, Databricks AI",
@@ -147966,14 +147977,16 @@
         "date": "2026-12-15",
         "id": "greenhouse:8716189002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716189002",
-        "location": "San Francisco, California"
+        "location": "San Francisco, California",
+        "closed": "2026-12-22"
       },
       {
         "title": "Manager, Developer Relations - Open Source",
         "date": "2026-12-15",
         "id": "greenhouse:8716713002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002",
-        "location": "Seattle, Washington"
+        "location": "Seattle, Washington",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager, Compute Platform",
@@ -148012,14 +148025,16 @@
         "date": "2026-12-15",
         "id": "greenhouse:8811265002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002",
-        "location": "San Francisco, California"
+        "location": "San Francisco, California",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager, Lakebase/Lakehouse",
         "date": "2026-12-15",
         "id": "greenhouse:8876675002",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002",
-        "location": "Seattle, Washington"
+        "location": "Seattle, Washington",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager, Lakeflow",
@@ -159116,7 +159131,8 @@
         "date": "N/A",
         "id": "pinpoint:557550",
         "url": "https://impulsespace.pinpointhq.com/en/postings/4f3c5b15-3201-4741-8f66-913e88ca2959",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Propulsion Dynamics Engineer",
@@ -167000,7 +167016,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8936667002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8936667002",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Special Projects Director - Marketing",
@@ -175249,73 +175266,21 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Snap": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     },
     "Johnson & Johnson": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Oshkosh": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-22",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Workday": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Hugging Face": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
     "Zillow": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     },
-    "Pony.ai": {
+    "Medtronic": {
       "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Realtime Robotics": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
-    },
-    "Origin": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
-    },
-    "Terabase Energy": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
     }
   },
   "closures_untracked": {
