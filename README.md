@@ -12,7 +12,7 @@
 <p>
   <a href="https://ph1so.github.io/phlux2.0/"><img src="https://img.shields.io/badge/browse-internships-1f5fff?style=flat-square" alt="Browse internships"></a>
   <a href="https://github.com/Ph1so/phlux2.0/actions/workflows/job-scraper.yml"><img src="https://img.shields.io/github/actions/workflow/status/Ph1so/phlux2.0/job-scraper.yml?branch=main&style=flat-square&label=scraper" alt="Scraper status"></a>
-  <img src="https://img.shields.io/badge/roles_tracked-44.8k-475467?style=flat-square" alt="44,836 roles tracked">
+  <img src="https://img.shields.io/badge/roles_tracked-44.8k-475467?style=flat-square" alt="44,843 roles tracked">
 </p>
 
 <p><a href="https://ph1so.github.io/phlux2.0/"><b>Website</b></a> &nbsp;·&nbsp; <a href="listings/README.md"><b>All listings</b></a></p>
@@ -21,7 +21,7 @@
 
 ## Latest roles
 
-Showing the 592 most recent of 44,836 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
+Showing the 595 most recent of 44,843 roles tracked across 352 companies. ⭐️ marks internships and co-ops. See [all listings](listings/README.md) for the full history.
 
 
 <table>
@@ -78,6 +78,27 @@ Showing the 592 most recent of 44,836 roles tracked across 352 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/maymobility/"><img src="https://cdn.brandfetch.io/maymobility.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="May Mobility" height="20" style="vertical-align:middle; margin-right:6px;"> May Mobility</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/maymobility/jobs/8981588002">Commercial Counsel</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/zoox"><img src="https://cdn.brandfetch.io/zoox.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zoox" height="20" style="vertical-align:middle; margin-right:6px;"> Zoox</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/zoox/066e1a12-11c2-44fc-9c21-9a41332cadf2">Manager, Sensors Systems Engineering</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.lever.co/zoox"><img src="https://cdn.brandfetch.io/zoox.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Zoox" height="20" style="vertical-align:middle; margin-right:6px;"> Zoox</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0">Senior Software Engineer - Data Offload</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/nuro"><img src="https://cdn.brandfetch.io/nuro.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Nuro" height="20" style="vertical-align:middle; margin-right:6px;"> Nuro</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://nuro.ai/careersitem?gh_jid=8510370">Director of Product, Autonomy</a></div></td>
@@ -106,9 +127,58 @@ Showing the 592 most recent of 44,836 roles tracked across 352 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/lyft"><img src="https://cdn.brandfetch.io/lyft.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Lyft" height="20" style="vertical-align:middle; margin-right:6px;"> Lyft</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002">Senior Manager, Finance M&A Integration</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/c92ad82a-5d63-4e64-9cb7-d88ad637fb14">Senior Technician, Harness - Hardware Test</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/a8007d51-d5cf-4fb0-8e8d-056bcfcac73d">Staff Systems Security Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/3fd423f0-8b7e-425b-b6a2-47ebd337c506">Staff Systems Security Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/df28b279-6ce7-4c94-accf-9edaeae68f51">Staff Systems Security Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/376591f0-2b5a-4fae-8945-fe1bd784f1c0">Staff Systems Security Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/280543d6-9660-495c-b349-f7d204e6e0b8">Senior Staff COMSEC Systems Engineer</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/shield"><img src="https://cdn.brandfetch.io/shield.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Shield AI" height="20" style="vertical-align:middle; margin-right:6px;"> Shield AI</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/shield/89651bcd-8344-4c6d-a4b0-aaf216338d4f">Senior Staff COMSEC Systems Engineer</a></div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -368,6 +438,13 @@ Showing the 592 most recent of 44,836 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.disneycareers.com/en/search-jobs?k=intern&alrpm=6252001"><img src="https://cdn.brandfetch.io/thewaltdisneycompany.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Disney" height="20" style="vertical-align:middle; margin-right:6px;"> Disney</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.disneycareers.com/en/job/bristol/network-operations-intern-bristol-ct-summer-2027/391/104968711424">⭐️ Network Operations Intern, Bristol, CT, Summer 2027</a></div></td>
+  <td>2026-12-23</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=US&query=%22Intern%22"><img src="https://cdn.brandfetch.io/amentum.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Amentum" height="20" style="vertical-align:middle; margin-right:6px;"> Amentum</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">⭐️ Quality Assurance Inspector Intern (Skillbridge)</div></td>
   <td>2026-12-23</td>
 </tr>
   <tr>
@@ -4120,62 +4197,6 @@ Showing the 592 most recent of 44,836 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/odysseyml"><img src="https://www.google.com/s2/favicons?domain=odyssey.ml&sz=128" alt="Odyssey" height="20" style="vertical-align:middle; margin-right:6px;"> Odyssey</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/odysseyml/0a05f6f9-bc21-4de5-9b66-3b7e197a32e4">Head of Customer Deployments</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/microagi"><img src="https://cdn.brandfetch.io/microagi.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="MicroAGI" height="20" style="vertical-align:middle; margin-right:6px;"> MicroAGI</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/microagi/8b1b180c-8803-4b73-8bea-1a8f696b7e0d">Founders Associate (Shift)</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/atoms"><img src="https://www.google.com/s2/favicons?domain=atoms.com&sz=128" alt="Atoms" height="20" style="vertical-align:middle; margin-right:6px;"> Atoms</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/atoms/jobs/8971752002">Senior Backend Software Engineer</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://job-boards.greenhouse.io/pronto"><img src="https://www.google.com/s2/favicons?domain=pronto.ai&sz=128" alt="Pronto" height="20" style="vertical-align:middle; margin-right:6px;"> Pronto</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://job-boards.greenhouse.io/pronto/jobs/8994290002">Staff Electrical PCB Design Engineer</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/mecka.ai"><img src="https://www.google.com/s2/favicons?domain=mecka.ai&sz=128" alt="Mecka" height="20" style="vertical-align:middle; margin-right:6px;"> Mecka</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/mecka.ai/34ac9972-974c-48fa-a38e-9a6ff4b78887">Country Launch Lead - LATAM</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/cb38c5e7-b3ec-449c-ab4b-b749cc735863">Sr. Technical Recruiter</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/0449ca60-747a-4791-8c9b-75cd372c5938">Member of Technical Staff (Detection & Response Engineer)</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/perplexity"><img src="https://cdn.brandfetch.io/perplexity.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Perplexity" height="20" style="vertical-align:middle; margin-right:6px;"> Perplexity</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/Perplexity/3fbe6afb-ef01-470f-92ad-ed77aab0b7cd">Strategic Account Executive</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/teleo"><img src="https://cdn.brandfetch.io/teleo.ai/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Teleo" height="20" style="vertical-align:middle; margin-right:6px;"> Teleo</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/teleo/7f828198-5162-427f-89f6-516a6a03db28">Senior Electrical Engineer</a></div></td>
   <td>2026-12-18</td>
 </tr>
 

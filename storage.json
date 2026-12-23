@@ -1412,7 +1412,8 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -24863,6 +24864,13 @@
         "id": "greenhouse:8986778002",
         "url": "https://job-boards.greenhouse.io/maymobility/jobs/8986778002",
         "location": "USA - Remote"
+      },
+      {
+        "title": "Commercial Counsel",
+        "date": "2026-12-23",
+        "id": "greenhouse:8981588002",
+        "url": "https://job-boards.greenhouse.io/maymobility/jobs/8981588002",
+        "location": "USA - Remote"
       }
     ],
     "Beep": [
@@ -30515,6 +30523,20 @@
         "date": "2026-12-22",
         "id": "lever:d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea",
         "url": "https://jobs.lever.co/zoox/d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Manager, Sensors Systems Engineering",
+        "date": "2026-12-23",
+        "id": "lever:066e1a12-11c2-44fc-9c21-9a41332cadf2",
+        "url": "https://jobs.lever.co/zoox/066e1a12-11c2-44fc-9c21-9a41332cadf2",
+        "location": "Foster City, CA"
+      },
+      {
+        "title": "Senior Software Engineer - Data Offload",
+        "date": "2026-12-23",
+        "id": "lever:902e4cf1-10ca-41fe-abe6-a6494a906ec0",
+        "url": "https://jobs.lever.co/zoox/902e4cf1-10ca-41fe-abe6-a6494a906ec0",
         "location": "Foster City, CA"
       }
     ],
@@ -42836,6 +42858,13 @@
         "id": "greenhouse:8995808002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
         "location": "New York, NY"
+      },
+      {
+        "title": "Senior Manager, Finance M&A Integration",
+        "date": "2026-12-23",
+        "id": "greenhouse:8982345002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002",
+        "location": "New York, NY; San Francisco, CA"
       }
     ],
     "Glydways": [
@@ -49584,6 +49613,48 @@
         "id": "ashby:c92ad82a-5d63-4e64-9cb7-d88ad637fb14",
         "url": "https://jobs.ashbyhq.com/shield/c92ad82a-5d63-4e64-9cb7-d88ad637fb14",
         "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Staff Systems Security Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:a8007d51-d5cf-4fb0-8e8d-056bcfcac73d",
+        "url": "https://jobs.ashbyhq.com/shield/a8007d51-d5cf-4fb0-8e8d-056bcfcac73d",
+        "location": "Seattle, WA, US +2"
+      },
+      {
+        "title": "Staff Systems Security Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:3fd423f0-8b7e-425b-b6a2-47ebd337c506",
+        "url": "https://jobs.ashbyhq.com/shield/3fd423f0-8b7e-425b-b6a2-47ebd337c506",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Staff Systems Security Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:df28b279-6ce7-4c94-accf-9edaeae68f51",
+        "url": "https://jobs.ashbyhq.com/shield/df28b279-6ce7-4c94-accf-9edaeae68f51",
+        "location": "Seattle, WA, US +2"
+      },
+      {
+        "title": "Staff Systems Security Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:376591f0-2b5a-4fae-8945-fe1bd784f1c0",
+        "url": "https://jobs.ashbyhq.com/shield/376591f0-2b5a-4fae-8945-fe1bd784f1c0",
+        "location": "Seattle, WA, US +2"
+      },
+      {
+        "title": "Senior Staff COMSEC Systems Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:280543d6-9660-495c-b349-f7d204e6e0b8",
+        "url": "https://jobs.ashbyhq.com/shield/280543d6-9660-495c-b349-f7d204e6e0b8",
+        "location": "Seattle, WA, US"
+      },
+      {
+        "title": "Senior Staff COMSEC Systems Engineer",
+        "date": "2026-12-23",
+        "id": "ashby:89651bcd-8344-4c6d-a4b0-aaf216338d4f",
+        "url": "https://jobs.ashbyhq.com/shield/89651bcd-8344-4c6d-a4b0-aaf216338d4f",
+        "location": "Seattle, WA, US"
       }
     ],
     "Swarm Aero": [
@@ -50200,7 +50271,8 @@
         "date": "2026-12-07",
         "id": "greenhouse:8458009",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-        "location": "Mountain View, California"
+        "location": "Mountain View, California",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, BS/MS, Machine Learning Engineer",
@@ -76096,8 +76168,7 @@
         "date": "2026-10-22",
         "id": "workday:R8158",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Accounts-Payable-Specialist_R8158",
-        "location": "USA Wilmington, MA - HQ",
-        "closed": "2026-11-23"
+        "location": "USA Wilmington, MA - HQ"
       },
       {
         "title": "Manager, Commercial Excellence-Installation Programs",
@@ -90390,7 +90461,8 @@
         "date": "N/A",
         "id": "greenhouse:4444119009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4444119009",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Embedded Software Engineer VI",
@@ -99654,7 +99726,8 @@
         "date": "2026-10-22",
         "id": "ashby:eda0d516-94bd-4257-9679-aded0d709fba",
         "url": "https://jobs.ashbyhq.com/openai/eda0d516-94bd-4257-9679-aded0d709fba",
-        "location": "Seattle"
+        "location": "Seattle",
+        "closed": "2026-12-23"
       },
       {
         "title": "Engineering Manager, Core Services",
@@ -118104,7 +118177,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5398360008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398360008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "IP Counsel, Transactions",
@@ -122216,7 +122290,8 @@
         "date": "2026-11-22",
         "id": "greenhouse:5491578008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491578008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-23"
       },
       {
         "title": "Program Manager, Cloud Partners",
@@ -152321,7 +152396,8 @@
         "date": "2026-11-12",
         "id": "workday:JOBREQ-2616690-1",
         "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Vilnius-Lithuania/Junior-Software-Engineer_JOBREQ-2616690-1",
-        "location": "Vilnius, Lithuania"
+        "location": "Vilnius, Lithuania",
+        "closed": "2026-12-23"
       }
     ],
     "Coinbase": [
@@ -156228,7 +156304,8 @@
         "date": "N/A",
         "id": "workday:R0000448569",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/13711-S-Tamiami-Trl-Fort-MyersFL-33912-1649/Store-Executive-Intern--Store-Leadership-Intern----Naples---Ft-Myers--FL--Starting-Summer-2027---_R0000448569",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) - Columbia + Greenville + Seneca, SC (Starting Summer 2027) \u200b",
@@ -156651,6 +156728,10 @@
       {
         "title": "\u2b50\ufe0f Intern - Systems & Digital Engineering Support Graduate Spring Intern",
         "date": "2026-12-22"
+      },
+      {
+        "title": "\u2b50\ufe0f Quality Assurance Inspector Intern (Skillbridge)",
+        "date": "2026-12-23"
       }
     ],
     "Mercedes Benz": [],
@@ -157052,8 +157133,7 @@
         "date": "N/A",
         "id": "workday:REQ375880",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/XMLNAME-2027-Summer-Human-Resources---Workplace-Experience-Internship_REQ375880",
-        "location": "3 Locations",
-        "closed": "2026-11-24"
+        "location": "3 Locations"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 AI Engineering Internship",
@@ -167864,7 +167944,8 @@
         "date": "2026-12-15",
         "id": "greenhouse:8571068002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8571068002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Accountant",
@@ -168560,7 +168641,8 @@
         "date": "2026-12-01",
         "id": "ashby:f157f968-6b89-4a8e-87d9-14681ad9e515",
         "url": "https://jobs.ashbyhq.com/mecka.ai/f157f968-6b89-4a8e-87d9-14681ad9e515",
-        "location": "Toronto GTA +1"
+        "location": "Toronto GTA +1",
+        "closed": "2026-12-23"
       },
       {
         "title": "Technical Recruiter",
@@ -175309,12 +175391,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Unity": {
-      "since": "2026-12-23T13:04-05:00",
-      "keys": [
-        "workday:JOBREQ-2616690-1"
-      ]
     }
   },
   "checked": {
@@ -175768,6 +175844,14 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
+    },
+    "Samsung": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
