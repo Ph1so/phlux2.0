@@ -1726,16 +1726,14 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075457",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-22"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Computer Vision and Deep Learning",
         "date": "2026-11-18",
         "id": "eightfold:1970393557075490",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075490",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-22"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Software Systems",
@@ -85530,7 +85528,8 @@
         "date": "N/A",
         "id": "successfactors:1419545500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Application-Engineer-%28SEG%2C-Irvine%29-CA-92602/1419545500/",
-        "location": "Irvine, CA"
+        "location": "Irvine, CA",
+        "closed": "2026-12-22"
       },
       {
         "title": "Sr. Product Manager - Optical Instrumentation & Automation (Prod. Test, San Jose, CA)",
@@ -86580,7 +86579,8 @@
         "date": "N/A",
         "id": "successfactors:1444041900",
         "url": "https://jobs.teradyne.com/Teradyne/job/Plano-Product-Support-Team-Leader-%28GCS-Plano%2C-TX%29-TX/1444041900/",
-        "location": "Plano, TX"
+        "location": "Plano, TX",
+        "closed": "2026-12-22"
       },
       {
         "title": "Applications Engineer - Rotational Development Program, New College Graduate, (North Reading, MA)",
@@ -87891,6 +87891,20 @@
         "date": "2026-12-22",
         "id": "successfactors:1460905000",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Service-Engineer-%28Product-Test-North-Reading%2C-MA%29-MA/1460905000/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "Factory Applications Engineer (Power Test Division; North Reading, MA)",
+        "date": "2026-12-22",
+        "id": "successfactors:1460910500",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28Power-Test-Division-North-Reading%2C-MA%29-MA/1460910500/",
+        "location": "North Reading, MA"
+      },
+      {
+        "title": "Factory Applications Engineer (Power Test Division; North Reading, MA)",
+        "date": "2026-12-22",
+        "id": "successfactors:1460910800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28Power-Test-Division-North-Reading%2C-MA%29-MA/1460910800/",
         "location": "North Reading, MA"
       }
     ],
@@ -136103,7 +136117,8 @@
         "date": "N/A",
         "id": "ashby:1a31d80f-0d8b-475a-a60a-b13393ba8687",
         "url": "https://jobs.ashbyhq.com/cohere/1a31d80f-0d8b-475a-a60a-b13393ba8687",
-        "location": "Tokyo"
+        "location": "Tokyo",
+        "closed": "2026-12-22"
       },
       {
         "title": "Partner Development Manager - AWS",
@@ -175302,10 +175317,6 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Razer": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -175318,29 +175329,9 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     },
-    "Medtronic": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Snap": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
     "RedHat": {
       "since": "2026-12-22",
@@ -175358,10 +175349,6 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
-    "Sony": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
     "Target": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
@@ -175369,10 +175356,6 @@
     "T-Mobile": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Bose": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
     },
     "Draper": {
       "since": "2026-12-22",
@@ -175393,6 +175376,14 @@
     "Oshkosh": {
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Visa": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-22",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
     }
   },
   "closures_untracked": {
