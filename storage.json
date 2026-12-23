@@ -23444,7 +23444,8 @@
         "date": "2026-11-26",
         "id": "greenhouse:5306584007",
         "url": "https://lucidmotors.com/careers/search/5306584007?gh_jid=5306584007",
-        "location": "Amsterdam, NH"
+        "location": "Amsterdam, NH",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Financial Planning & Analysis Intern",
@@ -85394,7 +85395,8 @@
         "date": "2026-10-21",
         "id": "successfactors:1442153400",
         "url": "https://jobs.teradyne.com/Teradyne/job/United-Kingdom-Senior-Account-Manager%2C-United-Kingdom/1442153400/",
-        "location": "United Kingdom"
+        "location": "United Kingdom",
+        "closed": "2026-12-23"
       },
       {
         "title": "SQA Lab Technician (Integrated System Test, North Reading)",
@@ -109594,7 +109596,8 @@
         "date": "2026-10-22",
         "id": "lever:b2d82205-1d0a-4fbd-be32-1e77efa22c76",
         "url": "https://jobs.eu.lever.co/mobileye/b2d82205-1d0a-4fbd-be32-1e77efa22c76",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Autonomous Vehicle System Integrator",
@@ -110119,13 +110122,11 @@
         "date": "2026-10-22",
         "id": "lever:89b5d584-1a18-4087-a8ca-46172fdf9c29",
         "url": "https://jobs.eu.lever.co/mobileye/89b5d584-1a18-4087-a8ca-46172fdf9c29",
-        "location": "Jerusalem, Israel +1",
-        "closed": "2026-12-20"
+        "location": "Jerusalem, Israel +1"
       },
       {
         "title": "Cyber Security Solution Architect",
-        "date": "2026-10-22",
-        "closed": "2026-12-20"
+        "date": "2026-10-22"
       },
       {
         "title": "Senior Embedded System Architect",
@@ -110150,7 +110151,8 @@
         "date": "2026-10-22",
         "id": "lever:ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5",
         "url": "https://jobs.eu.lever.co/mobileye/ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Solution Architect for Embedded Autonomous Vehicle System",
@@ -110272,7 +110274,8 @@
         "date": "2026-10-22",
         "id": "lever:15ecbd22-fd82-431c-93ff-2ece2caf808e",
         "url": "https://jobs.eu.lever.co/mobileye/15ecbd22-fd82-431c-93ff-2ece2caf808e",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Hardware Engineer - Power Distribution Unit",
@@ -110427,11 +110430,13 @@
         "date": "2026-10-22",
         "id": "lever:7418fbe2-8467-4389-b43b-2ae50ef57815",
         "url": "https://jobs.eu.lever.co/mobileye/7418fbe2-8467-4389-b43b-2ae50ef57815",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Verification Engineer",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-23"
       },
       {
         "title": "Sr. Mechanical Engineer - Humanoid Whole-Body Structure",
@@ -110586,7 +110591,8 @@
         "date": "2026-10-22",
         "id": "lever:ee246ef1-c9ae-4a05-ad95-ad37a744db48",
         "url": "https://jobs.eu.lever.co/mobileye/ee246ef1-c9ae-4a05-ad95-ad37a744db48",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior C++ Developer \u2013 Neural Network Integration & Production 3D Sensing Systems",
@@ -110779,11 +110785,13 @@
         "date": "2026-10-22",
         "id": "lever:791a4827-bd3e-4942-9e72-b00176e0334c",
         "url": "https://jobs.eu.lever.co/mobileye/791a4827-bd3e-4942-9e72-b00176e0334c",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Experienced SoC Verification Engineer",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-23"
       },
       {
         "title": "Business Development Manager",
@@ -111673,7 +111681,8 @@
         "date": "2026-11-26",
         "id": "lever:b5f72105-89cb-49a4-ac8a-2422a6142db1",
         "url": "https://jobs.eu.lever.co/mobileye/b5f72105-89cb-49a4-ac8a-2422a6142db1",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Software Integration Engineer",
@@ -111727,16 +111736,14 @@
         "date": "2026-12-02",
         "id": "lever:a72f52ff-0e16-48dc-893b-a45e62c4a443",
         "url": "https://jobs.eu.lever.co/mobileye/a72f52ff-0e16-48dc-893b-a45e62c4a443",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-12-10"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "IT Procurement and Budget Coordinator",
         "date": "2026-12-02",
         "id": "lever:ead24f46-ca30-46ff-bd04-2f19489cd7fd",
         "url": "https://jobs.eu.lever.co/mobileye/ead24f46-ca30-46ff-bd04-2f19489cd7fd",
-        "location": "Tel-Aviv, Israel",
-        "closed": "2026-12-10"
+        "location": "Tel-Aviv, Israel"
       },
       {
         "title": "Senior Deep Learning Algorithm Engineer \u2013 Sensing Group",
@@ -112015,6 +112022,13 @@
         "id": "lever:5340f213-feba-4edf-ae92-46d53b86867e",
         "url": "https://jobs.eu.lever.co/mobileye/5340f213-feba-4edf-ae92-46d53b86867e",
         "location": "Haifa, Israel"
+      },
+      {
+        "title": "Junior Release Integrator",
+        "date": "2026-12-23",
+        "id": "lever:3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+        "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+        "location": "Jerusalem, Israel"
       }
     ],
     "Dusty Robotics": [
@@ -149616,7 +149630,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:8383449",
         "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449",
-        "location": "In-Office"
+        "location": "In-Office",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f AI & Automation Intern, Communications (Winter 2027)",
@@ -152011,7 +152026,8 @@
         "date": "2026-12-02",
         "id": "workday:R-1104464",
         "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Legal--1L-Legal-Summer-2027-Internship_R-1104464",
-        "location": "Basking Ridge, New Jersey"
+        "location": "Basking Ridge, New Jersey",
+        "closed": "2026-12-23"
       }
     ],
     "Unity": [
@@ -152421,7 +152437,8 @@
         "date": "2026-12-16",
         "id": "talentbrew:104682791648",
         "url": "https://www.disneycareers.com/en/job/burbank/antipiracy-operations-intern-spring-2027/391/104682791648",
-        "location": "Burbank, CA"
+        "location": "Burbank, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Ad Sales Internships, Summer 2027",
@@ -174980,12 +174997,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Verizon": {
-      "since": "2026-12-23T06:15-05:00",
-      "keys": [
-        "workday:R-1104464"
-      ]
     }
   },
   "checked": {
@@ -175189,7 +175200,7 @@
     "Susquehanna": "2026-12-17",
     "Adobe": "2026-12-23",
     "Databricks": "2026-12-23",
-    "Rockwell Automation": "2026-12-22",
+    "Rockwell Automation": "2026-12-23",
     "Siemens": "2026-12-23",
     "TSMC": "2026-12-23",
     "Boston Scientific": "2026-12-23",
@@ -175472,10 +175483,6 @@
       "since": "2026-12-22",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-22",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Razer": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
@@ -175491,6 +175498,30 @@
     "Caterpillar": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
