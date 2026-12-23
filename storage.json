@@ -4970,7 +4970,8 @@
         "date": "2026-11-03",
         "id": "meta:993713283787464",
         "url": "https://www.metacareers.com/profile/job_details/993713283787464/",
-        "location": "Menlo Park, CA +1"
+        "location": "Menlo Park, CA +1",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, AI Maps (PhD)",
@@ -19443,6 +19444,69 @@
         "id": "greenhouse:8996704002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8996704002?gh_jid=8996704002",
         "location": "Columbus, Ohio, United States"
+      },
+      {
+        "title": "Certified Welding Inspector (CWI) - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999308002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999308002?gh_jid=8999308002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Grinding & Finishing Technician - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999301002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999301002?gh_jid=8999301002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Maintenance Technician - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999281002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999281002?gh_jid=8999281002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Material Handler - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999334002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999334002?gh_jid=8999334002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "NAVSEA Qualified Manual Welder - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999295002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999295002?gh_jid=8999295002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Paint Blast Technician - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999310002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999310002?gh_jid=8999310002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Plasma Laser Operator - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999318002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999318002?gh_jid=8999318002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Production Scheduler - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999328002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999328002?gh_jid=8999328002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Supply Chain Generalist - HYPR",
+        "date": "2026-12-23",
+        "id": "greenhouse:8999337002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999337002?gh_jid=8999337002",
+        "location": "Columbus, Ohio"
       }
     ],
     "Figure AI": [
@@ -21810,7 +21874,8 @@
         "date": "2026-10-16",
         "id": "greenhouse:6227425004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6227425004?gh_jid=6227425004",
-        "location": "Remote US"
+        "location": "Remote US",
+        "closed": "2026-12-23"
       },
       {
         "title": "CoRL 2026 - Robotics & AI Talent",
@@ -65052,7 +65117,8 @@
         "date": "2026-10-14",
         "id": "ashby:a144d9b9-08bd-4084-a5b9-ea458a72c250",
         "url": "https://jobs.ashbyhq.com/saronic/a144d9b9-08bd-4084-a5b9-ea458a72c250",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-23"
       },
       {
         "title": "Foundry Full Stack Engineer",
@@ -65088,7 +65154,8 @@
         "date": "2026-10-14",
         "id": "ashby:3047298d-a9a7-45bc-9a5d-bfe9a8f1e40b",
         "url": "https://jobs.ashbyhq.com/saronic/3047298d-a9a7-45bc-9a5d-bfe9a8f1e40b",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Network Engineer",
@@ -67714,6 +67781,20 @@
         "date": "2026-12-23",
         "id": "ashby:4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
         "url": "https://jobs.ashbyhq.com/saronic/4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Product Manager, Quote to Cash",
+        "date": "2026-12-23",
+        "id": "ashby:0e4fa489-b4a1-4a02-b237-084f3572f901",
+        "url": "https://jobs.ashbyhq.com/saronic/0e4fa489-b4a1-4a02-b237-084f3572f901",
+        "location": "Austin, TX"
+      },
+      {
+        "title": "Product Manager, Enterprise Applications",
+        "date": "2026-12-23",
+        "id": "ashby:fffb7a37-568d-4396-a800-cd5367603f45",
+        "url": "https://jobs.ashbyhq.com/saronic/fffb7a37-568d-4396-a800-cd5367603f45",
         "location": "Austin, TX"
       }
     ],
@@ -77795,6 +77876,13 @@
         "id": "workday:2026-R389",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Florida/Territory-Development-Representative--Florida_2026-R389",
         "location": "Florida"
+      },
+      {
+        "title": "Territory Development Representative- New England",
+        "date": "2026-12-23",
+        "id": "workday:2026-R380",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Massachusetts/Territory-Development-Representative--New-England_2026-R380",
+        "location": "Massachusetts"
       }
     ],
     "Miso Robotics": [
@@ -92650,6 +92738,13 @@
         "id": "adp:5001242459706",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001242459706",
         "location": "Lake Forest, CA"
+      },
+      {
+        "title": "Director of Customer Service - Part Sales",
+        "date": "2026-12-23",
+        "id": "adp:5001244361906",
+        "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001244361906",
+        "location": "Rochester Hills, MI"
       }
     ],
     "Starship Technologies": [
@@ -99453,8 +99548,7 @@
         "date": "2026-12-08",
         "id": "workday:R10253504",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Business-Management_R10253504",
-        "location": "United States-Florida-Melbourne",
-        "closed": "2026-12-10"
+        "location": "United States-Florida-Melbourne"
       },
       {
         "title": "\u2b50\ufe0f 2027 Guidance Navigation and Control Intern Dulles VA",
@@ -106878,7 +106972,8 @@
         "date": "2026-11-12",
         "id": "ashby:a00fce27-16ef-47f0-a584-a1ea37adbc96",
         "url": "https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-23"
       },
       {
         "title": "B2B Comms Lead, EMEA",
@@ -113798,8 +113893,7 @@
         "date": "N/A",
         "id": "eightfold:996477411704",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477411704",
-        "location": "King of Prussia, PA",
-        "closed": "2026-12-03"
+        "location": "King of Prussia, PA"
       },
       {
         "title": "\u2b50\ufe0f Project Engineer (F-16) - Intern",
@@ -136905,7 +136999,8 @@
         "date": "N/A",
         "id": "ashby:5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e",
         "url": "https://jobs.ashbyhq.com/cohere/5cfb3495-e33f-4cf2-a54d-fa9a5ca3cc3e",
-        "location": "Korea"
+        "location": "Korea",
+        "closed": "2026-12-23"
       },
       {
         "title": "Executive Producer, Executive Communications",
@@ -152583,7 +152678,8 @@
         "date": "N/A",
         "id": "greenhouse:8175517",
         "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
-        "location": "Hybrid - New York, NY"
+        "location": "Hybrid - New York, NY",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Policy Intern",
@@ -152647,7 +152743,8 @@
         "date": "N/A",
         "id": "greenhouse:8175453",
         "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453",
-        "location": "Hybrid - New York, NY"
+        "location": "Hybrid - New York, NY",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Security Engineer Intern",
@@ -157737,7 +157834,8 @@
         "date": "N/A",
         "id": "greenhouse:8036541",
         "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
-        "location": "Chicago, IL"
+        "location": "Chicago, IL",
+        "closed": "2026-12-23"
       },
       {
         "title": "Junior Quantitative Researcher - Deep Learning (Time Series)",
@@ -160873,7 +160971,8 @@
         "date": "2026-11-16",
         "id": "pinpoint:620468",
         "url": "https://impulsespace.pinpointhq.com/en/postings/db7396dd-50c0-4475-bb42-32f638cd6a3f",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Digital Design (FPGA/ASIC) Engineering Internship (Summer 2027)",
@@ -167204,8 +167303,7 @@
         "date": "2026-11-27",
         "id": "greenhouse:8929543002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8929543002",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-11"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Order to Cash Transformation Specialist",
@@ -168088,6 +168186,13 @@
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8987722002",
         "location": "San Francisco, CA",
         "early": "This is an entry-level role: senior technicians and leads will train you on our build process, tools, and quality standards."
+      },
+      {
+        "title": "Cash Reconciliation Specialist",
+        "date": "2026-12-23",
+        "id": "greenhouse:8994326002",
+        "url": "https://job-boards.greenhouse.io/atoms/jobs/8994326002",
+        "location": "Amman, JOR"
       }
     ],
     "Embo": [
@@ -170487,6 +170592,20 @@
         "date": "2026-12-18",
         "id": "ashby:3fbe6afb-ef01-470f-92ad-ed77aab0b7cd",
         "url": "https://jobs.ashbyhq.com/Perplexity/3fbe6afb-ef01-470f-92ad-ed77aab0b7cd",
+        "location": "San Francisco +2"
+      },
+      {
+        "title": "Enterprise Account Executive, Financial Services",
+        "date": "2026-12-23",
+        "id": "ashby:2cfb391c-eaa4-4a97-83da-18ca275d50a5",
+        "url": "https://jobs.ashbyhq.com/Perplexity/2cfb391c-eaa4-4a97-83da-18ca275d50a5",
+        "location": "New York City +1"
+      },
+      {
+        "title": "Regional Sales Director, Enterprise Expansion",
+        "date": "2026-12-23",
+        "id": "ashby:d11aa34e-9b71-4246-a528-bc8ee1d87f66",
+        "url": "https://jobs.ashbyhq.com/Perplexity/d11aa34e-9b71-4246-a528-bc8ee1d87f66",
         "location": "San Francisco +2"
       }
     ],
@@ -175909,17 +176028,17 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Unity": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
