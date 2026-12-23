@@ -84933,7 +84933,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1419938800",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Field-Application-Engineer-Technical-Pre-Sales-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1419938800/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Hardware Engineering Manager (MEMORY TEST DIVISION, San Jose, CA)",
@@ -86992,7 +86993,8 @@
         "date": "2026-11-13",
         "id": "successfactors:1450590600",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Material-Handler-%28Litepoint%2C-San-Jose%2C-CA%29-CA-95101/1450590600/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior Software Machine Learning Engineer",
@@ -106920,7 +106922,8 @@
         "date": "2026-11-16",
         "id": "ashby:88db99b3-9689-43d1-9223-215be81a0c02",
         "url": "https://jobs.ashbyhq.com/openai/88db99b3-9689-43d1-9223-215be81a0c02",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-23"
       },
       {
         "title": "Builder Education",
@@ -109889,8 +109892,7 @@
         "date": "2026-10-22",
         "id": "lever:f6564ba2-6042-4a14-8106-55ec735ecaf0",
         "url": "https://jobs.eu.lever.co/mobileye/f6564ba2-6042-4a14-8106-55ec735ecaf0",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-11-16"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "Technical Project Manager- AV",
@@ -111064,8 +111066,7 @@
         "date": "2026-11-02",
         "id": "lever:d7f78946-7b47-439b-92b7-a18eb2545982",
         "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
-        "location": "Haifa, Israel",
-        "closed": "2026-12-23"
+        "location": "Haifa, Israel"
       },
       {
         "title": "Autonomous Vehicles Performance Analyst",
@@ -111992,7 +111993,8 @@
         "date": "2026-12-16",
         "id": "lever:1e12a744-eebb-45a4-b4e0-22555c82e0c2",
         "url": "https://jobs.eu.lever.co/mobileye/1e12a744-eebb-45a4-b4e0-22555c82e0c2",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Software Developer (Development Infrastructure) - Temporary Position",
@@ -175133,7 +175135,7 @@
     "Woven by Toyota": "2026-12-23",
     "OpenAI": "2026-12-23",
     "Ocado": "2026-12-23",
-    "Caterpillar": "2026-12-22",
+    "Caterpillar": "2026-12-23",
     "Joby Aviation": "2026-12-17",
     "Mobileye": "2026-12-23",
     "Neura Robotics": "2026-12-23",
@@ -175268,7 +175270,7 @@
     "Hadrian": "2026-12-23",
     "Saildrone": "2026-12-23",
     "Johnson & Johnson": "2026-12-22",
-    "Stryker": "2026-12-22",
+    "Stryker": "2026-12-23",
     "PROCEPT BioRobotics": "2026-12-23",
     "Berkshire Grey": "2026-12-23",
     "Teradyne": "2026-12-23",
@@ -175491,29 +175493,9 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
     "Boston Dynamics": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     },
     "Northrop Grumman": {
       "since": "2026-12-23",
@@ -175522,6 +175504,18 @@
     "Oshkosh": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Symbotic": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
     }
   },
   "closures_untracked": {
