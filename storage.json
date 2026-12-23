@@ -13772,7 +13772,8 @@
         "date": "2026-11-30",
         "id": "ashby:76cfd360-681c-4d97-9123-2ffcbe55cde0",
         "url": "https://jobs.ashbyhq.com/gecko-robotics/76cfd360-681c-4d97-9123-2ffcbe55cde0",
-        "location": "Salt Lake City"
+        "location": "Salt Lake City",
+        "closed": "2026-12-23"
       },
       {
         "title": "Product Designer | Middle East",
@@ -18608,6 +18609,13 @@
         "date": "2026-12-22",
         "id": "teamio:2001604036",
         "url": "https://brightpick.ai/careers/?r=detail&id=2001604036",
+        "location": "Bratislava-Ru\u017einov, Slovensko"
+      },
+      {
+        "title": "Servisn\u00fd technik/techni\u010dka",
+        "date": "2026-12-23",
+        "id": "teamio:2001605591",
+        "url": "https://brightpick.ai/careers/?r=detail&id=2001605591",
         "location": "Bratislava-Ru\u017einov, Slovensko"
       }
     ],
@@ -42102,7 +42110,8 @@
         "date": "N/A",
         "id": "greenhouse:8927242002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8927242002?gh_jid=8927242002",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-23"
       },
       {
         "title": "Digital Ad Ops Coordinator, Lyft Ads",
@@ -98116,6 +98125,13 @@
         "id": "greenhouse:5082053101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5082053101&gh_jid=5082053101",
         "location": "Montreal, Ontario, Canada"
+      },
+      {
+        "title": "Junior Software Engineer (Maternity Cover)",
+        "date": "2026-12-23",
+        "id": "greenhouse:5047547101",
+        "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5047547101&gh_jid=5047547101",
+        "location": "Sofia, Bulgaria"
       }
     ],
     "Northrop Grumman": [
@@ -111672,7 +111688,8 @@
         "date": "2026-11-25",
         "id": "lever:abe9ac0a-0991-47fb-a7c4-633ce93b1e55",
         "url": "https://jobs.eu.lever.co/mobileye/abe9ac0a-0991-47fb-a7c4-633ce93b1e55",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-23"
       },
       {
         "title": "Execution Project Manager - Algorithm Department - Temporary position for 9 month",
@@ -112043,6 +112060,13 @@
         "date": "2026-12-23",
         "id": "lever:3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
         "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+        "location": "Jerusalem, Israel"
+      },
+      {
+        "title": "Algorithm Performance & Data Analyst",
+        "date": "2026-12-23",
+        "id": "lever:3b50d391-3ab4-4336-b637-c6ad57c3040e",
+        "url": "https://jobs.eu.lever.co/mobileye/3b50d391-3ab4-4336-b637-c6ad57c3040e",
         "location": "Jerusalem, Israel"
       }
     ],
@@ -132527,8 +132551,7 @@
         "date": "N/A",
         "id": "ibm:128644",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128644",
-        "location": "Chicago",
-        "closed": "2026-11-13"
+        "location": "Chicago"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Intern 2027 - Edge communications processing with AI accelerators",
@@ -134043,8 +134066,7 @@
         "date": "2026-12-02",
         "id": "ibm:146407",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=146407",
-        "location": "Austin",
-        "closed": "2026-12-11"
+        "location": "Austin"
       },
       {
         "title": "\u2b50\ufe0f Power Firmware Developer Intern - Rochester, MN & Austin, TX - 2027",
@@ -164624,7 +164646,8 @@
         "date": "2026-12-10",
         "id": "successfactors:1457539200",
         "url": "https://careers.ll.mit.edu/job/Lexington-Circuit-Layout-Designer-MA-02420/1457539200/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Project Controls Specialist",
@@ -175546,9 +175569,17 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
     },
-    "Draper": {
+    "Zillow": {
       "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
