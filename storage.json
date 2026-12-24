@@ -38541,6 +38541,41 @@
         "id": "ashby:58cb9e6d-c026-4318-8f0f-4f34ca159292",
         "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
         "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Senior Technical Program Manager, Software",
+        "date": "2026-12-23",
+        "id": "ashby:16683d13-51e2-4969-b2f9-5038ee80c4bb",
+        "url": "https://jobs.ashbyhq.com/scout-ai/16683d13-51e2-4969-b2f9-5038ee80c4bb",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Technical Recruiter, Hardware",
+        "date": "2026-12-23",
+        "id": "ashby:cc95a214-8b0f-4777-8df0-ec9a2296c660",
+        "url": "https://jobs.ashbyhq.com/scout-ai/cc95a214-8b0f-4777-8df0-ec9a2296c660",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "Technical Recruiter, AI & Software Engineering",
+        "date": "2026-12-23",
+        "id": "ashby:e27fbd02-00bf-415d-94ac-df591d5cde2f",
+        "url": "https://jobs.ashbyhq.com/scout-ai/e27fbd02-00bf-415d-94ac-df591d5cde2f",
+        "location": "Remote"
+      },
+      {
+        "title": "Technical Sourcer",
+        "date": "2026-12-23",
+        "id": "ashby:4678322d-f74b-48cd-aefb-fd87f5c33a87",
+        "url": "https://jobs.ashbyhq.com/scout-ai/4678322d-f74b-48cd-aefb-fd87f5c33a87",
+        "location": "Remote"
+      },
+      {
+        "title": "Senior Technical Program Manager, Test Engineering",
+        "date": "2026-12-23",
+        "id": "ashby:f8502edf-37dc-484d-9778-7cfd0b0913ed",
+        "url": "https://jobs.ashbyhq.com/scout-ai/f8502edf-37dc-484d-9778-7cfd0b0913ed",
+        "location": "Sunnyvale, CA"
       }
     ],
     "AeroVect": [
@@ -88918,8 +88953,7 @@
         "date": "2026-12-16",
         "id": "successfactors:1381163255",
         "url": "https://jobs.kuka.com/job/Atlanta-P&O-Operations-&-Process-Excellence-Specialist-GA-30301/1381163255/",
-        "location": "Atlanta",
-        "closed": "2026-12-23"
+        "location": "Atlanta"
       },
       {
         "title": "Senior Region Sales Director, Northeast Region - TransLogic, Construction Sales",
@@ -92317,6 +92351,13 @@
         "id": "greenhouse:4560956009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4560956009",
         "location": "Littleton, CO"
+      },
+      {
+        "title": "Industrial Engineer",
+        "date": "2026-12-23",
+        "id": "greenhouse:4557617009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4557617009",
+        "location": "Long Beach, CA"
       }
     ],
     "FANUC America": [
@@ -107525,7 +107566,8 @@
         "date": "2026-11-17",
         "id": "ashby:04050b95-dde6-48c4-a5a2-1a9691560e82",
         "url": "https://jobs.ashbyhq.com/openai/04050b95-dde6-48c4-a5a2-1a9691560e82",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-23"
       },
       {
         "title": "Marketplace Programs Manager, B2B Partnerships",
@@ -107756,7 +107798,8 @@
         "date": "2026-11-19",
         "id": "ashby:3ae2f8d2-b687-493e-a963-e175fdbd17b9",
         "url": "https://jobs.ashbyhq.com/openai/3ae2f8d2-b687-493e-a963-e175fdbd17b9",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-23"
       },
       {
         "title": "Art Director, Business Marketing",
@@ -109945,6 +109988,13 @@
         "id": "ashby:69da58b8-4d52-4e67-b1a7-d12326910c68",
         "url": "https://jobs.ashbyhq.com/openai/69da58b8-4d52-4e67-b1a7-d12326910c68",
         "location": "New York City"
+      },
+      {
+        "title": "Cloud Marketplace Deal Ops Lead",
+        "date": "2026-12-23",
+        "id": "ashby:b01db220-69a4-4185-ada3-43a86acda6c6",
+        "url": "https://jobs.ashbyhq.com/openai/b01db220-69a4-4185-ada3-43a86acda6c6",
+        "location": "San Francisco"
       }
     ],
     "John Deere": [
@@ -129618,6 +129668,76 @@
         "id": "ashby:eadb9cb9-0695-4b7b-9f31-1c56df01c688",
         "url": "https://jobs.ashbyhq.com/Relling/eadb9cb9-0695-4b7b-9f31-1c56df01c688",
         "location": "San Francisco"
+      },
+      {
+        "title": "Robotics Technician, Cell Assembly & Test",
+        "date": "2026-12-23",
+        "id": "ashby:f60196bd-3d88-490f-87ae-0f2b74085774",
+        "url": "https://jobs.ashbyhq.com/Relling/f60196bd-3d88-490f-87ae-0f2b74085774",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Controls Technician, Panel Build",
+        "date": "2026-12-23",
+        "id": "ashby:f781ce27-9ff8-48d6-b2d8-b2a5d4a81627",
+        "url": "https://jobs.ashbyhq.com/Relling/f781ce27-9ff8-48d6-b2d8-b2a5d4a81627",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Mechanical Design Engineer, Fixtures & Automation",
+        "date": "2026-12-23",
+        "id": "ashby:8a85b6c0-1b42-4596-9260-010e0729936b",
+        "url": "https://jobs.ashbyhq.com/Relling/8a85b6c0-1b42-4596-9260-010e0729936b",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Technical Program Manager, Deployments",
+        "date": "2026-12-23",
+        "id": "ashby:c2156d71-c8a2-4f94-b8ab-cabd34d45863",
+        "url": "https://jobs.ashbyhq.com/Relling/c2156d71-c8a2-4f94-b8ab-cabd34d45863",
+        "location": "San Francisco"
+      },
+      {
+        "title": "(LA) Field Deployment Engineer, Shipyard Automation",
+        "date": "2026-12-23",
+        "id": "ashby:f66018df-371d-42ac-9c0c-5946f6348a24",
+        "url": "https://jobs.ashbyhq.com/Relling/f66018df-371d-42ac-9c0c-5946f6348a24",
+        "location": "Louisiana"
+      },
+      {
+        "title": "(TX) Field Service Technician, Robotic Workcells",
+        "date": "2026-12-23",
+        "id": "ashby:99460647-c8f2-45bf-a13e-ba6ebf144ad3",
+        "url": "https://jobs.ashbyhq.com/Relling/99460647-c8f2-45bf-a13e-ba6ebf144ad3",
+        "location": "Dallas"
+      },
+      {
+        "title": "\u2b50\ufe0f Electrical Engineering Intern, Control Panels",
+        "date": "2026-12-23",
+        "id": "ashby:26fd080c-3b53-431b-8c53-63b79873a596",
+        "url": "https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Accounts Receivable Specialist, Billing & Collections",
+        "date": "2026-12-23",
+        "id": "ashby:9426c3ab-1131-4448-9a29-4d0738778de6",
+        "url": "https://jobs.ashbyhq.com/Relling/9426c3ab-1131-4448-9a29-4d0738778de6",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Applications Engineer, Process Development",
+        "date": "2026-12-23",
+        "id": "ashby:f8a8906f-0e44-433d-b450-ff7722be2616",
+        "url": "https://jobs.ashbyhq.com/Relling/f8a8906f-0e44-433d-b450-ff7722be2616",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Manufacturing Engineer, Cell Build",
+        "date": "2026-12-23",
+        "id": "ashby:57907ef7-2982-4e0a-a42a-aa062782c0b8",
+        "url": "https://jobs.ashbyhq.com/Relling/57907ef7-2982-4e0a-a42a-aa062782c0b8",
+        "location": "San Francisco"
       }
     ],
     "Icarus": [
@@ -132679,7 +132799,8 @@
         "date": "N/A",
         "id": "ibm:141091",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=141091",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern 2027",
@@ -148518,6 +148639,20 @@
         "date": "2026-12-17",
         "id": "phenom:R174117",
         "url": "https://careers.adobe.com/us/en/job/R174117/2027-Intern-User-Researcher",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern - GTM AI Product Management Intern",
+        "date": "2026-12-23",
+        "id": "phenom:R173510",
+        "url": "https://careers.adobe.com/us/en/job/R173510/2027-Intern-GTM-AI-Product-Management-Intern",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Intern - GTM AI Engineer Intern",
+        "date": "2026-12-23",
+        "id": "phenom:R173509",
+        "url": "https://careers.adobe.com/us/en/job/R173509/2027-Intern-GTM-AI-Engineer-Intern",
         "location": "San Jose, CA"
       }
     ],
@@ -174641,6 +174776,55 @@
         "id": "ashby:476a3300-f0e8-4ad2-b722-72c33c8fa564",
         "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
         "location": "San Francisco"
+      },
+      {
+        "title": "Enterprise Account Executive, Japan",
+        "date": "2026-12-23",
+        "id": "ashby:5724060e-5a9d-4376-8981-554fd59848c8",
+        "url": "https://jobs.ashbyhq.com/vizcom/5724060e-5a9d-4376-8981-554fd59848c8",
+        "location": "Japan"
+      },
+      {
+        "title": "Creative Advocate",
+        "date": "2026-12-23",
+        "id": "ashby:91626b26-7f74-4959-bd59-ad82bd8a9da4",
+        "url": "https://jobs.ashbyhq.com/vizcom/91626b26-7f74-4959-bd59-ad82bd8a9da4",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Research Engineer, Design to Manufacturing",
+        "date": "2026-12-23",
+        "id": "ashby:ac69dcf5-c1a9-43ae-ba61-18ac42a775ce",
+        "url": "https://jobs.ashbyhq.com/vizcom/ac69dcf5-c1a9-43ae-ba61-18ac42a775ce",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Creative Generalist",
+        "date": "2026-12-23",
+        "id": "ashby:f8d81022-b76c-44a3-904d-94c2758e475b",
+        "url": "https://jobs.ashbyhq.com/vizcom/f8d81022-b76c-44a3-904d-94c2758e475b",
+        "location": "San Francisco +1"
+      },
+      {
+        "title": "Product Designer (Growth)",
+        "date": "2026-12-23",
+        "id": "ashby:e791c4c5-9111-417a-8a98-9e1694470d0e",
+        "url": "https://jobs.ashbyhq.com/vizcom/e791c4c5-9111-417a-8a98-9e1694470d0e",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Interaction Designer",
+        "date": "2026-12-23",
+        "id": "ashby:a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6",
+        "url": "https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Growth Lead",
+        "date": "2026-12-23",
+        "id": "ashby:ab7b0ac2-ddbd-4600-9f73-ccb0aee15170",
+        "url": "https://jobs.ashbyhq.com/vizcom/ab7b0ac2-ddbd-4600-9f73-ccb0aee15170",
+        "location": "San Francisco"
       }
     ],
     "Encord": [
@@ -176180,77 +176364,13 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     },
-    "Autodesk": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Snap": {
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     "Mosaic": {
       "since": "2026-12-23",
