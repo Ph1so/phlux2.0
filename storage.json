@@ -1310,7 +1310,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557021663",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557021663",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Product Management Intern - CTJ - TS",
@@ -1390,8 +1391,7 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-23"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -1413,8 +1413,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-23"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1858,14 +1857,16 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557113289",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Crypto Agility for Hardware Root of Trust",
         "date": "2026-12-01",
         "id": "eightfold:1970393557113294",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Cryptography",
@@ -1930,8 +1931,7 @@
         "date": "2026-12-11",
         "id": "eightfold:1970393557136624",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-23"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Accelerator Pathfinding",
@@ -1981,8 +1981,7 @@
         "date": "2026-12-21",
         "id": "eightfold:1970393557141678",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-23"
+        "location": "United States, California, Mountain View"
       }
     ],
     "Amazon": [
@@ -14206,21 +14205,24 @@
         "date": "N/A",
         "id": "greenhouse:6175828004",
         "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6175828004",
-        "location": "Cape Canaveral, Florida; Kent, Washington; Moses Lake, Washington"
+        "location": "Cape Canaveral, Florida; Kent, Washington; Moses Lake, Washington",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Internship - Operations",
         "date": "N/A",
         "id": "greenhouse:6176785004",
         "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176785004",
-        "location": "Kent, Washington"
+        "location": "Kent, Washington",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Internship - Software",
         "date": "N/A",
         "id": "greenhouse:6176786004",
         "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6176786004",
-        "location": "Kent, Washington"
+        "location": "Kent, Washington",
+        "closed": "2026-12-23"
       }
     ],
     "Honda Research Insitute": [
@@ -70816,6 +70818,27 @@
         "id": "ashby:5925a75f-1022-4ea0-8564-9a5ebbbe9210",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210",
         "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Growth Operations Analyst",
+        "date": "2026-12-23",
+        "id": "ashby:2e4519ce-f2c7-4f9c-8024-1e6116508aa0",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/2e4519ce-f2c7-4f9c-8024-1e6116508aa0",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Growth Strategy Associate",
+        "date": "2026-12-23",
+        "id": "ashby:47c759dd-f108-4f02-bc01-7786c323413d",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/47c759dd-f108-4f02-bc01-7786c323413d",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "Sales Operations Analyst",
+        "date": "2026-12-23",
+        "id": "ashby:24d9ff5f-4557-40d4-b1d9-54c158187070",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/24d9ff5f-4557-40d4-b1d9-54c158187070",
+        "location": "Los Angeles, CA"
       }
     ],
     "Saildrone": [
@@ -88456,6 +88479,13 @@
         "id": "successfactors:1461150200",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Hardware-Engineer-%28Memory-Test-Division%29-San-Jose%2C-CA-CA-95101/1461150200/",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "Field Product Specialist / Tech Pre-Sales (Semi Test) - San Jose, CA or Chandler, AZ",
+        "date": "2026-12-23",
+        "id": "successfactors:1461172200",
+        "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Field-Product-Specialist-Tech-Pre-Sales-%28Semi-Test%29-San-Jose%2C-CA-or-Chandler%2C-AZ-CA-95101/1461172200/",
+        "location": "San Jose, CA"
       }
     ],
     "KUKA": [
@@ -95209,7 +95239,8 @@
         "date": "2026-10-22",
         "id": "lever:1f287e06-b9b6-425f-9613-05ffbc76003d",
         "url": "https://jobs.lever.co/woven-by-toyota/1f287e06-b9b6-425f-9613-05ffbc76003d",
-        "location": "Tokyo"
+        "location": "Tokyo",
+        "closed": "2026-12-23"
       },
       {
         "title": "Senior System Requirements Engineer, AD/ADAS",
@@ -95261,7 +95292,8 @@
         "date": "2026-10-22",
         "id": "lever:4169f151-5996-4e23-9580-c26980cd8c20",
         "url": "https://jobs.lever.co/woven-by-toyota/4169f151-5996-4e23-9580-c26980cd8c20",
-        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a",
+        "closed": "2026-12-23"
       },
       {
         "title": "\u30bd\u30d5\u30c8\u30a6\u30a7\u30a2\u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbAD/ADAS Application",
@@ -167303,7 +167335,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8935677002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8935677002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-23"
       },
       {
         "title": "Director, Vehicle Integration (AV Platform Engineering)",
@@ -175958,14 +175991,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Stoke Space": {
-      "since": "2026-12-23T20:09-05:00",
-      "keys": [
-        "greenhouse:6175828004",
-        "greenhouse:6176785004",
-        "greenhouse:6176786004"
-      ]
     }
   },
   "checked": {
@@ -176436,9 +176461,33 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Vecna Robotics": {
+    "Siemens": {
       "since": "2026-12-23",
-      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d066998dd60166a3122fb873a0&m=t"
+      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
+    },
+    "Nvidia": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-23",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
