@@ -1884,7 +1884,8 @@
         "date": "2026-12-07",
         "id": "eightfold:1970393557114913",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Product Design INTERN",
@@ -3857,6 +3858,20 @@
         "id": "amazon:10637261",
         "url": "https://www.amazon.jobs/en/jobs/10637261/production-coordinator-live-sports-production",
         "location": "Culver City, CA"
+      },
+      {
+        "title": "Recruiter, Amazon University Talent Acquisition",
+        "date": "2026-12-24",
+        "id": "amazon:10636534",
+        "url": "https://www.amazon.jobs/en/jobs/10636534/recruiter-amazon-university-talent-acquisition",
+        "location": "Seattle, WA"
+      },
+      {
+        "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+        "date": "2026-12-24",
+        "id": "amazon:10637561",
+        "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+        "location": "Seattle, WA +4"
       }
     ],
     "Meta": [
@@ -78390,7 +78405,8 @@
         "date": "2026-10-14",
         "id": "workday:JR00050091",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaasa-Ostrobothnia-Finland/Implementation-Manager---Quote-to-Order_JR00050091",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-12-24"
       },
       {
         "title": "R&D Engineer",
@@ -78960,11 +78976,13 @@
         "date": "2026-10-19",
         "id": "workday:JR00050251",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Mount-Juliet/Maintenance-Technician_JR00050251",
-        "location": "USA, TN, Mount Juliet"
+        "location": "USA, TN, Mount Juliet",
+        "closed": "2026-12-24"
       },
       {
         "title": "Maintenance Technician",
-        "date": "2026-10-19"
+        "date": "2026-10-19",
+        "closed": "2026-12-24"
       },
       {
         "title": "Wastewater Technician",
@@ -82549,7 +82567,8 @@
         "date": "2026-11-12",
         "id": "workday:JR00045571",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Senior-Project-Lead-Engineer_JR00045571",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-24"
       },
       {
         "title": "Product Manager - Industrial Machinery and VFDs",
@@ -83641,8 +83660,7 @@
         "date": "2026-11-24",
         "id": "workday:JR00052364",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Houston-Texas-United-States-of-America/Senior-Technical-Consultant_JR00052364",
-        "location": "Houston, Texas, United States of America",
-        "closed": "2026-12-21"
+        "location": "Houston, Texas, United States of America"
       },
       {
         "title": "Product Marketing Specialist - Spec-Setter Safety Switches",
@@ -85119,7 +85137,8 @@
         "date": "2026-12-18",
         "id": "workday:JR00057132",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ormond-Beach-Florida-United-States-of-America/Machine-Operator---CNC-3_JR00057132",
-        "location": "Ormond Beach, Florida, United States of America"
+        "location": "Ormond Beach, Florida, United States of America",
+        "closed": "2026-12-24"
       },
       {
         "title": "Channel Account Manager - Central Florida",
@@ -85140,7 +85159,8 @@
         "date": "2026-12-19",
         "id": "workday:JR00057247",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-TN-Athens-260-Dennis-St/Assembler-Packer-Loader_JR00057247",
-        "location": "USA, TN, Athens, 260 Dennis St."
+        "location": "USA, TN, Athens, 260 Dennis St.",
+        "closed": "2026-12-24"
       },
       {
         "title": "Maintenance Worker - Custodial",
@@ -92663,6 +92683,20 @@
         "date": "2026-12-24",
         "id": "greenhouse:4545722009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4545722009",
+        "location": "Littleton, CO"
+      },
+      {
+        "title": "Staff Hardware Quality Engineer",
+        "date": "2026-12-24",
+        "id": "greenhouse:4548544009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4548544009",
+        "location": "Littleton, CO"
+      },
+      {
+        "title": "Systems Engineer",
+        "date": "2026-12-24",
+        "id": "greenhouse:4549152009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4549152009",
         "location": "Littleton, CO"
       }
     ],
@@ -112008,14 +112042,16 @@
         "date": "2026-11-01",
         "id": "lever:1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e",
         "url": "https://jobs.eu.lever.co/mobileye/1b3f71b9-fe39-41d3-bd43-4ae7ad18f92e",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Machine Learning Software Engineer",
         "date": "2026-11-01",
         "id": "lever:72e986e2-94b4-49f6-be5f-74a48de8a71d",
         "url": "https://jobs.eu.lever.co/mobileye/72e986e2-94b4-49f6-be5f-74a48de8a71d",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Backend Engineer",
@@ -138408,6 +138444,13 @@
         "id": "ashby:0ec580d5-8964-4b45-a3a9-56e55d294034",
         "url": "https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034",
         "location": "Toronto +3"
+      },
+      {
+        "title": "Talent Attraction & Experience Lead (Contract)",
+        "date": "2026-12-24",
+        "id": "ashby:7f4b2bb9-0de4-4c98-944e-2607fd72e51a",
+        "url": "https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a",
+        "location": "Canada"
       }
     ],
     "Ramp": [
@@ -165774,7 +165817,8 @@
         "date": "2026-12-09",
         "id": "successfactors:1457169300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Technical-Staff-56-%28Space-Tactics-and-Test%29-MA-02420/1457169300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Assistant Staff 1/2 - Quantum Science",
@@ -176492,7 +176536,7 @@
     "FieldAI": "2026-12-24",
     "Humanoid": "2026-12-24",
     "World Labs": "2026-12-24",
-    "General Motors": "2026-12-23",
+    "General Motors": "2026-12-24",
     "Niantic Spatial": "2026-12-24",
     "Wing": "2026-12-24",
     "Physical Intelligence": "2026-12-24",
@@ -176571,7 +176615,7 @@
     "Morgan Stanley": "2026-12-24",
     "Cisco": "2026-12-24",
     "TwoSigma": "2026-12-24",
-    "Snap": "2026-12-23",
+    "Snap": "2026-12-24",
     "Workday": "2026-12-24",
     "Stripe": "2026-12-24",
     "Cohere": "2026-12-24",
@@ -176638,7 +176682,7 @@
     "Mercedes Benz": "2026-12-24",
     "Boeing": "2026-12-24",
     "Mosaic": "2026-12-24",
-    "Samsung": "2026-12-23",
+    "Samsung": "2026-12-24",
     "Medtronic": "2026-12-24",
     "T-Mobile": "2026-12-24",
     "Akuna Capital": "2026-12-24",
@@ -176675,7 +176719,7 @@
     "Starship Technologies": "2026-12-24",
     "Shure": "2026-12-17",
     "Northrop Grumman": "2026-12-24",
-    "ABB": "2026-12-23",
+    "ABB": "2026-12-24",
     "Exotec": "2026-12-21",
     "Lockheed Martin": "2026-12-24",
     "Simbe Robotics": "2026-12-24",
@@ -176846,42 +176890,6 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "Samsung": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Target": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
     "Chef Robotics": {
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/chef-robotics/job_posts/"
@@ -176902,41 +176910,13 @@
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/civrobotics-com/job_posts/"
     },
-    "Visa": {
+    "Bank of America": {
       "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
     },
-    "Sony": {
+    "Tesla": {
       "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     }
   },
   "closures_untracked": {
