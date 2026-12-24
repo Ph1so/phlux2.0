@@ -1237,8 +1237,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-23"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1755,8 +1754,7 @@
         "date": "2026-11-19",
         "id": "eightfold:1970393557076142",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-23"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -1923,7 +1921,8 @@
         "date": "2026-12-10",
         "id": "eightfold:1970393557132582",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - OneDrive and SharePoint",
@@ -1966,7 +1965,8 @@
         "date": "2026-12-17",
         "id": "eightfold:1970393557114733",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114733",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Systems Architecture & Codesign",
@@ -3849,6 +3849,13 @@
         "id": "amazon:10636036",
         "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
         "location": "Seattle, WA +4"
+      },
+      {
+        "title": "Production Coordinator, Live Sports Production",
+        "date": "2026-12-24",
+        "id": "amazon:10637261",
+        "url": "https://www.amazon.jobs/en/jobs/10637261/production-coordinator-live-sports-production",
+        "location": "Culver City, CA"
       }
     ],
     "Meta": [
@@ -11687,7 +11694,8 @@
         "title": "\u2b50\ufe0f EA0373: Internship - Safe and Agile Locomanipulation",
         "date": "2026-12-18",
         "id": "html:https://www.merl.com/employment/internship-openings#EA0373",
-        "url": "https://www.merl.com/employment/internship-openings#EA0373"
+        "url": "https://www.merl.com/employment/internship-openings#EA0373",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f CI0368: Internship - UWB Network Design for Scalable Localization",
@@ -11700,6 +11708,18 @@
         "date": "2026-12-18",
         "id": "html:https://www.merl.com/employment/internship-openings#CI0365",
         "url": "https://www.merl.com/employment/internship-openings#CI0365"
+      },
+      {
+        "title": "\u2b50\ufe0f MS0375: Internship - Optimal Design of Carbon Capture Processes",
+        "date": "2026-12-24",
+        "id": "html:https://www.merl.com/employment/internship-openings#MS0375",
+        "url": "https://www.merl.com/employment/internship-openings#MS0375"
+      },
+      {
+        "title": "\u2b50\ufe0f MS0376: Internship - Modeling, Control, and Estimation for Low-Temperature Plasmas",
+        "date": "2026-12-24",
+        "id": "html:https://www.merl.com/employment/internship-openings#MS0376",
+        "url": "https://www.merl.com/employment/internship-openings#MS0376"
       }
     ],
     "Onward Robotics": [
@@ -57592,8 +57612,7 @@
         "date": "2026-10-28",
         "id": "ashby:7118d150-7014-418b-ac7f-e720151f530a",
         "url": "https://jobs.ashbyhq.com/humanoid/7118d150-7014-418b-ac7f-e720151f530a",
-        "location": "US, San Diego, CA",
-        "closed": "2026-11-09"
+        "location": "US, San Diego, CA"
       },
       {
         "title": "Robotics Applied Research Lead",
@@ -59399,7 +59418,8 @@
         "date": "2026-10-30",
         "id": "google:123440770613945030",
         "url": "https://www.google.com/about/careers/applications/jobs/results/123440770613945030",
-        "location": "Mountain View, CA +2"
+        "location": "Mountain View, CA +2",
+        "closed": "2026-12-24"
       },
       {
         "title": "Software Engineer, Applied AI Agents, Professional Intelligence, DeepMind",
@@ -60439,6 +60459,13 @@
         "id": "google:97723052980085446",
         "url": "https://www.google.com/about/careers/applications/jobs/results/97723052980085446",
         "location": "New York, NY"
+      },
+      {
+        "title": "Research Engineer III, Representation Learning, DeepMind",
+        "date": "2026-12-24",
+        "id": "google:92087368692966086",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/92087368692966086",
+        "location": "Mountain View, CA"
       }
     ],
     "Wing": [
@@ -85501,7 +85528,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1440131800",
         "url": "https://jobs.teradyne.com/Teradyne/job/San-Jose-Sales-Support-Administrator-%28Teradyne%2C-San-Jose%2C-CA%29-CA-95101/1440131800/",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Head of Application Engineering, North America (Teradyne Robotics, US remote)",
@@ -90870,7 +90898,8 @@
         "date": "N/A",
         "id": "greenhouse:4444305009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4444305009",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Hazardous Materials Packaging Specialist",
@@ -96553,6 +96582,13 @@
         "id": "lever:1bf44129-f171-4896-ae20-5a1d6e688aaf",
         "url": "https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf",
         "location": "Tokyo"
+      },
+      {
+        "title": "\u30d3\u30b8\u30cd\u30b9\u30c7\u30d9\u30ed\u30c3\u30d7\u30e1\u30f3\u30c8\u30d1\u30fc\u30c8\u30ca\u30fc\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u30de\u30cd\u30b8\u30e3\u30fc\u30fbInventor Acceleration and Service (\u571f\u65e5\u52e4\u52d9\u30b7\u30d5\u30c8)",
+        "date": "2026-12-24",
+        "id": "lever:8653db64-5805-43f2-b92a-c27f557a1c0a",
+        "url": "https://jobs.lever.co/woven-by-toyota/8653db64-5805-43f2-b92a-c27f557a1c0a",
+        "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
       }
     ],
     "Generalist AI": [
@@ -110350,7 +110386,8 @@
         "date": "2026-10-22",
         "id": "lever:7837f11d-f347-40ff-b5c7-6e296be994fb",
         "url": "https://jobs.eu.lever.co/mobileye/7837f11d-f347-40ff-b5c7-6e296be994fb",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Validation Engineer & Embedded System Integration (Temporary Position - Maternity Leave)",
@@ -110488,7 +110525,8 @@
         "date": "2026-10-22",
         "id": "lever:f4c63464-9fcc-40ed-b9fd-a21d815cfdd9",
         "url": "https://jobs.eu.lever.co/mobileye/f4c63464-9fcc-40ed-b9fd-a21d815cfdd9",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Customer Solutions Engineer",
@@ -110954,11 +110992,13 @@
         "date": "2026-10-22",
         "id": "lever:49084f32-4a0d-4641-a034-c22310218bb1",
         "url": "https://jobs.eu.lever.co/mobileye/49084f32-4a0d-4641-a034-c22310218bb1",
-        "location": "Petah Tikva, Israel"
+        "location": "Petah Tikva, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Experienced Physical Design Engineer",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-24"
       },
       {
         "title": "Experienced Verification Engineer",
@@ -111035,7 +111075,8 @@
         "date": "2026-10-22",
         "id": "lever:570619b3-b8ec-478c-916a-04c588feb434",
         "url": "https://jobs.eu.lever.co/mobileye/570619b3-b8ec-478c-916a-04c588feb434",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Robot Power & Distribution System Engineer",
@@ -111587,7 +111628,8 @@
         "date": "2026-10-26",
         "id": "lever:be730214-2c22-4acf-aff9-422fb6823f3e",
         "url": "https://jobs.eu.lever.co/mobileye/be730214-2c22-4acf-aff9-422fb6823f3e",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "SecOps Specialist",
@@ -111755,7 +111797,8 @@
         "date": "2026-11-02",
         "id": "lever:d7f78946-7b47-439b-92b7-a18eb2545982",
         "url": "https://jobs.eu.lever.co/mobileye/d7f78946-7b47-439b-92b7-a18eb2545982",
-        "location": "Haifa, Israel"
+        "location": "Haifa, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Autonomous Vehicles Performance Analyst",
@@ -111793,7 +111836,8 @@
         "date": "2026-11-03",
         "id": "lever:df0e4aa1-62ca-4774-b443-cc806a8d28ab",
         "url": "https://jobs.eu.lever.co/mobileye/df0e4aa1-62ca-4774-b443-cc806a8d28ab",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Strategic Sales and Account Management Team Lead",
@@ -111896,7 +111940,8 @@
         "date": "2026-11-08",
         "id": "lever:342bbac1-839f-4aff-a050-ceb39ceef9aa",
         "url": "https://jobs.eu.lever.co/mobileye/342bbac1-839f-4aff-a050-ceb39ceef9aa",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Embedded Systems Software Architect - OS Group",
@@ -112104,7 +112149,8 @@
         "date": "2026-11-16",
         "id": "lever:0ea9583a-7cee-48d2-91b7-efaa08725de2",
         "url": "https://jobs.eu.lever.co/mobileye/0ea9583a-7cee-48d2-91b7-efaa08725de2",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Algorithm Group Manager - Close Range 3D Perception",
@@ -112189,7 +112235,8 @@
         "date": "2026-11-17",
         "id": "lever:628faaf0-a7df-4043-b720-e2fd3acb89b4",
         "url": "https://jobs.eu.lever.co/mobileye/628faaf0-a7df-4043-b720-e2fd3acb89b4",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Director of Algorithm Software Infrastructure & Integration",
@@ -112312,7 +112359,8 @@
         "date": "2026-11-24",
         "id": "lever:fb6ae5c4-6bcc-46a9-8107-ac537b8a546e",
         "url": "https://jobs.eu.lever.co/mobileye/fb6ae5c4-6bcc-46a9-8107-ac537b8a546e",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "IT DevOps Team Lead",
@@ -112700,7 +112748,8 @@
         "date": "2026-12-17",
         "id": "lever:4fc5e86f-bbb1-49f3-8e80-26701a41f106",
         "url": "https://jobs.eu.lever.co/mobileye/4fc5e86f-bbb1-49f3-8e80-26701a41f106",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Data Analyst \u2013 Contractor (9 months)",
@@ -112728,7 +112777,8 @@
         "date": "2026-12-23",
         "id": "lever:3b50d391-3ab4-4336-b637-c6ad57c3040e",
         "url": "https://jobs.eu.lever.co/mobileye/3b50d391-3ab4-4336-b637-c6ad57c3040e",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       }
     ],
     "Dusty Robotics": [
@@ -113587,7 +113637,8 @@
         "date": "N/A",
         "id": "eightfold:996477801251",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477801251",
-        "location": "Uniondale, NY"
+        "location": "Uniondale, NY",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Cybersecurity Intern",
@@ -114226,7 +114277,8 @@
         "date": "2026-11-16",
         "id": "eightfold:996477909840",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477909840",
-        "location": "Courtland, AL"
+        "location": "Courtland, AL",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f RF Engineering Intern",
@@ -114377,7 +114429,8 @@
         "date": "2026-11-18",
         "id": "eightfold:996477972606",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477972606",
-        "location": "Cape Canaveral, FL"
+        "location": "Cape Canaveral, FL",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Flight Test Instrumentation Engineer - Intern",
@@ -114780,7 +114833,8 @@
         "date": "2026-12-08",
         "id": "eightfold:996477968678",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477968678",
-        "location": "King of Prussia, PA"
+        "location": "King of Prussia, PA",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Aviation Management Intern",
@@ -114794,7 +114848,8 @@
         "date": "2026-12-08",
         "id": "eightfold:996478089246",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478089246",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f Vehicle Systems Integration Engineer - Intern",
@@ -114824,7 +114879,8 @@
         "date": "2026-12-09",
         "id": "eightfold:996477615737",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477615737",
-        "location": "Virtual Two, NJ"
+        "location": "Virtual Two, NJ",
+        "closed": "2026-12-24"
       },
       {
         "title": "\u2b50\ufe0f IT Health Digital Solutions / AI Intern",
@@ -172057,7 +172113,8 @@
         "date": "2026-12-14",
         "id": "workable:FDDAECC690",
         "url": "https://apply.workable.com/origin-10x/j/FDDAECC690/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-24"
       },
       {
         "title": "Industrial Designer",
@@ -172085,7 +172142,8 @@
         "date": "2026-12-14",
         "id": "workable:299BD1EDC8",
         "url": "https://apply.workable.com/origin-10x/j/299BD1EDC8/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Software Engineer - Linux",
@@ -176023,32 +176081,32 @@
     }
   },
   "checked": {
-    "Google": "2026-12-23",
-    "Meta": "2026-12-23",
+    "Google": "2026-12-24",
+    "Meta": "2026-12-24",
     "Nvidia": "2026-12-24",
     "AWS": "2026-12-02",
-    "Amazon": "2026-12-23",
-    "Netflix": "2026-12-23",
-    "Autodesk": "2026-12-23",
-    "Apple": "2026-12-23",
-    "Optiver": "2026-12-23",
+    "Amazon": "2026-12-24",
+    "Netflix": "2026-12-24",
+    "Autodesk": "2026-12-24",
+    "Apple": "2026-12-24",
+    "Optiver": "2026-12-24",
     "Citadel": "2026-11-12",
     "Blue Origin": "2026-12-23",
-    "Hudson River Trading": "2026-12-23",
-    "Riot Games": "2026-12-23",
-    "DE Shaws": "2026-12-23",
-    "Doordash": "2026-12-23",
+    "Hudson River Trading": "2026-12-24",
+    "Riot Games": "2026-12-24",
+    "DE Shaws": "2026-12-24",
+    "Doordash": "2026-12-24",
     "Amazon Robotics": "2026-12-02",
     "Rivian": "2026-12-17",
-    "Roblox": "2026-12-23",
-    "Jane Street": "2026-12-23",
-    "SpaceX": "2026-12-23",
-    "Neuralink": "2026-12-23",
-    "Zipline": "2026-12-23",
-    "Boston Dynamics": "2026-12-23",
+    "Roblox": "2026-12-24",
+    "Jane Street": "2026-12-24",
+    "SpaceX": "2026-12-24",
+    "Neuralink": "2026-12-24",
+    "Zipline": "2026-12-24",
+    "Boston Dynamics": "2026-12-24",
     "Scale AI": "2026-12-24",
     "Relativity": "2026-12-24",
-    "Palantir": "2026-12-23",
+    "Palantir": "2026-12-24",
     "Skydio": "2026-12-24",
     "Kodiak Robotics": "2026-12-24",
     "XPENG": "2026-12-24",
@@ -176057,7 +176115,7 @@
     "Qualcomm": "2026-12-24",
     "Mitsubishi Electric Research Laboratories": "2026-12-24",
     "Mujin": "2026-12-24",
-    "Microsoft": "2026-12-23",
+    "Microsoft": "2026-12-24",
     "Intuitive Surgical": "2026-12-24",
     "Onward Robotics": "2026-12-24",
     "Agility Robotics": "2026-12-24",
@@ -176156,7 +176214,7 @@
     "Woven by Toyota": "2026-12-24",
     "OpenAI": "2026-12-24",
     "Ocado": "2026-12-24",
-    "Caterpillar": "2026-12-23",
+    "Caterpillar": "2026-12-24",
     "Joby Aviation": "2026-12-17",
     "Mobileye": "2026-12-24",
     "Neura Robotics": "2026-12-24",
@@ -176170,7 +176228,7 @@
     "Slate Auto": "2026-12-24",
     "Ford": "2026-12-24",
     "Mundane": "2026-12-24",
-    "Uber": "2026-12-23",
+    "Uber": "2026-12-24",
     "Anywhere Robotics": "2026-11-01",
     "Tesla": "2026-12-24",
     "Beyond Reach Labs": "2026-12-24",
@@ -176184,56 +176242,56 @@
     "General Robotics": "2026-12-24",
     "Eka Robotics": "2026-12-24",
     "Bonsai Robotics": "2026-12-17",
-    "Welch's": "2026-12-23",
-    "ispace": "2026-12-23",
-    "Pinterest": "2026-12-23",
-    "Intel": "2026-12-23",
-    "LinkedIn": "2026-12-23",
-    "Liberty Mutual": "2026-12-23",
-    "Salesforce": "2026-12-23",
-    "PayPal": "2026-12-23",
-    "IBM": "2026-12-23",
-    "Bank of America": "2026-12-23",
-    "Airbnb": "2026-12-23",
-    "Spotify": "2026-12-23",
-    "Morgan Stanley": "2026-12-23",
-    "Cisco": "2026-12-23",
-    "TwoSigma": "2026-12-23",
+    "Welch's": "2026-12-24",
+    "ispace": "2026-12-24",
+    "Pinterest": "2026-12-24",
+    "Intel": "2026-12-24",
+    "LinkedIn": "2026-12-24",
+    "Liberty Mutual": "2026-12-24",
+    "Salesforce": "2026-12-24",
+    "PayPal": "2026-12-24",
+    "IBM": "2026-12-24",
+    "Bank of America": "2026-12-24",
+    "Airbnb": "2026-12-24",
+    "Spotify": "2026-12-24",
+    "Morgan Stanley": "2026-12-24",
+    "Cisco": "2026-12-24",
+    "TwoSigma": "2026-12-24",
     "Snap": "2026-12-23",
     "Workday": "2026-12-23",
-    "Stripe": "2026-12-23",
-    "Cohere": "2026-12-23",
-    "Ramp": "2026-12-23",
-    "Slack": "2026-12-23",
-    "Datadog": "2026-12-23",
-    "Atlassian": "2026-12-23",
-    "Splunk": "2026-12-23",
-    "TikTok": "2026-12-23",
-    "MongoDB": "2026-12-23",
-    "Robinhood": "2026-12-23",
-    "Intuit": "2026-12-23",
-    "Nokia": "2026-12-23",
-    "Expedia": "2026-12-23",
-    "EA": "2026-12-23",
-    "Dassault Systems": "2026-12-23",
-    "Asana": "2026-12-23",
-    "Grammarly": "2026-12-23",
-    "ByteDance": "2026-12-23",
-    "Oracle": "2026-12-23",
+    "Stripe": "2026-12-24",
+    "Cohere": "2026-12-24",
+    "Ramp": "2026-12-24",
+    "Slack": "2026-12-24",
+    "Datadog": "2026-12-24",
+    "Atlassian": "2026-12-24",
+    "Splunk": "2026-12-24",
+    "TikTok": "2026-12-24",
+    "MongoDB": "2026-12-24",
+    "Robinhood": "2026-12-24",
+    "Intuit": "2026-12-24",
+    "Nokia": "2026-12-24",
+    "Expedia": "2026-12-24",
+    "EA": "2026-12-24",
+    "Dassault Systems": "2026-12-24",
+    "Asana": "2026-12-24",
+    "Grammarly": "2026-12-24",
+    "ByteDance": "2026-12-24",
+    "Oracle": "2026-12-24",
     "Susquehanna": "2026-12-17",
-    "Adobe": "2026-12-23",
-    "Databricks": "2026-12-23",
-    "Rockwell Automation": "2026-12-23",
-    "Siemens": "2026-12-23",
-    "TSMC": "2026-12-23",
-    "Boston Scientific": "2026-12-23",
-    "Cloudflare": "2026-12-23",
+    "Adobe": "2026-12-24",
+    "Databricks": "2026-12-24",
+    "Rockwell Automation": "2026-12-24",
+    "Siemens": "2026-12-24",
+    "TSMC": "2026-12-24",
+    "Boston Scientific": "2026-12-24",
+    "Cloudflare": "2026-12-24",
     "Scheider Electric": "2026-12-17",
-    "Roku": "2026-12-23",
-    "Deloitte": "2026-12-23",
-    "Verkada": "2026-12-23",
+    "Roku": "2026-12-24",
+    "Deloitte": "2026-12-24",
+    "Verkada": "2026-12-24",
     "RedHat": "2026-12-24",
-    "Capital One": "2026-12-23",
+    "Capital One": "2026-12-24",
     "Twitch": "2026-12-24",
     "Visa": "2026-12-23",
     "Replit": "2026-12-24",
@@ -176251,16 +176309,16 @@
     "Duolingo": "2026-12-24",
     "Leidos": "2026-12-24",
     "Radix Trading": "2026-12-24",
-    "Razer": "2026-12-23",
+    "Razer": "2026-12-24",
     "Docusign": "2026-12-17",
     "Sentry": "2026-12-24",
     "Tencent": "2026-12-24",
     "Point72": "2026-12-24",
-    "Sony": "2026-12-23",
+    "Sony": "2026-12-24",
     "Comcast": "2026-12-24",
     "HP": "2026-12-24",
     "UKG": "2026-12-24",
-    "Target": "2026-12-23",
+    "Target": "2026-12-24",
     "DRW": "2026-12-24",
     "Amentum": "2026-12-24",
     "Mercedes Benz": "2026-12-24",
@@ -176291,7 +176349,7 @@
     "Hadrian": "2026-12-24",
     "Saildrone": "2026-12-24",
     "Johnson & Johnson": "2026-12-24",
-    "Stryker": "2026-12-23",
+    "Stryker": "2026-12-24",
     "PROCEPT BioRobotics": "2026-12-24",
     "Berkshire Grey": "2026-12-24",
     "Teradyne": "2026-12-24",
@@ -176490,45 +176548,57 @@
       "since": "2026-12-23",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Razer": {
-      "since": "2026-12-23",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
     },
     "Visa": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
     },
-    "Sony": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "T-Mobile": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
     "Northrop Grumman": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "RedHat": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
