@@ -76016,7 +76016,9 @@
       {
         "title": "Technical Support Engineer",
         "date": "2026-10-14",
-        "closed": "N/A"
+        "id": "workday:R8232",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Technical-Support-Engineer_R8232",
+        "location": "USA Remote & Travel"
       },
       {
         "title": "Automation Maintenance Technician II",
@@ -92099,7 +92101,8 @@
         "date": "2026-12-04",
         "id": "greenhouse:4529264009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4529264009",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-24"
       },
       {
         "title": "Cloud Engineer",
@@ -112738,8 +112741,7 @@
         "date": "2026-12-16",
         "id": "lever:759d73fc-b558-427e-821a-6858137efee7",
         "url": "https://jobs.eu.lever.co/mobileye/759d73fc-b558-427e-821a-6858137efee7",
-        "location": "Jerusalem, Israel",
-        "closed": "2026-12-17"
+        "location": "Jerusalem, Israel"
       },
       {
         "title": "Execution Manager for 3D Perception",
@@ -131730,6 +131732,13 @@
         "date": "2026-12-17",
         "id": "ashby:285e2126-4d34-4f4e-9ae0-38e5ae001fb9",
         "url": "https://jobs.ashbyhq.com/ekarobotics/285e2126-4d34-4f4e-9ae0-38e5ae001fb9",
+        "location": "Boston Area"
+      },
+      {
+        "title": "Robot Operator - Policy Evaluation",
+        "date": "2026-12-24",
+        "id": "ashby:772b9370-7aac-4aa7-9720-6cd9dd5a5296",
+        "url": "https://jobs.ashbyhq.com/ekarobotics/772b9370-7aac-4aa7-9720-6cd9dd5a5296",
         "location": "Boston Area"
       }
     ],
@@ -172185,6 +172194,34 @@
         "id": "workable:616CB8A78A",
         "url": "https://apply.workable.com/origin-10x/j/616CB8A78A/",
         "location": "Bengaluru, India"
+      },
+      {
+        "title": "Customer Success Manager, US",
+        "date": "2026-12-24",
+        "id": "workable:9EEC6EC2B7",
+        "url": "https://apply.workable.com/origin-10x/j/9EEC6EC2B7/",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Sales Manager, US",
+        "date": "2026-12-24",
+        "id": "workable:B009C659DB",
+        "url": "https://apply.workable.com/origin-10x/j/B009C659DB/",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Customer Success Manager, Berlin",
+        "date": "2026-12-24",
+        "id": "workable:CA847215D4",
+        "url": "https://apply.workable.com/origin-10x/j/CA847215D4/",
+        "location": "Berlin, Germany"
+      },
+      {
+        "title": "Sales Manager, Berlin",
+        "date": "2026-12-24",
+        "id": "workable:D235CF478E",
+        "url": "https://apply.workable.com/origin-10x/j/D235CF478E/",
+        "location": "Berlin, Germany"
       }
     ],
     "Gritt": [
@@ -176550,57 +176587,33 @@
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Bank of America": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Tesla": {
-      "since": "2026-12-24",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
     "Nvidia": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
     "Unity": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Boston Dynamics": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
     "Oshkosh": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
