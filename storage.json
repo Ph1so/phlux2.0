@@ -3035,7 +3035,8 @@
         "date": "N/A",
         "id": "amazon:10524925",
         "url": "https://www.amazon.jobs/en/jobs/10524925/sr-applied-scientist-amazon-cryptographic-libraries",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Applied Scientist, Amazon Cryptographic Libraries",
@@ -71362,6 +71363,13 @@
         "id": "greenhouse:4554489009",
         "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4554489009",
         "location": "Alameda, California, United States"
+      },
+      {
+        "title": "NPI Mechanical Assembly Technician",
+        "date": "2026-12-24",
+        "id": "greenhouse:4568602009",
+        "url": "https://www.saildrone.com/careers/available-jobs?gh_jid=4568602009",
+        "location": "Alameda, California, United States"
       }
     ],
     "Mytra": [
@@ -104255,7 +104263,8 @@
         "date": "2026-10-22",
         "id": "ashby:91cf75be-a3c6-4f39-9623-f72186fd8553",
         "url": "https://jobs.ashbyhq.com/openai/91cf75be-a3c6-4f39-9623-f72186fd8553",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-24"
       },
       {
         "title": "Component and Product Quality Engineer, Interconnects",
@@ -110721,11 +110730,13 @@
         "date": "2026-10-22",
         "id": "lever:0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
         "url": "https://jobs.eu.lever.co/mobileye/0029e8b1-bdf1-4d0a-9895-7b5ee22c4837",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Experienced Control Algorithms Engineer",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2026-12-24"
       },
       {
         "title": "Experienced Deep Learning Algorithm Developer",
@@ -110799,7 +110810,8 @@
         "date": "2026-10-22",
         "id": "lever:73a651f5-963c-447d-b0ae-b6c9ee06f684",
         "url": "https://jobs.eu.lever.co/mobileye/73a651f5-963c-447d-b0ae-b6c9ee06f684",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Algorithm Engineer - Model Training & Optimization",
@@ -110813,7 +110825,8 @@
         "date": "2026-10-22",
         "id": "lever:14e467d6-6412-479d-a827-fb9184522869",
         "url": "https://jobs.eu.lever.co/mobileye/14e467d6-6412-479d-a827-fb9184522869",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Deep Learning Researcher",
@@ -111584,7 +111597,8 @@
         "date": "2026-10-25",
         "id": "lever:8b04e895-56c8-453d-a810-7311ed7f823f",
         "url": "https://jobs.eu.lever.co/mobileye/8b04e895-56c8-453d-a810-7311ed7f823f",
-        "location": "Ramat Gan, Israel"
+        "location": "Ramat Gan, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Data & ML Engineer - 3D Perception Team",
@@ -112274,7 +112288,8 @@
         "date": "2026-11-19",
         "id": "lever:e942d384-bc0c-4bb5-9e28-6aebdd81a059",
         "url": "https://jobs.eu.lever.co/mobileye/e942d384-bc0c-4bb5-9e28-6aebdd81a059",
-        "location": "Munich, Germany"
+        "location": "Munich, Germany",
+        "closed": "2026-12-24"
       },
       {
         "title": "System Integration Engineer - Temporary Position",
@@ -112368,7 +112383,8 @@
         "date": "2026-11-24",
         "id": "lever:fffb9601-ec01-4f84-b021-905146110b25",
         "url": "https://jobs.eu.lever.co/mobileye/fffb9601-ec01-4f84-b021-905146110b25",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-24"
       },
       {
         "title": "IT & Multimedia Support Specialist",
@@ -161536,7 +161552,8 @@
         "date": "2026-11-30",
         "id": "pinpoint:569190",
         "url": "https://impulsespace.pinpointhq.com/en/postings/5d2a522e-a476-4245-b22a-23064642000e",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-24"
       },
       {
         "title": "Senior Terrain-Relative Navigation Responsible Engineer (Lunar)",
@@ -176607,13 +176624,17 @@
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Caterpillar": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
     "Northrop Grumman": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-24",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
     }
   },
   "closures_untracked": {
