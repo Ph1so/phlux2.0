@@ -96865,6 +96865,69 @@
         "id": "lever:8653db64-5805-43f2-b92a-c27f557a1c0a",
         "url": "https://jobs.lever.co/woven-by-toyota/8653db64-5805-43f2-b92a-c27f557a1c0a",
         "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
+      },
+      {
+        "title": "Business Consultant for Woven Inventor Garage Laboratory (Weekend shift)",
+        "date": "2026-12-24",
+        "id": "lever:0227d9d1-485d-4883-88f8-739232ea9412",
+        "url": "https://jobs.lever.co/woven-by-toyota/0227d9d1-485d-4883-88f8-739232ea9412",
+        "location": "Susono, Shizuoka"
+      },
+      {
+        "title": "Business Development Partner, Assistant Manager, Inventor Acceleration and Service (Weekend shift)",
+        "date": "2026-12-24",
+        "id": "lever:2250e2ea-9232-4d5e-878f-2aecc536e44d",
+        "url": "https://jobs.lever.co/woven-by-toyota/2250e2ea-9232-4d5e-878f-2aecc536e44d",
+        "location": "Susono, Shizuoka"
+      },
+      {
+        "title": "Project Manager, Robot Delivery Service Operation, Smart Logistics",
+        "date": "2026-12-24",
+        "id": "lever:75d7618d-2f17-417e-90c4-91e53d427337",
+        "url": "https://jobs.lever.co/woven-by-toyota/75d7618d-2f17-417e-90c4-91e53d427337",
+        "location": "Susono, Shizuoka"
+      },
+      {
+        "title": "Project Manager, UX Research",
+        "date": "2026-12-24",
+        "id": "lever:693ec0ac-0b7f-43b4-9e83-18dea228649c",
+        "url": "https://jobs.lever.co/woven-by-toyota/693ec0ac-0b7f-43b4-9e83-18dea228649c",
+        "location": "Susono, Shizuoka"
+      },
+      {
+        "title": "Research Operations Specialist, UX Research",
+        "date": "2026-12-24",
+        "id": "lever:e1872b90-f7e7-423d-b6d7-830bfdf128f6",
+        "url": "https://jobs.lever.co/woven-by-toyota/e1872b90-f7e7-423d-b6d7-830bfdf128f6",
+        "location": "Susono, Shizuoka"
+      },
+      {
+        "title": "\u30d3\u30b8\u30cd\u30b9\u30b3\u30f3\u30b5\u30eb\u30bf\u30f3\u30c8\u30fbWoven Inventor Garage Laboratory (\u571f\u65e5\u52e4\u52d9\u30b7\u30d5\u30c8)",
+        "date": "2026-12-24",
+        "id": "lever:9fcbaa88-f1af-4c46-a33c-dfe513e16952",
+        "url": "https://jobs.lever.co/woven-by-toyota/9fcbaa88-f1af-4c46-a33c-dfe513e16952",
+        "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
+      },
+      {
+        "title": "\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30de\u30cd\u30fc\u30b8\u30e3\u30fc\u30fbUX Research",
+        "date": "2026-12-24",
+        "id": "lever:12dcb77b-9fd0-4f0e-a35d-ed7cb61d1b34",
+        "url": "https://jobs.lever.co/woven-by-toyota/12dcb77b-9fd0-4f0e-a35d-ed7cb61d1b34",
+        "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
+      },
+      {
+        "title": "\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30de\u30cd\u30fc\u30b8\u30e3\u30fc\u30fb\u30ed\u30dc\u30c3\u30c8\u914d\u9001\u30b5\u30fc\u30d3\u30b9\u904b\u7528\u30fbSmart Logistics",
+        "date": "2026-12-24",
+        "id": "lever:791d366d-e715-4df8-8ce2-dfd738de3940",
+        "url": "https://jobs.lever.co/woven-by-toyota/791d366d-e715-4df8-8ce2-dfd738de3940",
+        "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
+      },
+      {
+        "title": "\u30ea\u30b5\u30fc\u30c1\u30aa\u30da\u30ec\u30fc\u30b7\u30e7\u30f3\u30ba \u30b9\u30da\u30b7\u30e3\u30ea\u30b9\u30c8 \u30fbUX Research",
+        "date": "2026-12-24",
+        "id": "lever:ba0bfc04-6ded-4550-8c43-6bbc1acc57ef",
+        "url": "https://jobs.lever.co/woven-by-toyota/ba0bfc04-6ded-4550-8c43-6bbc1acc57ef",
+        "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
       }
     ],
     "Generalist AI": [
@@ -176949,30 +177012,6 @@
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Target": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -176981,61 +177020,9 @@
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Draper": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Siemens": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
-    },
-    "Workday": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
     "Razer": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
