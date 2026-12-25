@@ -1653,8 +1653,7 @@
         "date": "2026-11-09",
         "id": "eightfold:1970393557070079",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-25"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Product Manager: Internship Opportunities",
@@ -1929,8 +1928,7 @@
         "date": "2026-12-11",
         "id": "eightfold:1970393557136624",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-25"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Accelerator Pathfinding",
@@ -1951,8 +1949,7 @@
         "date": "2026-12-16",
         "id": "eightfold:1970393557139312",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-25"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Security Research: Internship Opportunities, SPEAR Team",
@@ -90956,7 +90953,8 @@
         "id": "greenhouse:4455215009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4455215009",
         "location": "Pittsburgh, PA",
-        "early": "in Electrical or Computer Engineering 0-2 years of experience in electronics hardware development Schematic and board design proficiency using software like Altium, Eagle, OrCAD, or\u2026"
+        "early": "in Electrical or Computer Engineering 0-2 years of experience in electronics hardware development Schematic and board design proficiency using software like Altium, Eagle, OrCAD, or\u2026",
+        "closed": "2026-12-25"
       },
       {
         "title": "Electromechanical Technician",
@@ -115915,7 +115913,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:4462594009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4462594009",
-        "location": "Cambridge, MA USA"
+        "location": "Cambridge, MA USA",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Co-Op, Cell Based Sequencing",
@@ -116840,7 +116839,8 @@
         "date": "2026-11-09",
         "id": "greenhouse:4472540009",
         "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
-        "location": "San Francisco, CA USA"
+        "location": "San Francisco, CA USA",
+        "closed": "2026-12-25"
       },
       {
         "title": "Director/ Senior Director, Lab Platform Engineering",
@@ -177040,37 +177040,13 @@
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Bank of America": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/campusjobssearchservlet?search=jobsByLocation&searchstring=United+States&start=0&rows=100"
-    },
-    "Tesla": {
-      "since": "2026-12-25",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Nvidia": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
     "Snap": {
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
     "Unity": {
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
     },
     "Razer": {
       "since": "2026-12-25",
@@ -177084,25 +177060,13 @@
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "T-Mobile": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
     "General Motors": {
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Johnson & Johnson": {
+    "Mosaic": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
     }
   },
   "closures_untracked": {
