@@ -1712,8 +1712,7 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075140",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-25"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
@@ -172657,6 +172656,13 @@
         "id": "workable:A0105189C1",
         "url": "https://apply.workable.com/origin-10x/j/A0105189C1/",
         "location": "Berlin, Germany"
+      },
+      {
+        "title": "Chief Of Staff",
+        "date": "2026-12-25",
+        "id": "workable:8CA7A725D3",
+        "url": "https://apply.workable.com/origin-10x/j/8CA7A725D3/",
+        "location": "Bengaluru, India"
       }
     ],
     "Gritt": [
@@ -177033,18 +177039,6 @@
     "Samsung": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
