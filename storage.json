@@ -176654,7 +176654,7 @@
     "FieldAI": "2026-12-25",
     "Humanoid": "2026-12-25",
     "World Labs": "2026-12-25",
-    "General Motors": "2026-12-24",
+    "General Motors": "2026-12-25",
     "Niantic Spatial": "2026-12-25",
     "Wing": "2026-12-25",
     "Physical Intelligence": "2026-12-25",
@@ -176800,7 +176800,7 @@
     "Mercedes Benz": "2026-12-25",
     "Boeing": "2026-12-25",
     "Mosaic": "2026-12-25",
-    "Samsung": "2026-12-24",
+    "Samsung": "2026-12-25",
     "Medtronic": "2026-12-25",
     "T-Mobile": "2026-12-25",
     "Akuna Capital": "2026-12-25",
@@ -177031,14 +177031,6 @@
     "ABB": {
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-24",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
