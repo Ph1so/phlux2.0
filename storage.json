@@ -1712,7 +1712,8 @@
         "date": "2026-11-17",
         "id": "eightfold:1970393557075140",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-25"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Self-Improving & Secure AI Agents - Microsoft Research",
@@ -95716,7 +95717,8 @@
         "date": "2026-10-22",
         "id": "lever:19eba664-5273-4221-831c-e27a8266a4f7",
         "url": "https://jobs.lever.co/woven-by-toyota/19eba664-5273-4221-831c-e27a8266a4f7",
-        "location": "Tokyo +1"
+        "location": "Tokyo +1",
+        "closed": "2026-12-25"
       },
       {
         "title": "AI\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbDriver Workload Estimation",
@@ -172516,7 +172518,8 @@
         "date": "2026-12-14",
         "id": "workable:4B8E3A0B33",
         "url": "https://apply.workable.com/origin-10x/j/4B8E3A0B33/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-25"
       },
       {
         "title": "Stores Executive",
@@ -177031,9 +177034,17 @@
       "since": "2026-12-24",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Razer": {
+    "Snap": {
       "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
