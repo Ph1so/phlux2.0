@@ -176985,7 +176985,7 @@
     },
     "Rivian": {
       "since": "2026-12-17",
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://events.riviancareers.com/riviancareersinterim"
     },
     "Susquehanna": {
       "since": "2026-12-17",
@@ -177075,9 +177075,9 @@
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Johnson & Johnson": {
+    "Samsung": {
       "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
