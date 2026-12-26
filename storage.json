@@ -1303,7 +1303,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-26"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -1683,7 +1684,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073455",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-26"
       },
       {
         "title": "\u2b50\ufe0f Marketing MBA Internship Opportunities, United States",
@@ -81089,7 +81091,8 @@
         "date": "N/A",
         "id": "workday:JR00043436",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OR-Clackamas/Computer-Applications-Engineer_JR00043436",
-        "location": "USA, OR, Clackamas"
+        "location": "USA, OR, Clackamas",
+        "closed": "2026-12-26"
       },
       {
         "title": "Customer Quality Engineering Specialist",
@@ -83465,7 +83468,8 @@
         "date": "2026-11-20",
         "id": "workday:JR00028016",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-Utah-United-States-of-America/Service-Project-Manager---Mining-and-Materials_JR00028016",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-12-26"
       },
       {
         "title": "Maintenance Specialist",
@@ -176693,7 +176697,7 @@
     "FieldAI": "2026-12-26",
     "Humanoid": "2026-12-26",
     "World Labs": "2026-12-26",
-    "General Motors": "2026-12-25",
+    "General Motors": "2026-12-26",
     "Niantic Spatial": "2026-12-26",
     "Wing": "2026-12-26",
     "Physical Intelligence": "2026-12-26",
@@ -176876,7 +176880,7 @@
     "Starship Technologies": "2026-12-26",
     "Shure": "2026-12-17",
     "Northrop Grumman": "2026-12-26",
-    "ABB": "2026-12-25",
+    "ABB": "2026-12-26",
     "Exotec": "2026-12-21",
     "Lockheed Martin": "2026-12-26",
     "Simbe Robotics": "2026-12-26",
@@ -177067,57 +177071,13 @@
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/civrobotics-com/job_posts/"
     },
-    "General Motors": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "ABB": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "Tesla": {
       "since": "2026-12-26",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
     },
-    "Snap": {
+    "IBM": {
       "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www-api.ibm.com', port=443): Read timed out. (read timeout=30)"
     }
   },
   "closures_untracked": {
