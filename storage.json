@@ -30110,7 +30110,8 @@
         "date": "2026-11-17",
         "id": "lever:066512a6-d034-4a56-8228-4789fbd5bf7f",
         "url": "https://jobs.lever.co/zoox/066512a6-d034-4a56-8228-4789fbd5bf7f",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-26"
       },
       {
         "title": "Test Automation Engineer, Robot Platform",
@@ -124376,7 +124377,8 @@
         "date": "2026-12-11",
         "id": "greenhouse:5508322008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-26"
       },
       {
         "title": "EHS Lead: LifeScience R&D Labs",
@@ -177096,10 +177098,6 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Snap": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Samsung": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -177108,49 +177106,13 @@
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Draper": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
     "Razer": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Target": {
+    "Caterpillar": {
       "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
