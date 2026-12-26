@@ -1433,8 +1433,7 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043740",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-26"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Extended Perception Interaction Cognition (EPIC)",
@@ -1980,8 +1979,7 @@
         "date": "2026-12-21",
         "id": "eightfold:1970393557141678",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-26"
+        "location": "United States, California, Mountain View"
       }
     ],
     "Amazon": [
@@ -100169,7 +100167,8 @@
         "date": "2026-12-08",
         "id": "workday:R10253504",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Business-Management_R10253504",
-        "location": "United States-Florida-Melbourne"
+        "location": "United States-Florida-Melbourne",
+        "closed": "2026-12-26"
       },
       {
         "title": "\u2b50\ufe0f 2027 Guidance Navigation and Control Intern Dulles VA",
@@ -100343,7 +100342,8 @@
         "date": "2026-12-23",
         "id": "workday:R10265172-1",
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1",
-        "location": "United States-Virginia-Charlottesville"
+        "location": "United States-Virginia-Charlottesville",
+        "closed": "2026-12-26"
       }
     ],
     "OpenAI": [
@@ -176796,7 +176796,7 @@
     "Susquehanna": "2026-12-17",
     "Adobe": "2026-12-26",
     "Databricks": "2026-12-26",
-    "Rockwell Automation": "2026-12-25",
+    "Rockwell Automation": "2026-12-26",
     "Siemens": "2026-12-26",
     "TSMC": "2026-12-26",
     "Boston Scientific": "2026-12-26",
@@ -176839,7 +176839,7 @@
     "Mercedes Benz": "2026-12-26",
     "Boeing": "2026-12-26",
     "Mosaic": "2026-12-26",
-    "Samsung": "2026-12-25",
+    "Samsung": "2026-12-26",
     "Medtronic": "2026-12-26",
     "T-Mobile": "2026-12-26",
     "Akuna Capital": "2026-12-26",
@@ -176875,7 +176875,7 @@
     "FANUC America": "2026-12-26",
     "Starship Technologies": "2026-12-26",
     "Shure": "2026-12-17",
-    "Northrop Grumman": "2026-12-25",
+    "Northrop Grumman": "2026-12-26",
     "ABB": "2026-12-25",
     "Exotec": "2026-12-21",
     "Lockheed Martin": "2026-12-26",
@@ -176985,7 +176985,7 @@
     },
     "Rivian": {
       "since": "2026-12-17",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://events.riviancareers.com/riviancareersinterim"
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     "Susquehanna": {
       "since": "2026-12-17",
@@ -177075,17 +177075,9 @@
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Rockwell Automation": {
+    "Johnson & Johnson": {
       "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
