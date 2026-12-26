@@ -39526,6 +39526,13 @@
         "id": "taleo:11582",
         "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11582",
         "location": "Schaumburg, IL"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern, AI for Material Science",
+        "date": "2026-12-25",
+        "id": "taleo:11586",
+        "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11586",
+        "location": "San Jose, CA"
       }
     ],
     "Diligent Robotics": [
@@ -176549,12 +176556,12 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-24",
-      "message_id": "<179808958026.2944.1439665778108701299@phlux>"
+      "date": "2026-12-25",
+      "message_id": "<179826046281.2418.1535459566215503978@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-24",
-      "message_id": "<179808958133.2944.6690185322223024787@phlux>"
+      "date": "2026-12-25",
+      "message_id": "<179826046416.2418.8074789611942407935@phlux>"
     }
   },
   "pending_closures": {
@@ -177057,17 +177064,25 @@
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Oracle": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLoca"
-    },
-    "Ford": {
-      "since": "2026-12-25",
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://efds.fa.em5.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLoca"
-    },
     "Samsung": {
       "since": "2026-12-25",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Goldman Sachs": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://hdpc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLoca"
+    },
+    "Tesla": {
+      "since": "2026-12-25",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Unity": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
