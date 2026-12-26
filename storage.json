@@ -1928,16 +1928,14 @@
         "date": "2026-12-11",
         "id": "eightfold:1970393557136624",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-25"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Accelerator Pathfinding",
         "date": "2026-12-14",
         "id": "eightfold:1970393557138196",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-        "location": "United States, Oregon, Hillsboro +1",
-        "closed": "2026-12-25"
+        "location": "United States, Oregon, Hillsboro +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI GPU Optimization for Inference",
@@ -177050,6 +177048,26 @@
     "Civ Robotics": {
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/civrobotics-com/job_posts/"
+    },
+    "Tesla": {
+      "since": "2026-12-25",
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Snap": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-25",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
