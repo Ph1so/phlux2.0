@@ -1230,8 +1230,7 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-27"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -1420,7 +1419,8 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1"
+        "location": "United States, NY +1",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
@@ -1798,7 +1798,8 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079448",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
-        "location": "United States, California, Mountain View"
+        "location": "United States, California, Mountain View",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f UX Research: Intern Opportunities for University Students",
@@ -161467,7 +161468,8 @@
         "date": "N/A",
         "id": "pinpoint:584420",
         "url": "https://impulsespace.pinpointhq.com/en/postings/d169ce59-ca62-46f9-b81f-d6277f316305",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-27"
       },
       {
         "title": "Senior Avionics Electrical Engineer",
@@ -177179,29 +177181,57 @@
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
     },
-    "Rockwell Automation": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
     "Target": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
     },
     "Johnson & Johnson": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Northrop Grumman": {
+    "Intel": {
       "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Workday": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
+    },
+    "Hugging Face": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Pony.ai": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Origin": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2026-12-27",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
