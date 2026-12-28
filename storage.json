@@ -1415,8 +1415,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1444,7 +1443,8 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -1621,8 +1621,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
@@ -1681,8 +1680,7 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -1774,8 +1772,7 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -1928,7 +1925,8 @@
         "date": "2026-12-10",
         "id": "eightfold:1970393557132582",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-        "location": "United States, California, Mountain View +1"
+        "location": "United States, California, Mountain View +1",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - OneDrive and SharePoint",
@@ -1942,16 +1940,14 @@
         "date": "2026-12-14",
         "id": "eightfold:1970393557138196",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-        "location": "United States, Oregon, Hillsboro +1",
-        "closed": "2026-12-28"
+        "location": "United States, Oregon, Hillsboro +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI GPU Optimization for Inference",
         "date": "2026-12-15",
         "id": "eightfold:1970393557138831",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI",
@@ -1995,8 +1991,7 @@
         "date": "2026-12-28",
         "id": "eightfold:1970393557167996",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       }
     ],
     "Amazon": [
@@ -3810,7 +3805,8 @@
         "date": "2026-12-18",
         "id": "amazon:10628296",
         "url": "https://www.amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-28"
       },
       {
         "title": "Jr. Software Development Engineer - Austin, TX, Jr. Developer Program",
@@ -9291,7 +9287,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:7891152003",
         "url": "https://www.zipline.com/open-roles/7891152003?gh_jid=7891152003",
-        "location": "South San Francisco, California, USA"
+        "location": "South San Francisco, California, USA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Hardware Test Intern (Spring 2027)",
@@ -9565,7 +9562,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:7891328003",
         "url": "https://www.zipline.com/open-roles/7891328003?gh_jid=7891328003",
-        "location": "South San Francisco, California, USA"
+        "location": "South San Francisco, California, USA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f System Test Automation Intern (Spring 2027)",
@@ -41204,7 +41202,8 @@
         "date": "N/A",
         "id": "greenhouse:8790623002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8790623002?gh_jid=8790623002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-28"
       },
       {
         "title": "Business Systems Engineer, Oracle STP",
@@ -49489,7 +49488,8 @@
         "date": "2026-12-15",
         "id": "ashby:3d9ad4de-cfd5-4729-bc39-dc00145b0a9b",
         "url": "https://jobs.ashbyhq.com/shield/3d9ad4de-cfd5-4729-bc39-dc00145b0a9b",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Geotypical Production Modeler",
@@ -61479,7 +61479,8 @@
         "date": "2026-11-19",
         "id": "ashby:477872e8-44ba-430f-8efc-ad239e7acd69",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/477872e8-44ba-430f-8efc-ad239e7acd69",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Electrical Engineer",
@@ -71025,6 +71026,13 @@
         "date": "2026-12-23",
         "id": "ashby:24d9ff5f-4557-40d4-b1d9-54c158187070",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/24d9ff5f-4557-40d4-b1d9-54c158187070",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "EHS Programs Manager",
+        "date": "2026-12-28",
+        "id": "ashby:28f8f417-8c46-49a9-91a6-0f4d9e2884de",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/28f8f417-8c46-49a9-91a6-0f4d9e2884de",
         "location": "Los Angeles, CA"
       }
     ],
@@ -92958,6 +92966,13 @@
         "id": "greenhouse:4549152009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4549152009",
         "location": "Littleton, CO"
+      },
+      {
+        "title": "MSAD Systems Engineer VI - Team Manager",
+        "date": "2026-12-28",
+        "id": "greenhouse:4567746009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4567746009",
+        "location": "Folsom, CA; Reno, NV; Huntsville, AL; Long Beach, CA"
       }
     ],
     "FANUC America": [
@@ -131972,7 +131987,8 @@
         "date": "2026-11-02",
         "id": "workday:R49743",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Appleton-Wisconsin-United-States/Engineer-Intern---Quality--Summer-2027-_R49743",
-        "location": "Appleton, Wisconsin, United States"
+        "location": "Appleton, Wisconsin, United States",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Engineer Intern - Software (Summer 2027)",
@@ -132038,7 +132054,8 @@
         "date": "2026-11-02",
         "id": "workday:R49784",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Quality--Summer-2027-_R49784",
-        "location": "Dodge Center, Minnesota, United States"
+        "location": "Dodge Center, Minnesota, United States",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Digital Technology Intern - Systems Analyst (Summer 2027)",
@@ -157094,7 +157111,8 @@
         "date": "N/A",
         "id": "workday:R0000449492",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/777-E-Colorado-Blvd-PasadenaCA-91101-2104/Store-Executive-Intern--Store-Leadership-Intern----Greater-Pasadena--CA--Starting-Summer-2027-_R0000449492",
-        "location": "4 Locations"
+        "location": "4 Locations",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Store Executive Intern (Store Leadership Intern) \u2013 North/West of Sacramento, CA (Starting Summer 2027)",
@@ -159712,7 +159730,8 @@
         "date": "N/A",
         "id": "workday:JR003003-1",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Microsystems Integration Intern",
@@ -176260,7 +176279,8 @@
         "date": "2026-12-14",
         "id": "ashby:1697dd11-66c9-4a9a-ac1a-3a46ec72c0ec",
         "url": "https://jobs.ashbyhq.com/squint.ai/1697dd11-66c9-4a9a-ac1a-3a46ec72c0ec",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2026-12-28"
       },
       {
         "title": "Deployment Strategist",
@@ -177452,10 +177472,6 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Unity": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "Samsung": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
@@ -177463,6 +177479,10 @@
     "General Motors": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
