@@ -1233,8 +1233,7 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -1294,8 +1293,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1308,8 +1306,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -1985,8 +1982,7 @@
         "date": "2026-12-21",
         "id": "eightfold:1970393557141678",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-28"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Frameworks",
@@ -26316,6 +26312,13 @@
         "id": "ashby:91b38d68-12ec-45c6-8c3e-9c61bfe5c4f5",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/91b38d68-12ec-45c6-8c3e-9c61bfe5c4f5",
         "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Senior Fleet Technician",
+        "date": "2026-12-28",
+        "id": "ashby:ef55ba37-eaf2-4907-b127-7b1f75a4c973",
+        "url": "https://jobs.ashbyhq.com/aurora-operations-inc/ef55ba37-eaf2-4907-b127-7b1f75a4c973",
+        "location": "Laredo, TX"
       }
     ],
     "Zoox": [
@@ -42198,11 +42201,13 @@
         "date": "2026-10-20",
         "id": "greenhouse:8900191002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8900191002?gh_jid=8900191002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Program Manager, AV Safety Policy & Programs",
-        "date": "2026-10-20"
+        "date": "2026-10-20",
+        "closed": "2026-12-28"
       },
       {
         "title": "Software Engineer, Luxury",
@@ -47031,7 +47036,8 @@
         "date": "N/A",
         "id": "ashby:c6a1b461-30a7-4c90-96eb-23904222ec15",
         "url": "https://jobs.ashbyhq.com/shield/c6a1b461-30a7-4c90-96eb-23904222ec15",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Staff Safety-Critical Software Engineer (R5788)",
@@ -76952,7 +76958,8 @@
         "date": "2026-10-22",
         "id": "workday:R7915",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Senior-Mechanical-Engineer_R7915",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Robotics Engineer - Robot Perception",
@@ -78378,6 +78385,13 @@
         "id": "workday:2026-R380",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Massachusetts/Territory-Development-Representative--New-England_2026-R380",
         "location": "Massachusetts"
+      },
+      {
+        "title": "Corporate Counsel",
+        "date": "2026-12-28",
+        "id": "workday:2026-R394",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/California---San-Jose/Corporate-Counsel_2026-R394",
+        "location": "California - San Jose"
       }
     ],
     "Miso Robotics": [
@@ -133776,7 +133790,8 @@
         "date": "N/A",
         "id": "ibm:132431",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132431",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Technical Sales Engineer Co-op - Entry Level Sales Program 2027",
@@ -133951,7 +133966,8 @@
         "date": "N/A",
         "id": "ibm:132068",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132068",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-28"
       },
       {
         "title": "Infrastructure Lab Technician Apprentice",
@@ -134212,7 +134228,8 @@
         "date": "N/A",
         "id": "ibm:130023",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130023",
-        "location": "Dallas"
+        "location": "Dallas",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Quantum Infrastructure Intern 2027 - Networking automation",
@@ -134596,7 +134613,8 @@
         "date": "N/A",
         "id": "ibm:133140",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Federal Data Engineering Co-Op: 2027",
@@ -137368,6 +137386,13 @@
         "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541",
         "location": "USA, CA, Pleasanton",
         "closed": "2026-12-18"
+      },
+      {
+        "title": "\u2b50\ufe0f UX Designer Intern",
+        "date": "2026-12-28",
+        "id": "workday:JR-0112808",
+        "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/UX-Designer-Intern_JR-0112808",
+        "location": "USA, CA, Pleasanton"
       }
     ],
     "Stripe": [
@@ -143033,6 +143058,13 @@
         "date": "2026-12-18",
         "id": "bytedance:7720497777400137989",
         "url": "https://lifeattiktok.com/search/7720497777400137989",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "Operational Deployment Program Manager Graduate (Trust And Safety) - 2027 Start",
+        "date": "2026-12-28",
+        "id": "bytedance:7724453229922224389",
+        "url": "https://lifeattiktok.com/search/7724453229922224389",
         "location": "San Jose, CA"
       }
     ],
@@ -159762,8 +159794,7 @@
         "date": "N/A",
         "id": "workday:JR003003-1",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
-        "location": "Cambridge, MA",
-        "closed": "2026-12-28"
+        "location": "Cambridge, MA"
       },
       {
         "title": "\u2b50\ufe0f Microsystems Integration Intern",
@@ -159947,7 +159978,8 @@
         "date": "2026-12-07",
         "id": "workday:JR003156",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Systems Concepts and Design Intern (Summer 2027)",
@@ -177504,17 +177536,9 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Samsung": {
+    "Razer": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     }
   },
   "closures_untracked": {
