@@ -6484,7 +6484,8 @@
         "date": "N/A",
         "id": "greenhouse:8780955002",
         "url": "https://www.optiver.com/join-us/jobs/8780955002/?gh_jid=8780955002",
-        "location": "Sydney, Australia"
+        "location": "Sydney, Australia",
+        "closed": "2026-12-28"
       }
     ],
     "DE Shaws": [
@@ -8977,6 +8978,14 @@
         "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
         "location": "Hawthorne, CA",
         "early": "NEW GRADUATE SOFTWARE ENGINEER (STARSHIELD) Starshield leverages SpaceX\u2019s Starlink technology and launch capability to support national security efforts."
+      },
+      {
+        "title": "Entry Level Laser Production Technician",
+        "date": "2026-12-28",
+        "id": "greenhouse:8997827002",
+        "url": "https://boards.greenhouse.io/spacex/jobs/8997827002?gh_jid=8997827002",
+        "location": "Redmond, WA",
+        "early": "ENTRY LEVEL LASER PRODUCTION TECHNICIAN (STARLINK) One of SpaceX's most ambitious missions to date, the Starlink satellite constellation, is our solution for providing reliable internet worldwide."
       }
     ],
     "Zipline": [
@@ -46898,7 +46907,8 @@
         "date": "N/A",
         "id": "ashby:8226b56e-9dad-4f17-9de9-246d96b93149",
         "url": "https://jobs.ashbyhq.com/shield/8226b56e-9dad-4f17-9de9-246d96b93149",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-28"
       },
       {
         "title": "Technician III, Production (R6533)",
@@ -88955,6 +88965,13 @@
         "id": "successfactors:1461455400",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Mixed-Signal-Electrical-Engineer-MA/1461455400/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "Production / Material Planner (Teradyne, N. Reading MA)",
+        "date": "2026-12-28",
+        "id": "successfactors:1461497800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Production-Material-Planner-%28Teradyne%2C-N_-Reading-MA%29-MA/1461497800/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -93008,6 +93025,13 @@
         "id": "greenhouse:4567746009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4567746009",
         "location": "Folsom, CA; Reno, NV; Huntsville, AL; Long Beach, CA"
+      },
+      {
+        "title": "Spacecraft Build Manager",
+        "date": "2026-12-28",
+        "id": "greenhouse:4552382009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552382009",
+        "location": "Pittsburgh, PA"
       }
     ],
     "FANUC America": [
@@ -93522,6 +93546,13 @@
         "date": "2026-12-23",
         "id": "adp:5001244361906",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001244361906",
+        "location": "Rochester Hills, MI"
+      },
+      {
+        "title": "Senior Data Architect",
+        "date": "2026-12-28",
+        "id": "adp:5001242300306",
+        "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001242300306",
         "location": "Rochester Hills, MI"
       }
     ],
@@ -107704,7 +107735,8 @@
         "date": "2026-11-09",
         "id": "ashby:9e7c3009-6a91-4927-b242-3d5aa766c722",
         "url": "https://jobs.ashbyhq.com/openai/9e7c3009-6a91-4927-b242-3d5aa766c722",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-12-28"
       },
       {
         "title": "Account Director, Startups | New Business - UK&I",
@@ -159137,8 +159169,7 @@
         "date": "N/A",
         "id": "greenhouse:8036541",
         "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
-        "location": "Chicago, IL",
-        "closed": "2026-12-23"
+        "location": "Chicago, IL"
       },
       {
         "title": "Junior Quantitative Researcher - Deep Learning (Time Series)",
@@ -174126,6 +174157,28 @@
         "id": "ashby:1576bd07-0558-4830-b86c-533b009e8624",
         "url": "https://jobs.ashbyhq.com/flowengineering/1576bd07-0558-4830-b86c-533b009e8624",
         "location": "San Francisco"
+      },
+      {
+        "title": "GTM Recruiter",
+        "date": "2026-12-28",
+        "id": "ashby:946c3c8e-7a88-4279-927a-269c00dd4f21",
+        "url": "https://jobs.ashbyhq.com/flowengineering/946c3c8e-7a88-4279-927a-269c00dd4f21",
+        "location": "Austin"
+      },
+      {
+        "title": "GTM Recruiter",
+        "date": "2026-12-28",
+        "id": "ashby:4c571af5-a75b-4332-853c-906c23dc2697",
+        "url": "https://jobs.ashbyhq.com/flowengineering/4c571af5-a75b-4332-853c-906c23dc2697",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Founding Recruiting Coordinator",
+        "date": "2026-12-28",
+        "id": "ashby:d8fe58c5-25c7-40df-8971-c6f4553d771f",
+        "url": "https://jobs.ashbyhq.com/flowengineering/d8fe58c5-25c7-40df-8971-c6f4553d771f",
+        "location": "San Francisco",
+        "early": "You're comfortable juggling competing priorities, navigating last-minute changes and working with everyone from new graduates to the CEO."
       }
     ],
     "JITX": [
@@ -177539,6 +177592,66 @@
     "Razer": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "ByteDance": {
+      "since": "2026-12-28",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.bytedance.com', port=443): Max retries exceeded with url: /api/v1/public/supplier/search/job/posts (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
+    },
+    "Nvidia": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Target": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "T-Mobile": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
