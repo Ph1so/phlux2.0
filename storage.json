@@ -1263,14 +1263,16 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027326",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Brain-Computer Interfaces",
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -1676,7 +1678,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -5208,7 +5211,8 @@
         "date": "2026-11-11",
         "id": "meta:2690374264750493",
         "url": "https://www.metacareers.com/profile/job_details/2690374264750493/",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2026-12-27"
       },
       {
         "title": "\u2b50\ufe0f UX Research Scientist Intern, Contextual AI (PhD)",
@@ -83984,7 +83988,8 @@
         "date": "2026-12-02",
         "id": "workday:JR00052487",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Category-Specialist_JR00052487",
-        "location": "USA, MS, Senatobia"
+        "location": "USA, MS, Senatobia",
+        "closed": "2026-12-27"
       },
       {
         "title": "Manufacturing HR Generalist - High-Volume Recruiting",
@@ -84163,7 +84168,8 @@
         "date": "2026-12-03",
         "id": "workday:JR00054254",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Sr-Operations-Planner_JR00054254",
-        "location": "USA, MS, Senatobia"
+        "location": "USA, MS, Senatobia",
+        "closed": "2026-12-27"
       },
       {
         "title": "Quotation Specialist",
@@ -84177,7 +84183,8 @@
         "date": "2026-12-03",
         "id": "workday:JR00054252",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MS-Senatobia/Operations-Planner_JR00054252",
-        "location": "USA, MS, Senatobia"
+        "location": "USA, MS, Senatobia",
+        "closed": "2026-12-27"
       },
       {
         "title": "ELSP-Sales Support Specialist",
@@ -84858,7 +84865,8 @@
         "date": "2026-12-14",
         "id": "workday:JR00056072",
         "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-MD-Remote/Government-Specialist_JR00056072",
-        "location": "USA, MD, Remote"
+        "location": "USA, MD, Remote",
+        "closed": "2026-12-27"
       },
       {
         "title": "R&D - Lab Material Handler",
@@ -176954,7 +176962,7 @@
     "Starship Technologies": "2026-12-27",
     "Shure": "2026-12-17",
     "Northrop Grumman": "2026-12-27",
-    "ABB": "2026-12-26",
+    "ABB": "2026-12-27",
     "Exotec": "2026-12-21",
     "Lockheed Martin": "2026-12-27",
     "Simbe Robotics": "2026-12-27",
@@ -177144,38 +177152,6 @@
     "Civ Robotics": {
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/civrobotics-com/job_posts/"
-    },
-    "ABB": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-27",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Nvidia": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "RedHat": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
