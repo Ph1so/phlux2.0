@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "sources": [
     "yc",
     "seeds"
   ],
   "stats": {
-    "considered": 398,
+    "considered": 397,
     "tracked": 17,
     "with_board": 59,
-    "with_internships": 24,
+    "with_internships": 25,
     "name_only": 3,
-    "unresolved": 319,
-    "new": 25
+    "unresolved": 318,
+    "new": 1
   },
   "candidates": [
     {
@@ -46,7 +46,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "6thSense",
@@ -77,7 +77,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "83 Sciences",
@@ -109,7 +109,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "9 Mothers",
@@ -136,7 +136,7 @@
       "link": "https://jobs.ashbyhq.com/9-mothers",
       "row": "9 Mothers,https://jobs.ashbyhq.com/9-mothers,@ashby",
       "verified": true,
-      "postings": 8,
+      "postings": 9,
       "internships": 0,
       "internship_titles": [],
       "evidence": "linked from https://9mothers.com/",
@@ -144,7 +144,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Advanced Metal Research",
@@ -177,7 +177,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Advano",
@@ -205,11 +205,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: http://www.advano.io/ unreachable (ConnectionError)",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Aerogen Systems",
@@ -242,7 +242,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Aerones",
@@ -267,7 +267,7 @@
       "link": "https://apply.workable.com/aerones/",
       "row": "Aerones,https://apply.workable.com/aerones/,@workable",
       "verified": true,
-      "postings": 22,
+      "postings": 21,
       "internships": 0,
       "internship_titles": [],
       "evidence": "linked from https://aerones.com/company-2/careers/",
@@ -275,7 +275,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Agency Tool Company",
@@ -311,7 +311,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ailit",
@@ -345,7 +345,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Airhart Aeronautics",
@@ -377,7 +377,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AirMyne",
@@ -406,11 +406,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: http://www.airmyne.com/ unreachable (ConnectionError)",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Airthium",
@@ -444,7 +444,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Aktoria Robotics",
@@ -476,7 +476,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Alba Orbital",
@@ -508,7 +508,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Albacore Inc.",
@@ -540,7 +540,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Albedo",
@@ -575,7 +575,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Alchemy",
@@ -609,7 +609,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AlgoSurg Inc",
@@ -642,7 +642,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Allus AI",
@@ -676,7 +676,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Almond",
@@ -711,7 +711,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AmpUp",
@@ -742,7 +742,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Andromeda Surgical",
@@ -777,7 +777,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Andson Biotech",
@@ -807,11 +807,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: http://www.andsonbiotech.com/ unreachable (ConnectionError)",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "antimattr",
@@ -845,7 +845,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Antropi Robotics",
@@ -877,7 +877,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AON3D",
@@ -901,7 +901,7 @@
       "link": "https://job-boards.greenhouse.io/aon3d",
       "row": "AON3D,https://job-boards.greenhouse.io/aon3d,@greenhouse",
       "verified": true,
-      "postings": 6,
+      "postings": 5,
       "internships": 3,
       "internship_titles": [
         "Electrical Engineering Intern",
@@ -913,7 +913,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Apolink",
@@ -943,7 +943,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Applied Electrodynamics, Inc.",
@@ -977,7 +977,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Applied Kinetics",
@@ -1011,7 +1011,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "ArchForm",
@@ -1044,7 +1044,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Archgen Labs",
@@ -1076,7 +1076,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ares Industries",
@@ -1108,7 +1108,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Arlo Industries",
@@ -1142,7 +1142,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Array Labs",
@@ -1175,7 +1175,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Aseon Labs",
@@ -1203,7 +1203,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Asim",
@@ -1239,7 +1239,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Asimov",
@@ -1269,7 +1269,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Astranis",
@@ -1293,8 +1293,8 @@
       "link": "https://job-boards.greenhouse.io/astranis",
       "row": "Astranis,https://job-boards.greenhouse.io/astranis,@greenhouse->FILTER:intern",
       "verified": true,
-      "postings": 142,
-      "internships": 49,
+      "postings": 144,
+      "internships": 50,
       "internship_titles": [
         "Assembly, Integration, and Test Intern (Summer 2027)",
         "Assembly, Integration, and Test Intern (Winter 2027)",
@@ -1305,7 +1305,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Astro Mechanica",
@@ -1325,7 +1325,7 @@
       "link": "https://jobs.ashbyhq.com/Astro-Mechanica",
       "row": "Astro Mechanica,https://jobs.ashbyhq.com/Astro-Mechanica,@ashby",
       "verified": true,
-      "postings": 49,
+      "postings": 50,
       "internships": 6,
       "internship_titles": [
         "Test Engineering Intern",
@@ -1337,7 +1337,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AstroForge",
@@ -1377,7 +1377,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Atomarine",
@@ -1408,7 +1408,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Atomic Industries",
@@ -1443,7 +1443,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Atum Works",
@@ -1476,7 +1476,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Auricle",
@@ -1510,7 +1510,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "autarc",
@@ -1544,7 +1544,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AutoPallet Robotics",
@@ -1580,7 +1580,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Autumn Labs",
@@ -1617,7 +1617,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Aviern",
@@ -1651,7 +1651,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Avion",
@@ -1683,7 +1683,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Avout",
@@ -1703,7 +1703,7 @@
       ],
       "batch": "Fall 2026",
       "locations": "New York City, NY, USA",
-      "yc_hiring": true,
+      "yc_hiring": false,
       "yc_url": "https://www.ycombinator.com/companies/avout",
       "board": null,
       "link": null,
@@ -1717,7 +1717,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Axal",
@@ -1751,7 +1751,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Axial",
@@ -1785,7 +1785,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "AxionOrbital Space",
@@ -1813,7 +1813,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Axonnic",
@@ -1846,7 +1846,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Azalea Robotics Corporation",
@@ -1874,7 +1874,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "b12 Labs",
@@ -1907,7 +1907,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Basalt",
@@ -1942,7 +1942,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Baud",
@@ -1974,7 +1974,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Bayworks",
@@ -2007,39 +2007,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "name": "Beanstalk",
-      "website": "http://beanstalk.farm",
-      "source": "yc",
-      "focus": "robotics",
-      "one_liner": "Great tasting produce, farmed around the corner",
-      "tags": [
-        "Food Service Robots & Machines",
-        "Grocery",
-        "Vertical Farming"
-      ],
-      "lists": [
-        "food-service-robots-and-machines"
-      ],
-      "batch": "Winter 2018",
-      "locations": "Washington, DC, USA",
-      "yc_hiring": false,
-      "yc_url": "https://www.ycombinator.com/companies/beanstalk",
-      "board": null,
-      "link": null,
-      "row": null,
-      "verified": null,
-      "postings": null,
-      "internships": null,
-      "internship_titles": [],
-      "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
-      "notes": [],
-      "similar_to": null,
-      "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Beyond Aero",
@@ -2075,7 +2043,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Biocartesian",
@@ -2109,7 +2077,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Bite Ninja",
@@ -2141,7 +2109,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Boom",
@@ -2175,7 +2143,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "BotBuilt",
@@ -2209,7 +2177,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Bramante",
@@ -2241,7 +2209,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Brumby",
@@ -2274,7 +2242,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Bucket Robotics",
@@ -2308,7 +2276,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Buoyant Aero",
@@ -2341,7 +2309,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Cactus Compute",
@@ -2374,7 +2342,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Caladh",
@@ -2409,7 +2377,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Care Weather",
@@ -2447,7 +2415,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Cascade Space",
@@ -2483,7 +2451,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Central Blue",
@@ -2517,7 +2485,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Charge Robotics",
@@ -2551,7 +2519,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "ChemPilot.ai",
@@ -2586,7 +2554,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "chrt",
@@ -2620,7 +2588,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "CircuitHub",
@@ -2656,7 +2624,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Colony",
@@ -2688,7 +2656,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Conductor Quantum",
@@ -2722,7 +2690,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Consus",
@@ -2756,7 +2724,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Cortex AI",
@@ -2791,7 +2759,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Coulomb AI",
@@ -2823,7 +2791,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Curri",
@@ -2849,7 +2817,7 @@
       "link": "https://jobs.ashbyhq.com/curri",
       "row": "Curri,https://jobs.ashbyhq.com/curri,@ashby",
       "verified": true,
-      "postings": 33,
+      "postings": 34,
       "internships": 0,
       "internship_titles": [],
       "evidence": "linked from https://www.curri.com/careers/area-sales-manager-outside-sales-central-us-e4ec5a2f",
@@ -2857,7 +2825,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Daqstra",
@@ -2888,7 +2856,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Darwin Robotics",
@@ -2925,7 +2893,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Datoric",
@@ -2958,7 +2926,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Dawn Industries",
@@ -2988,7 +2956,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "DeepAware AI (Robotics Center of Silicon Valley)",
@@ -3023,7 +2991,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "DeepReach Inc.",
@@ -3057,7 +3025,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Degla Inc",
@@ -3092,7 +3060,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Deploy Robotics",
@@ -3127,7 +3095,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Dipole Labs",
@@ -3159,7 +3127,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Dispatch",
@@ -3192,7 +3160,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Double Robotics",
@@ -3225,7 +3193,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Dreamscale Labs",
@@ -3257,7 +3225,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Dualizer",
@@ -3291,7 +3259,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Duranium",
@@ -3326,7 +3294,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Earendil Robotics",
@@ -3359,7 +3327,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Eden Robotics",
@@ -3387,7 +3355,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Edgerun",
@@ -3421,7 +3389,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Efference",
@@ -3453,7 +3421,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ekho Labs",
@@ -3489,7 +3457,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Elodin",
@@ -3526,7 +3494,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ember Robotics",
@@ -3557,11 +3525,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "reason": "site unreachable: https://www.emberrobotics.com/ answered 503",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Enact",
@@ -3594,7 +3562,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Enhanced Radar",
@@ -3628,7 +3596,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Enjamb Labs",
@@ -3662,7 +3630,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Enlightra",
@@ -3693,7 +3661,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "EPIC AEROSPACE",
@@ -3728,7 +3696,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Epsilon3",
@@ -3763,7 +3731,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ethos Space Resources",
@@ -3799,7 +3767,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Exosat",
@@ -3835,7 +3803,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "F4 Industries",
@@ -3867,7 +3835,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Farcast",
@@ -3886,19 +3854,19 @@
       "locations": "San Francisco, CA, USA",
       "yc_hiring": true,
       "yc_url": "https://www.ycombinator.com/companies/farcast",
-      "board": null,
-      "link": null,
-      "row": null,
-      "verified": null,
-      "postings": null,
-      "internships": null,
+      "board": "lever",
+      "link": "https://jobs.lever.co/Farcast",
+      "row": "Farcast,https://jobs.lever.co/Farcast,@lever",
+      "verified": true,
+      "postings": 1,
+      "internships": 0,
       "internship_titles": [],
-      "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "evidence": "linked from https://www.farcast.com/",
+      "reason": null,
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Fern",
@@ -3929,7 +3897,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Fleetzero",
@@ -3965,7 +3933,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Flirtey (SkyDrop)",
@@ -3996,7 +3964,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Flux Auto",
@@ -4032,7 +4000,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Flywheel AI",
@@ -4064,7 +4032,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Forerunner",
@@ -4098,7 +4066,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Foreshadow Industries",
@@ -4131,7 +4099,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Forge Automation",
@@ -4164,10 +4132,12 @@
       "internship_titles": [],
       "evidence": null,
       "reason": "no board linked from its site (7 pages) or found under its name",
-      "notes": [],
+      "notes": [
+        "guessed ashby 'forge' rejected: it belongs to forgecritical.com"
+      ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Forge Robotics",
@@ -4197,10 +4167,12 @@
       "internship_titles": [],
       "evidence": null,
       "reason": "no board linked from its site (8 pages) or found under its name",
-      "notes": [],
+      "notes": [
+        "guessed ashby 'forge' rejected: it belongs to forgecritical.com"
+      ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Four Growers",
@@ -4232,7 +4204,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Frontier Computing",
@@ -4266,7 +4238,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "GBatteries",
@@ -4298,7 +4270,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Genecis Bio",
@@ -4331,7 +4303,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "General Astronautics",
@@ -4362,7 +4334,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "General Aviation Company",
@@ -4400,7 +4372,7 @@
       ],
       "similar_to": "General Motors",
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "General Instinct",
@@ -4432,7 +4404,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "General Trajectory",
@@ -4464,7 +4436,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Godela",
@@ -4499,7 +4471,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "GreaseBoss",
@@ -4530,7 +4502,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Greypoint Industries",
@@ -4564,7 +4536,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Grip",
@@ -4595,7 +4567,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "GroundControl",
@@ -4630,7 +4602,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "GRU Space",
@@ -4658,7 +4630,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Guardian RF",
@@ -4686,7 +4658,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "H3X Technologies",
@@ -4722,7 +4694,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "HABIT Labs",
@@ -4756,7 +4728,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "HABU",
@@ -4788,7 +4760,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Heart Aerospace",
@@ -4822,7 +4794,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hebbian Robotics",
@@ -4857,7 +4829,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hedgehog",
@@ -4892,7 +4864,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Helion Energy",
@@ -4917,18 +4889,17 @@
       "link": "https://jobs.ashbyhq.com/helion",
       "row": "Helion Energy,https://jobs.ashbyhq.com/helion,@ashby->FILTER:intern",
       "verified": true,
-      "postings": 57,
-      "internships": 2,
+      "postings": 56,
+      "internships": 1,
       "internship_titles": [
-        "Plasma Diagnostics Summer 2027 Intern",
-        "Computational Plasma Research Summer 2027 Intern"
+        "Plasma Diagnostics Summer 2027 Intern"
       ],
       "evidence": "linked from https://www.helionenergy.com/careers",
       "reason": null,
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hemlock",
@@ -4962,7 +4933,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "HEO Robotics",
@@ -4996,7 +4967,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hermes Robotics",
@@ -5031,7 +5002,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hilstart",
@@ -5062,7 +5033,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "HIRO Industries",
@@ -5095,7 +5066,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "horizontal.",
@@ -5127,7 +5098,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hub Labs",
@@ -5162,7 +5133,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hubble Network",
@@ -5189,7 +5160,7 @@
       "link": "https://job-boards.greenhouse.io/hubblenetwork",
       "row": "Hubble Network,https://job-boards.greenhouse.io/hubblenetwork,@greenhouse",
       "verified": true,
-      "postings": 19,
+      "postings": 17,
       "internships": 0,
       "internship_titles": [],
       "evidence": "linked from https://hubble.com/careers",
@@ -5197,7 +5168,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Human Archive",
@@ -5217,7 +5188,7 @@
       "link": "https://jobs.ashbyhq.com/humanarchive",
       "row": "Human Archive,https://jobs.ashbyhq.com/humanarchive,@ashby",
       "verified": true,
-      "postings": 19,
+      "postings": 21,
       "internships": 1,
       "internship_titles": [
         "Founder's Office Intern - Partnerships"
@@ -5227,7 +5198,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Humane Genomics",
@@ -5258,7 +5229,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Hundred",
@@ -5293,7 +5264,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "HyLight",
@@ -5331,7 +5302,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Illuminant Surgical",
@@ -5366,7 +5337,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "IMPACT Drones",
@@ -5400,7 +5371,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Impossible Metals",
@@ -5435,7 +5406,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Induction Labs",
@@ -5467,7 +5438,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Industrial Next",
@@ -5502,7 +5473,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Inflection Space Systems",
@@ -5539,7 +5510,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "InLoop Robotics",
@@ -5572,7 +5543,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Innate",
@@ -5608,7 +5579,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Instinct Space",
@@ -5643,7 +5614,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Integrated Reasoning",
@@ -5677,7 +5648,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Intelligence Factory",
@@ -5705,7 +5676,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Intelline",
@@ -5738,7 +5709,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Inversion Semiconductor",
@@ -5770,7 +5741,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Inversion Space",
@@ -5809,7 +5780,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Iron Grid",
@@ -5837,7 +5808,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Isengard Industries Inc",
@@ -5870,7 +5841,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "JetPack Aviation",
@@ -5903,7 +5874,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Junction Bioscience",
@@ -5939,7 +5910,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Kairox Systems",
@@ -5974,7 +5945,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Kalam Labs",
@@ -6007,11 +5978,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: http://www.kalamlabs.in/ answered 402",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Keres",
@@ -6043,7 +6014,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Kilobaser",
@@ -6075,7 +6046,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Libra Robotics",
@@ -6111,7 +6082,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Lightberry",
@@ -6147,7 +6118,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Linewise",
@@ -6181,7 +6152,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Liquid Energy",
@@ -6214,7 +6185,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Loombotic",
@@ -6244,7 +6215,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Lucid Bots",
@@ -6282,7 +6253,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Luminate",
@@ -6314,7 +6285,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Lux Foods",
@@ -6349,7 +6320,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Manifold",
@@ -6384,7 +6355,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Mantle Machines",
@@ -6418,7 +6389,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Maritime Fusion",
@@ -6452,7 +6423,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Mars Auto",
@@ -6487,7 +6458,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Mass Magnetics",
@@ -6523,7 +6494,38 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
+    },
+    {
+      "name": "Mayter",
+      "website": "https://Mayter.AI",
+      "source": "yc",
+      "focus": "robotics",
+      "one_liner": "Robot-powered mechanic shops",
+      "tags": [
+        "Robotics",
+        "Automotive"
+      ],
+      "lists": [
+        "robotics"
+      ],
+      "batch": "Winter 2027",
+      "locations": "San Francisco, CA, USA",
+      "yc_hiring": true,
+      "yc_url": "https://www.ycombinator.com/companies/mayter",
+      "board": null,
+      "link": null,
+      "row": null,
+      "verified": null,
+      "postings": null,
+      "internships": null,
+      "internship_titles": [],
+      "evidence": null,
+      "reason": "uses YC Work at a Startup, which phlux has no reader for",
+      "notes": [],
+      "similar_to": null,
+      "first_seen": "2026-12-28",
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Mbodi AI",
@@ -6556,7 +6558,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Meteoric",
@@ -6588,7 +6590,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Meter Feeder",
@@ -6621,7 +6623,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Meticulous",
@@ -6653,7 +6655,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Micora",
@@ -6685,7 +6687,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Milliray",
@@ -6713,7 +6715,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Mindstate Design Labs",
@@ -6748,7 +6750,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Miru",
@@ -6780,7 +6782,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Mobius Materials",
@@ -6813,7 +6815,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Morphle Labs",
@@ -6847,7 +6849,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "MorphoAI",
@@ -6883,7 +6885,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Most Robotic",
@@ -6915,7 +6917,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Moving Atoms",
@@ -6951,7 +6953,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Navier AI",
@@ -6984,7 +6986,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ndea",
@@ -7018,7 +7020,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "NearWave",
@@ -7048,11 +7050,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: http://nearwave.co/ unreachable (ConnectTimeout)",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nebullam (DBA Clayton Farms)",
@@ -7080,11 +7082,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site blocked: Cloudflare bot wall on http://claytonfarms.com/",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "NetworkOcean",
@@ -7118,7 +7120,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Neuromorphic",
@@ -7154,7 +7156,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Neuron Industries",
@@ -7187,7 +7189,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nextera Robotics | DIDGE.ai",
@@ -7223,7 +7225,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nine Fives",
@@ -7257,7 +7259,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nines",
@@ -7289,7 +7291,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "NODI Energy",
@@ -7323,7 +7325,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nori",
@@ -7357,7 +7359,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nox Metals",
@@ -7387,7 +7389,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Null Labs",
@@ -7419,7 +7421,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nutation Research",
@@ -7453,7 +7455,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Nuum Robotics",
@@ -7488,7 +7490,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Observant AI",
@@ -7522,7 +7524,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Odin Robotics",
@@ -7559,7 +7561,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Odys Aviation",
@@ -7595,7 +7597,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Olympus Auto",
@@ -7631,7 +7633,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "One Robot",
@@ -7661,7 +7663,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Open Actuation",
@@ -7698,7 +7700,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Opentrons",
@@ -7730,7 +7732,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "OpenVector",
@@ -7763,7 +7765,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Optifye.ai",
@@ -7795,7 +7797,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Orangewood Labs",
@@ -7829,7 +7831,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Orbital Operations",
@@ -7859,7 +7861,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Orca Aerospace",
@@ -7895,7 +7897,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ornadyne",
@@ -7932,7 +7934,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "OS3",
@@ -7966,7 +7968,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Outworld Labs",
@@ -7996,7 +7998,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Overview",
@@ -8022,7 +8024,7 @@
       "link": "https://jobs.ashbyhq.com/overview",
       "row": "Overview,https://jobs.ashbyhq.com/overview,@ashby->FILTER:intern",
       "verified": true,
-      "postings": 60,
+      "postings": 57,
       "internships": 1,
       "internship_titles": [
         "Engineering Intern"
@@ -8032,7 +8034,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Pacific",
@@ -8067,7 +8069,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Paladin",
@@ -8101,7 +8103,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Palitronica Inc",
@@ -8133,7 +8135,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Parametric",
@@ -8161,7 +8163,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Pave Robotics",
@@ -8191,7 +8193,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Perceptive Technologies",
@@ -8224,7 +8226,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "PerfectBit, Inc.",
@@ -8257,7 +8259,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Persist AI",
@@ -8291,7 +8293,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Phase Robotics",
@@ -8324,7 +8326,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Phases",
@@ -8354,7 +8356,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Philon",
@@ -8386,7 +8388,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Photonium",
@@ -8420,7 +8422,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Physical Turing",
@@ -8453,7 +8455,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Pide Directo",
@@ -8486,7 +8488,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Piggy Robotics",
@@ -8520,7 +8522,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Piris Labs",
@@ -8553,7 +8555,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Pivot Robotics",
@@ -8588,7 +8590,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Polymath Robotics",
@@ -8627,7 +8629,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Pop Meals",
@@ -8659,7 +8661,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Potion",
@@ -8692,7 +8694,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Praxis Robotics",
@@ -8724,7 +8726,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Preload",
@@ -8760,7 +8762,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Prime Lightworks",
@@ -8786,11 +8788,13 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
-      "notes": [],
+      "reason": "no board linked from its site (8 pages) or found under its name",
+      "notes": [
+        "guessed greenhouse 'link' rejected: it is 'LINK'"
+      ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Primordiant",
@@ -8817,15 +8821,18 @@
       "link": "https://jobs.ashbyhq.com/primordiant",
       "row": "Primordiant,https://jobs.ashbyhq.com/primordiant,@ashby",
       "verified": true,
-      "postings": 0,
-      "internships": 0,
-      "internship_titles": [],
+      "postings": 4,
+      "internships": 2,
+      "internship_titles": [
+        "Intern, Robot Hardware",
+        "Intern, Robot Software"
+      ],
       "evidence": "linked from https://primordiant.com/",
       "reason": null,
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Proception Inc",
@@ -8857,7 +8864,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Proprio Robotics",
@@ -8889,7 +8896,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "ProvenMetal",
@@ -8921,7 +8928,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Prox",
@@ -8952,7 +8959,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Quindar",
@@ -8979,15 +8986,15 @@
       "link": "https://jobs.ashbyhq.com/quindar",
       "row": "Quindar,https://jobs.ashbyhq.com/quindar,@ashby",
       "verified": true,
-      "postings": 16,
+      "postings": 15,
       "internships": 0,
       "internship_titles": [],
-      "evidence": "linked from https://quindar.space/careers/",
+      "evidence": "guessed ashby slug 'quindar'; it names quindar.space",
       "reason": null,
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Radical",
@@ -9021,7 +9028,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "RATLOG",
@@ -9052,7 +9059,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Reditus Space",
@@ -9086,7 +9093,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "REGENT",
@@ -9113,19 +9120,19 @@
       "link": "https://jobs.ashbyhq.com/regent",
       "row": "REGENT,https://jobs.ashbyhq.com/regent,@ashby->FILTER:intern",
       "verified": true,
-      "postings": 86,
-      "internships": 23,
+      "postings": 85,
+      "internships": 22,
       "internship_titles": [
-        "Aerodynamics Engineering Intern (Summer)",
         "Commercial Business Development, Data Intern (Spring Co-Op/Summer)",
-        "Systems Engineering Intern (Commercial) (Summer)"
+        "State Estimation Intern (Summer)",
+        "Radar Signal Processing Intern (Summer)"
       ],
       "evidence": "linked from https://www.regentcraft.com/careers",
       "reason": null,
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Relari",
@@ -9156,7 +9163,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Remora",
@@ -9188,39 +9195,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
-    },
-    {
-      "name": "Remy AI",
-      "website": "https://www.tryremy.ai/",
-      "source": "yc",
-      "focus": "robotics",
-      "one_liner": "Automating dexterous tasks in warehouses with AI-powered robots",
-      "tags": [
-        "Robotics",
-        "Logistics"
-      ],
-      "lists": [
-        "robotics",
-        "manufacturing-and-robotics"
-      ],
-      "batch": "Winter 2026",
-      "locations": "San Francisco, CA, USA",
-      "yc_hiring": false,
-      "yc_url": "https://www.ycombinator.com/companies/remy-ai",
-      "board": null,
-      "link": null,
-      "row": null,
-      "verified": null,
-      "postings": null,
-      "internships": null,
-      "internship_titles": [],
-      "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
-      "notes": [],
-      "similar_to": null,
-      "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Reshape Biotech",
@@ -9251,7 +9226,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Resin Technologies",
@@ -9285,7 +9260,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Revise Robotics",
@@ -9320,7 +9295,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Revolve Surgical",
@@ -9352,7 +9327,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Revoy",
@@ -9384,7 +9359,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "rex.fit",
@@ -9418,7 +9393,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Rhem Labs",
@@ -9450,7 +9425,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Rise Reforming",
@@ -9484,7 +9459,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "RMFG",
@@ -9517,7 +9492,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Robocurve",
@@ -9553,7 +9528,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Rodeo Robotics",
@@ -9588,7 +9563,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Rook Space",
@@ -9624,7 +9599,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Rownd",
@@ -9658,7 +9633,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Runtime",
@@ -9691,7 +9666,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Saccade",
@@ -9725,7 +9700,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Salem Robotics Inc",
@@ -9746,7 +9721,7 @@
         "hard-tech"
       ],
       "batch": "Summer 2026",
-      "locations": "San Francisco, CA, USA",
+      "locations": "Austin, TX, USA",
       "yc_hiring": false,
       "yc_url": "https://www.ycombinator.com/companies/salem-robotics-inc",
       "board": null,
@@ -9761,7 +9736,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Saphira AI",
@@ -9795,7 +9770,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Seabound",
@@ -9827,7 +9802,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Seaflight Technologies",
@@ -9862,7 +9837,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Seeing Systems",
@@ -9895,7 +9870,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Sensei",
@@ -9933,7 +9908,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Servo7",
@@ -9967,7 +9942,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Shepherd Robotics",
@@ -10004,7 +9979,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Shinkei Systems",
@@ -10039,7 +10014,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Shiraz AI",
@@ -10072,7 +10047,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "shotwell.ai",
@@ -10100,7 +10075,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "SigmanticAI",
@@ -10134,7 +10109,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Silica",
@@ -10167,7 +10142,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Singularity",
@@ -10202,7 +10177,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Sinovia Technologies",
@@ -10235,7 +10210,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Sinter",
@@ -10267,7 +10242,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "SiPhox Health",
@@ -10301,7 +10276,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Skymerse",
@@ -10334,7 +10309,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Skyways",
@@ -10369,7 +10344,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "SOMATIC",
@@ -10400,7 +10375,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Sorcerer",
@@ -10435,7 +10410,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Sorting Robotics",
@@ -10469,7 +10444,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Spaceium Inc",
@@ -10510,7 +10485,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "SPITA Labs",
@@ -10545,7 +10520,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Splash Inc.",
@@ -10573,7 +10548,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "spotLESS Materials",
@@ -10605,7 +10580,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "SRTX",
@@ -10639,7 +10614,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "StableBrowse",
@@ -10671,7 +10646,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Starcloud",
@@ -10706,7 +10681,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "STASIS",
@@ -10740,7 +10715,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Statiq.",
@@ -10772,7 +10747,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Steinmetz",
@@ -10804,7 +10779,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Stralis Aircraft",
@@ -10840,7 +10815,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Streamline Systems",
@@ -10873,7 +10848,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "StrideQ",
@@ -10901,11 +10876,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "site unreachable: https://strideq.com/ answered 507",
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "SubVysion",
@@ -10939,7 +10914,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Super Powers Mobility (SPM)",
@@ -10974,7 +10949,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Switchboard",
@@ -11009,7 +10984,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Synapse Semiconductor",
@@ -11044,7 +11019,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Synphony",
@@ -11075,7 +11050,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Taobotics",
@@ -11107,7 +11082,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "teaBOT",
@@ -11140,7 +11115,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Tekton Dynamics",
@@ -11174,7 +11149,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Tenet Industries",
@@ -11210,7 +11185,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Tensr",
@@ -11245,7 +11220,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Terraferma",
@@ -11279,7 +11254,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Tesseract",
@@ -11314,7 +11289,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "The Robot Learning Company",
@@ -11346,7 +11321,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "The Subvocal Company",
@@ -11378,7 +11353,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "ThereCraft",
@@ -11406,7 +11381,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Theseus",
@@ -11439,7 +11414,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Theseus Robotics",
@@ -11477,7 +11452,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Topological",
@@ -11511,7 +11486,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Tornyol",
@@ -11544,7 +11519,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "TransAstra Corporation",
@@ -11575,7 +11550,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Trexo Robotics",
@@ -11593,19 +11568,19 @@
       "locations": "Toronto, ON, Canada",
       "yc_hiring": false,
       "yc_url": "https://www.ycombinator.com/companies/trexo-robotics",
-      "board": "ashby",
-      "link": "https://jobs.ashbyhq.com/Trexo%20Robotics",
-      "row": "Trexo Robotics,https://jobs.ashbyhq.com/Trexo%20Robotics,@ashby",
-      "verified": true,
-      "postings": 5,
-      "internships": 0,
+      "board": null,
+      "link": null,
+      "row": null,
+      "verified": null,
+      "postings": null,
+      "internships": null,
       "internship_titles": [],
-      "evidence": "linked from https://us.trexorobotics.com/careers",
-      "reason": null,
+      "evidence": null,
+      "reason": "no board linked from its site (7 pages) or found under its name",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Turion Space",
@@ -11637,7 +11612,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "twentyfour26",
@@ -11668,11 +11643,11 @@
       "internships": null,
       "internship_titles": [],
       "evidence": null,
-      "reason": "no board linked from its site (7 pages) or found under its name",
+      "reason": "site unreachable: https://twentyfour26.com/ unreachable (ReadTimeout)",
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Twolabs",
@@ -11704,7 +11679,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ukama",
@@ -11737,7 +11712,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ultralight",
@@ -11771,7 +11746,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Ultrasonium",
@@ -11806,7 +11781,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "UXDuck",
@@ -11838,7 +11813,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "VedaBio",
@@ -11868,7 +11843,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Velontra",
@@ -11904,7 +11879,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Vena Vitals",
@@ -11938,7 +11913,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Vendra",
@@ -11973,7 +11948,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Verne Robotics",
@@ -12003,7 +11978,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Vernius Systems, Inc.",
@@ -12039,7 +12014,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Vibe Robotics",
@@ -12075,7 +12050,7 @@
       ],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Viraj Aero",
@@ -12110,7 +12085,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Visibl Semiconductors",
@@ -12144,7 +12119,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Volta Labs, Inc.",
@@ -12179,7 +12154,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Voltair",
@@ -12207,7 +12182,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Vorelios",
@@ -12238,7 +12213,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Vorticity",
@@ -12268,7 +12243,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Waddle Labs",
@@ -12302,7 +12277,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Wardstone",
@@ -12338,7 +12313,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Well Principled",
@@ -12372,7 +12347,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Wright Electric",
@@ -12403,7 +12378,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Wye Power",
@@ -12438,7 +12413,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Wyvern",
@@ -12471,7 +12446,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Yondu",
@@ -12506,7 +12481,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Yoshi Mobility",
@@ -12541,7 +12516,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Yummy Future",
@@ -12576,7 +12551,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Zeitview",
@@ -12610,7 +12585,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Zelos Cloud",
@@ -12642,7 +12617,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Zeon Systems",
@@ -12676,7 +12651,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Zephyr Fusion",
@@ -12710,7 +12685,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "ZETA SURGICAL",
@@ -12742,7 +12717,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "Zettascale Computing",
@@ -12775,7 +12750,7 @@
       "notes": [],
       "similar_to": null,
       "first_seen": "2026-11-01",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     }
   ],
   "tracked": [
