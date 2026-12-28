@@ -1412,8 +1412,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-27"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1654,8 +1653,7 @@
         "date": "2026-11-09",
         "id": "eightfold:1970393557070079",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-27"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Product Manager: Internship Opportunities",
@@ -96988,6 +96986,62 @@
         "id": "lever:ba0bfc04-6ded-4550-8c43-6bbc1acc57ef",
         "url": "https://jobs.lever.co/woven-by-toyota/ba0bfc04-6ded-4550-8c43-6bbc1acc57ef",
         "location": "\u9759\u5ca1\u770c\u88fe\u91ce\u5e02"
+      },
+      {
+        "title": "\u2b50\ufe0f Data Engineer, Data and Model Enablement (FY27 Internship)",
+        "date": "2026-12-27",
+        "id": "lever:75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8",
+        "url": "https://jobs.lever.co/woven-by-toyota/75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u2b50\ufe0f ML Engineer, Offboard ML Behavior (FY27 Internship)",
+        "date": "2026-12-27",
+        "id": "lever:e2af2a7e-84af-4805-8813-ac94af948f45",
+        "url": "https://jobs.lever.co/woven-by-toyota/e2af2a7e-84af-4805-8813-ac94af948f45",
+        "location": "Tokyo"
+      },
+      {
+        "title": "ML\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbOffboard ML Behavor (FY27\u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-27",
+        "id": "lever:4a43bdcd-84e3-4331-aa27-ef973f2f8049",
+        "url": "https://jobs.lever.co/woven-by-toyota/4a43bdcd-84e3-4331-aa27-ef973f2f8049",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Scientist, Foundation Model, Vision AI (FY27 Internship)",
+        "date": "2026-12-27",
+        "id": "lever:d0544c82-e643-4d25-8b94-5d09c22d94d6",
+        "url": "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u2b50\ufe0f Robotics Operations Engineer, Robot PF Software (FY27 Internship)",
+        "date": "2026-12-27",
+        "id": "lever:0be724fc-85ea-4dff-a511-e0ef69cd05f8",
+        "url": "https://jobs.lever.co/woven-by-toyota/0be724fc-85ea-4dff-a511-e0ef69cd05f8",
+        "location": "Tokyo"
+      },
+      {
+        "title": "\u30c7\u30fc\u30bf\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbData and Model Enablement (FY27 \u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-27",
+        "id": "lever:992ae262-e955-4c05-a9de-96f821724cc7",
+        "url": "https://jobs.lever.co/woven-by-toyota/992ae262-e955-4c05-a9de-96f821724cc7",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u30ea\u30b5\u30fc\u30c1\u30b5\u30a4\u30a8\u30f3\u30c6\u30a3\u30b9\u30c8\u30fbFoundation Model, Vision AI\uff08FY27 \u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7\uff09",
+        "date": "2026-12-27",
+        "id": "lever:82af1097-4707-4b3a-85e3-3ab059101fbf",
+        "url": "https://jobs.lever.co/woven-by-toyota/82af1097-4707-4b3a-85e3-3ab059101fbf",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u30ed\u30dc\u30c6\u30a3\u30af\u30b9\u30aa\u30da\u30ec\u30fc\u30b7\u30e7\u30f3\u30ba\u30a8\u30f3\u30b8\u30cb\u30a2\u30fbRobot PF Software (FY27 \u30a4\u30f3\u30bf\u30fc\u30f3\u30b7\u30c3\u30d7)",
+        "date": "2026-12-27",
+        "id": "lever:6d5f2175-f4b0-4972-add3-c8785cd4f1a7",
+        "url": "https://jobs.lever.co/woven-by-toyota/6d5f2175-f4b0-4972-add3-c8785cd4f1a7",
+        "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
       }
     ],
     "Generalist AI": [
@@ -124390,7 +124444,8 @@
         "date": "2026-12-11",
         "id": "greenhouse:5507727008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
-        "location": "New York City, NY; San Francisco, CA; Washington, DC"
+        "location": "New York City, NY; San Francisco, CA; Washington, DC",
+        "closed": "2026-12-27"
       },
       {
         "title": "Manager, Applied AI Engineer Specialists",
@@ -176652,12 +176707,12 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-25",
-      "message_id": "<179826046281.2418.1535459566215503978@phlux>"
+      "date": "2026-12-27",
+      "message_id": "<179843025137.2459.12097212516555243832@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-25",
-      "message_id": "<179826046416.2418.8074789611942407935@phlux>"
+      "date": "2026-12-27",
+      "message_id": "<179843025318.2459.3750276478223967399@phlux>"
     }
   },
   "pending_closures": {
@@ -177152,69 +177207,17 @@
       "since": "2026-12-24",
       "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://api.gem.com/job_board/v0/civrobotics-com/job_posts/"
     },
-    "Intel": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
     },
     "General Motors": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Stryker": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
     "ABB": {
       "since": "2026-12-27",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
