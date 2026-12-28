@@ -1419,8 +1419,7 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1",
-        "closed": "2026-12-27"
+        "location": "United States, NY +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
@@ -1798,8 +1797,7 @@
         "date": "2026-11-24",
         "id": "eightfold:1970393557079448",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557079448",
-        "location": "United States, California, Mountain View",
-        "closed": "2026-12-27"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f UX Research: Intern Opportunities for University Students",
@@ -16423,7 +16421,8 @@
         "date": "2026-10-12",
         "id": "workday:JR-202621733",
         "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733",
-        "location": "Warren, Michigan, United States of America"
+        "location": "Warren, Michigan, United States of America",
+        "closed": "2026-12-27"
       },
       {
         "title": "Entry-Level \u2013 Magnetic Materials Researcher",
@@ -18511,7 +18510,8 @@
         "date": "2026-10-13",
         "id": "teamio:2000452074",
         "url": "https://brightpick.ai/careers/?r=detail&id=2000452074",
-        "location": "Bratislava-Ru\u017einov, Slovensko"
+        "location": "Bratislava-Ru\u017einov, Slovensko",
+        "closed": "2026-12-27"
       },
       {
         "title": "Operations Coordinator to COO",
@@ -176771,7 +176771,7 @@
     "FieldAI": "2026-12-27",
     "Humanoid": "2026-12-27",
     "World Labs": "2026-12-27",
-    "General Motors": "2026-12-26",
+    "General Motors": "2026-12-27",
     "Niantic Spatial": "2026-12-27",
     "Wing": "2026-12-27",
     "Physical Intelligence": "2026-12-27",
@@ -176917,7 +176917,7 @@
     "Mercedes Benz": "2026-12-27",
     "Boeing": "2026-12-27",
     "Mosaic": "2026-12-27",
-    "Samsung": "2026-12-26",
+    "Samsung": "2026-12-27",
     "Medtronic": "2026-12-27",
     "T-Mobile": "2026-12-27",
     "Akuna Capital": "2026-12-27",
@@ -177148,90 +177148,6 @@
     "ABB": {
       "since": "2026-12-26",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-26",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Blue Origin": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
-    },
-    "Target": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Workday": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs"
-    },
-    "Hugging Face": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    "Medtronic": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Pony.ai": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Origin": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
-    },
-    "Terabase Energy": {
-      "since": "2026-12-27",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
