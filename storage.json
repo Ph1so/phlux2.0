@@ -44795,7 +44795,8 @@
         "date": "N/A",
         "id": "ashby:d5ac16ef-d8fc-4657-ad17-60874f93b10e",
         "url": "https://jobs.ashbyhq.com/shield/d5ac16ef-d8fc-4657-ad17-60874f93b10e",
-        "location": "Amsterdam, Netherlands"
+        "location": "Amsterdam, Netherlands",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Staff Software Engineer, Autonomous Pilot Integration \u2013 Expeditionary (R5193)",
@@ -135294,8 +135295,7 @@
         "date": "2026-11-20",
         "id": "ibm:142303",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=142303",
-        "location": "Cambridge",
-        "closed": "2026-12-15"
+        "location": "Cambridge"
       },
       {
         "title": "Entry Level Supply Chain Software Developer",
@@ -142824,7 +142824,8 @@
         "date": "2026-11-19",
         "id": "greenhouse:8346138",
         "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f 2027 - Tax Intern, New York City",
@@ -158002,8 +158003,7 @@
         "date": "2026-11-18",
         "id": "talentbrew:100485360496",
         "url": "https://jobs.boeing.com/job/bristol/talent-acquisition-intern-12-month-placement/185/100485360496",
-        "location": "Bristol, United Kingdom",
-        "closed": "2026-11-23"
+        "location": "Bristol, United Kingdom"
       },
       {
         "title": "\u2b50\ufe0f Test & Evaluation Intern 2027 - 12 Month Placement",
@@ -158036,6 +158036,13 @@
         "url": "https://jobs.boeing.com/job/ottawa/engineering-intern/185/104054159632",
         "location": "Ottawa, Canada",
         "closed": "2026-12-09"
+      },
+      {
+        "title": "\u2b50\ufe0f Human Resources Services Specialist Intern - 12 Months Placement",
+        "date": "2026-12-28",
+        "id": "talentbrew:100464600672",
+        "url": "https://jobs.boeing.com/job/bristol/human-resources-services-specialist-intern-12-months-placement/185/100464600672",
+        "location": "Bristol, United Kingdom"
       }
     ],
     "Mosaic": [
@@ -176759,8 +176766,8 @@
       "message_id": "<179843025137.2459.12097212516555243832@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-27",
-      "message_id": "<179843025318.2459.3750276478223967399@phlux>"
+      "date": "2026-12-28",
+      "message_id": "<179847303337.2232.2451275365271449417@phlux>"
     }
   },
   "pending_closures": {
@@ -177267,30 +177274,6 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Snap": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Sony": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
     "Johnson & Johnson": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
@@ -177298,6 +177281,10 @@
     "Northrop Grumman": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {

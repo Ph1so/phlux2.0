@@ -43,6 +43,13 @@ Showing the 604 most recent of 44,991 roles tracked across 352 companies. ⭐️
 </tr>
   <tr>
   <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.boeing.com/search-jobs?acm=9287"><img src="https://cdn.brandfetch.io/boeing.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Boeing" height="20" style="vertical-align:middle; margin-right:6px;"> Boeing</a></div>
+</td>
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.boeing.com/job/bristol/human-resources-services-specialist-intern-12-months-placement/185/100464600672">⭐️ Human Resources Services Specialist Intern - 12 Months Placement</a></div></td>
+  <td>2026-12-28</td>
+</tr>
+  <tr>
+  <td>
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://apply.workable.com/origin-10x/"><img src="https://cdn.brandfetch.io/useorigin.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Origin" height="20" style="vertical-align:middle; margin-right:6px;"> Origin</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://apply.workable.com/origin-10x/j/C8E4946EF7/">Founder's Office, AI Data Ops</a></div></td>
@@ -4253,13 +4260,6 @@ Showing the 604 most recent of 44,991 roles tracked across 352 companies. ⭐️
   <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://www.tesla.com/careers/search/?type=intern&site=US"><img src="https://cdn.brandfetch.io/tesla.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Tesla" height="20" style="vertical-align:middle; margin-right:6px;"> Tesla</a></div>
 </td>
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://www.tesla.com/careers/search/job/internship-data-engineer-fleet-data-self-driving-summer-2027-293527">⭐️ Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027)</a></div></td>
-  <td>2026-12-18</td>
-</tr>
-  <tr>
-  <td>
-  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://jobs.ashbyhq.com/gecko-robotics"><img src="https://cdn.brandfetch.io/geckorobotics.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="Gecko Robotics" height="20" style="vertical-align:middle; margin-right:6px;"> Gecko Robotics</a></div>
-</td>
-  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;"><a href="https://jobs.ashbyhq.com/gecko-robotics/59bd6de8-bb3a-4e39-a8b0-5314da16b701">Field Services Manager \| Manufacturing</a></div></td>
   <td>2026-12-18</td>
 </tr>
 
