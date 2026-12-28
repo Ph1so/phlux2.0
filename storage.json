@@ -77244,7 +77244,8 @@
         "date": "2026-11-09",
         "id": "workday:R8446",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Senior-Manager--Strategic-Sourcing--Contract-Manufacturing-_R8446",
-        "location": "USA Remote & Travel"
+        "location": "USA Remote & Travel",
+        "closed": "2026-12-28"
       },
       {
         "title": "Technical Support Escalations Manager (Nights)",
@@ -77719,6 +77720,13 @@
         "id": "workday:R8775-1",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Manager--Sustaining-System-Test_R8775-1",
         "location": "USA Wilmington, MA - ITC"
+      },
+      {
+        "title": "Chief of Staff",
+        "date": "2026-12-28",
+        "id": "workday:R8854",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Chief-of-Staff_R8854",
+        "location": "USA Wilmington, MA - HQ"
       }
     ],
     "PROCEPT BioRobotics": [
@@ -87178,7 +87186,8 @@
         "date": "N/A",
         "id": "successfactors:1435430800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Embedded-Firmware-%28Linux%29-Engineer-%28Compute-Test%2C-North-Reading%2C-MA%29-MA/1435430800/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Embedded Firmware (Linux) Engineer (Compute Test, Arden Hills, MN)",
@@ -90489,7 +90498,8 @@
         "date": "2026-12-07",
         "id": "phenom:13848",
         "url": "https://careers.zimmerbiomet.com/us/en/job/13848/Product-Surveillance-Assoc-Analyst",
-        "location": "Bogota, Colombia"
+        "location": "Bogota, Colombia",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)",
@@ -132267,7 +132277,8 @@
         "date": "2026-11-13",
         "id": "ashby:9f0ed204-2bce-44e4-bfdd-f28394fad5cf",
         "url": "https://jobs.ashbyhq.com/ekarobotics/9f0ed204-2bce-44e4-bfdd-f28394fad5cf",
-        "location": "Boston Area"
+        "location": "Boston Area",
+        "closed": "2026-12-28"
       },
       {
         "title": "Head of Technical Business Development",
@@ -133915,7 +133926,8 @@
         "date": "N/A",
         "id": "ibm:128644",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128644",
-        "location": "Chicago"
+        "location": "Chicago",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Summer Research Intern 2027 - Edge communications processing with AI accelerators",
@@ -177255,37 +177267,17 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Snap": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
     },
     "Unity": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "RedHat": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
     "Boston Dynamics": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
     "Sony": {
       "since": "2026-12-28",
@@ -177295,21 +177287,9 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "T-Mobile": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
     "Draper": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     },
     "Johnson & Johnson": {
       "since": "2026-12-28",
@@ -177318,10 +177298,6 @@
     "Northrop Grumman": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
