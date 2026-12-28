@@ -1415,7 +1415,8 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1620,7 +1621,8 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
@@ -1679,7 +1681,8 @@
         "date": "2026-11-13",
         "id": "eightfold:1970393557073416",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR Software-Hardware Co-design",
@@ -1771,7 +1774,8 @@
         "date": "2026-11-20",
         "id": "eightfold:1970393557076525",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI System Architecture Modeling and Performance",
@@ -1938,14 +1942,16 @@
         "date": "2026-12-14",
         "id": "eightfold:1970393557138196",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-        "location": "United States, Oregon, Hillsboro +1"
+        "location": "United States, Oregon, Hillsboro +1",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI GPU Optimization for Inference",
         "date": "2026-12-15",
         "id": "eightfold:1970393557138831",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI",
@@ -1989,7 +1995,8 @@
         "date": "2026-12-28",
         "id": "eightfold:1970393557167996",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       }
     ],
     "Amazon": [
@@ -40872,6 +40879,13 @@
         "id": "greenhouse:5334058007",
         "url": "https://www.neros.tech/role?gh_jid=5334058007",
         "location": "Remote"
+      },
+      {
+        "title": "Admin & Facilities Specialist",
+        "date": "2026-12-28",
+        "id": "greenhouse:5231682007",
+        "url": "https://www.neros.tech/role?gh_jid=5231682007",
+        "location": "Ukraine Office"
       }
     ],
     "Lyft": [
@@ -43998,7 +44012,8 @@
         "date": "N/A",
         "id": "ashby:09b4c8c7-84e0-44b4-bd5e-f4095f95422c",
         "url": "https://jobs.ashbyhq.com/shield/09b4c8c7-84e0-44b4-bd5e-f4095f95422c",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Director of Business Development - Japan, South Korea, and Taiwan (R4831)",
@@ -47489,7 +47504,8 @@
         "date": "N/A",
         "id": "ashby:643c67ec-f059-4ad9-9fbb-86796a910244",
         "url": "https://jobs.ashbyhq.com/shield/643c67ec-f059-4ad9-9fbb-86796a910244",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Director, DoN Growth Campaign Leader (X-BAT Family of Systems) (R6365)",
@@ -54322,7 +54338,8 @@
         "date": "2026-10-06",
         "id": "ashby:5a3658a5-39e3-42ad-9c2a-f5e4bfc23da3",
         "url": "https://jobs.ashbyhq.com/applied/5a3658a5-39e3-42ad-9c2a-f5e4bfc23da3",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Treasury Manager",
@@ -54567,7 +54584,8 @@
         "date": "2026-10-14",
         "id": "ashby:59f81862-2d47-45eb-be8d-c14ae34b6f39",
         "url": "https://jobs.ashbyhq.com/applied/59f81862-2d47-45eb-be8d-c14ae34b6f39",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-28"
       },
       {
         "title": "Mechanical Engineer, Drone",
@@ -54659,7 +54677,8 @@
         "date": "2026-10-17",
         "id": "ashby:6b3d1aa5-a987-4350-9b79-b14c6e297cdf",
         "url": "https://jobs.ashbyhq.com/applied/6b3d1aa5-a987-4350-9b79-b14c6e297cdf",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-28"
       },
       {
         "title": "Engineering Manager - Perception, Self-Driving Systems",
@@ -54959,7 +54978,8 @@
         "date": "2026-11-10",
         "id": "ashby:a85c0c7a-c5df-401c-ac24-a7900ed10f8b",
         "url": "https://jobs.ashbyhq.com/applied/a85c0c7a-c5df-401c-ac24-a7900ed10f8b",
-        "location": "KSA - RYD G"
+        "location": "KSA - RYD G",
+        "closed": "2026-12-28"
       },
       {
         "title": "Finance & Accounting Program Manager",
@@ -55082,7 +55102,8 @@
         "date": "2026-11-19",
         "id": "ashby:957f00e5-a0d6-4f68-a977-324129bebe1a",
         "url": "https://jobs.ashbyhq.com/applied/957f00e5-a0d6-4f68-a977-324129bebe1a",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-28"
       },
       {
         "title": "Security Engineering Accreditation Lead, Defense",
@@ -59535,7 +59556,8 @@
         "date": "2026-10-29",
         "id": "google:127119667801006790",
         "url": "https://www.google.com/about/careers/applications/jobs/results/127119667801006790",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Technical Program Manager, Cross-Product Execution and Model Feedback Operations, DeepMind",
@@ -72918,7 +72940,8 @@
         "date": "2026-10-14",
         "id": "paylocity:4100771",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4100771",
-        "location": "Philadelphia, PA"
+        "location": "Philadelphia, PA",
+        "closed": "2026-12-28"
       },
       {
         "title": "VP, U.S. Business Development",
@@ -92870,7 +92893,8 @@
         "date": "2026-12-24",
         "id": "greenhouse:4545732009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4545732009",
-        "location": "Littleton, CO"
+        "location": "Littleton, CO",
+        "closed": "2026-12-28"
       },
       {
         "title": "Procurement Specialist",
@@ -108191,7 +108215,8 @@
         "date": "2026-11-16",
         "id": "ashby:6bddd87a-0aed-415e-86f0-eccb7dbd32f7",
         "url": "https://jobs.ashbyhq.com/openai/6bddd87a-0aed-415e-86f0-eccb7dbd32f7",
-        "location": "New York City"
+        "location": "New York City",
+        "closed": "2026-12-28"
       },
       {
         "title": "Technical Operations Analyst, Automation & Evaluations",
@@ -109717,7 +109742,8 @@
         "date": "2026-12-09",
         "id": "ashby:c8b47444-79af-4d42-bcda-8fc8b3d4bec9",
         "url": "https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-28"
       },
       {
         "title": "Principal Software Engineer, Model Serving Platform (Performance)",
@@ -135933,6 +135959,13 @@
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=149735",
         "location": "Chicago",
         "closed": "2026-12-28"
+      },
+      {
+        "title": "\u2b50\ufe0f Hardware Developer Intern 2027 -Tucson, AZ",
+        "date": "2026-12-28",
+        "id": "ibm:130928",
+        "url": "https://careers.ibm.com/careers/JobDetail?jobId=130928",
+        "location": "Tucson"
       }
     ],
     "Bank of America": [
@@ -169415,7 +169448,8 @@
         "date": "2026-12-23",
         "id": "greenhouse:8994326002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8994326002",
-        "location": "Amman, JOR"
+        "location": "Amman, JOR",
+        "closed": "2026-12-28"
       },
       {
         "title": "Field Engineer",
@@ -173587,6 +173621,13 @@
         "id": "ashby:3e568618-c84d-4729-9948-264e0fb94465",
         "url": "https://jobs.ashbyhq.com/orchard/3e568618-c84d-4729-9948-264e0fb94465",
         "location": "Washington / PNW"
+      },
+      {
+        "title": "Field Operations Technician (Chihuahua, Northern Mexico)",
+        "date": "2026-12-28",
+        "id": "ashby:853a8acf-d28e-4fcf-820a-7a5fddc7b949",
+        "url": "https://jobs.ashbyhq.com/orchard/853a8acf-d28e-4fcf-820a-7a5fddc7b949",
+        "location": "Mexico"
       }
     ],
     "Cosmic Robotics": [
@@ -177407,17 +177448,21 @@
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
     },
-    "FANUC America": {
-      "since": "2026-12-28",
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-    },
-    "Razer": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "ABB": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Samsung": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "General Motors": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     }
   },
   "closures_untracked": {
