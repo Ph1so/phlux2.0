@@ -1233,7 +1233,8 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -1293,7 +1294,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557022480",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557022480",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Program Management Intern",
@@ -1306,7 +1308,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557008574",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Quantum Algorithms",
@@ -1443,8 +1446,7 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -1925,8 +1927,7 @@
         "date": "2026-12-10",
         "id": "eightfold:1970393557132582",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-28"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - OneDrive and SharePoint",
@@ -1984,7 +1985,8 @@
         "date": "2026-12-21",
         "id": "eightfold:1970393557141678",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-        "location": "United States, California, Mountain View"
+        "location": "United States, California, Mountain View",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Frameworks",
@@ -14055,7 +14057,8 @@
         "date": "2026-10-28",
         "id": "smartrecruiters:744000158310864",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000158310864",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Medical Education & Communication Intern",
@@ -14262,6 +14265,13 @@
         "date": "2026-12-22",
         "id": "smartrecruiters:744000168572679",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Reinforcement Learning Engineer Intern",
+        "date": "2026-12-28",
+        "id": "smartrecruiters:744000169163197",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
         "location": "Sunnyvale, CA"
       }
     ],
@@ -20630,16 +20640,14 @@
         "date": "N/A",
         "id": "greenhouse:7981976003",
         "url": "https://motional.com/open-positions/?gh_jid=7981976003#/7981976003",
-        "location": "Pittsburgh, Pennsylvania, United States",
-        "closed": "2026-12-04"
+        "location": "Pittsburgh, Pennsylvania, United States"
       },
       {
         "title": "Senior AV Test Engineer",
         "date": "N/A",
         "id": "greenhouse:7721475003",
         "url": "https://motional.com/open-positions/?gh_jid=7721475003#/7721475003",
-        "location": "Las Vegas, Nevada, United States",
-        "closed": "2026-12-04"
+        "location": "Las Vegas, Nevada, United States"
       },
       {
         "title": "Senior Component Systems Engineer, Camera Sensors",
@@ -25534,7 +25542,8 @@
         "date": "N/A",
         "id": "ashby:c36ef4c7-5c51-42f3-946f-55f51a54e693",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/c36ef4c7-5c51-42f3-946f-55f51a54e693",
-        "location": "Pittsburgh, PA +1"
+        "location": "Pittsburgh, PA +1",
+        "closed": "2026-12-28"
       },
       {
         "title": "Software Engineer II, Vehicle Platform Integrations",
@@ -76396,7 +76405,8 @@
         "date": "2026-10-14",
         "id": "workday:R7965",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Intern - User Experience",
@@ -77782,14 +77792,16 @@
         "date": "2026-12-15",
         "id": "workday:R8790",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Manchester-PA/Intern--Automation-Maintenance-Technician_R8790",
-        "location": "USA Manchester, PA"
+        "location": "USA Manchester, PA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Software Engineer, Integrated Testing",
         "date": "2026-12-16",
         "id": "workday:R8497",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497",
-        "location": "USA Wilmington, MA - ITC"
+        "location": "USA Wilmington, MA - ITC",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Software Support Engineer",
@@ -88922,6 +88934,13 @@
         "id": "successfactors:1461248500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Administrative-Assistant-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1461248500/",
         "location": "Agoura Hills, CA"
+      },
+      {
+        "title": "Mixed Signal Electrical Engineer",
+        "date": "2026-12-28",
+        "id": "successfactors:1461455400",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Mixed-Signal-Electrical-Engineer-MA/1461455400/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -92746,14 +92765,16 @@
         "date": "2026-12-18",
         "id": "greenhouse:4518781009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009",
-        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote"
+        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
+        "closed": "2026-12-28"
       },
       {
         "title": "Embedded Software Engineer \u2013 Launch Systems",
         "date": "2026-12-18",
         "id": "greenhouse:4518766009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518766009",
-        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote"
+        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Avionics Engineer \u2013 Launch Systems",
@@ -130386,6 +130407,13 @@
         "id": "workday:JR101961",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/IT-Network-Technician_JR101961",
         "location": "Warsaw, Indiana"
+      },
+      {
+        "title": "Manager - Steering and Brake Systems",
+        "date": "2026-12-28",
+        "id": "workday:JR101962",
+        "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Manager---Steering-and-Brake-Systems_JR101962",
+        "location": "Troy, Michigan"
       }
     ],
     "Beyond Reach Labs": [
@@ -133214,7 +133242,8 @@
         "date": "N/A",
         "id": "workday:JR359638-2",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Intern - Software Engineer (Security/Government)",
@@ -133967,7 +133996,8 @@
         "date": "N/A",
         "id": "ibm:130876",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130876",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f z/OS Core Technologies Back End Developer Intern 2027 - Poughkeepsie",
@@ -134159,7 +134189,8 @@
         "date": "N/A",
         "id": "ibm:132423",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=132423",
-        "location": "Yorktown Heights"
+        "location": "Yorktown Heights",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research Intern 2027 - Superconducting Circuit Design for Quantum Computing",
@@ -134310,7 +134341,8 @@
         "date": "N/A",
         "id": "ibm:134130",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=134130",
-        "location": "Poughkeepsie"
+        "location": "Poughkeepsie",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Back End Developer Intern - NY POK BS - 2027",
@@ -177480,9 +177512,9 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Razer": {
+    "Johnson & Johnson": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
