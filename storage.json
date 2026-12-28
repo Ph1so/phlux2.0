@@ -1273,8 +1273,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027378",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern - CTJ - TS",
@@ -1409,8 +1408,7 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
@@ -1977,8 +1975,7 @@
         "date": "2026-12-18",
         "id": "eightfold:1970393557140508",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2026-12-28"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms for Inference Acceleration",
@@ -1986,6 +1983,13 @@
         "id": "eightfold:1970393557141678",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
         "location": "United States, California, Mountain View"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern - AI Frameworks",
+        "date": "2026-12-28",
+        "id": "eightfold:1970393557167996",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+        "location": "United States, Washington, Redmond"
       }
     ],
     "Amazon": [
@@ -13575,6 +13579,13 @@
         "id": "tesla:293800",
         "url": "https://www.tesla.com/careers/search/job/internship-electric-motor-mechanical-modeling-engineer-motor-design-summer-2027-293800",
         "location": "Palo Alto, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Internship, Chemical Engineer, Cell Engineering (Summer 2027)",
+        "date": "2026-12-28",
+        "id": "tesla:293631",
+        "url": "https://www.tesla.com/careers/search/job/internship-chemical-engineer-cell-engineering-summer-2027-293631",
+        "location": "Fremont, CA"
       }
     ],
     "Gecko Robotics": [
@@ -13866,7 +13877,8 @@
         "date": "N/A",
         "id": "smartrecruiters:744000151714759",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000158312151",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Accounting Analyst Intern",
@@ -14867,7 +14879,8 @@
         "date": "N/A",
         "id": "bamboohr:197",
         "url": "https://mujin.bamboohr.com/careers/197",
-        "location": "Suwanee, GA"
+        "location": "Suwanee, GA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Solutions Engineer",
@@ -39554,6 +39567,13 @@
         "id": "taleo:11586",
         "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11586",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Optics and Photonics Research Intern",
+        "date": "2026-12-28",
+        "id": "taleo:11584",
+        "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11584",
+        "location": "Basking Ridge, NJ"
       }
     ],
     "Diligent Robotics": [
@@ -47398,7 +47418,8 @@
         "date": "N/A",
         "id": "ashby:c46e6886-7bc9-4828-a826-1d54eb3fe8e9",
         "url": "https://jobs.ashbyhq.com/shield/c46e6886-7bc9-4828-a826-1d54eb3fe8e9",
-        "location": "Dallas, TX, US"
+        "location": "Dallas, TX, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Data Engineer, Finance (R6329)",
@@ -50508,7 +50529,8 @@
         "date": "2026-11-09",
         "id": "greenhouse:8350832",
         "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-        "location": "San Francisco, California, USA"
+        "location": "San Francisco, California, USA",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, PhD, Agentic AI",
@@ -62976,6 +62998,13 @@
         "id": "lever:2997b2a8-050e-4185-80f7-6f13bf269a55",
         "url": "https://jobs.lever.co/brightmachines/2997b2a8-050e-4185-80f7-6f13bf269a55",
         "location": "Guadalajara Area, Mexico"
+      },
+      {
+        "title": "Talent Acquisition Partner - Manufacturing",
+        "date": "2026-12-28",
+        "id": "lever:69403096-4047-42f5-83e4-ea6dc64fd3c1",
+        "url": "https://jobs.lever.co/brightmachines/69403096-4047-42f5-83e4-ea6dc64fd3c1",
+        "location": "Florence, Kentucky"
       }
     ],
     "Formic": [
@@ -72873,14 +72902,16 @@
         "date": "2026-10-14",
         "id": "paylocity:4244140",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4244140",
-        "location": "Philadelphia, PA"
+        "location": "Philadelphia, PA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Robotic Software Engineer - (Senior, Staff, Lead) Manipulation",
         "date": "2026-10-14",
         "id": "paylocity:4244294",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4244294",
-        "location": "Philadelphia, PA"
+        "location": "Philadelphia, PA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Sr. Engineer - Electronics",
@@ -91567,8 +91598,7 @@
         "date": "N/A",
         "id": "greenhouse:4433915009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4433915009",
-        "location": "Pueblo, CO",
-        "closed": "2026-12-17"
+        "location": "Pueblo, CO"
       },
       {
         "title": "Procurement Engineer",
@@ -125238,6 +125268,13 @@
         "id": "greenhouse:5519901008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008",
         "location": "San Francisco, CA | New York City, NY; Seattle, WA"
+      },
+      {
+        "title": "Strategic Sourcing Business Partner, Life Sciences",
+        "date": "2026-12-28",
+        "id": "greenhouse:5520359008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
+        "location": "San Francisco, CA; Seattle, WA"
       }
     ],
     "xAI": [
@@ -134444,7 +134481,8 @@
         "date": "N/A",
         "id": "ibm:133145",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=133145",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Storage Systems Research Scientist Intern 2027",
@@ -135893,7 +135931,8 @@
         "date": "2026-12-22",
         "id": "ibm:149735",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=149735",
-        "location": "Chicago"
+        "location": "Chicago",
+        "closed": "2026-12-28"
       }
     ],
     "Bank of America": [
@@ -159868,6 +159907,13 @@
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275",
         "location": "Cambridge, MA",
         "closed": "2026-12-21"
+      },
+      {
+        "title": "\u2b50\ufe0f UI/UX Design Intern (Summer 2027)",
+        "date": "2026-12-28",
+        "id": "workday:JR003179-1",
+        "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1",
+        "location": "Cambridge, MA"
       }
     ],
     "JP Morgan Chase": [
@@ -169598,8 +169644,7 @@
         "date": "2026-11-27",
         "id": "greenhouse:8910047002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8910047002",
-        "location": "Belo Horizonte, Brazil",
-        "closed": "2026-12-28"
+        "location": "Belo Horizonte, Brazil"
       },
       {
         "title": "\u2b50\ufe0f Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics",
@@ -176882,8 +176927,8 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-27",
-      "message_id": "<179843025137.2459.12097212516555243832@phlux>"
+      "date": "2026-12-28",
+      "message_id": "<179848000136.2447.5637458639103812198@phlux>"
     },
     "internship_all": {
       "date": "2026-12-28",
@@ -177361,6 +177406,18 @@
     "Sight Machine": {
       "since": "2026-12-17",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/sightmachine/jobs?page=0&pageSize=100"
+    },
+    "FANUC America": {
+      "since": "2026-12-28",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    "Razer": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "ABB": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     }
   },
   "closures_untracked": {
