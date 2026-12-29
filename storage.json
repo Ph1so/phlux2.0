@@ -1605,8 +1605,7 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557052982",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Internship Opportunities",
@@ -1853,8 +1852,7 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557109739",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-28"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI-Assisted Hardware Design and Security",
@@ -43141,6 +43139,13 @@
         "id": "greenhouse:8982345002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002",
         "location": "New York, NY; San Francisco, CA"
+      },
+      {
+        "title": "Director, Chief of Staff, Chief People Officer",
+        "date": "2026-12-28",
+        "id": "greenhouse:9001162002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002",
+        "location": "San Francisco, CA"
       }
     ],
     "Glydways": [
@@ -177604,10 +177609,6 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Nvidia": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     "Unity": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
@@ -177624,17 +177625,17 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Stryker": {
+    "Snap": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
     },
-    "Mosaic": {
+    "Johnson & Johnson": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Medtronic": {
+    "Northrop Grumman": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
