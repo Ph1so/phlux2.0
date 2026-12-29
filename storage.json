@@ -19767,8 +19767,7 @@
         "date": "N/A",
         "id": "gem:am9icG9zdDpMDCihE7nfOeKA-TZPjRCW",
         "url": "https://jobs.gem.com/chef-robotics/am9icG9zdDpMDCihE7nfOeKA-TZPjRCW",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-21"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Systems Reliability Engineer",
@@ -44058,7 +44057,8 @@
         "date": "N/A",
         "id": "ashby:02eec6d3-59bf-4bee-8467-d611523f99a5",
         "url": "https://jobs.ashbyhq.com/shield/02eec6d3-59bf-4bee-8467-d611523f99a5",
-        "location": "Tokyo, Japan"
+        "location": "Tokyo, Japan",
+        "closed": "2026-12-28"
       },
       {
         "title": "Staff Engineer, LRV Mechanisms (R4937)",
@@ -45742,14 +45742,16 @@
         "date": "N/A",
         "id": "ashby:5ca658b4-1bb8-4606-bdce-0fce65312e67",
         "url": "https://jobs.ashbyhq.com/shield/5ca658b4-1bb8-4606-bdce-0fce65312e67",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Staff Cloud Engineer",
         "date": "N/A",
         "id": "ashby:5fe6645c-4ea8-4d99-bd46-9a1b6a309bd2",
         "url": "https://jobs.ashbyhq.com/shield/5fe6645c-4ea8-4d99-bd46-9a1b6a309bd2",
-        "location": "San Mateo, CA, US"
+        "location": "San Mateo, CA, US",
+        "closed": "2026-12-28"
       },
       {
         "title": "Sr. Staff Lead Site Reliability Engineer",
@@ -177628,29 +177630,17 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Unity": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "General Motors": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Snap": {
+    "Samsung": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Johnson & Johnson": {
+    "Zillow": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
     }
   },
   "closures_untracked": {
