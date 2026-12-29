@@ -514,7 +514,8 @@
         "date": "2026-11-05",
         "id": "workday:JR2028740",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Human-Resources-Intern---Summer-2027_JR2028740",
-        "location": "US, CA, Santa Clara"
+        "location": "US, CA, Santa Clara",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Research and Engineering Intern, Agentic Systems Intelligence \u2013 Summer 2027",
@@ -921,6 +922,13 @@
         "date": "2026-12-22",
         "id": "workday:JR2032252",
         "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--DGX---Summer-2027_JR2032252",
+        "location": "US, CA, Santa Clara"
+      },
+      {
+        "title": "\u2b50\ufe0f Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027",
+        "date": "2026-12-28",
+        "id": "workday:JR2028152",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152",
         "location": "US, CA, Santa Clara"
       }
     ],
@@ -38651,7 +38659,8 @@
         "date": "2026-12-08",
         "id": "ashby:58cb9e6d-c026-4318-8f0f-4f34ca159292",
         "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-28"
       },
       {
         "title": "Senior Technical Program Manager, Software",
@@ -118064,7 +118073,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5432000008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432000008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-28"
       },
       {
         "title": "Commercial Operations Program Manager",
@@ -153948,7 +153958,8 @@
         "date": "N/A",
         "id": "greenhouse:8175569",
         "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
-        "location": "Hybrid - New York, NY"
+        "location": "Hybrid - New York, NY",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Internal Audit Analytics Intern",
@@ -154023,7 +154034,8 @@
         "date": "N/A",
         "id": "greenhouse:8187551",
         "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551",
-        "location": "Hybrid - New York, NY"
+        "location": "Hybrid - New York, NY",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern",
@@ -157659,7 +157671,8 @@
         "date": "N/A",
         "id": "workday:R0000450137",
         "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/22-Corporate-Drive-LugoffSC-29078-8767/Operations-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center--Lugoff--SC_R0000450137",
-        "location": "22 Corporate Drive, Lugoff,SC 29078-8767"
+        "location": "22 Corporate Drive, Lugoff,SC 29078-8767",
+        "closed": "2026-12-28"
       },
       {
         "title": "\u2b50\ufe0f Operations Manager Intern (Starting Summer 2027) Regional Distribution Center, Stuarts Draft, VA",
@@ -177147,6 +177160,12 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Comcast": {
+      "since": "2026-12-28T20:29-05:00",
+      "keys": [
+        "talentbrew:103732997952"
+      ]
     }
   },
   "checked": {
@@ -177613,14 +177632,6 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Target": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Samsung": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "General Motors": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
@@ -177633,9 +177644,13 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Northrop Grumman": {
+    "Boston Dynamics": {
       "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-28",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
