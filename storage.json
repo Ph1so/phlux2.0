@@ -9895,6 +9895,13 @@
         "id": "workday:R3555",
         "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555",
         "location": "Waltham Office (POST)"
+      },
+      {
+        "title": "\u2b50\ufe0f Systems Test Engineer Co-Op",
+        "date": "2026-12-31",
+        "id": "workday:R3565",
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+        "location": "Waltham Office (POST)"
       }
     ],
     "Skydio": [
@@ -11119,8 +11126,7 @@
         "date": "2026-10-14",
         "id": "eightfold:446720737089",
         "url": "https://careers.qualcomm.com/careers/job/446720737089",
-        "location": "San Diego, CA +2",
-        "closed": "2026-12-31"
+        "location": "San Diego, CA +2"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Internship - Summer 2027",
@@ -20010,7 +20016,8 @@
         "date": "2026-12-04",
         "id": "gem:am9icG9zdDpOXJ7cDeLrm18BvI32atOi",
         "url": "https://jobs.gem.com/chef-robotics/am9icG9zdDpOXJ7cDeLrm18BvI32atOi",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Field Engineering Technician, San Francisco Bay Area (All Levels) (Copy)",
@@ -125977,6 +125984,13 @@
         "id": "greenhouse:5520359008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
         "location": "San Francisco, CA; Seattle, WA"
+      },
+      {
+        "title": "SOX Lead, Technical Accounting",
+        "date": "2026-12-31",
+        "id": "greenhouse:5514304008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514304008",
+        "location": "San Francisco, CA"
       }
     ],
     "xAI": [
@@ -178529,19 +178543,23 @@
     },
     "Tesla": {
       "since": "2026-12-31",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 403; undetected-chromedriver: Refused: page denied)"
     },
-    "Northrop Grumman": {
+    "Razer": {
       "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
     },
-    "Rockwell Automation": {
+    "Samsung": {
       "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Johnson & Johnson": {
+    "Zillow": {
       "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
