@@ -1140,6 +1140,13 @@
         "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318",
         "location": "Mountain View, CA +11",
         "closed": "2026-11-30"
+      },
+      {
+        "title": "Systems Architecture Engineer, Communication Theory, PhD, Early Career",
+        "date": "2026-12-31",
+        "id": "google:115136473895707334",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/115136473895707334",
+        "location": "Sunnyvale, CA +1"
       }
     ],
     "Netflix": [
@@ -74283,7 +74290,8 @@
         "date": "2026-12-03",
         "id": "workday:R572842",
         "url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842",
-        "location": "Tempe, Arizona"
+        "location": "Tempe, Arizona",
+        "closed": "2026-12-31"
       }
     ],
     "Persona AI": [
@@ -76205,7 +76213,8 @@
         "date": "2026-12-21",
         "id": "workday:R-116185",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Milano-Italy/Medical-Affairs-Excellence-Internship--Curricolare-_R-116185",
-        "location": "Milano, Italy"
+        "location": "Milano, Italy",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Health Economics and Market Access Internship",
@@ -76339,6 +76348,13 @@
         "id": "workday:R-103371",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371",
         "location": "Cornelia, Georgia, United States of America"
+      },
+      {
+        "title": "\u2b50\ufe0f \u5f3a\u751f\u533b\u7f8e\u4e0e\u91cd\u5efa\u4e8b\u4e1a\u90e8 Marketing Intern",
+        "date": "2026-12-31",
+        "id": "workday:R-117860",
+        "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Shanghai-China/-Marketing-Intern_R-117860",
+        "location": "Shanghai, China"
       }
     ],
     "PlusAI": [
@@ -132104,7 +132120,8 @@
         "date": "2026-11-02",
         "id": "workday:R51072",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Spartanburg-South-Carolina-United-States/Digital-Technology-Intern_R51072",
-        "location": "Spartanburg, South Carolina, United States"
+        "location": "Spartanburg, South Carolina, United States",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Human Resources Intern",
@@ -132132,7 +132149,8 @@
         "date": "2026-11-02",
         "id": "workday:R51213",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Spartanburg-South-Carolina-United-States/Mechanical-Engineer-Intern_R51213",
-        "location": "Spartanburg, South Carolina, United States"
+        "location": "Spartanburg, South Carolina, United States",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Fluid Power Engineer Intern",
@@ -132561,7 +132579,8 @@
         "date": "2026-11-02",
         "id": "workday:R50268",
         "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Digital-Technology-Intern_R50268",
-        "location": "Oshkosh, Wisconsin, United States"
+        "location": "Oshkosh, Wisconsin, United States",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Finance & Accounting Intern",
@@ -177965,12 +177984,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Stryker": {
-      "since": "2026-12-31T02:10-05:00",
-      "keys": [
-        "workday:R572842"
-      ]
     }
   },
   "checked": {
@@ -178131,7 +178144,7 @@
     "Tuesday Labs": "2026-12-31",
     "Weave Robotics": "2026-12-31",
     "Boost Robotics": "2026-12-31",
-    "Oshkosh": "2026-12-29",
+    "Oshkosh": "2026-12-31",
     "General Robotics": "2026-12-31",
     "Eka Robotics": "2026-12-31",
     "Bonsai Robotics": "2026-12-17",
@@ -178202,7 +178215,7 @@
     "Duolingo": "2026-12-31",
     "Leidos": "2026-12-31",
     "Radix Trading": "2026-12-31",
-    "Razer": "2026-12-29",
+    "Razer": "2026-12-31",
     "Docusign": "2026-12-17",
     "Sentry": "2026-12-31",
     "Tencent": "2026-12-31",
@@ -178241,7 +178254,7 @@
     "Impulse Space": "2026-12-31",
     "Hadrian": "2026-12-31",
     "Saildrone": "2026-12-31",
-    "Johnson & Johnson": "2026-12-29",
+    "Johnson & Johnson": "2026-12-31",
     "Stryker": "2026-12-31",
     "PROCEPT BioRobotics": "2026-12-31",
     "Berkshire Grey": "2026-12-31",
@@ -178264,7 +178277,7 @@
     "Lightwheel": "2026-12-31",
     "Tutor Intelligence": "2026-12-31",
     "AMD": "2026-12-17",
-    "Unity": "2026-12-28",
+    "Unity": "2026-12-31",
     "Konrad": "2026-12-31",
     "MIT Lincoln Laboratory": "2026-12-31",
     "General Intuition": "2026-12-31",
@@ -178436,50 +178449,6 @@
     "Samsung": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-28",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-29",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Oshkosh": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-31",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Hugging Face": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    "Pony.ai": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
-    },
-    "Realtime Robotics": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
-    },
-    "Origin": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
-    },
-    "Terabase Energy": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
