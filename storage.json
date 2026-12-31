@@ -89399,6 +89399,13 @@
         "id": "successfactors:1461920800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Design Engineering Co-Op Spring 2027, (Teradyne, North Reading, MA)",
+        "date": "2026-12-31",
+        "id": "successfactors:1462022500",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1462022500/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -100002,6 +100009,13 @@
         "id": "greenhouse:5047547101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5047547101&gh_jid=5047547101",
         "location": "Sofia, Bulgaria"
+      },
+      {
+        "title": "Senior Sales Manager",
+        "date": "2026-12-31",
+        "id": "greenhouse:5036208101",
+        "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5036208101&gh_jid=5036208101",
+        "location": "Krakow, Poland; Remote, Poland"
       }
     ],
     "Northrop Grumman": [
@@ -160558,14 +160572,16 @@
         "date": "N/A",
         "id": "workday:JR002884",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Co-op--Spring-2027-_JR002884",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Sensor Electrical Engineering Co-op (Spring 2027)",
         "date": "N/A",
         "id": "workday:JR002885",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Sensor-Electrical-Engineering-Co-op--Spring-2027-_JR002885",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering & System Packaging Co-Op (Spring 2027)",
@@ -160734,7 +160750,8 @@
         "date": "2026-12-10",
         "id": "workday:JR002883-1",
         "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op--Spring-2027-_JR002883-1",
-        "location": "Cambridge, MA"
+        "location": "Cambridge, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Contracts Closeout Intern (Summer 2027)",
@@ -178469,6 +178486,30 @@
     "Caterpillar": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Unity": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Stryker": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
