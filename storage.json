@@ -1147,6 +1147,13 @@
         "id": "google:115136473895707334",
         "url": "https://www.google.com/about/careers/applications/jobs/results/115136473895707334",
         "location": "Sunnyvale, CA +1"
+      },
+      {
+        "title": "Silicon Digital Design Engineer, PhD, Early Career, 2027 Start",
+        "date": "2026-12-31",
+        "id": "google:139167400032379590",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/139167400032379590",
+        "location": "Sunnyvale, CA +1"
       }
     ],
     "Netflix": [
@@ -77940,7 +77947,8 @@
         "date": "2026-11-20",
         "id": "workday:R8576",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Atlassian-Administrator_R8576",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Intern- Software Engineer, Front-End",
@@ -178449,6 +178457,18 @@
     "Samsung": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
     }
   },
   "closures_untracked": {
