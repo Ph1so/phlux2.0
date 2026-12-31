@@ -1444,7 +1444,8 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557041730",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-        "location": "United States, Washington, Redmond +1"
+        "location": "United States, Washington, Redmond +1",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning at MSR NYC",
@@ -1472,7 +1473,8 @@
         "date": "2026-10-19",
         "id": "eightfold:1970393557043754",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Business Program Management INTERN",
@@ -3935,6 +3937,13 @@
         "id": "amazon:10636535",
         "url": "https://www.amazon.jobs/en/jobs/10636535/senior-university-recruiter-mba-programs-amazon-university-talent-acquisition",
         "location": "Seattle, WA"
+      },
+      {
+        "title": "Cloud Hardware Engineer, AWS - Early Career (2027)",
+        "date": "2026-12-31",
+        "id": "amazon:10627335",
+        "url": "https://www.amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027",
+        "location": "Seattle, WA +3"
       }
     ],
     "Meta": [
@@ -14341,6 +14350,13 @@
         "date": "2026-12-28",
         "id": "smartrecruiters:744000169163197",
         "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+        "location": "Sunnyvale, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Strategic Funding & Patient Access Intern",
+        "date": "2026-12-31",
+        "id": "smartrecruiters:744000169534839",
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000169534839",
         "location": "Sunnyvale, CA"
       }
     ],
@@ -50308,6 +50324,20 @@
         "id": "ashby:2af7b389-a5a7-4f8c-9d6f-6904a36dd8b2",
         "url": "https://jobs.ashbyhq.com/shield/2af7b389-a5a7-4f8c-9d6f-6904a36dd8b2",
         "location": "Arlington, VA, US"
+      },
+      {
+        "title": "Strategic Sourcing and Contracts Manager",
+        "date": "2026-12-31",
+        "id": "ashby:09f48148-e54e-4cdd-b4d5-6d445ce2188a",
+        "url": "https://jobs.ashbyhq.com/shield/09f48148-e54e-4cdd-b4d5-6d445ce2188a",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Staff Supplier Development Engineer - Electrical",
+        "date": "2026-12-31",
+        "id": "ashby:3ff2e818-bec8-4c7a-a440-0634abae71d6",
+        "url": "https://jobs.ashbyhq.com/shield/3ff2e818-bec8-4c7a-a440-0634abae71d6",
+        "location": "Dallas, TX, US"
       }
     ],
     "Swarm Aero": [
@@ -78562,7 +78592,8 @@
         "date": "N/A",
         "id": "workday:2026-R178",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Michigan/Regional-Business-Director---Great-Lakes_2026-R178",
-        "location": "Michigan"
+        "location": "Michigan",
+        "closed": "2026-12-31"
       },
       {
         "title": "Quality Control Inspector II",
@@ -91056,7 +91087,8 @@
         "date": "2026-10-21",
         "id": "phenom:12805",
         "url": "https://careers.zimmerbiomet.com/us/en/job/12805/RTR-Accountant-Intern-Nov-Dec-2026-intake",
-        "location": "KualaLumpur, Malaysia"
+        "location": "KualaLumpur, Malaysia",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, Human Resources",
@@ -178483,33 +178515,13 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Target": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Caterpillar": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
-    },
     "Nvidia": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Snap": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "Unity": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Stryker": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     },
     "Oshkosh": {
       "since": "2026-12-31",
@@ -178517,31 +178529,15 @@
     },
     "Tesla": {
       "since": "2026-12-31",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "RedHat": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
-    "Leidos": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
-    },
-    "T-Mobile": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 403; undetected-chromedriver: Refused: page denied)"
     },
     "Medtronic": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
