@@ -2018,7 +2018,8 @@
         "date": "2026-12-28",
         "id": "eightfold:1970393557167996",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Large Language Model Foundations",
@@ -11048,7 +11049,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
@@ -11063,7 +11065,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741716",
         "url": "https://careers.qualcomm.com/careers/job/446720741716",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Finance & Accounting Internship - Summer 2027",
@@ -11077,7 +11080,8 @@
         "date": "2026-10-10",
         "id": "eightfold:446721016647",
         "url": "https://careers.qualcomm.com/careers/job/446721016647",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Sales & Business Development Internship - Summer 2027",
@@ -20157,7 +20161,8 @@
         "date": "N/A",
         "id": "greenhouse:7987208003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987208003",
-        "location": "Long Beach, CA"
+        "location": "Long Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Test Engineering Intern Spring 2027",
@@ -134421,8 +134426,7 @@
         "date": "N/A",
         "id": "ibm:128339",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128339",
-        "location": "Multiple Cities",
-        "closed": "2026-12-31"
+        "location": "Multiple Cities"
       },
       {
         "title": "Mainframe System Verification Tester Apprentice",
@@ -135194,8 +135198,7 @@
         "date": "N/A",
         "id": "ibm:128345",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128345",
-        "location": "Multiple Cities",
-        "closed": "2026-12-31"
+        "location": "Multiple Cities"
       },
       {
         "title": "\u2b50\ufe0f AI Foundations - Software Engineer - Research Internship 2027",
@@ -178541,25 +178544,9 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Tesla": {
-      "since": "2026-12-31",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: HTTP 403; undetected-chromedriver: Refused: page denied)"
-    },
-    "Razer": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
     "Samsung": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     }
   },
   "closures_untracked": {
