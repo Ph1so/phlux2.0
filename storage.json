@@ -89733,7 +89733,8 @@
         "date": "N/A",
         "id": "successfactors:1376289455",
         "url": "https://jobs.kuka.com/job/Dubai-Field-Service-Engineer-Morocco-%28Dakhla%29/1376289455/",
-        "location": "Dubai, United Arab Emirates"
+        "location": "Dubai, United Arab Emirates",
+        "closed": "2026-12-31"
       },
       {
         "title": "Field Service Engineer - Rover (High Travel) - Denver / Dallas / Chicago / Philadelphia",
@@ -91132,7 +91133,8 @@
         "date": "N/A",
         "id": "phenom:13093",
         "url": "https://careers.zimmerbiomet.com/us/en/job/13093/Operations-Efficiency-Intern",
-        "location": "Johannesburg, South Africa"
+        "location": "Johannesburg, South Africa",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Spring Intern, Connected Health Clinical Content",
@@ -137670,6 +137672,13 @@
         "id": "morganstanley:21517",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21517",
         "location": "London, United Kingdom"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Investment Management Off-Cycle Internship Parametric EMEA (Paris)",
+        "date": "2026-12-31",
+        "id": "morganstanley:21763",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21763",
+        "location": "Paris, France"
       }
     ],
     "Cisco": [
@@ -178549,54 +178558,6 @@
     "Samsung": {
       "since": "2026-12-31",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
-    "Intel": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Autodesk": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
-    "Nvidia": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Rockwell Automation": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
-    },
-    "Unity": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Razer": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
-    },
-    "Target": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Zillow": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     },
     "Oshkosh": {
       "since": "2026-12-31",
