@@ -1998,6 +1998,13 @@
         "id": "eightfold:1970393557167996",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
         "location": "United States, Washington, Redmond"
+      },
+      {
+        "title": "\u2b50\ufe0f Research Intern - Large Language Model Foundations",
+        "date": "2026-12-31",
+        "id": "eightfold:1970393557168603",
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+        "location": "United States, Washington, Redmond"
       }
     ],
     "Amazon": [
@@ -2181,7 +2188,8 @@
         "title": "\u2b50\ufe0f Systems Development Engineer Intern, (US) 2027",
         "date": "2026-10-08",
         "id": "amazon:10573984",
-        "closed": "N/A"
+        "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
+        "location": "Bellevue, WA"
       },
       {
         "title": "\u2b50\ufe0f Embedded Firmware Co-op, Amazon Robotics - Spring 2027",
@@ -3635,7 +3643,8 @@
         "date": "2026-12-09",
         "id": "amazon:10624909",
         "url": "https://www.amazon.jobs/en/jobs/10624909/id-tech-aws-infra-delivery-ops-6az-aws-infra-delivery-ops",
-        "location": "Sterling, VA"
+        "location": "Sterling, VA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Program Manager, Personalization",
@@ -9281,7 +9290,8 @@
         "date": "2026-10-13",
         "id": "greenhouse:7999929003",
         "url": "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-        "location": "South San Francisco, California, USA"
+        "location": "South San Francisco, California, USA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Flight Test Engineer Intern (Summer 2027)",
@@ -9911,7 +9921,8 @@
         "title": "\u2b50\ufe0f Embedded Software Engineer Intern - Summer 2027",
         "date": "2026-10-13",
         "id": "ashby:8994767e-fd53-4ca2-b0ef-fe0923c1e260",
-        "closed": "N/A"
+        "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+        "location": "San Mateo, California, United States"
       },
       {
         "title": "\u2b50\ufe0f Manufacturing Software Engineer Intern - Winter 2027",
@@ -10993,7 +11004,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741706",
         "url": "https://careers.qualcomm.com/careers/job/446720741706",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Information Technology (IT) Internship \u2013 Summer 2027",
@@ -11091,6 +11103,13 @@
         "date": "2026-12-11",
         "id": "eightfold:446721161553",
         "url": "https://careers.qualcomm.com/careers/job/446721161553",
+        "location": "San Diego, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+        "date": "2026-12-31",
+        "id": "eightfold:446723037891",
+        "url": "https://careers.qualcomm.com/careers/job/446723037891",
         "location": "San Diego, CA"
       }
     ],
@@ -14916,8 +14935,7 @@
         "date": "2026-10-13",
         "id": "bamboohr:156",
         "url": "https://mujin.bamboohr.com/careers/156",
-        "location": "Suwanee, GA",
-        "closed": "2026-12-28"
+        "location": "Suwanee, GA"
       },
       {
         "title": "Field Service Technician",
@@ -15035,7 +15053,8 @@
         "date": "2026-12-16",
         "id": "bamboohr:218",
         "url": "https://mujin.bamboohr.com/careers/218",
-        "location": "Suwanee, GA"
+        "location": "Suwanee, GA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Intern - Software Development (Spring 2027)",
@@ -15044,6 +15063,20 @@
         "url": "https://mujin.bamboohr.com/careers/165",
         "location": "Suwanee, GA",
         "closed": "2026-12-22"
+      },
+      {
+        "title": "Robotics Software Engineer I - Integration",
+        "date": "2026-12-31",
+        "id": "bamboohr:219",
+        "url": "https://mujin.bamboohr.com/careers/219",
+        "location": "Suwanee, GA"
+      },
+      {
+        "title": "Technical Lead - Computer Vision",
+        "date": "2026-12-31",
+        "id": "bamboohr:220",
+        "url": "https://mujin.bamboohr.com/careers/220",
+        "location": "Suwanee, GA"
       }
     ],
     "GreyOrange": [
@@ -17695,7 +17728,8 @@
         "date": "N/A",
         "id": "greenhouse:5786075004",
         "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=5786075004",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-31"
       },
       {
         "title": "Staff Robotics Software Engineer, Teleoperations Architecture",
@@ -19608,6 +19642,34 @@
         "id": "greenhouse:8999337002",
         "url": "https://boards.greenhouse.io/pathrobotics/jobs/8999337002?gh_jid=8999337002",
         "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Indirect Procurement",
+        "date": "2026-12-31",
+        "id": "greenhouse:9003606002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/9003606002?gh_jid=9003606002",
+        "location": "Columbus, Ohio, United States"
+      },
+      {
+        "title": "Quality Engineer - Build & Deployment",
+        "date": "2026-12-31",
+        "id": "greenhouse:9002580002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/9002580002?gh_jid=9002580002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Quality Engineer - Design & Build",
+        "date": "2026-12-31",
+        "id": "greenhouse:9001123002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/9001123002?gh_jid=9001123002",
+        "location": "Columbus, Ohio"
+      },
+      {
+        "title": "Warehouse Supervisor",
+        "date": "2026-12-31",
+        "id": "greenhouse:9003597002",
+        "url": "https://boards.greenhouse.io/pathrobotics/jobs/9003597002?gh_jid=9003597002",
+        "location": "Columbus, Ohio, United States"
       }
     ],
     "Figure AI": [
@@ -20286,7 +20348,8 @@
         "date": "N/A",
         "id": "greenhouse:7996576003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996576003",
-        "location": "Albuquerque, NM"
+        "location": "Albuquerque, NM",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Security Analyst Intern Spring 2027",
@@ -20404,6 +20467,27 @@
         "id": "greenhouse:8241098003",
         "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003",
         "location": "Auckland, NZ"
+      },
+      {
+        "title": "\u2b50\ufe0f Information Systems Intern Summer 2027",
+        "date": "2026-12-31",
+        "id": "greenhouse:8237280003",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+        "location": "Albuquerque, NM"
+      },
+      {
+        "title": "\u2b50\ufe0f Spacecraft Operations Intern Summer 2027",
+        "date": "2026-12-31",
+        "id": "greenhouse:8246878003",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
+        "location": "Littleton, CO"
+      },
+      {
+        "title": "\u2b50\ufe0f Spacecraft Operations Intern Summer 2027",
+        "date": "2026-12-31",
+        "id": "greenhouse:8246867003",
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246867003",
+        "location": "Long Beach, CA"
       }
     ],
     "Motional": [
@@ -25243,7 +25327,8 @@
         "date": "N/A",
         "id": "ashby:a47b17d8-f067-40ae-b888-b3281cea7ef3",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/a47b17d8-f067-40ae-b888-b3281cea7ef3",
-        "location": "Mountain View, CA +3"
+        "location": "Mountain View, CA +3",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Insurance Risk Manager",
@@ -25593,7 +25678,8 @@
         "date": "N/A",
         "id": "ashby:b755dc84-3600-4a44-ae04-0f366883d553",
         "url": "https://jobs.ashbyhq.com/aurora-operations-inc/b755dc84-3600-4a44-ae04-0f366883d553",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Sr Full Stack UX Engineer",
@@ -32326,7 +32412,8 @@
         "date": "N/A",
         "id": "greenhouse:8263455",
         "url": "https://nuro.ai/careersitem?gh_jid=8263455",
-        "location": "Mountain View, California (HQ)"
+        "location": "Mountain View, California (HQ)",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Software Engineer, Ride-Hailing Product",
@@ -32982,6 +33069,13 @@
         "date": "2026-12-23",
         "id": "greenhouse:8510389",
         "url": "https://nuro.ai/careersitem?gh_jid=8510389",
+        "location": "Mountain View, California (HQ)"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Summer Intern, Embedded Software Engineer",
+        "date": "2026-12-31",
+        "id": "greenhouse:8470421",
+        "url": "https://nuro.ai/careersitem?gh_jid=8470421",
         "location": "Mountain View, California (HQ)"
       }
     ],
@@ -35480,7 +35574,8 @@
         "date": "2026-11-12",
         "id": "smartrecruiters:744000161339309",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Research Intern: Multimodal Foundation Models for Healthcare",
@@ -35617,7 +35712,8 @@
         "date": "2026-12-22",
         "id": "smartrecruiters:744000168532854",
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-        "location": "Sunnyvale, CA"
+        "location": "Sunnyvale, CA",
+        "closed": "2026-12-31"
       }
     ],
     "Intrinsic": [
@@ -38286,6 +38382,13 @@
         "id": "lever:eb8cd96f-e38d-472f-aba8-60c7ec79bbda",
         "url": "https://jobs.lever.co/picklerobot/eb8cd96f-e38d-472f-aba8-60c7ec79bbda",
         "location": "Charlestown, MA"
+      },
+      {
+        "title": "Industrial Electrical Engineer",
+        "date": "2026-12-31",
+        "id": "lever:4d24a565-0603-425c-9f73-8cfb7c61703b",
+        "url": "https://jobs.lever.co/picklerobot/4d24a565-0603-425c-9f73-8cfb7c61703b",
+        "location": "Charlestown, MA"
       }
     ],
     "ScoutAI": [
@@ -39615,6 +39718,20 @@
         "id": "taleo:11584",
         "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11584",
         "location": "Basking Ridge, NJ"
+      },
+      {
+        "title": "\u2b50\ufe0f Thermal Engineering Intern",
+        "date": "2026-12-31",
+        "id": "taleo:11588",
+        "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11588",
+        "location": "San Jose, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Wearable electronics Research Intern",
+        "date": "2026-12-31",
+        "id": "taleo:11587",
+        "url": "https://phf.tbe.taleo.net/phf01/ats/careers/v2/viewRequisition?org=FUTUREWEITECH&cws=47&rid=11587",
+        "location": "San Jose, CA"
       }
     ],
     "Diligent Robotics": [
@@ -40702,7 +40819,8 @@
         "date": "2026-11-13",
         "id": "greenhouse:5292798007",
         "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5292798007",
-        "location": "Torrance, California, United States"
+        "location": "Torrance, California, United States",
+        "closed": "2026-12-31"
       },
       {
         "title": "Director of Financial Reporting",
@@ -41108,8 +41226,7 @@
         "date": "N/A",
         "id": "greenhouse:8772592002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8772592002?gh_jid=8772592002",
-        "location": "Seattle, WA",
-        "closed": "2026-11-22"
+        "location": "Seattle, WA"
       },
       {
         "title": "Data Scientist - Algorithms, Mapping",
@@ -41697,7 +41814,8 @@
         "date": "N/A",
         "id": "greenhouse:8684440002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8684440002?gh_jid=8684440002",
-        "location": "Toronto, Canada"
+        "location": "Toronto, Canada",
+        "closed": "2026-12-31"
       },
       {
         "title": "ML Software Engineer, ETA",
@@ -41808,13 +41926,11 @@
         "date": "N/A",
         "id": "greenhouse:8772594002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8772594002?gh_jid=8772594002",
-        "location": "Seattle, WA",
-        "closed": "2026-11-22"
+        "location": "Seattle, WA"
       },
       {
         "title": "Software Engineer",
-        "date": "N/A",
-        "closed": "2026-11-22"
+        "date": "N/A"
       },
       {
         "title": "Software Engineer - Self Service Intelligence, SCC Eng",
@@ -42638,7 +42754,8 @@
         "date": "2026-11-17",
         "id": "greenhouse:8948514002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/8948514002?gh_jid=8948514002",
-        "location": "Nashville, TN"
+        "location": "Nashville, TN",
+        "closed": "2026-12-31"
       },
       {
         "title": "Android Software Developer, Lyft Urban Solutions",
@@ -43160,6 +43277,34 @@
         "id": "greenhouse:9001162002",
         "url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Analytics Lead",
+        "date": "2026-12-31",
+        "id": "greenhouse:9003102002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9003102002?gh_jid=9003102002",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "Analytics Manager",
+        "date": "2026-12-31",
+        "id": "greenhouse:9003107002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002",
+        "location": "New York, NY"
+      },
+      {
+        "title": "Healthcare & Business Support Associate, Support Operations",
+        "date": "2026-12-31",
+        "id": "greenhouse:9001805002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9001805002?gh_jid=9001805002",
+        "location": "Nashville, TN"
+      },
+      {
+        "title": "Senior Backend Engineer, Road Safety & Telematics",
+        "date": "2026-12-31",
+        "id": "greenhouse:9003729002",
+        "url": "https://app.careerpuck.com/job-board/lyft/job/9003729002?gh_jid=9003729002",
+        "location": "Toronto, Canada"
       }
     ],
     "Glydways": [
@@ -43244,7 +43389,8 @@
         "date": "N/A",
         "id": "greenhouse:5200159007",
         "url": "https://job-boards.greenhouse.io/glydways/jobs/5200159007",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-31"
       },
       {
         "title": "Software Engineer - XIL Platform",
@@ -43397,6 +43543,13 @@
         "id": "greenhouse:5328476007",
         "url": "https://job-boards.greenhouse.io/glydways/jobs/5328476007",
         "location": "San Francisco-Bay Area, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f Autonomy Software Engineering Intern",
+        "date": "2026-12-31",
+        "id": "greenhouse:5340331007",
+        "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+        "location": "Remote"
       }
     ],
     "Scythe Robotics": [],
@@ -44063,8 +44216,7 @@
         "date": "N/A",
         "id": "ashby:02eec6d3-59bf-4bee-8467-d611523f99a5",
         "url": "https://jobs.ashbyhq.com/shield/02eec6d3-59bf-4bee-8467-d611523f99a5",
-        "location": "Tokyo, Japan",
-        "closed": "2026-12-28"
+        "location": "Tokyo, Japan"
       },
       {
         "title": "Staff Engineer, LRV Mechanisms (R4937)",
@@ -44662,7 +44814,8 @@
         "date": "N/A",
         "id": "ashby:f2e69f96-36fc-4a63-8592-d4f5a92b1bd0",
         "url": "https://jobs.ashbyhq.com/shield/f2e69f96-36fc-4a63-8592-d4f5a92b1bd0",
-        "location": "Arlington, VA, US"
+        "location": "Arlington, VA, US",
+        "closed": "2026-12-31"
       },
       {
         "title": "Software Engineer II, Autonomy Behaviors (R5202)",
@@ -45511,7 +45664,8 @@
         "date": "N/A",
         "id": "ashby:d2b74767-f7d5-4a6b-a321-cf5c0f0012a0",
         "url": "https://jobs.ashbyhq.com/shield/d2b74767-f7d5-4a6b-a321-cf5c0f0012a0",
-        "location": "San Diego, CA, US"
+        "location": "San Diego, CA, US",
+        "closed": "2026-12-31"
       },
       {
         "title": "Program Manager (R4930)",
@@ -48111,7 +48265,8 @@
         "date": "N/A",
         "id": "ashby:041bb3f4-cf1d-4208-a0cc-4ae63554ad0f",
         "url": "https://jobs.ashbyhq.com/shield/041bb3f4-cf1d-4208-a0cc-4ae63554ad0f",
-        "location": "Arlington, VA, US +1"
+        "location": "Arlington, VA, US +1",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Staff Engineer, System Security (R6509)",
@@ -48488,7 +48643,8 @@
         "date": "2026-11-27",
         "id": "ashby:af061c1a-f291-4540-be30-2df5adc22cc5",
         "url": "https://jobs.ashbyhq.com/shield/af061c1a-f291-4540-be30-2df5adc22cc5",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f June 2027 Co-Op - Electrical Engineering Inter",
@@ -49430,7 +49586,8 @@
         "date": "2026-12-15",
         "id": "ashby:489116f1-7611-4c12-949e-b03bfc36b333",
         "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-31"
       },
       {
         "title": "Sr Engineer, AI Governance & Operations",
@@ -49850,15 +50007,15 @@
         "date": "2026-12-21",
         "id": "ashby:7f5fcbf2-896b-4073-b41a-95b8f8e0e046",
         "url": "https://jobs.ashbyhq.com/shield/7f5fcbf2-896b-4073-b41a-95b8f8e0e046",
-        "location": "San Mateo, CA, US"
+        "location": "San Mateo, CA, US",
+        "closed": "2026-12-31"
       },
       {
         "title": "Payroll Administrator",
         "date": "2026-12-21",
         "id": "ashby:b9b93a15-956e-434a-88a8-d47b36a17bf2",
         "url": "https://jobs.ashbyhq.com/shield/b9b93a15-956e-434a-88a8-d47b36a17bf2",
-        "location": "San Diego, CA, US",
-        "closed": "2026-12-22"
+        "location": "San Diego, CA, US"
       },
       {
         "title": "Lead FP&A Analyst",
@@ -49970,7 +50127,8 @@
         "date": "2026-12-23",
         "id": "ashby:0043a9ed-d598-4028-afae-c0ec18d32232",
         "url": "https://jobs.ashbyhq.com/shield/0043a9ed-d598-4028-afae-c0ec18d32232",
-        "location": "Seattle, WA, US"
+        "location": "Seattle, WA, US",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Software Engineer, Autonomous Pilot Integration - Expeditionary",
@@ -50013,6 +50171,27 @@
         "id": "ashby:50b9c11a-8f1d-4cba-8a1c-21139a5c0199",
         "url": "https://jobs.ashbyhq.com/shield/50b9c11a-8f1d-4cba-8a1c-21139a5c0199",
         "location": "Arlington, VA, US +2"
+      },
+      {
+        "title": "External Job Title",
+        "date": "2026-12-31",
+        "id": "ashby:fdbdca84-d11c-4f52-b0cd-64efd204d4d0",
+        "url": "https://jobs.ashbyhq.com/shield/fdbdca84-d11c-4f52-b0cd-64efd204d4d0",
+        "location": "San Diego, CA, US"
+      },
+      {
+        "title": "Engineer I, Mechanical",
+        "date": "2026-12-31",
+        "id": "ashby:e058b36d-43a2-4a80-8df1-5034e40b53bb",
+        "url": "https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb",
+        "location": "Dallas, TX, US"
+      },
+      {
+        "title": "Senior Staff Technical Program Manager - Avionics (6880)",
+        "date": "2026-12-31",
+        "id": "ashby:2af7b389-a5a7-4f8c-9d6f-6904a36dd8b2",
+        "url": "https://jobs.ashbyhq.com/shield/2af7b389-a5a7-4f8c-9d6f-6904a36dd8b2",
+        "location": "Arlington, VA, US"
       }
     ],
     "Swarm Aero": [
@@ -51695,14 +51874,16 @@
         "date": "N/A",
         "id": "ashby:85673a43-e020-4056-8876-df9798989525",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/85673a43-e020-4056-8876-df9798989525",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-31"
       },
       {
         "title": "Fleet Operations Regional Manager - Eastern Region",
         "date": "N/A",
         "id": "ashby:eca9c87e-fa5f-4c27-b8ef-4fe8593105ed",
         "url": "https://jobs.ashbyhq.com/bedrock-robotics/eca9c87e-fa5f-4c27-b8ef-4fe8593105ed",
-        "location": "Remote"
+        "location": "Remote",
+        "closed": "2026-12-31"
       },
       {
         "title": "Global Supply Manager",
@@ -54467,7 +54648,8 @@
         "date": "2026-10-08",
         "id": "ashby:4af795eb-d4da-46ba-83f9-08e50afd9a72",
         "url": "https://jobs.ashbyhq.com/applied/4af795eb-d4da-46ba-83f9-08e50afd9a72",
-        "location": "Sunnyvale"
+        "location": "Sunnyvale",
+        "closed": "2026-12-31"
       },
       {
         "title": "Hardware Operations Program Manager",
@@ -59732,7 +59914,8 @@
         "date": "2026-11-04",
         "id": "google:129129141264884422",
         "url": "https://www.google.com/about/careers/applications/jobs/results/129129141264884422",
-        "location": "Bengaluru, Karnataka, India"
+        "location": "Bengaluru, Karnataka, India",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Research Engineer, GenMedia Safety, DeepMind",
@@ -60661,7 +60844,15 @@
         "date": "2026-12-24",
         "id": "google:92087368692966086",
         "url": "https://www.google.com/about/careers/applications/jobs/results/92087368692966086",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-31"
+      },
+      {
+        "title": "Software Engineer, Hardware Accelerators Performance for Gemini, DeepMind",
+        "date": "2026-12-31",
+        "id": "google:102271887203017414",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/102271887203017414",
+        "location": "Mountain View, CA +1"
       }
     ],
     "Wing": [
@@ -61600,7 +61791,8 @@
         "date": "2026-12-26",
         "id": "ashby:82eaa835-7562-4abb-854c-58d584b14e5e",
         "url": "https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e",
-        "location": "Redwood City, CA"
+        "location": "Redwood City, CA",
+        "closed": "2026-12-31"
       }
     ],
     "Dexterity": [
@@ -62153,7 +62345,8 @@
         "date": "2026-11-18",
         "id": "greenhouse:4514014009",
         "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4514014009",
-        "location": "South San Francisco, CA"
+        "location": "South San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Maintenance Development Engineer",
@@ -62196,6 +62389,13 @@
         "id": "greenhouse:4567983009",
         "url": "https://nimble.ai/careers?gh_jid=4567983009",
         "location": "San Francisco, California, United States"
+      },
+      {
+        "title": "Software Engineer III, Cloud Applications",
+        "date": "2026-12-31",
+        "id": "greenhouse:4407974009",
+        "url": "https://nimble.ai/careers?gh_jid=4407974009",
+        "location": "San Francisco, CA"
       }
     ],
     "Outrider": [
@@ -62356,7 +62556,8 @@
         "date": "2026-10-14",
         "id": "ashby:75e22912-268d-4d2a-9531-986fb5ba34cd",
         "url": "https://jobs.ashbyhq.com/standardbots/75e22912-268d-4d2a-9531-986fb5ba34cd",
-        "location": "US-West Coast (remote)"
+        "location": "US-West Coast (remote)",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Applications Engineer (West Coast)",
@@ -62847,6 +63048,20 @@
         "id": "ashby:ca8b887b-5932-471f-aad2-11bd9b78c7dc",
         "url": "https://jobs.ashbyhq.com/StandardBots/ca8b887b-5932-471f-aad2-11bd9b78c7dc",
         "location": "Glen Cove, NY"
+      },
+      {
+        "title": "Field Marketing Manager - East",
+        "date": "2026-12-31",
+        "id": "ashby:3448071a-9be2-43b7-9541-56afe1a5d54a",
+        "url": "https://jobs.ashbyhq.com/StandardBots/3448071a-9be2-43b7-9541-56afe1a5d54a",
+        "location": "New York City, NY"
+      },
+      {
+        "title": "Developer Relations Manager - West",
+        "date": "2026-12-31",
+        "id": "ashby:c4a37503-676f-4b4f-93bc-5ef09abaa768",
+        "url": "https://jobs.ashbyhq.com/StandardBots/c4a37503-676f-4b4f-93bc-5ef09abaa768",
+        "location": "San Francisco, CA"
       }
     ],
     "Bright Machines": [
@@ -68447,7 +68662,8 @@
         "date": "2026-10-14",
         "id": "ashby:07243e65-78c0-44d3-b180-662ec4a58ba4",
         "url": "https://jobs.ashbyhq.com/reliable-robotics/07243e65-78c0-44d3-b180-662ec4a58ba4",
-        "location": "Mountain View, CA"
+        "location": "Mountain View, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Sr. Fullstack Software Engineer",
@@ -72678,7 +72894,9 @@
       {
         "title": "\u2b50\ufe0f Spring 2027 Mechanical Engineering Co-op",
         "date": "2026-10-14",
-        "closed": "N/A"
+        "id": "bamboohr:761",
+        "url": "https://berkshiregrey.bamboohr.com/careers/761",
+        "location": "Bedford, MA"
       },
       {
         "title": "\u2b50\ufe0f Spring 2027 Software Co-op",
@@ -72900,7 +73118,8 @@
         "date": "2026-12-09",
         "id": "bamboohr:804",
         "url": "https://berkshiregrey.bamboohr.com/careers/804",
-        "location": "Bedford, MA"
+        "location": "Bedford, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Commodity Manager",
@@ -72928,6 +73147,13 @@
         "date": "2026-12-22",
         "id": "bamboohr:808",
         "url": "https://berkshiregrey.bamboohr.com/careers/808",
+        "location": "Bedford, MA"
+      },
+      {
+        "title": "Senior Software Engineer \u2013 Motion Planning",
+        "date": "2026-12-31",
+        "id": "bamboohr:809",
+        "url": "https://berkshiregrey.bamboohr.com/careers/809",
         "location": "Bedford, MA"
       }
     ],
@@ -74405,7 +74631,8 @@
         "date": "2026-12-08",
         "id": "ashby:215079e9-cd30-4eb0-abce-01011a0eee29",
         "url": "https://jobs.ashbyhq.com/persona.ai/215079e9-cd30-4eb0-abce-01011a0eee29",
-        "location": "Houston, TX"
+        "location": "Houston, TX",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Engineer I, Quality",
@@ -76435,7 +76662,8 @@
         "date": "2026-10-14",
         "id": "workday:R7967",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Intern- PhD Applied Scientist, Routing",
@@ -76462,7 +76690,8 @@
         "date": "2026-10-14",
         "id": "workday:R7963",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "Cell Operator",
@@ -76989,7 +77218,8 @@
         "date": "2026-10-22",
         "id": "workday:R7755",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Staff-Quality-Engineer---Electrical-_R7755",
-        "location": "USA Wilmington, MA - ITC"
+        "location": "USA Wilmington, MA - ITC",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Mechanical Engineer",
@@ -77173,7 +77403,8 @@
         "date": "2026-10-22",
         "id": "workday:R7514-1",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Software-Engineer---Fleet-Controls_R7514-1",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "Manager of Mechanical Engineering",
@@ -77303,7 +77534,8 @@
         "date": "2026-10-30",
         "id": "workday:R8379",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Senior-Advanced-Planner--Core-Automation-_R8379",
-        "location": "USA Remote & Travel"
+        "location": "USA Remote & Travel",
+        "closed": "2026-12-31"
       },
       {
         "title": "New Grad - Onsite Project Manager",
@@ -77376,7 +77608,8 @@
         "date": "2026-11-04",
         "id": "workday:R8423",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Learning-Program-Manager_R8423",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Technical Program Manager",
@@ -77693,7 +77926,8 @@
         "date": "2026-11-30",
         "id": "workday:R8621",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Principal-Warehouse-Project-Manager_R8621",
-        "location": "USA Remote & Travel"
+        "location": "USA Remote & Travel",
+        "closed": "2026-12-31"
       },
       {
         "title": "Manager, Maintenance",
@@ -77737,7 +77971,8 @@
         "date": "2026-12-02",
         "id": "workday:R8582",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Embedded-Software-Engineer_R8582",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "Technical Program Manager - Software",
@@ -77895,7 +78130,8 @@
         "date": "2026-12-21",
         "id": "workday:R8826",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826",
-        "location": "USA Wilmington, MA - HQ"
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "Manager, Sustaining System Test",
@@ -77909,6 +78145,28 @@
         "date": "2026-12-28",
         "id": "workday:R8854",
         "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Chief-of-Staff_R8854",
+        "location": "USA Wilmington, MA - HQ",
+        "closed": "2026-12-31"
+      },
+      {
+        "title": "Parts Specialist",
+        "date": "2026-12-31",
+        "id": "workday:R8863",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Perris-CA/Parts-Specialist_R8863",
+        "location": "USA Perris, CA"
+      },
+      {
+        "title": "Manager, Process and Systems",
+        "date": "2026-12-31",
+        "id": "workday:R8865",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Manager--Process-and-Systems_R8865",
+        "location": "USA Remote & Travel"
+      },
+      {
+        "title": "\u2b50\ufe0f Intern- Layout Engineering",
+        "date": "2026-12-31",
+        "id": "workday:R8861",
+        "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861",
         "location": "USA Wilmington, MA - HQ"
       }
     ],
@@ -78259,7 +78517,8 @@
         "date": "2026-11-30",
         "id": "workday:2026-R359",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Florida/Senior-Territory-Manager_2026-R359",
-        "location": "Florida"
+        "location": "Florida",
+        "closed": "2026-12-31"
       },
       {
         "title": "Clinical Specialist - Arkansas",
@@ -78317,8 +78576,7 @@
         "date": "2026-12-10",
         "id": "workday:2026-R364",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Texas/Clinical-Specialist----Dallas--TX_2026-R364",
-        "location": "Texas",
-        "closed": "2026-12-28"
+        "location": "Texas"
       },
       {
         "title": "Manager, Program Launch Success",
@@ -78423,7 +78681,8 @@
         "date": "2026-12-23",
         "id": "workday:2026-R380",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Massachusetts/Territory-Development-Representative--New-England_2026-R380",
-        "location": "Massachusetts"
+        "location": "Massachusetts",
+        "closed": "2026-12-31"
       },
       {
         "title": "Corporate Counsel",
@@ -78431,6 +78690,20 @@
         "id": "workday:2026-R394",
         "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/California---San-Jose/Corporate-Counsel_2026-R394",
         "location": "California - San Jose"
+      },
+      {
+        "title": "Senior Territory Manager- Greater Seattle",
+        "date": "2026-12-31",
+        "id": "workday:2026-R393",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Washington/Senior-Territory-Manager--Greater-Seattle_2026-R393",
+        "location": "Washington"
+      },
+      {
+        "title": "Clinical Specialist - Atlanta, GA",
+        "date": "2026-12-31",
+        "id": "workday:2026-R395",
+        "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/Georgia/Clinical-Specialist---Atlanta--GA_2026-R395",
+        "location": "Georgia"
       }
     ],
     "Miso Robotics": [
@@ -85994,8 +86267,7 @@
         "date": "2026-10-14",
         "id": "successfactors:1456544200",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1456544200/",
-        "location": "North Reading, MA",
-        "closed": "2026-12-19"
+        "location": "North Reading, MA"
       },
       {
         "title": "Technical Engineering Manager, Physical AI Solutions (UR & MiR, North Reading, MA)",
@@ -86273,8 +86545,7 @@
         "date": "2026-10-19",
         "id": "successfactors:1441473300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Strategic-Business-Development-Manager-%28Defense-&-Aerospace%2C-North-Reading%29-MA/1441473300/",
-        "location": "North Reading, MA",
-        "closed": "2026-12-11"
+        "location": "North Reading, MA"
       },
       {
         "title": "Optical Systems Engineer",
@@ -86741,7 +87012,8 @@
         "date": "N/A",
         "id": "successfactors:1428023500",
         "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Sr_-Electrical-Design-Engineer-%28Compute-Test%2C-Agoura-Hills%29-CA-91301/1428023500/",
-        "location": "Agoura Hills, CA"
+        "location": "Agoura Hills, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mechanical Engineering Manager (Teradyne, Agoura Hills, CA)",
@@ -87837,7 +88109,8 @@
         "date": "N/A",
         "id": "successfactors:1443184300",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Mechanical-Engineer-%28Teradyne%2C-North-Reading%2C-MA-%29-MA/1443184300/",
-        "location": "North Reading, MA"
+        "location": "North Reading, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Field Product Specialist / Technical Pre-Sales (Semi Test) - San Jose, CA or Chandler, AZ",
@@ -89002,6 +89275,13 @@
         "id": "successfactors:1461497800",
         "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Production-Material-Planner-%28Teradyne%2C-N_-Reading-MA%29-MA/1461497800/",
         "location": "North Reading, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f Design and Verification Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
+        "date": "2026-12-31",
+        "id": "successfactors:1461920800",
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/",
+        "location": "North Reading, MA"
       }
     ],
     "KUKA": [
@@ -89071,7 +89351,8 @@
         "date": "2026-10-14",
         "id": "successfactors:1368093655",
         "url": "https://jobs.kuka.com/job/Atlanta-Sales-Director-GA-30301/1368093655/",
-        "location": "Atlanta"
+        "location": "Atlanta",
+        "closed": "2026-12-31"
       },
       {
         "title": "Operational Excellence Engineer - Quality & Systems",
@@ -89650,7 +89931,8 @@
         "date": "N/A",
         "id": "adp:575255",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=575255&lang=en_US",
-        "location": "Greenbelt, MD"
+        "location": "Greenbelt, MD",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Space Flight and Navigation Engineer",
@@ -89792,7 +90074,8 @@
         "date": "N/A",
         "id": "adp:572983",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&ccId=19000101_000001&jobId=572983&lang=en_US",
-        "location": "Glen Burnie, MD +10"
+        "location": "Glen Burnie, MD +10",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Optical Navigation Engineer",
@@ -90994,7 +91277,8 @@
         "date": "2026-10-14",
         "id": "greenhouse:4453631009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4453631009",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Electrical Engineer",
@@ -91154,7 +91438,8 @@
         "date": "2026-10-20",
         "id": "greenhouse:4455220009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4455220009",
-        "location": "Pittsburgh, PA"
+        "location": "Pittsburgh, PA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Chief Engineer - Launch Systems",
@@ -91411,7 +91696,8 @@
         "date": "N/A",
         "id": "greenhouse:4463466009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4463466009",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Industrial Maintenance Technician",
@@ -91486,7 +91772,8 @@
         "date": "N/A",
         "id": "greenhouse:4398848009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4398848009",
-        "location": "Pueblo, CO"
+        "location": "Pueblo, CO",
+        "closed": "2026-12-31"
       },
       {
         "title": "Manufacturing Engineering Manager",
@@ -91762,7 +92049,8 @@
         "date": "N/A",
         "id": "greenhouse:4408365009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4408365009",
-        "location": "Mojave, CA"
+        "location": "Mojave, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Propulsion Engineer - Solid",
@@ -92405,7 +92693,8 @@
         "date": "2026-11-24",
         "id": "greenhouse:4516543009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4516543009",
-        "location": "Los Angeles, CA"
+        "location": "Los Angeles, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Systems Engineer III - ISR",
@@ -92448,8 +92737,7 @@
         "date": "2026-12-01",
         "id": "greenhouse:4521941009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4521941009",
-        "location": "Remote - United States",
-        "closed": "2026-12-23"
+        "location": "Remote - United States"
       },
       {
         "title": "Facilities Technician Assistant",
@@ -92499,7 +92787,8 @@
         "id": "greenhouse:4528804009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4528804009",
         "location": "Pittsburgh, PA",
-        "early": "0-2+ years of relevant experience with integration, assembly, or testing of electro-mechanical and/or fluid systems."
+        "early": "0-2+ years of relevant experience with integration, assembly, or testing of electro-mechanical and/or fluid systems.",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mechanical Engineer VI - Team Manager",
@@ -92664,7 +92953,8 @@
         "date": "2026-12-09",
         "id": "greenhouse:4518858009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518858009",
-        "location": "Remote United States"
+        "location": "Remote United States",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mechanical Engineer VI",
@@ -92907,7 +93197,8 @@
         "date": "2026-12-22",
         "id": "greenhouse:4548671009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4548671009",
-        "location": "Pueblo, CO"
+        "location": "Pueblo, CO",
+        "closed": "2026-12-31"
       },
       {
         "title": "Aerodynamics Engineer \u2013 Launch Systems",
@@ -93064,6 +93355,34 @@
         "id": "greenhouse:4552382009",
         "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552382009",
         "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "Advanced Manufacturing Engineer \u2013 Electronics SMT Lead",
+        "date": "2026-12-31",
+        "id": "greenhouse:4557612009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4557612009",
+        "location": "Long Beach, CA"
+      },
+      {
+        "title": "Operations Director",
+        "date": "2026-12-31",
+        "id": "greenhouse:4557620009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4557620009",
+        "location": "Long Beach, CA"
+      },
+      {
+        "title": "Project Scheduler",
+        "date": "2026-12-31",
+        "id": "greenhouse:4557610009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4557610009",
+        "location": "Long Beach, CA"
+      },
+      {
+        "title": "Senior Structures Engineer \u2013 Launch Systems",
+        "date": "2026-12-31",
+        "id": "greenhouse:4519018009",
+        "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519018009",
+        "location": "Mojave, CA; Long Beach, CA; El Segundo, CA; or Remote"
       }
     ],
     "FANUC America": [
@@ -97345,6 +97664,27 @@
         "id": "lever:6d5f2175-f4b0-4972-add3-c8785cd4f1a7",
         "url": "https://jobs.lever.co/woven-by-toyota/6d5f2175-f4b0-4972-add3-c8785cd4f1a7",
         "location": "\u6771\u4eac\u90fd\u4e2d\u592e\u533a"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer, Embedded (Internship)",
+        "date": "2026-12-31",
+        "id": "lever:a732926c-44b0-460a-81da-e68eb4e73f02",
+        "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02",
+        "location": "Ann Arbor, MI +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer, Full Stack (Internship)",
+        "date": "2026-12-31",
+        "id": "lever:8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
+        "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
+        "location": "Ann Arbor, MI"
+      },
+      {
+        "title": "\u2b50\ufe0f Software Engineer, Tooling (Internship)",
+        "date": "2026-12-31",
+        "id": "lever:2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+        "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+        "location": "Ann Arbor, MI"
       }
     ],
     "Generalist AI": [
@@ -99485,7 +99825,8 @@
         "date": "2026-11-30",
         "id": "greenhouse:5047816101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5047816101&gh_jid=5047816101",
-        "location": "Vaughan, Ontario, Canada"
+        "location": "Vaughan, Ontario, Canada",
+        "closed": "2026-12-31"
       },
       {
         "title": "Financial Accountant - International Consolidation, Reporting and Intercompany",
@@ -99527,7 +99868,8 @@
         "date": "2026-12-16",
         "id": "greenhouse:5080297101",
         "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5080297101&gh_jid=5080297101",
-        "location": "Dordon, United Kingdom"
+        "location": "Dordon, United Kingdom",
+        "closed": "2026-12-31"
       },
       {
         "title": "Maintenance Technician- Night Shift",
@@ -108329,8 +108671,7 @@
         "date": "2026-11-16",
         "id": "ashby:6bddd87a-0aed-415e-86f0-eccb7dbd32f7",
         "url": "https://jobs.ashbyhq.com/openai/6bddd87a-0aed-415e-86f0-eccb7dbd32f7",
-        "location": "New York City",
-        "closed": "2026-12-28"
+        "location": "New York City"
       },
       {
         "title": "Technical Operations Analyst, Automation & Evaluations",
@@ -112530,7 +112871,8 @@
         "date": "2026-10-29",
         "id": "lever:d067c94b-f63b-4100-bb3a-229427dd750c",
         "url": "https://jobs.eu.lever.co/mobileye/d067c94b-f63b-4100-bb3a-229427dd750c",
-        "location": "Jerusalem, Israel"
+        "location": "Jerusalem, Israel",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Technical Project Manager \u2013 Robotaxi",
@@ -113582,6 +113924,20 @@
         "url": "https://jobs.eu.lever.co/mobileye/3b50d391-3ab4-4336-b637-c6ad57c3040e",
         "location": "Jerusalem, Israel",
         "closed": "2026-12-24"
+      },
+      {
+        "title": "Integration Developer and Implementation Specialist - Maternity Leave Replacement (12 months)",
+        "date": "2026-12-31",
+        "id": "lever:8cca401d-5a7a-4b07-b151-158473b21da4",
+        "url": "https://jobs.eu.lever.co/mobileye/8cca401d-5a7a-4b07-b151-158473b21da4",
+        "location": "Petah Tikva, Israel"
+      },
+      {
+        "title": "Senior Algorithm Engineer, Autonomous Driving",
+        "date": "2026-12-31",
+        "id": "lever:b33075e6-0624-4d39-9795-3a79ac4b899d",
+        "url": "https://jobs.eu.lever.co/mobileye/b33075e6-0624-4d39-9795-3a79ac4b899d",
+        "location": "Beijing, China"
       }
     ],
     "Dusty Robotics": [
@@ -113642,7 +113998,8 @@
         "date": "2026-10-22",
         "id": "eightfold:996477362267",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257710",
-        "location": "Moorestown, NJ"
+        "location": "Moorestown, NJ",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f IT Intern",
@@ -113792,7 +114149,8 @@
         "date": "2026-10-22",
         "id": "eightfold:996477244312",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996476821506",
-        "location": "Grand Prairie, TX"
+        "location": "Grand Prairie, TX",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Radio Frequency (RF) Engineering Intern",
@@ -115499,7 +115857,8 @@
         "date": "2026-12-01",
         "id": "eightfold:996478011480",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478011480",
-        "location": "Fort Worth, TX"
+        "location": "Fort Worth, TX",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Applications Engineer - Intern",
@@ -115522,14 +115881,16 @@
         "date": "2026-12-01",
         "id": "eightfold:996478257280",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257280",
-        "location": "Moorestown, NJ"
+        "location": "Moorestown, NJ",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Systems Engineer (Design) - Intern",
         "date": "2026-12-01",
         "id": "eightfold:996478247197",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247197",
-        "location": "Moorestown, NJ"
+        "location": "Moorestown, NJ",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Electrical Engineer- Intern",
@@ -115716,7 +116077,8 @@
         "date": "2026-12-14",
         "id": "eightfold:996477501057",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
-        "location": "Eielson AFB, AK"
+        "location": "Eielson AFB, AK",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Classified Cyber Security Intern- Grand Prairie, TX",
@@ -115737,7 +116099,8 @@
         "date": "2026-12-15",
         "id": "eightfold:996478382779",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-        "location": "Fort Worth, TX"
+        "location": "Fort Worth, TX",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Flight Test Engineering Intern",
@@ -115751,7 +116114,8 @@
         "date": "2026-12-15",
         "id": "eightfold:996477103414",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477103414",
-        "location": "Beaufort, SC"
+        "location": "Beaufort, SC",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Exploration Program Finance Intern",
@@ -115829,6 +116193,13 @@
         "id": "eightfold:996478698431",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431",
         "location": "Sunnyvale, CA +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Aerospace/Project Engineer - Intern",
+        "date": "2026-12-31",
+        "id": "eightfold:996477644869",
+        "url": "https://lockheedmartin.eightfold.ai/careers/job/996477644869",
+        "location": "Stratford, CT"
       }
     ],
     "Vecna Robotics": [
@@ -120104,7 +120475,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5357933008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357933008",
-        "location": "San Francisco, CA | Seattle, WA"
+        "location": "San Francisco, CA | Seattle, WA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Procurement Operations Business Partner, Technology",
@@ -120405,7 +120777,8 @@
         "date": "2026-10-27",
         "id": "greenhouse:5435468008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435468008",
-        "location": "San Francisco, CA | New York City, NY"
+        "location": "San Francisco, CA | New York City, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "Recruiter, G&A",
@@ -130120,8 +130493,7 @@
         "date": "2026-10-27",
         "id": "workday:JR101199",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Program-Manager--Cost-Reduction_JR101199",
-        "location": "Troy, Michigan",
-        "closed": "2026-12-11"
+        "location": "Troy, Michigan"
       },
       {
         "title": "Service Parts Buyer",
@@ -130463,7 +130835,8 @@
         "date": "2026-12-18",
         "id": "workday:JR101793",
         "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/IT-Systems-Engineer_JR101793",
-        "location": "Warsaw, Indiana"
+        "location": "Warsaw, Indiana",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Intern, Interiors Engineering",
@@ -130750,6 +131123,83 @@
         "id": "ashby:57907ef7-2982-4e0a-a42a-aa062782c0b8",
         "url": "https://jobs.ashbyhq.com/Relling/57907ef7-2982-4e0a-a42a-aa062782c0b8",
         "location": "San Francisco"
+      },
+      {
+        "title": "Senior Controls Engineer, Commissioning",
+        "date": "2026-12-31",
+        "id": "ashby:849cf5ee-0fb0-46a4-9602-15fbeb4fa016",
+        "url": "https://jobs.ashbyhq.com/Relling/849cf5ee-0fb0-46a4-9602-15fbeb4fa016",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Perception Engineer, Inspection & Metrology",
+        "date": "2026-12-31",
+        "id": "ashby:41ef12c0-848e-4d1a-9b00-f25aeae25535",
+        "url": "https://jobs.ashbyhq.com/Relling/41ef12c0-848e-4d1a-9b00-f25aeae25535",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Embedded Firmware Engineer, Motor Control & I/O",
+        "date": "2026-12-31",
+        "id": "ashby:5c059fd2-ecf3-40bb-97d9-d8eadb190c65",
+        "url": "https://jobs.ashbyhq.com/Relling/5c059fd2-ecf3-40bb-97d9-d8eadb190c65",
+        "location": "San Francisco"
+      },
+      {
+        "title": "Quality Engineer, Inspection & Process Validation",
+        "date": "2026-12-31",
+        "id": "ashby:399f4576-d773-4e33-afec-5ded7d54104a",
+        "url": "https://jobs.ashbyhq.com/Relling/399f4576-d773-4e33-afec-5ded7d54104a",
+        "location": "San Francisco"
+      },
+      {
+        "title": "(LA) Site Lead, Shipyard Deployments",
+        "date": "2026-12-31",
+        "id": "ashby:f911e2c0-b252-46bf-b369-918de8a27950",
+        "url": "https://jobs.ashbyhq.com/Relling/f911e2c0-b252-46bf-b369-918de8a27950",
+        "location": "Louisiana"
+      },
+      {
+        "title": "(TX) Field Deployment Engineer, Aerospace & Defense",
+        "date": "2026-12-31",
+        "id": "ashby:3552f69b-018c-45b2-911f-9e7b8597ba16",
+        "url": "https://jobs.ashbyhq.com/Relling/3552f69b-018c-45b2-911f-9e7b8597ba16",
+        "location": "Dallas"
+      },
+      {
+        "title": "(TX) Applications Engineer, Sanding & Deburring",
+        "date": "2026-12-31",
+        "id": "ashby:20f8d7e4-f83e-46c3-a6db-6d5c40c3c9a9",
+        "url": "https://jobs.ashbyhq.com/Relling/20f8d7e4-f83e-46c3-a6db-6d5c40c3c9a9",
+        "location": "Dallas"
+      },
+      {
+        "title": "Customer Success Manager, Deployed Systems",
+        "date": "2026-12-31",
+        "id": "ashby:47cf58eb-1c55-4035-8612-1239de8143de",
+        "url": "https://jobs.ashbyhq.com/Relling/47cf58eb-1c55-4035-8612-1239de8143de",
+        "location": "San Francisco"
+      },
+      {
+        "title": "VP, Government Programs",
+        "date": "2026-12-31",
+        "id": "ashby:d7a0b1a8-178a-4289-8e81-96470cb12b28",
+        "url": "https://jobs.ashbyhq.com/Relling/d7a0b1a8-178a-4289-8e81-96470cb12b28",
+        "location": "San Francisco"
+      },
+      {
+        "title": "(LA) Robotics Technician, Shipyard Operations",
+        "date": "2026-12-31",
+        "id": "ashby:c1897b58-8611-40cb-9c5b-b6971c978d0a",
+        "url": "https://jobs.ashbyhq.com/Relling/c1897b58-8611-40cb-9c5b-b6971c978d0a",
+        "location": "Louisiana"
+      },
+      {
+        "title": "(LA) Robot Programmer, Welding & Grinding",
+        "date": "2026-12-31",
+        "id": "ashby:316bd3f1-bd39-4406-b343-4382b98e31d3",
+        "url": "https://jobs.ashbyhq.com/Relling/316bd3f1-bd39-4406-b343-4382b98e31d3",
+        "location": "Louisiana"
       }
     ],
     "Icarus": [
@@ -130758,7 +131208,8 @@
         "date": "2026-11-01",
         "id": "greenhouse:5454396008",
         "url": "https://job-boards.greenhouse.io/icarus/jobs/5454396008",
-        "location": "El Segundo"
+        "location": "El Segundo",
+        "closed": "2026-12-31"
       },
       {
         "title": "Dream Job",
@@ -131030,7 +131481,8 @@
         "date": "2026-12-15",
         "id": "greenhouse:5511863008",
         "url": "https://job-boards.greenhouse.io/icarus/jobs/5511863008",
-        "location": "El Segundo"
+        "location": "El Segundo",
+        "closed": "2026-12-31"
       }
     ],
     "Pyka": [
@@ -131187,7 +131639,8 @@
         "date": "2026-11-20",
         "id": "lever:ea5c8e16-7853-4655-bb6d-237cbef4f414",
         "url": "https://jobs.lever.co/pyka/ea5c8e16-7853-4655-bb6d-237cbef4f414",
-        "location": "Alameda HQ"
+        "location": "Alameda HQ",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mechanical Engineer - Dropship (Multiple Levels)",
@@ -132607,6 +133060,13 @@
         "id": "ashby:772b9370-7aac-4aa7-9720-6cd9dd5a5296",
         "url": "https://jobs.ashbyhq.com/ekarobotics/772b9370-7aac-4aa7-9720-6cd9dd5a5296",
         "location": "Boston Area"
+      },
+      {
+        "title": "Senior Security, Compliance & IT Engineer",
+        "date": "2026-12-31",
+        "id": "ashby:1d7a8035-4f42-4619-801d-23b4483458ba",
+        "url": "https://jobs.ashbyhq.com/ekarobotics/1d7a8035-4f42-4619-801d-23b4483458ba",
+        "location": "Boston Area"
       }
     ],
     "Bonsai Robotics": [
@@ -133435,7 +133895,8 @@
         "date": "2026-12-10",
         "id": "workday:JR364927-2",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Intern - AI Builder",
@@ -133465,6 +133926,13 @@
         "id": "workday:JR371631-2",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
         "location": "California - San Francisco"
+      },
+      {
+        "title": "\u2b50\ufe0f Summer 2027 Intern - Product Management, Enterprise Security",
+        "date": "2026-12-31",
+        "id": "workday:JR353085",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+        "location": "3 Locations"
       }
     ],
     "PayPal": [
@@ -133717,7 +134185,8 @@
         "date": "N/A",
         "id": "ibm:129635",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129635",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Co-Op Security Consultant - Cyber Strategy & Risk 2027",
@@ -133746,7 +134215,8 @@
         "date": "N/A",
         "id": "ibm:128339",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128339",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mainframe System Verification Tester Apprentice",
@@ -133847,7 +134317,8 @@
         "date": "N/A",
         "id": "ibm:129628",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129628",
-        "location": "Monroe"
+        "location": "Monroe",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Quantum Data Analyst Intern 2027",
@@ -133877,7 +134348,8 @@
         "date": "N/A",
         "id": "ibm:128790",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128790",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Quantum Information Software Intern 2027",
@@ -134331,7 +134803,8 @@
         "date": "N/A",
         "id": "ibm:128815",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128815",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Supply Chain Hardware Developer Intern 2027",
@@ -134515,7 +134988,8 @@
         "date": "N/A",
         "id": "ibm:128345",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128345",
-        "location": "Multiple Cities"
+        "location": "Multiple Cities",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f AI Foundations - Software Engineer - Research Internship 2027",
@@ -134598,7 +135072,8 @@
         "date": "N/A",
         "id": "ibm:128797",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128797",
-        "location": "Buffalo"
+        "location": "Buffalo",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Technical Enablement Specialist Intern - Poughkeepsie, NY - 2027",
@@ -134747,7 +135222,8 @@
         "date": "N/A",
         "id": "ibm:128824",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128824",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Global Sales Incentives \u2013 Sales Plan Design, Segmentation & Analytics Intern 2027",
@@ -134856,7 +135332,8 @@
         "date": "N/A",
         "id": "ibm:128823",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128823",
-        "location": "Monroe"
+        "location": "Monroe",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Compliance SW Developer Intern: Systems Assurance - Poughkeepsie, NY - 2027",
@@ -134962,7 +135439,8 @@
         "date": "N/A",
         "id": "ibm:135269",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=135269",
-        "location": "Rocket Center"
+        "location": "Rocket Center",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f AI Native Hardware & Software Codesign internship 2027",
@@ -135165,7 +135643,8 @@
         "date": "N/A",
         "id": "ibm:128927",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128927",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "People Coordinator",
@@ -135188,7 +135667,8 @@
         "date": "N/A",
         "id": "ibm:128812",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128812",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "Talent Professional",
@@ -135242,14 +135722,16 @@
         "date": "N/A",
         "id": "ibm:129888",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=129888",
-        "location": "Chicago"
+        "location": "Chicago",
+        "closed": "2026-12-31"
       },
       {
         "title": "Federal Associate Consultant - Salesforce (Rocket Center, WV)",
         "date": "N/A",
         "id": "ibm:127929",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=127929",
-        "location": "Rocket Center"
+        "location": "Rocket Center",
+        "closed": "2026-12-31"
       },
       {
         "title": "Entry level Hardware Developer - Austin, TX - 2027",
@@ -135704,7 +136186,8 @@
         "date": "2026-11-27",
         "id": "ibm:146394",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=146394",
-        "location": "Rochester"
+        "location": "Rochester",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Software and Go-To-Market Strategy Summer Intern",
@@ -135890,7 +136373,8 @@
         "date": "2026-12-04",
         "id": "ibm:128806",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=128806",
-        "location": "Baton Rouge"
+        "location": "Baton Rouge",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Intern Application Consultant 2027 \u2013 DPE",
@@ -135983,7 +136467,8 @@
         "date": "2026-12-10",
         "id": "ibm:148462",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=148462",
-        "location": "Austin"
+        "location": "Austin",
+        "closed": "2026-12-31"
       },
       {
         "title": "Entry Level Back-End Developer-Tucson-AZ",
@@ -136059,8 +136544,7 @@
         "date": "2026-12-17",
         "id": "ibm:149512",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=149512",
-        "location": "Cambridge",
-        "closed": "2026-12-21"
+        "location": "Cambridge"
       },
       {
         "title": "Entry Level Hardware Developer 2027 -New York",
@@ -136096,7 +136580,8 @@
         "date": "2026-12-28",
         "id": "ibm:130928",
         "url": "https://careers.ibm.com/careers/JobDetail?jobId=130928",
-        "location": "Tucson"
+        "location": "Tucson",
+        "closed": "2026-12-31"
       }
     ],
     "Bank of America": [
@@ -136528,7 +137013,8 @@
         "date": "N/A",
         "id": "morganstanley:20751",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/20751",
-        "location": "Montreal, Canada"
+        "location": "Montreal, Canada",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Quantitative Investment Strategies Summer Associate Program (New York)",
@@ -136550,7 +137036,8 @@
         "date": "N/A",
         "id": "morganstanley:21080",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21080",
-        "location": "Sao Paulo, Brazil"
+        "location": "Sao Paulo, Brazil",
+        "closed": "2026-12-31"
       },
       {
         "title": "2027 Machine Learning Research Associate Program - PhD (New York)",
@@ -136915,7 +137402,8 @@
         "date": "2026-12-02",
         "id": "morganstanley:22499",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22499",
-        "location": "Frankfurt, Germany"
+        "location": "Frankfurt, Germany",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Investment Management Off-Cycle Internship - Real Estate Investing (Paris)",
@@ -137243,7 +137731,8 @@
         "date": "2026-12-21",
         "id": "phenom:2029867",
         "url": "https://careers.cisco.com/global/en/job/2029867/Site-Reliability-Engineer-I-Intern-United-States",
-        "location": "Research Triangle Park, NC"
+        "location": "Research Triangle Park, NC",
+        "closed": "2026-12-31"
       }
     ],
     "TwoSigma": [
@@ -137403,7 +137892,8 @@
         "date": "2026-11-15",
         "id": "workday:JR-0110807",
         "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Software-Development-Engineer-Intern_JR-0110807",
-        "location": "Canada, BC, Vancouver"
+        "location": "Canada, BC, Vancouver",
+        "closed": "2026-12-31"
       },
       {
         "title": "Associate Applied AI Architect (Entry level)",
@@ -138653,7 +139143,8 @@
         "date": "2026-11-23",
         "id": "ashby:bb10d507-b8ca-4c48-a137-333b710b6908",
         "url": "https://jobs.ashbyhq.com/cohere/bb10d507-b8ca-4c48-a137-333b710b6908",
-        "location": "United States +1"
+        "location": "United States +1",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Global Benefits Specialist",
@@ -139135,6 +139626,13 @@
         "id": "workday:JR371631",
         "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631",
         "location": "California - San Francisco"
+      },
+      {
+        "title": "Associate Product Designer, Slack (Early Career)",
+        "date": "2026-12-31",
+        "id": "workday:JR371696-2",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/Slack/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696-2",
+        "location": "2 Locations"
       }
     ],
     "Datadog": [
@@ -140082,7 +140580,8 @@
         "date": "N/A",
         "id": "bytedance:7667935738840090933",
         "url": "https://lifeattiktok.com/search/7667935738840090933",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Client Solutions Intern (GBS-NA) - 2027 Summer",
@@ -141725,7 +142224,8 @@
         "date": "N/A",
         "id": "bytedance:7689252942457194805",
         "url": "https://lifeattiktok.com/search/7689252942457194805",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Data Business Analyst - Graduate (GBS) - 2027 Start",
@@ -142938,7 +143438,8 @@
         "date": "2026-11-12",
         "id": "bytedance:7704696088079010053",
         "url": "https://lifeattiktok.com/search/7704696088079010053",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Machine Learning Engineer Intern (Data-Global E-Commerce-Search) - 2027 Start",
@@ -143130,6 +143631,13 @@
         "id": "bytedance:7724453229922224389",
         "url": "https://lifeattiktok.com/search/7724453229922224389",
         "location": "San Jose, CA"
+      },
+      {
+        "title": "HR Operations Specialist - Graduate (HR Operations-AMS) - 2027 Start",
+        "date": "2026-12-31",
+        "id": "bytedance:7720198805652818229",
+        "url": "https://lifeattiktok.com/search/7720198805652818229",
+        "location": "San Jose, CA"
       }
     ],
     "MongoDB": [
@@ -143303,7 +143811,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:8421830",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-        "location": "Menlo Park, CA; New York, NY"
+        "location": "Menlo Park, CA; New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Government Affairs Intern (Summer 2027)",
@@ -144193,14 +144702,16 @@
         "date": "N/A",
         "id": "dassault:550524",
         "url": "https://www.3ds.com/careers/jobs/internship-data-science-550524",
-        "location": "Waltham, MA"
+        "location": "Waltham, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: Advocacy Marketing (Jan. '27)",
         "date": "N/A",
         "id": "dassault:550253",
         "url": "https://www.3ds.com/careers/jobs/internship-advocacy-marketing-jan-27-550253",
-        "location": "Waltham, MA"
+        "location": "Waltham, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: AI for CFD",
@@ -144274,7 +144785,8 @@
         "date": "2026-12-16",
         "id": "dassault:550960",
         "url": "https://www.3ds.com/careers/jobs/internship-nam-edu-550960",
-        "location": "Waltham, MA"
+        "location": "Waltham, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f INTERNSHIP: Government Affairs",
@@ -144386,7 +144898,8 @@
         "date": "N/A",
         "id": "bytedance:7670323135220959493",
         "url": "https://joinbytedance.com/search/7670323135220959493",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Research Intern (RDMA/High Speed Network) - 2026 Start (PhD)",
@@ -144420,7 +144933,8 @@
         "date": "N/A",
         "id": "bytedance:7670325736893565189",
         "url": "https://joinbytedance.com/search/7670325736893565189",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Student Researcher - (Seed Model - Speech) \u2013 2027 Start",
@@ -144484,7 +144998,8 @@
         "date": "N/A",
         "id": "bytedance:7670330161462364421",
         "url": "https://joinbytedance.com/search/7670330161462364421",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Research Intern (AI-Native Databases) - 2027 Start (PhD)",
@@ -144519,7 +145034,8 @@
         "date": "N/A",
         "id": "bytedance:7670326702018906421",
         "url": "https://joinbytedance.com/search/7670326702018906421",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Student Researcher - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD)",
@@ -144561,7 +145077,8 @@
         "date": "N/A",
         "id": "bytedance:7670318960697952517",
         "url": "https://joinbytedance.com/search/7670318960697952517",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Mobility Operation Analyst Project Intern (HROP) - 2027 Start",
@@ -144612,7 +145129,8 @@
         "date": "N/A",
         "id": "bytedance:7670316084662339845",
         "url": "https://joinbytedance.com/search/7670316084662339845",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer intern (Global Traffic Architecture) - 2027 Summer",
@@ -144796,7 +145314,8 @@
         "date": "N/A",
         "id": "bytedance:7670314064148810037",
         "url": "https://joinbytedance.com/search/7670314064148810037",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Production System Engineer Project Intern (Server DevOps) - 2027 Start",
@@ -145413,21 +145932,24 @@
         "date": "N/A",
         "id": "bytedance:7670329439609850165",
         "url": "https://joinbytedance.com/search/7670329439609850165",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD)",
         "date": "N/A",
         "id": "bytedance:7670317975513794869",
         "url": "https://joinbytedance.com/search/7670317975513794869",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Student Researcher - (Seed Model - AI Foundation Model Infrastructure) - 2026 Start",
         "date": "N/A",
         "id": "bytedance:7669973602626308357",
         "url": "https://joinbytedance.com/search/7669973602626308357",
-        "location": "San Jose, CA"
+        "location": "San Jose, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Software Engineer Graduate (AI Compute) - 2027 Start (PhD)",
@@ -149352,7 +149874,8 @@
         "date": "N/A",
         "id": "phenom:R171828",
         "url": "https://careers.adobe.com/us/en/job/R171828/2027-Intern-Digital-Strategy-Analyst-Strategic-Advisory",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - Solutions Consulting Analyst",
@@ -149367,7 +149890,8 @@
         "date": "N/A",
         "id": "phenom:R171869",
         "url": "https://careers.adobe.com/us/en/job/R171869/2027-Intern-Sales-Velocity-Analyst",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Intern - Software Engineer",
@@ -151384,6 +151908,13 @@
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813568250",
         "location": "Waltham, US-MA, USA",
         "closed": "2026-12-20"
+      },
+      {
+        "title": "\u2b50\ufe0f Quality Design Assurance Engineer Intern",
+        "date": "2026-12-31",
+        "id": "eightfold:563602814257339",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602814257339",
+        "location": "United States"
       }
     ],
     "Cloudflare": [
@@ -154279,7 +154810,8 @@
         "date": "2026-12-16",
         "id": "talentbrew:104682797776",
         "url": "https://www.disneycareers.com/en/job/new-york/ad-sales-internships-summer-2027/391/104682797776",
-        "location": "New York"
+        "location": "New York",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Marvel Studios Business & Legal Affairs JD Intern, Summer 2027",
@@ -154738,7 +155270,8 @@
         "date": "N/A",
         "id": "oraclehcm:171533",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171533",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Salt Lake City | The Core Quantitative Strats | Summer Analyst",
@@ -154801,7 +155334,8 @@
         "date": "N/A",
         "id": "oraclehcm:171564",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/171564",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | New York City Area | Asset and Wealth Management Quantitative Strats | Summer Analyst",
@@ -154871,7 +155405,8 @@
         "date": "N/A",
         "id": "oraclehcm:177808",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/177808",
-        "location": "Seattle, WA"
+        "location": "Seattle, WA",
+        "closed": "2026-12-31"
       },
       {
         "title": "2027 | Americas | Bellevue | Engineering | New Analyst",
@@ -154909,7 +155444,8 @@
         "date": "N/A",
         "id": "oraclehcm:181628",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/181628",
-        "location": "West Palm Beach, FL"
+        "location": "West Palm Beach, FL",
+        "closed": "2026-12-31"
       },
       {
         "title": "2027 | Americas | Pittsburgh | Wealth Management, Private Wealth Management | New Associate",
@@ -155029,7 +155565,8 @@
         "date": "2026-11-18",
         "id": "oraclehcm:189373",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189373",
-        "location": "Albany, NY"
+        "location": "Albany, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Wilmington, DE | Wealth Management, Tax and Trust Services | Summer Associate",
@@ -155043,7 +155580,8 @@
         "date": "2026-12-08",
         "id": "oraclehcm:155539",
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/155539",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 | Americas | Sao Paulo | Risk | Seasonal/Off Cycle Internship",
@@ -156488,7 +157026,8 @@
         "date": "N/A",
         "id": "greenhouse:8018862002",
         "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
-        "location": "New York"
+        "location": "New York",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Quantitative Software Developer Intern",
@@ -156871,14 +157410,16 @@
         "date": "N/A",
         "id": "eightfold:43322346",
         "url": "https://apply.hp.com/careers/job/43322346",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern, AIML Platform - HP IQ",
         "date": "N/A",
         "id": "eightfold:43322371",
         "url": "https://apply.hp.com/careers/job/43322371",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Software Quality Assurance Intern",
@@ -158992,7 +159533,8 @@
         "date": "2026-11-24",
         "id": "workday:REQ384255",
         "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Finance-Internship_REQ384255",
-        "location": "3 Locations"
+        "location": "3 Locations",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Summer 2027 Unleashed Fellowship",
@@ -160123,28 +160665,32 @@
         "date": "N/A",
         "id": "jpmc:210803936",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210803936",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Machine Learning Center of Excellence (NLP) - Summer Associate",
         "date": "N/A",
         "id": "jpmc:210801790",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210801790",
-        "location": "New York, NY +2"
+        "location": "New York, NY +2",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Consumer & Community Banking - Risk Modeling Associate Program - Summer Internship",
         "date": "N/A",
         "id": "jpmc:210796061",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210796061",
-        "location": "Wilmington, DE +4"
+        "location": "Wilmington, DE +4",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 AI Research Associate Program - Internship",
         "date": "N/A",
         "id": "jpmc:210800354",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210800354",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f 2027 Markets Quantitative Trading & Research Associate Program \u2013 Off-Cycle Internship - Singapore",
@@ -161449,8 +161995,7 @@
         "date": "N/A",
         "id": "pinpoint:589659",
         "url": "https://impulsespace.pinpointhq.com/en/postings/ddf110ff-ff65-44b5-baeb-12a8bc43e989",
-        "location": "Redondo Beach, CA",
-        "closed": "2026-11-16"
+        "location": "Redondo Beach, CA"
       },
       {
         "title": "Manager, Non-Destructive Testing (NDT)",
@@ -161573,7 +162118,8 @@
         "date": "N/A",
         "id": "pinpoint:614833",
         "url": "https://impulsespace.pinpointhq.com/en/postings/7e991a5d-7d46-4ff5-b377-bac3593e6b4c",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Inventory Specialist",
@@ -161802,7 +162348,8 @@
         "date": "N/A",
         "id": "pinpoint:488329",
         "url": "https://impulsespace.pinpointhq.com/en/postings/d88a561e-f489-4153-84aa-037ca4c9bff2",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mechanical Engineer II",
@@ -161817,7 +162364,8 @@
         "date": "N/A",
         "id": "pinpoint:551011",
         "url": "https://impulsespace.pinpointhq.com/en/postings/8126c4ec-22ba-4333-a545-2acdabf8810e",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Vehicle Certification Engineer",
@@ -161832,14 +162380,16 @@
         "date": "N/A",
         "id": "pinpoint:566132",
         "url": "https://impulsespace.pinpointhq.com/en/postings/a1402451-4647-4d12-ab5f-df9e164792b9",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Manager, Spacecraft Vehicle Engineering",
         "date": "N/A",
         "id": "pinpoint:575011",
         "url": "https://impulsespace.pinpointhq.com/en/postings/3f70f261-7611-42c5-8144-b0ca73a76c1b",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Mechanical Engineer (Spacecraft)",
@@ -161861,7 +162411,8 @@
         "date": "N/A",
         "id": "pinpoint:608118",
         "url": "https://impulsespace.pinpointhq.com/en/postings/3ce43352-421d-4fba-88f2-55ad03653ed2",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Electrical Engineer (Digital), All Levels",
@@ -161883,7 +162434,8 @@
         "date": "N/A",
         "id": "pinpoint:498721",
         "url": "https://impulsespace.pinpointhq.com/en/postings/b55b7eb9-15ee-4b36-9465-3d808735a5f5",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Lead Avionics Engineer",
@@ -162391,7 +162943,8 @@
         "date": "2026-11-17",
         "id": "pinpoint:581785",
         "url": "https://impulsespace.pinpointhq.com/en/postings/2b55b9e4-44ff-4961-8862-fd7c215581d8",
-        "location": "Redondo Beach, CA"
+        "location": "Redondo Beach, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Enterprise Product Manager",
@@ -162727,6 +163280,55 @@
         "date": "2026-12-23",
         "id": "pinpoint:645175",
         "url": "https://impulsespace.pinpointhq.com/en/postings/64e312b7-c4e1-4480-b8a0-81295ddd29c3",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Senior Manufacturing Engineer (Mechanical Subassemblies)",
+        "date": "2026-12-31",
+        "id": "pinpoint:646553",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/977df54e-3f97-4072-89e6-eda5747a68e1",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Tooling Specialist",
+        "date": "2026-12-31",
+        "id": "pinpoint:646575",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/293be4d4-ae7a-4ba6-9592-c518b16f03b3",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Lead Propulsion Materials Engineer",
+        "date": "2026-12-31",
+        "id": "pinpoint:646608",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/5e3e9cbe-914c-433c-b119-eebb455755e8",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Antenna Engineering Manager",
+        "date": "2026-12-31",
+        "id": "pinpoint:647146",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/e406c312-abd3-4323-91d3-480552a8ea6d",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Manager, Spacecraft Actuators and Mechanisms",
+        "date": "2026-12-31",
+        "id": "pinpoint:647165",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/a19ec854-656b-43aa-aac8-32e91e148403",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Principal Mechanical Engineer, Spacecraft",
+        "date": "2026-12-31",
+        "id": "pinpoint:647166",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/5261f01b-e658-4b92-b214-493948bcaed9",
+        "location": "Redondo Beach, CA"
+      },
+      {
+        "title": "Materials Technician",
+        "date": "2026-12-31",
+        "id": "pinpoint:647168",
+        "url": "https://impulsespace.pinpointhq.com/en/postings/c27bc8ac-f3d4-412c-a283-aae2b6c2626e",
         "location": "Redondo Beach, CA"
       }
     ],
@@ -163849,7 +164451,8 @@
         "date": "2026-11-11",
         "id": "ashby:1fb30ec2-8b2a-44f9-b8ce-27e8b7dd1155",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/1fb30ec2-8b2a-44f9-b8ce-27e8b7dd1155",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Machine Learning Engineer, Robotics",
@@ -163864,7 +164467,8 @@
         "date": "2026-11-11",
         "id": "ashby:36b021b8-eb90-4eae-9536-1a994c02f4fa",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/36b021b8-eb90-4eae-9536-1a994c02f4fa",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Not seeing a role that fits you?",
@@ -164011,7 +164615,8 @@
         "date": "2026-11-11",
         "id": "ashby:859c8c0c-6738-4457-9f47-0a980386ee4e",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/859c8c0c-6738-4457-9f47-0a980386ee4e",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Sales Development Representative",
@@ -164039,7 +164644,8 @@
         "date": "2026-11-11",
         "id": "ashby:3409e03b-2c28-41c5-bceb-5dd2096f2cbe",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/3409e03b-2c28-41c5-bceb-5dd2096f2cbe",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior IT & Security Engineer",
@@ -164061,7 +164667,8 @@
         "date": "2026-11-11",
         "id": "ashby:50653fae-0e41-4f27-901f-748a228a9bd5",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/50653fae-0e41-4f27-901f-748a228a9bd5",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Research Engineer, Computer Vision",
@@ -164267,7 +164874,8 @@
         "date": "2026-11-15",
         "id": "ashby:ca851e37-29a8-4697-8fa2-748eb3add7a2",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/ca851e37-29a8-4697-8fa2-748eb3add7a2",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "AI Engineer \u2013 Manufacturing & Production",
@@ -164282,14 +164890,16 @@
         "date": "2026-11-15",
         "id": "ashby:4dd00dd8-54ac-4595-a2ae-9efe92c49e27",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/4dd00dd8-54ac-4595-a2ae-9efe92c49e27",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Production Supervisor - Robotics Assembly (2nd Shift)",
         "date": "N/A",
         "id": "ashby:d6aea7c8-f76a-436f-9bcc-ff38f4f8f192",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/d6aea7c8-f76a-436f-9bcc-ff38f4f8f192",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Strategic Growth Lead",
@@ -164310,7 +164920,8 @@
         "date": "N/A",
         "id": "ashby:47c168a0-c3aa-416b-9ab4-74bf5139297a",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/47c168a0-c3aa-416b-9ab4-74bf5139297a",
-        "location": "Watertown, MA"
+        "location": "Watertown, MA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Robotics Maintenance & Field Service Technician II / III - Detroit, MI",
@@ -164381,6 +164992,20 @@
         "date": "2026-12-20",
         "id": "ashby:ce897be6-e6e5-417f-990f-1021f2e534e1",
         "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1",
+        "location": "Watertown, MA"
+      },
+      {
+        "title": "Electrical Engineer, Robotics (Early Career)",
+        "date": "2026-12-31",
+        "id": "ashby:a76329b0-b3bb-44bc-a682-84c858478611",
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611",
+        "location": "Watertown, MA"
+      },
+      {
+        "title": "Mechanical Engineer, Robotics (Early Career)",
+        "date": "2026-12-31",
+        "id": "ashby:c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
+        "url": "https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
         "location": "Watertown, MA"
       }
     ],
@@ -168463,7 +169088,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8959042002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8959042002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Fleet Coordinator",
@@ -169412,7 +170038,8 @@
         "date": "2026-12-07",
         "id": "greenhouse:8966387002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8966387002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Member of Technical Staff",
@@ -169540,7 +170167,8 @@
         "date": "2026-12-16",
         "id": "greenhouse:8980238002",
         "url": "https://job-boards.greenhouse.io/atoms/jobs/8980238002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Autonomous Vehicle Technician",
@@ -169907,7 +170535,8 @@
         "date": "2026-11-27",
         "id": "greenhouse:8857063002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8857063002",
-        "location": "San Francisco, CA"
+        "location": "San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Robotics Controls Engineer",
@@ -170059,6 +170688,28 @@
         "id": "greenhouse:8980411002",
         "url": "https://job-boards.greenhouse.io/pronto/jobs/8980411002",
         "location": "San Francisco, CA"
+      },
+      {
+        "title": "Electrical Engineer - Harness Design",
+        "date": "2026-12-31",
+        "id": "greenhouse:9002684002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/9002684002",
+        "location": "Belo Horizonte, Brazil"
+      },
+      {
+        "title": "Mechanical Analyst",
+        "date": "2026-12-31",
+        "id": "greenhouse:9002787002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/9002787002",
+        "location": "Belo Horizonte, Brazil",
+        "early": "What we\u2019re looking for Advanced or fluent English (spoken and written), as this role communicates with the US team every day; Bachelor's degree in Mechanical Engineering; recent graduates are encouraged to apply; Up to\u2026"
+      },
+      {
+        "title": "Senior Electronics Engineer",
+        "date": "2026-12-31",
+        "id": "greenhouse:9002751002",
+        "url": "https://job-boards.greenhouse.io/pronto/jobs/9002751002",
+        "location": "Belo Horizonte, Brazil"
       }
     ],
     "Ixian Robotics": [
@@ -170205,7 +170856,8 @@
         "date": "2026-12-01",
         "id": "ashby:49a29226-4dc9-488e-8b50-ff8136f634d2",
         "url": "https://jobs.ashbyhq.com/mecka.ai/49a29226-4dc9-488e-8b50-ff8136f634d2",
-        "location": "Toronto GTA +1"
+        "location": "Toronto GTA +1",
+        "closed": "2026-12-31"
       },
       {
         "title": "Hardware, Edge ML Engineer",
@@ -170399,7 +171051,8 @@
         "date": "2026-12-03",
         "id": "ashby:18915914-4ff5-4695-be31-0bb526eb5ee6",
         "url": "https://jobs.ashbyhq.com/mecka.ai/18915914-4ff5-4695-be31-0bb526eb5ee6",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-12-31"
       },
       {
         "title": "Machine Learning Engineer, Robotic Data Quality and Evals",
@@ -170421,7 +171074,8 @@
         "date": "2026-12-08",
         "id": "ashby:03ca4e8a-cf4d-4b96-88dd-2e6385403311",
         "url": "https://jobs.ashbyhq.com/mecka.ai/03ca4e8a-cf4d-4b96-88dd-2e6385403311",
-        "location": "San Francisco +2"
+        "location": "San Francisco +2",
+        "closed": "2026-12-31"
       },
       {
         "title": "Tactile Sensing Engineer",
@@ -170542,6 +171196,13 @@
         "id": "ashby:faaa11ca-a551-41b2-a640-5c310c6f14a3",
         "url": "https://jobs.ashbyhq.com/mecka.ai/faaa11ca-a551-41b2-a640-5c310c6f14a3",
         "location": "San Francisco +2"
+      },
+      {
+        "title": "Robotics Electrical Engineer",
+        "date": "2026-12-31",
+        "id": "ashby:cbf56e84-68fa-490a-8eed-ced68dc2d0db",
+        "url": "https://jobs.ashbyhq.com/mecka.ai/cbf56e84-68fa-490a-8eed-ced68dc2d0db",
+        "location": "Toronto GTA +1"
       }
     ],
     "Maven Robotics": [
@@ -171032,7 +171693,8 @@
         "date": "2026-12-01",
         "id": "ashby:2be717cb-ad3e-4052-a464-79b107a70406",
         "url": "https://jobs.ashbyhq.com/Perplexity/2be717cb-ad3e-4052-a464-79b107a70406",
-        "location": "San Francisco +1"
+        "location": "San Francisco +1",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior IT Engineer",
@@ -172550,16 +173212,14 @@
         "date": "2026-12-01",
         "id": "greenhouse:7873690",
         "url": "https://www.hubspot.com/careers/jobs/7873690?gh_jid=7873690",
-        "location": "Sydney, Australia",
-        "closed": "2026-12-14"
+        "location": "Sydney, Australia"
       },
       {
         "title": "Lead Solutions Engineer | Upmarket, ANZ",
         "date": "2026-12-01",
         "id": "greenhouse:8401399",
         "url": "https://www.hubspot.com/careers/jobs/8401399?gh_jid=8401399",
-        "location": "Remote - Australia",
-        "closed": "2026-12-14"
+        "location": "Remote - Australia"
       },
       {
         "title": "Manager, Analytics Engineering, Data & AI Foundations",
@@ -173072,7 +173732,8 @@
         "date": "2026-12-14",
         "id": "workable:D5C86120DB",
         "url": "https://apply.workable.com/origin-10x/j/D5C86120DB/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-31"
       },
       {
         "title": "Forward Deployment Engineer",
@@ -173086,7 +173747,8 @@
         "date": "2026-12-14",
         "id": "workable:29D4934B27",
         "url": "https://apply.workable.com/origin-10x/j/29D4934B27/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-31"
       },
       {
         "title": "CVAT Annotator",
@@ -173109,7 +173771,8 @@
         "date": "2026-12-14",
         "id": "workable:9EAFCC39DA",
         "url": "https://apply.workable.com/origin-10x/j/9EAFCC39DA/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-31"
       },
       {
         "title": "Senior Embedded Hardware Engineer",
@@ -173123,8 +173786,7 @@
         "date": "2026-12-14",
         "id": "workable:FDDAECC690",
         "url": "https://apply.workable.com/origin-10x/j/FDDAECC690/",
-        "location": "Bengaluru, India",
-        "closed": "2026-12-24"
+        "location": "Bengaluru, India"
       },
       {
         "title": "Industrial Designer",
@@ -173238,7 +173900,8 @@
         "date": "2026-12-25",
         "id": "workable:8CA7A725D3",
         "url": "https://apply.workable.com/origin-10x/j/8CA7A725D3/",
-        "location": "Bengaluru, India"
+        "location": "Bengaluru, India",
+        "closed": "2026-12-31"
       },
       {
         "title": "Founder's Office, AI Data Ops",
@@ -173252,6 +173915,13 @@
         "date": "2026-12-28",
         "id": "workable:27A592B733",
         "url": "https://apply.workable.com/origin-10x/j/27A592B733/",
+        "location": "Bengaluru, India"
+      },
+      {
+        "title": "Motion & Brand Designer",
+        "date": "2026-12-31",
+        "id": "workable:1E2C433BE4",
+        "url": "https://apply.workable.com/origin-10x/j/1E2C433BE4/",
         "location": "Bengaluru, India"
       }
     ],
@@ -174339,6 +175009,13 @@
         "date": "2026-12-14",
         "id": "ashby:65ecba27-753b-48e1-8df5-cb4ae1c60bf0",
         "url": "https://jobs.ashbyhq.com/maxinsights/65ecba27-753b-48e1-8df5-cb4ae1c60bf0",
+        "location": "Santa Clara"
+      },
+      {
+        "title": "Brand & Visual Designer",
+        "date": "2026-12-31",
+        "id": "ashby:9b9110a8-3f29-4e75-b084-aab6695daf45",
+        "url": "https://jobs.ashbyhq.com/maxinsights/9b9110a8-3f29-4e75-b084-aab6695daf45",
         "location": "Santa Clara"
       }
     ],
@@ -175494,7 +176171,8 @@
         "date": "2026-12-14",
         "id": "lever:aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
         "url": "https://jobs.lever.co/agtonomy/aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
-        "location": "South San Francisco, CA"
+        "location": "South San Francisco, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Strategic Account Manager",
@@ -175789,7 +176467,8 @@
         "date": "2026-12-14",
         "id": "gem:am9icG9zdDqbgX8gmTYBRDHOVjV3ZLHv",
         "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqbgX8gmTYBRDHOVjV3ZLHv",
-        "location": "Palo Alto, CA"
+        "location": "Palo Alto, CA",
+        "closed": "2026-12-31"
       },
       {
         "title": "Front End Product Engineer",
@@ -175942,6 +176621,20 @@
         "id": "gem:am9icG9zdDoi0u9wKbajPEXkCYuskxZ1",
         "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDoi0u9wKbajPEXkCYuskxZ1",
         "location": "Penang Area (Remote + Onsite at Factory)"
+      },
+      {
+        "title": "Strategic Talent Partner",
+        "date": "2026-12-31",
+        "id": "gem:am9icG9zdDqcAH1kFlTRHVDi3FSKu9od",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDqcAH1kFlTRHVDi3FSKu9od",
+        "location": "Palo Alto, CA"
+      },
+      {
+        "title": "Recruiter",
+        "date": "2026-12-31",
+        "id": "gem:am9icG9zdDq6FJdePSNSR2FIatGNFZu7",
+        "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDq6FJdePSNSR2FIatGNFZu7",
+        "location": "Palo Alto, CA"
       }
     ],
     "LightSource": [
@@ -177099,7 +177792,8 @@
         "date": "2026-12-14",
         "id": "ashby:6558d181-f7a6-422f-87df-54639e1eed17",
         "url": "https://jobs.ashbyhq.com/rescale/6558d181-f7a6-422f-87df-54639e1eed17",
-        "location": "Remote (United States)"
+        "location": "Remote (United States)",
+        "closed": "2026-12-31"
       },
       {
         "title": "\u2b50\ufe0f Intern - Agentic AI Solutions",
@@ -177149,12 +177843,12 @@
   },
   "email_threads": {
     "internship": {
-      "date": "2026-12-28",
-      "message_id": "<179848000136.2447.5637458639103812198@phlux>"
+      "date": "2026-12-31",
+      "message_id": "<179870162155.2935.4440215284142385697@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-28",
-      "message_id": "<179847303337.2232.2451275365271449417@phlux>"
+      "date": "2026-12-31",
+      "message_id": "<179870162257.2935.249259054498104577@phlux>"
     }
   },
   "pending_closures": {
@@ -177175,358 +177869,448 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "GreyOrange": {
+      "since": "2026-12-31T02:07-05:00",
+      "keys": [
+        "greyorange:1135627",
+        "greyorange:1143209",
+        "greyorange:1153457",
+        "greyorange:1157706",
+        "greyorange:1161645",
+        "greyorange:1162896",
+        "greyorange:1165439",
+        "greyorange:1165442",
+        "greyorange:1166403",
+        "greyorange:1171933",
+        "greyorange:1172164",
+        "greyorange:1172172",
+        "greyorange:1172186",
+        "greyorange:1172190",
+        "greyorange:1174424",
+        "greyorange:1175256",
+        "greyorange:1176665",
+        "greyorange:1179837",
+        "greyorange:1185360",
+        "greyorange:1185362",
+        "greyorange:1185397",
+        "greyorange:1185949",
+        "greyorange:1188409",
+        "greyorange:1190517",
+        "greyorange:1190522",
+        "greyorange:1190646",
+        "greyorange:1191493",
+        "greyorange:1193588",
+        "greyorange:1194421",
+        "greyorange:1195296",
+        "greyorange:1197001",
+        "greyorange:1197607",
+        "greyorange:1201507",
+        "greyorange:1202187",
+        "greyorange:1202188",
+        "greyorange:1202240",
+        "greyorange:1203998",
+        "greyorange:1204184",
+        "greyorange:1209454",
+        "greyorange:1211198",
+        "greyorange:1212705",
+        "greyorange:1212851",
+        "greyorange:1212857",
+        "greyorange:1215686",
+        "greyorange:1215744",
+        "greyorange:1216054",
+        "greyorange:1216891",
+        "greyorange:1223559",
+        "greyorange:887438",
+        "greyorange:887467",
+        "greyorange:887481",
+        "greyorange:887860",
+        "greyorange:888051",
+        "greyorange:890029",
+        "greyorange:893522",
+        "greyorange:895508",
+        "greyorange:897823",
+        "greyorange:900105",
+        "greyorange:903292",
+        "greyorange:905798",
+        "greyorange:914003",
+        "greyorange:914025",
+        "greyorange:917295",
+        "greyorange:921801",
+        "greyorange:930948",
+        "greyorange:934106",
+        "greyorange:936962",
+        "greyorange:954306",
+        "greyorange:954347",
+        "greyorange:954374",
+        "greyorange:954376",
+        "greyorange:954481",
+        "greyorange:954484",
+        "greyorange:954485",
+        "greyorange:954848",
+        "greyorange:954916",
+        "greyorange:954922",
+        "greyorange:955541",
+        "greyorange:958913"
+      ]
+    },
+    "Stryker": {
+      "since": "2026-12-31T02:10-05:00",
+      "keys": [
+        "workday:R572842"
+      ]
     }
   },
   "checked": {
-    "Google": "2026-12-29",
-    "Meta": "2026-12-29",
+    "Google": "2026-12-31",
+    "Meta": "2026-12-31",
     "Nvidia": "2026-12-29",
     "AWS": "2026-12-02",
-    "Amazon": "2026-12-29",
-    "Netflix": "2026-12-29",
+    "Amazon": "2026-12-31",
+    "Netflix": "2026-12-31",
     "Autodesk": "2026-12-29",
-    "Apple": "2026-12-29",
-    "Optiver": "2026-12-29",
+    "Apple": "2026-12-31",
+    "Optiver": "2026-12-31",
     "Citadel": "2026-11-12",
     "Blue Origin": "2026-12-29",
-    "Hudson River Trading": "2026-12-29",
-    "Riot Games": "2026-12-29",
-    "DE Shaws": "2026-12-29",
-    "Doordash": "2026-12-29",
+    "Hudson River Trading": "2026-12-31",
+    "Riot Games": "2026-12-31",
+    "DE Shaws": "2026-12-31",
+    "Doordash": "2026-12-31",
     "Amazon Robotics": "2026-12-02",
     "Rivian": "2026-12-17",
-    "Roblox": "2026-12-29",
-    "Jane Street": "2026-12-29",
-    "SpaceX": "2026-12-29",
-    "Neuralink": "2026-12-29",
-    "Zipline": "2026-12-29",
+    "Roblox": "2026-12-31",
+    "Jane Street": "2026-12-31",
+    "SpaceX": "2026-12-31",
+    "Neuralink": "2026-12-31",
+    "Zipline": "2026-12-31",
     "Boston Dynamics": "2026-12-29",
-    "Scale AI": "2026-12-29",
-    "Relativity": "2026-12-29",
-    "Palantir": "2026-12-29",
-    "Skydio": "2026-12-29",
-    "Kodiak Robotics": "2026-12-29",
-    "XPENG": "2026-12-29",
-    "C3": "2026-12-29",
-    "Toyota Research Insitute": "2026-12-29",
-    "Qualcomm": "2026-12-29",
-    "Mitsubishi Electric Research Laboratories": "2026-12-29",
-    "Mujin": "2026-12-29",
-    "Microsoft": "2026-12-29",
-    "Intuitive Surgical": "2026-12-29",
-    "Onward Robotics": "2026-12-29",
-    "Agility Robotics": "2026-12-29",
-    "iRobot": "2026-12-29",
-    "Honda Research Insitute": "2026-12-29",
-    "Brightpick": "2026-12-29",
-    "Locus Robotics": "2026-12-29",
-    "Path Robotics": "2026-12-29",
-    "GrayMatter Robotics": "2026-12-29",
-    "Chef Robotics": "2026-12-29",
-    "Cobot": "2026-12-29",
-    "Ambi Robotics": "2026-12-29",
-    "Apptronik": "2026-12-29",
-    "Figure AI": "2026-12-29",
-    "1x": "2026-12-29",
-    "Sanctuary AI": "2026-12-29",
-    "Motional": "2026-12-29",
-    "Lucid Motors": "2026-12-29",
-    "Titan Robotics": "2026-12-29",
-    "Near Earth Autonomy": "2026-12-29",
-    "Skild AI": "2026-12-29",
-    "Aurora Innovation": "2026-12-29",
-    "Tensor Auto": "2026-12-29",
-    "Avride": "2026-12-29",
-    "May Mobility": "2026-12-29",
-    "Beep": "2026-12-29",
-    "Zoox": "2026-12-29",
-    "Pony.ai": "2026-12-29",
-    "Nuro": "2026-12-29",
-    "Lila Sciences": "2026-12-29",
-    "Serve Robotics": "2026-12-29",
-    "Bosch": "2026-12-29",
-    "Anduril": "2026-12-29",
-    "Aeva": "2026-12-29",
+    "Scale AI": "2026-12-31",
+    "Relativity": "2026-12-31",
+    "Palantir": "2026-12-31",
+    "Skydio": "2026-12-31",
+    "Kodiak Robotics": "2026-12-31",
+    "XPENG": "2026-12-31",
+    "C3": "2026-12-31",
+    "Toyota Research Insitute": "2026-12-31",
+    "Qualcomm": "2026-12-31",
+    "Mitsubishi Electric Research Laboratories": "2026-12-31",
+    "Mujin": "2026-12-31",
+    "Microsoft": "2026-12-31",
+    "Intuitive Surgical": "2026-12-31",
+    "Onward Robotics": "2026-12-31",
+    "Agility Robotics": "2026-12-31",
+    "iRobot": "2026-12-31",
+    "Honda Research Insitute": "2026-12-31",
+    "Brightpick": "2026-12-31",
+    "Locus Robotics": "2026-12-31",
+    "Path Robotics": "2026-12-31",
+    "GrayMatter Robotics": "2026-12-31",
+    "Chef Robotics": "2026-12-31",
+    "Cobot": "2026-12-31",
+    "Ambi Robotics": "2026-12-31",
+    "Apptronik": "2026-12-31",
+    "Figure AI": "2026-12-31",
+    "1x": "2026-12-31",
+    "Sanctuary AI": "2026-12-31",
+    "Motional": "2026-12-31",
+    "Lucid Motors": "2026-12-31",
+    "Titan Robotics": "2026-12-31",
+    "Near Earth Autonomy": "2026-12-31",
+    "Skild AI": "2026-12-31",
+    "Aurora Innovation": "2026-12-31",
+    "Tensor Auto": "2026-12-31",
+    "Avride": "2026-12-31",
+    "May Mobility": "2026-12-31",
+    "Beep": "2026-12-31",
+    "Zoox": "2026-12-31",
+    "Pony.ai": "2026-12-31",
+    "Nuro": "2026-12-31",
+    "Lila Sciences": "2026-12-31",
+    "Serve Robotics": "2026-12-31",
+    "Bosch": "2026-12-31",
+    "Anduril": "2026-12-31",
+    "Aeva": "2026-12-31",
     "Forterra": "2026-12-17",
-    "Intrinsic": "2026-12-29",
-    "Gecko Robotics": "2026-12-29",
-    "Robotics and AI Insitute": "2026-12-29",
-    "Sunday": "2026-12-29",
-    "Machina Labs": "2026-12-29",
-    "Matic Robots": "2026-12-29",
-    "GreyOrange": "2026-12-29",
-    "ScoutAI": "2026-12-29",
-    "AeroVect": "2026-12-29",
-    "Gather AI": "2026-12-29",
-    "Carbon Robotics": "2026-12-29",
-    "Pickle Robot": "2026-12-29",
-    "Scythe Robotics": "2026-12-29",
-    "Futurewei Technologies": "2026-12-29",
-    "Diligent Robotics": "2026-12-29",
-    "Phantom AI": "2026-12-29",
-    "Neros Technologies": "2026-12-29",
-    "Swarm Aero": "2026-12-29",
-    "Wayve": "2026-12-29",
-    "Shield AI": "2026-12-29",
-    "DeepMind": "2026-12-29",
-    "Waymo": "2026-12-29",
-    "Bedrock Robotics": "2026-12-29",
-    "Applied Intuition": "2026-12-29",
-    "FieldAI": "2026-12-29",
-    "Humanoid": "2026-12-29",
-    "World Labs": "2026-12-29",
+    "Intrinsic": "2026-12-31",
+    "Gecko Robotics": "2026-12-31",
+    "Robotics and AI Insitute": "2026-12-31",
+    "Sunday": "2026-12-31",
+    "Machina Labs": "2026-12-31",
+    "Matic Robots": "2026-12-31",
+    "GreyOrange": "2026-12-31",
+    "ScoutAI": "2026-12-31",
+    "AeroVect": "2026-12-31",
+    "Gather AI": "2026-12-31",
+    "Carbon Robotics": "2026-12-31",
+    "Pickle Robot": "2026-12-31",
+    "Scythe Robotics": "2026-12-31",
+    "Futurewei Technologies": "2026-12-31",
+    "Diligent Robotics": "2026-12-31",
+    "Phantom AI": "2026-12-31",
+    "Neros Technologies": "2026-12-31",
+    "Swarm Aero": "2026-12-31",
+    "Wayve": "2026-12-31",
+    "Shield AI": "2026-12-31",
+    "DeepMind": "2026-12-31",
+    "Waymo": "2026-12-31",
+    "Bedrock Robotics": "2026-12-31",
+    "Applied Intuition": "2026-12-31",
+    "FieldAI": "2026-12-31",
+    "Humanoid": "2026-12-31",
+    "World Labs": "2026-12-31",
     "General Motors": "2026-12-28",
-    "Niantic Spatial": "2026-12-29",
-    "Wing": "2026-12-29",
-    "Physical Intelligence": "2026-12-29",
-    "The Bot Company": "2026-12-29",
-    "Dyna Robotics": "2026-12-29",
-    "Nimble Robotics": "2026-12-29",
-    "Standard Bots": "2026-12-29",
-    "Dexterity": "2026-12-29",
-    "Formic": "2026-12-29",
-    "Bright Machines": "2026-12-29",
-    "Stack AV": "2026-12-29",
-    "Torc Robotics": "2026-12-29",
-    "Saronic": "2026-12-29",
-    "Reliable Robotics": "2026-12-29",
-    "Built Robotics": "2026-12-29",
-    "Coco Robotics": "2026-12-29",
+    "Niantic Spatial": "2026-12-31",
+    "Wing": "2026-12-31",
+    "Physical Intelligence": "2026-12-31",
+    "The Bot Company": "2026-12-31",
+    "Dyna Robotics": "2026-12-31",
+    "Nimble Robotics": "2026-12-31",
+    "Standard Bots": "2026-12-31",
+    "Dexterity": "2026-12-31",
+    "Formic": "2026-12-31",
+    "Bright Machines": "2026-12-31",
+    "Stack AV": "2026-12-31",
+    "Torc Robotics": "2026-12-31",
+    "Saronic": "2026-12-31",
+    "Reliable Robotics": "2026-12-31",
+    "Built Robotics": "2026-12-31",
+    "Coco Robotics": "2026-12-31",
     "Mytra": "2026-12-17",
-    "Waabi": "2026-12-29",
+    "Waabi": "2026-12-31",
     "Overland AI": "2026-12-17",
-    "Plus One Robotics": "2026-12-29",
-    "Persona AI": "2026-12-29",
-    "Ghost Robotics": "2026-12-29",
-    "PlusAI": "2026-12-29",
-    "Miso Robotics": "2026-12-29",
-    "Gatik": "2026-12-29",
-    "Humble Robotics": "2026-12-29",
-    "Rhoda AI": "2026-12-29",
+    "Plus One Robotics": "2026-12-31",
+    "Persona AI": "2026-12-31",
+    "Ghost Robotics": "2026-12-31",
+    "PlusAI": "2026-12-31",
+    "Miso Robotics": "2026-12-31",
+    "Gatik": "2026-12-31",
+    "Humble Robotics": "2026-12-31",
+    "Rhoda AI": "2026-12-31",
     "Walden Robotics": "2026-12-17",
-    "Symbotic": "2026-12-29",
-    "Generalist AI": "2026-12-29",
-    "Genesis AI": "2026-12-29",
-    "Mind Robotics": "2026-12-29",
-    "Woven by Toyota": "2026-12-29",
-    "OpenAI": "2026-12-29",
-    "Ocado": "2026-12-29",
+    "Symbotic": "2026-12-31",
+    "Generalist AI": "2026-12-31",
+    "Genesis AI": "2026-12-31",
+    "Mind Robotics": "2026-12-31",
+    "Woven by Toyota": "2026-12-31",
+    "OpenAI": "2026-12-31",
+    "Ocado": "2026-12-31",
     "Caterpillar": "2026-12-29",
     "Joby Aviation": "2026-12-17",
-    "Mobileye": "2026-12-29",
-    "Neura Robotics": "2026-12-29",
+    "Mobileye": "2026-12-31",
+    "Neura Robotics": "2026-12-31",
     "Dusty Robotics": "2026-12-17",
-    "Vecna Robotics": "2026-12-29",
-    "Realtime Robotics": "2026-12-29",
-    "John Deere": "2026-12-29",
-    "Anthropic": "2026-12-29",
-    "Thinking Machines Lab": "2026-12-29",
-    "Bot Auto": "2026-12-29",
-    "Slate Auto": "2026-12-29",
-    "Ford": "2026-12-29",
-    "Mundane": "2026-12-29",
-    "Uber": "2026-12-29",
+    "Vecna Robotics": "2026-12-31",
+    "Realtime Robotics": "2026-12-31",
+    "John Deere": "2026-12-31",
+    "Anthropic": "2026-12-31",
+    "Thinking Machines Lab": "2026-12-31",
+    "Bot Auto": "2026-12-31",
+    "Slate Auto": "2026-12-31",
+    "Ford": "2026-12-31",
+    "Mundane": "2026-12-31",
+    "Uber": "2026-12-31",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-29",
-    "Beyond Reach Labs": "2026-12-29",
-    "Relling": "2026-12-29",
-    "Icarus": "2026-12-29",
-    "Pyka": "2026-12-29",
-    "Tuesday Labs": "2026-12-29",
-    "Weave Robotics": "2026-12-29",
-    "Boost Robotics": "2026-12-29",
+    "Tesla": "2026-12-31",
+    "Beyond Reach Labs": "2026-12-31",
+    "Relling": "2026-12-31",
+    "Icarus": "2026-12-31",
+    "Pyka": "2026-12-31",
+    "Tuesday Labs": "2026-12-31",
+    "Weave Robotics": "2026-12-31",
+    "Boost Robotics": "2026-12-31",
     "Oshkosh": "2026-12-29",
-    "General Robotics": "2026-12-29",
-    "Eka Robotics": "2026-12-29",
+    "General Robotics": "2026-12-31",
+    "Eka Robotics": "2026-12-31",
     "Bonsai Robotics": "2026-12-17",
-    "Welch's": "2026-12-29",
-    "ispace": "2026-12-29",
-    "Pinterest": "2026-12-29",
+    "Welch's": "2026-12-31",
+    "ispace": "2026-12-31",
+    "Pinterest": "2026-12-31",
     "Intel": "2026-12-29",
     "LinkedIn": "2026-12-29",
-    "Liberty Mutual": "2026-12-29",
-    "Salesforce": "2026-12-29",
-    "PayPal": "2026-12-29",
-    "IBM": "2026-12-29",
-    "Bank of America": "2026-12-29",
-    "Airbnb": "2026-12-29",
-    "Spotify": "2026-12-29",
-    "Morgan Stanley": "2026-12-29",
-    "Cisco": "2026-12-29",
-    "TwoSigma": "2026-12-29",
+    "Liberty Mutual": "2026-12-31",
+    "Salesforce": "2026-12-31",
+    "PayPal": "2026-12-31",
+    "IBM": "2026-12-31",
+    "Bank of America": "2026-12-31",
+    "Airbnb": "2026-12-31",
+    "Spotify": "2026-12-31",
+    "Morgan Stanley": "2026-12-31",
+    "Cisco": "2026-12-31",
+    "TwoSigma": "2026-12-31",
     "Snap": "2026-12-29",
-    "Workday": "2026-12-29",
-    "Stripe": "2026-12-29",
-    "Cohere": "2026-12-29",
-    "Ramp": "2026-12-29",
-    "Slack": "2026-12-29",
-    "Datadog": "2026-12-29",
-    "Atlassian": "2026-12-29",
-    "Splunk": "2026-12-29",
-    "TikTok": "2026-12-29",
-    "MongoDB": "2026-12-29",
-    "Robinhood": "2026-12-29",
-    "Intuit": "2026-12-29",
-    "Nokia": "2026-12-29",
-    "Expedia": "2026-12-29",
-    "EA": "2026-12-29",
-    "Dassault Systems": "2026-12-29",
-    "Asana": "2026-12-29",
-    "Grammarly": "2026-12-29",
-    "ByteDance": "2026-12-29",
-    "Oracle": "2026-12-29",
+    "Workday": "2026-12-31",
+    "Stripe": "2026-12-31",
+    "Cohere": "2026-12-31",
+    "Ramp": "2026-12-31",
+    "Slack": "2026-12-31",
+    "Datadog": "2026-12-31",
+    "Atlassian": "2026-12-31",
+    "Splunk": "2026-12-31",
+    "TikTok": "2026-12-31",
+    "MongoDB": "2026-12-31",
+    "Robinhood": "2026-12-31",
+    "Intuit": "2026-12-31",
+    "Nokia": "2026-12-31",
+    "Expedia": "2026-12-31",
+    "EA": "2026-12-31",
+    "Dassault Systems": "2026-12-31",
+    "Asana": "2026-12-31",
+    "Grammarly": "2026-12-31",
+    "ByteDance": "2026-12-31",
+    "Oracle": "2026-12-31",
     "Susquehanna": "2026-12-17",
-    "Adobe": "2026-12-29",
-    "Databricks": "2026-12-29",
+    "Adobe": "2026-12-31",
+    "Databricks": "2026-12-31",
     "Rockwell Automation": "2026-12-29",
-    "Siemens": "2026-12-29",
-    "TSMC": "2026-12-29",
-    "Boston Scientific": "2026-12-29",
-    "Cloudflare": "2026-12-29",
+    "Siemens": "2026-12-31",
+    "TSMC": "2026-12-31",
+    "Boston Scientific": "2026-12-31",
+    "Cloudflare": "2026-12-31",
     "Scheider Electric": "2026-12-17",
-    "Roku": "2026-12-29",
-    "Deloitte": "2026-12-29",
-    "Verkada": "2026-12-29",
-    "RedHat": "2026-12-29",
-    "Capital One": "2026-12-29",
-    "Twitch": "2026-12-29",
-    "Visa": "2026-12-29",
-    "Replit": "2026-12-29",
+    "Roku": "2026-12-31",
+    "Deloitte": "2026-12-31",
+    "Verkada": "2026-12-31",
+    "RedHat": "2026-12-31",
+    "Capital One": "2026-12-31",
+    "Twitch": "2026-12-31",
+    "Visa": "2026-12-31",
+    "Replit": "2026-12-31",
     "Github": "2026-12-17",
-    "Epic Games": "2026-12-29",
-    "Vercel": "2026-12-29",
-    "Notion": "2026-12-29",
-    "Hugging Face": "2026-12-29",
-    "Genesis Therapeutics": "2026-12-29",
-    "Verizon": "2026-12-29",
-    "Coinbase": "2026-12-29",
-    "Disney": "2026-12-29",
-    "Goldman Sachs": "2026-12-29",
-    "Beli": "2026-12-29",
-    "Duolingo": "2026-12-29",
-    "Leidos": "2026-12-29",
-    "Radix Trading": "2026-12-29",
+    "Epic Games": "2026-12-31",
+    "Vercel": "2026-12-31",
+    "Notion": "2026-12-31",
+    "Hugging Face": "2026-12-31",
+    "Genesis Therapeutics": "2026-12-31",
+    "Verizon": "2026-12-31",
+    "Coinbase": "2026-12-31",
+    "Disney": "2026-12-31",
+    "Goldman Sachs": "2026-12-31",
+    "Beli": "2026-12-31",
+    "Duolingo": "2026-12-31",
+    "Leidos": "2026-12-31",
+    "Radix Trading": "2026-12-31",
     "Razer": "2026-12-29",
     "Docusign": "2026-12-17",
-    "Sentry": "2026-12-29",
-    "Tencent": "2026-12-29",
-    "Point72": "2026-12-29",
+    "Sentry": "2026-12-31",
+    "Tencent": "2026-12-31",
+    "Point72": "2026-12-31",
     "Sony": "2026-12-29",
-    "Comcast": "2026-12-29",
-    "HP": "2026-12-29",
-    "UKG": "2026-12-29",
+    "Comcast": "2026-12-31",
+    "HP": "2026-12-31",
+    "UKG": "2026-12-31",
     "Target": "2026-12-29",
-    "DRW": "2026-12-29",
-    "Amentum": "2026-12-29",
-    "Mercedes Benz": "2026-12-29",
-    "Boeing": "2026-12-29",
+    "DRW": "2026-12-31",
+    "Amentum": "2026-12-31",
+    "Mercedes Benz": "2026-12-31",
+    "Boeing": "2026-12-31",
     "Mosaic": "2026-12-29",
     "Samsung": "2026-12-28",
     "Medtronic": "2026-12-29",
-    "T-Mobile": "2026-12-29",
-    "Akuna Capital": "2026-12-29",
+    "T-Mobile": "2026-12-31",
+    "Akuna Capital": "2026-12-31",
     "Bose": "2026-12-29",
-    "Stoke Space": "2026-12-29",
-    "RocketLab": "2026-12-29",
-    "Northwood Space": "2026-12-29",
-    "Zillow": "2026-12-29",
-    "Mitre": "2026-12-29",
+    "Stoke Space": "2026-12-31",
+    "RocketLab": "2026-12-31",
+    "Northwood Space": "2026-12-31",
+    "Zillow": "2026-12-31",
+    "Mitre": "2026-12-31",
     "Draper": "2026-12-29",
-    "Lyft": "2026-12-29",
-    "Glydways": "2026-12-29",
-    "JP Morgan Chase": "2026-12-29",
-    "Blue River Technology": "2026-12-29",
-    "Lodestar": "2026-12-29",
-    "Morsecorp": "2026-12-29",
-    "Outrider": "2026-12-29",
-    "Viam": "2026-12-29",
-    "ANYbotics": "2026-12-29",
-    "Foxglove": "2026-12-29",
-    "Impulse Space": "2026-12-29",
-    "Hadrian": "2026-12-29",
-    "Saildrone": "2026-12-29",
+    "Lyft": "2026-12-31",
+    "Glydways": "2026-12-31",
+    "JP Morgan Chase": "2026-12-31",
+    "Blue River Technology": "2026-12-31",
+    "Lodestar": "2026-12-31",
+    "Morsecorp": "2026-12-31",
+    "Outrider": "2026-12-31",
+    "Viam": "2026-12-31",
+    "ANYbotics": "2026-12-31",
+    "Foxglove": "2026-12-31",
+    "Impulse Space": "2026-12-31",
+    "Hadrian": "2026-12-31",
+    "Saildrone": "2026-12-31",
     "Johnson & Johnson": "2026-12-29",
-    "Stryker": "2026-12-29",
-    "PROCEPT BioRobotics": "2026-12-29",
-    "Berkshire Grey": "2026-12-29",
-    "Teradyne": "2026-12-29",
-    "KUKA": "2026-12-29",
-    "Zimmer Biomet": "2026-12-29",
-    "Intuitive Machines": "2026-12-29",
-    "Voyager Technologies": "2026-12-29",
-    "FANUC America": "2026-12-29",
-    "Starship Technologies": "2026-12-29",
+    "Stryker": "2026-12-31",
+    "PROCEPT BioRobotics": "2026-12-31",
+    "Berkshire Grey": "2026-12-31",
+    "Teradyne": "2026-12-31",
+    "KUKA": "2026-12-31",
+    "Zimmer Biomet": "2026-12-31",
+    "Intuitive Machines": "2026-12-31",
+    "Voyager Technologies": "2026-12-31",
+    "FANUC America": "2026-12-31",
+    "Starship Technologies": "2026-12-31",
     "Shure": "2026-12-17",
-    "Northrop Grumman": "2026-12-29",
+    "Northrop Grumman": "2026-12-31",
     "ABB": "2026-12-28",
     "Exotec": "2026-12-21",
-    "Lockheed Martin": "2026-12-29",
-    "Simbe Robotics": "2026-12-29",
-    "Medra": "2026-12-29",
-    "RoboForce": "2026-12-29",
-    "OpenMind": "2026-12-29",
-    "Lightwheel": "2026-12-29",
-    "Tutor Intelligence": "2026-12-29",
+    "Lockheed Martin": "2026-12-31",
+    "Simbe Robotics": "2026-12-31",
+    "Medra": "2026-12-31",
+    "RoboForce": "2026-12-31",
+    "OpenMind": "2026-12-31",
+    "Lightwheel": "2026-12-31",
+    "Tutor Intelligence": "2026-12-31",
     "AMD": "2026-12-17",
     "Unity": "2026-12-28",
-    "Konrad": "2026-12-29",
-    "MIT Lincoln Laboratory": "2026-12-29",
-    "General Intuition": "2026-12-29",
-    "AMI Labs": "2026-12-29",
-    "Odyssey": "2026-12-29",
-    "Zeromatter": "2026-12-29",
-    "Veeda": "2026-12-29",
-    "Antioch": "2026-12-29",
-    "MicroAGI": "2026-12-29",
-    "SE3": "2026-12-29",
-    "Moonlake": "2026-12-29",
-    "XDOF": "2026-12-29",
-    "Atoms": "2026-12-29",
-    "Embo": "2026-12-29",
-    "Pronto": "2026-12-29",
-    "Ixian Robotics": "2026-12-29",
-    "Mecka": "2026-12-29",
-    "Maven Robotics": "2026-12-29",
-    "Sunrise Robotics": "2026-12-29",
-    "Perplexity": "2026-12-29",
-    "Ultra": "2026-12-29",
-    "HubSpot": "2026-12-29",
-    "Origin": "2026-12-29",
-    "Gritt": "2026-12-29",
-    "Teleo": "2026-12-29",
-    "Anvil Robotics": "2026-12-29",
-    "Voxel": "2026-12-29",
-    "Orchard Robotics": "2026-12-29",
-    "Cosmic Robotics": "2026-12-29",
-    "Flow Engineering": "2026-12-29",
-    "JITX": "2026-12-29",
-    "Maxinsights": "2026-12-29",
+    "Konrad": "2026-12-31",
+    "MIT Lincoln Laboratory": "2026-12-31",
+    "General Intuition": "2026-12-31",
+    "AMI Labs": "2026-12-31",
+    "Odyssey": "2026-12-31",
+    "Zeromatter": "2026-12-31",
+    "Veeda": "2026-12-31",
+    "Antioch": "2026-12-31",
+    "MicroAGI": "2026-12-31",
+    "SE3": "2026-12-31",
+    "Moonlake": "2026-12-31",
+    "XDOF": "2026-12-31",
+    "Atoms": "2026-12-31",
+    "Embo": "2026-12-31",
+    "Pronto": "2026-12-31",
+    "Ixian Robotics": "2026-12-31",
+    "Mecka": "2026-12-31",
+    "Maven Robotics": "2026-12-31",
+    "Sunrise Robotics": "2026-12-31",
+    "Perplexity": "2026-12-31",
+    "Ultra": "2026-12-31",
+    "HubSpot": "2026-12-31",
+    "Origin": "2026-12-31",
+    "Gritt": "2026-12-31",
+    "Teleo": "2026-12-31",
+    "Anvil Robotics": "2026-12-31",
+    "Voxel": "2026-12-31",
+    "Orchard Robotics": "2026-12-31",
+    "Cosmic Robotics": "2026-12-31",
+    "Flow Engineering": "2026-12-31",
+    "JITX": "2026-12-31",
+    "Maxinsights": "2026-12-31",
     "Lyte": "2026-12-17",
-    "Corvus Robotics": "2026-12-29",
-    "Terranova": "2026-12-29",
+    "Corvus Robotics": "2026-12-31",
+    "Terranova": "2026-12-31",
     "Luminary Cloud": "2026-12-17",
-    "Dexmate": "2026-12-29",
-    "Multiply Labs": "2026-12-29",
-    "Agtonomy": "2026-12-29",
-    "Archetype AI": "2026-12-29",
-    "Civ Robotics": "2026-12-29",
-    "Instrumental": "2026-12-29",
-    "LightSource": "2026-12-29",
-    "Vizcom": "2026-12-29",
-    "Encord": "2026-12-29",
-    "Robust.AI": "2026-12-29",
-    "Squint": "2026-12-29",
-    "UnitX": "2026-12-29",
-    "Osaro": "2026-12-29",
+    "Dexmate": "2026-12-31",
+    "Multiply Labs": "2026-12-31",
+    "Agtonomy": "2026-12-31",
+    "Archetype AI": "2026-12-31",
+    "Civ Robotics": "2026-12-31",
+    "Instrumental": "2026-12-31",
+    "LightSource": "2026-12-31",
+    "Vizcom": "2026-12-31",
+    "Encord": "2026-12-31",
+    "Robust.AI": "2026-12-31",
+    "Squint": "2026-12-31",
+    "UnitX": "2026-12-31",
+    "Osaro": "2026-12-31",
     "Formant": "2026-12-17",
     "Sight Machine": "2026-12-17",
-    "Trener Robotics": "2026-12-29",
-    "Third Wave Automation": "2026-12-29",
-    "Backflip": "2026-12-29",
-    "Glacier": "2026-12-29",
-    "Watney Robotics": "2026-12-29",
-    "Rescale": "2026-12-29",
-    "Terabase Energy": "2026-12-29"
+    "Trener Robotics": "2026-12-31",
+    "Third Wave Automation": "2026-12-31",
+    "Backflip": "2026-12-31",
+    "Glacier": "2026-12-31",
+    "Watney Robotics": "2026-12-31",
+    "Rescale": "2026-12-31",
+    "Terabase Energy": "2026-12-31"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -177648,6 +178432,70 @@
     "Johnson & Johnson": {
       "since": "2026-12-29",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Nvidia": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Intel": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+    },
+    "Autodesk": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
+    },
+    "Blue Origin": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blueorigin.wd5.myworkdayjobs.com/wday/cxs/blueorigin/BlueOrigin/jobs"
+    },
+    "Snap": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Rockwell Automation": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External-Rockwell-Automation-Early-Careers/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Razer": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Sony": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+    },
+    "Target": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "Medtronic": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Bose": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs"
+    },
+    "Draper": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Caterpillar": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Oshkosh": {
+      "since": "2026-12-31",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
