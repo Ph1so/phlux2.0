@@ -1423,8 +1423,7 @@
         "date": "2026-10-14",
         "id": "eightfold:1970393557041012",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Researcher Intern, CoreAI",
@@ -1439,7 +1438,8 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
@@ -1977,7 +1977,8 @@
         "date": "2026-12-15",
         "id": "eightfold:1970393557138831",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI",
@@ -2007,8 +2008,7 @@
         "date": "2026-12-18",
         "id": "eightfold:1970393557140508",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-        "location": "United States, California, Mountain View +1",
-        "closed": "2027-01-01"
+        "location": "United States, California, Mountain View +1"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Algorithms for Inference Acceleration",
@@ -91179,24 +91179,21 @@
         "date": "N/A",
         "id": "phenom:7596",
         "url": "https://careers.zimmerbiomet.com/us/en/job/7596/Trainee-for-2027",
-        "location": "13_Tokyo, Japan",
-        "closed": "2027-01-01"
+        "location": "13_Tokyo, Japan"
       },
       {
         "title": "Tool & Die Trainee 3rd Shift",
         "date": "N/A",
         "id": "phenom:12882",
         "url": "https://careers.zimmerbiomet.com/us/en/job/12882/Tool-Die-Trainee-3rd-Shift",
-        "location": "Warsaw, IN",
-        "closed": "2027-01-01"
+        "location": "Warsaw, IN"
       },
       {
         "title": "Tool & Die Trainee 2nd Shift",
         "date": "N/A",
         "id": "phenom:12883",
         "url": "https://careers.zimmerbiomet.com/us/en/job/12883/Tool-Die-Trainee-2nd-Shift",
-        "location": "Warsaw, IN",
-        "closed": "2027-01-01"
+        "location": "Warsaw, IN"
       },
       {
         "title": "\u2b50\ufe0f 2027 Spring Co-Op, Development Engineer",
@@ -91258,8 +91255,7 @@
         "date": "2026-12-08",
         "id": "phenom:14045",
         "url": "https://careers.zimmerbiomet.com/us/en/job/14045/2027-Spring-Co-Op-Surgical-Development-Engineer-Hardware-Electrical-Engineering-Focus",
-        "location": "Broadview Heights, OH",
-        "closed": "2027-01-01"
+        "location": "Broadview Heights, OH"
       },
       {
         "title": "\u2b50\ufe0f 2027 Summer Intern, Sales -Minneapolis, MN",
@@ -179286,49 +179282,13 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Sony": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-    },
     "Samsung": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Snap": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Boston Dynamics": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
-    "Unity": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
-    "Zillow": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
     "Nvidia": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Mosaic": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "Medtronic": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     }
   },
   "closures_untracked": {
