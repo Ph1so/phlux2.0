@@ -5103,8 +5103,7 @@
         "date": "2026-11-04",
         "id": "meta:1296272445973940",
         "url": "https://www.metacareers.com/profile/job_details/1296272445973940/",
-        "location": "Redmond, WA",
-        "closed": "2027-01-01"
+        "location": "Redmond, WA"
       },
       {
         "title": "\u2b50\ufe0f ASIC EDA Infrastructure Engineer Intern",
@@ -5597,7 +5596,8 @@
         "date": "2026-12-17",
         "id": "meta:1559676779328422",
         "url": "https://www.metacareers.com/profile/job_details/1559676779328422/",
-        "location": "Burlingame, CA"
+        "location": "Burlingame, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
@@ -144192,42 +144192,48 @@
         "date": "2026-12-01",
         "id": "greenhouse:8417892",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Corporate and Commercial Legal Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8415840",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Corporate Systems Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8383411",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Corporate Treasury Operations Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8417835",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-        "location": "New York, NY; Washington, DC"
+        "location": "New York, NY; Washington, DC",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Crypto Compliance Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8421058",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Crypto Legal Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8417792",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Enterprise Risk Management Intern (Summer 2027)",
@@ -144241,7 +144247,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:8383312",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f External Affairs Intern (Summer 2027)",
@@ -144263,14 +144270,16 @@
         "date": "2026-12-01",
         "id": "greenhouse:8415762",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
-        "location": "Washington, DC"
+        "location": "Washington, DC",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Internal Audit Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8412547",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
-        "location": "Chicago, IL; Menlo Park, CA"
+        "location": "Chicago, IL; Menlo Park, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Investor Relations Intern (Summer 2027)",
@@ -144284,7 +144293,8 @@
         "date": "2026-12-01",
         "id": "greenhouse:8406644",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Product Regulatory and Privacy Intern (Summer 2027)",
@@ -144298,21 +144308,24 @@
         "date": "2026-12-01",
         "id": "greenhouse:8417735",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Financial Analyst Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8430220",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Internal Communications Intern (Summer 2027)",
         "date": "2026-12-01",
         "id": "greenhouse:8412429",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Crypto Partnership Intern (Summer 2027)",
@@ -144326,7 +144339,8 @@
         "date": "2026-12-11",
         "id": "greenhouse:8475675",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Intern, Android (Summer 2027)",
@@ -144341,7 +144355,8 @@
         "date": "2026-12-22",
         "id": "greenhouse:8207970",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-        "location": "Menlo Park, CA"
+        "location": "Menlo Park, CA",
+        "closed": "2027-01-01"
       }
     ],
     "Intuit": [
@@ -178760,26 +178775,6 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
-    },
-    "Robinhood": {
-      "since": "2027-01-01T06:22-05:00",
-      "keys": [
-        "greenhouse:8207970",
-        "greenhouse:8383312",
-        "greenhouse:8383411",
-        "greenhouse:8406644",
-        "greenhouse:8412429",
-        "greenhouse:8412547",
-        "greenhouse:8415762",
-        "greenhouse:8415840",
-        "greenhouse:8417735",
-        "greenhouse:8417792",
-        "greenhouse:8417835",
-        "greenhouse:8417892",
-        "greenhouse:8421058",
-        "greenhouse:8430220",
-        "greenhouse:8475675"
-      ]
     }
   },
   "checked": {
@@ -179242,14 +179237,6 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
-    "Intel": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
-    },
-    "Autodesk": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs"
-    },
     "Snap": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
@@ -179266,14 +179253,6 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     },
-    "Boston Dynamics": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-    },
-    "Visa": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-    },
     "Razer": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
@@ -179282,41 +179261,21 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
     },
-    "Mosaic": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
-    },
-    "T-Mobile": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
-    },
     "General Motors": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Zillow": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
-    },
-    "Draper": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
     },
     "Stryker": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
     },
-    "Johnson & Johnson": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Northrop Grumman": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+    },
+    "Samsung": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
