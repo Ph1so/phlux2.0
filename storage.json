@@ -1381,7 +1381,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393556982928",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Finance Manager: MBA Internship Opportunities",
@@ -1596,8 +1597,7 @@
         "date": "2026-10-30",
         "id": "eightfold:1970393557051409",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-        "location": "United States, Washington, Redmond +1",
-        "closed": "2026-12-31"
+        "location": "United States, Washington, Redmond +1"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Security & Identity Intern Opportunities for University Students, Redmond",
@@ -1650,16 +1650,14 @@
         "date": "2026-11-02",
         "id": "eightfold:1970393557053016",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-31"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Coding Agents & Post-Training Optimization",
         "date": "2026-11-02",
         "id": "eightfold:1970393557053024",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
-        "location": "United States, Washington, Redmond",
-        "closed": "2026-12-31"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer, Teamwork Experiences Internship Opportunities",
@@ -1919,7 +1917,8 @@
         "date": "2026-12-07",
         "id": "eightfold:1970393557114913",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Product Design INTERN",
@@ -4337,8 +4336,7 @@
         "date": "2026-10-20",
         "id": "meta:994737396214791",
         "url": "https://www.metacareers.com/profile/job_details/994737396214791/",
-        "location": "London, UK",
-        "closed": "2026-12-31"
+        "location": "London, UK"
       },
       {
         "title": "\u2b50\ufe0f Enterprise Security Engineer, Intern (Summer 2027)",
@@ -4884,7 +4882,8 @@
         "date": "2026-10-27",
         "id": "meta:2368433610564528",
         "url": "https://www.metacareers.com/profile/job_details/2368433610564528/",
-        "location": "Redmond, WA"
+        "location": "Redmond, WA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Ads Recommendations (PhD)",
@@ -4951,7 +4950,8 @@
         "date": "2026-10-29",
         "id": "meta:1713161050367751",
         "url": "https://www.metacareers.com/profile/job_details/1713161050367751/",
-        "location": "Singapore"
+        "location": "Singapore",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Scientist Intern, Generative AI (PhD)",
@@ -22388,7 +22388,8 @@
         "date": "2026-11-09",
         "id": "greenhouse:6252250004",
         "url": "https://boards.greenhouse.io/apptronik/jobs/6252250004?gh_jid=6252250004",
-        "location": "Austin, TX"
+        "location": "Austin, TX",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Manager, Systems Test",
@@ -75761,7 +75762,8 @@
         "date": "N/A",
         "id": "workday:R-096662",
         "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Titusville-New-Jersey-United-States-of-America/XMLNAME-2027-Innovative-Medicine-Commercial-Leadership-Development-Program--CLDP---Summer-Internship_R-096662",
-        "location": "2 Locations"
+        "location": "2 Locations",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Software Engineering Co-Op, Spring 2027",
@@ -101283,6 +101285,27 @@
         "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Systems-Engineering-Intern---Charlottesville-VA_R10265172-1",
         "location": "United States-Virginia-Charlottesville",
         "closed": "2026-12-26"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Process & Product Engineer Intern - Redondo Beach CA",
+        "date": "2027-01-01",
+        "id": "workday:R10264623",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+        "location": "United States-California-Manhattan Beach"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Quality Engineering Intern - Sunnyvale CA",
+        "date": "2027-01-01",
+        "id": "workday:R10264071",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071",
+        "location": "United States-California-Sunnyvale"
+      },
+      {
+        "title": "\u2b50\ufe0f 2027 Electrical Engineer Intern - Linthicum MD",
+        "date": "2027-01-01",
+        "id": "workday:R10256774",
+        "url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Electrical-Engineer-Intern---Linthicum-MD_R10256774",
+        "location": "United States-Maryland-Linthicum"
       }
     ],
     "OpenAI": [
@@ -114187,7 +114210,8 @@
         "date": "2026-10-22",
         "id": "eightfold:996477235452",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477474126",
-        "location": "Colorado Springs, CO"
+        "location": "Colorado Springs, CO",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f College Student - DMSMS Intern",
@@ -114258,7 +114282,8 @@
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern - Summer 2027",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Central Procurement Intern",
@@ -114304,7 +114329,8 @@
       },
       {
         "title": "\u2b50\ufe0f Software Engineer Intern - Summer 2027",
-        "date": "2026-10-22"
+        "date": "2026-10-22",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Radio Frequency (RF) Engineering Intern",
@@ -115222,14 +115248,16 @@
         "date": "N/A",
         "id": "eightfold:996477556370",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477556370",
-        "location": "Ocala, FL"
+        "location": "Ocala, FL",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Intern",
         "date": "N/A",
         "id": "eightfold:996477565809",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477565809",
-        "location": "Lufkin, TX"
+        "location": "Lufkin, TX",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Summer Intern",
@@ -115283,21 +115311,24 @@
         "date": "N/A",
         "id": "eightfold:996477404370",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477404370",
-        "location": "Stratford, CT"
+        "location": "Stratford, CT",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Intern",
         "date": "N/A",
         "id": "eightfold:996477746280",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477746280",
-        "location": "Littleton, CO"
+        "location": "Littleton, CO",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f College Student - Technical - Intern",
         "date": "N/A",
         "id": "eightfold:996477530583",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477530583",
-        "location": "Littleton, CO"
+        "location": "Littleton, CO",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Java Software Developer-INTERN",
@@ -115478,7 +115509,8 @@
         "date": "N/A",
         "id": "eightfold:996477446218",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477446218",
-        "location": "Lufkin, TX"
+        "location": "Lufkin, TX",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f College Student - Global Supply Chain Analyst",
@@ -115533,7 +115565,8 @@
         "date": "N/A",
         "id": "eightfold:996477615492",
         "url": "https://lockheedmartin.eightfold.ai/careers/job/996477615492",
-        "location": "Troy, AL"
+        "location": "Troy, AL",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Category Management (Corporate Agreements)-Supply Chain Intern",
@@ -136806,7 +136839,9 @@
       {
         "title": "\u2b50\ufe0f Global Investment Banking Summer Analyst Program 2028 - Energy",
         "date": "N/A",
-        "closed": "N/A"
+        "id": "bankofamerica:15270",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15270/global-investment-banking-summer-analyst-program-2028-energy-houston-texas-united-states",
+        "location": "Houston, TX"
       },
       {
         "title": "\u2b50\ufe0f Latin America Investment Banking Summer Associate Program \u2013 2027",
@@ -136855,6 +136890,97 @@
         "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15305/wealth-management-summer-analyst-program-x2013-merrill-advisor-development-2027-new-york-new-york-united-states",
         "location": "New York, NY",
         "closed": "2026-11-19"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Corporate Banking Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15390",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15390/global-corporate-banking-summer-analyst-program-2028-multiple-locations",
+        "location": "New York, NY +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Infrastructure & Sustainable Finance Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15355",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15355/global-infrastructure-sustainable-finance-summer-analyst-program-2028-new-york-new-york-united-states",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Investment Banking Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15301",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15301/global-investment-banking-summer-analyst-program-2028-multiple-locations",
+        "location": "Chicago, IL +4"
+      },
+      {
+        "title": "Global Markets Public Sector Banking Summer Credit Analyst Program -2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15361",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15361/global-markets-public-sector-banking-summer-credit-analyst-program-2028-multiple-locations",
+        "location": "Charlotte, NC +4"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Markets Sales & Trading Rotational Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15367",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15367/global-markets-sales-trading-rotational-summer-analyst-program-2028-new-york-new-york-united-states",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Global Research Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15356",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15356/global-research-summer-analyst-program-2028-new-york-new-york-united-states",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Latin America Investment Banking Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15300",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15300/latin-america-investment-banking-summer-analyst-program-2028-new-york-new-york-united-states",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f Public Finance Summer Analyst Program - 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15376",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15376/public-finance-summer-analyst-program-2028-multiple-locations",
+        "location": "Los Angeles, CA +2"
+      },
+      {
+        "title": "\u2b50\ufe0f Structured Finance Banking Summer Analyst Program \u2013 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15374",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15374/structured-finance-banking-summer-analyst-program-x2013-2028-multiple-locations",
+        "location": "Charlotte, NC +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Wealth Management Summer Analyst Program \u2013 Merrill Wealth Management \u2013 ADP Client Associate 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15375",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15375/wealth-management-summer-analyst-program-x2013-merrill-wealth-management-x2013-adp-client-associate-2028-multiple-locations",
+        "location": "Alpharetta, GA +30"
+      },
+      {
+        "title": "\u2b50\ufe0f Wealth Management Summer Analyst Program \u2013 Merrill Wealth Management \u2013 Client Associate 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15362",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15362/wealth-management-summer-analyst-program-x2013-merrill-wealth-management-x2013-client-associate-2028-multiple-locations",
+        "location": "Baltimore, MD +27"
+      },
+      {
+        "title": "\u2b50\ufe0f Wealth Management Summer Analyst Program - Chief Investment Office, Investment Solutions Group, and Merrill Home Office 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15353",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15353/wealth-management-summer-analyst-program-chief-investment-office-investment-solutions-group-and-merrill-home-office-2028-multiple-locations",
+        "location": "New York, NY +1"
+      },
+      {
+        "title": "\u2b50\ufe0f Wealth Management Summer Analyst Program - Private Bank 2028",
+        "date": "2027-01-01",
+        "id": "bankofamerica:15348",
+        "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15348/wealth-management-summer-analyst-program-private-bank-2028-multiple-locations",
+        "location": "Boston, MA +8"
       }
     ],
     "Airbnb": [
@@ -137060,8 +137186,7 @@
         "date": "N/A",
         "id": "morganstanley:21569",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21569",
-        "location": "Budapest, Hungary",
-        "closed": "2026-12-31"
+        "location": "Budapest, Hungary"
       },
       {
         "title": "\u2b50\ufe0f 2027 Quantitative Finance Developer Internship Program (Budapest)",
@@ -137689,6 +137814,97 @@
         "id": "morganstanley:21763",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21763",
         "location": "Paris, France"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Wealth Management Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22737",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22737",
+        "location": "Purchase, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Institutional Equity Derivatives Trading & Structuring Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22693",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22693",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Institutional Securities Group Risk Management Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22700",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22700",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Equity Research Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22673",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22673",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Financial Resources and Strategy Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22675",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22675",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Fund Services Summer Analyst Program (New York & Purchase)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22688",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22688",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Fixed Income Research Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22680",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22680",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Institutional Equity Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22698",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22698",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Firm Strategy & Execution Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22551",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22551",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Global Capital Markets Summer Analyst Program (New York)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22514",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22514",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Global Capital Markets Summer Analyst Program (Menlo Park)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22510",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22510",
+        "location": "Menlo Park, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Investment Banking Summer Analyst Program (Toronto)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22572",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22572",
+        "location": "Toronto, Canada"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Investment Banking Summer Analyst Program (United States)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22573",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22573",
+        "location": "New York, NY"
       }
     ],
     "Cisco": [
@@ -151916,7 +152132,8 @@
         "date": "N/A",
         "id": "eightfold:563602813832514",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602813832514",
-        "location": "Arden Hills, MN"
+        "location": "Arden Hills, MN",
+        "closed": "2027-01-01"
       },
       {
         "title": "Cardiac Monitoring Technician - Apprenticeship",
@@ -152146,6 +152363,13 @@
         "id": "eightfold:563602814257339",
         "url": "https://bostonscientific.eightfold.ai/careers/job/563602814257339",
         "location": "United States"
+      },
+      {
+        "title": "\u2b50\ufe0f Supplier Quality Engineer Intern",
+        "date": "2027-01-01",
+        "id": "eightfold:563602814109950",
+        "url": "https://bostonscientific.eightfold.ai/careers/job/563602814109950",
+        "location": "Arden Hills, MN"
       }
     ],
     "Cloudflare": [
@@ -155828,6 +156052,433 @@
         "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/182579",
         "location": "Sao Paulo, Brazil",
         "closed": "2026-12-15"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Houston | Investment Banking, Classic | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:187871",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/187871",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189860",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189860",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Alternatives Client Strategies | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189855",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189855",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Boston | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189854",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189854",
+        "location": "Boston, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Boston | FICC and Equities, Sales and Trading | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189853",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189853",
+        "location": "Boston, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | West Palm Beach | FICC and Equities, Sales and Trading | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189858",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189858",
+        "location": "West Palm Beach, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Chicago | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189859",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189859",
+        "location": "Chicago, IL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189861",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189861",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Business Enablement & Strategy | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189863",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189863",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Houston | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189864",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189864",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Business Enablement & Strategy | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189865",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189865",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | San Francisco | FICC and Equities, Sales and Trading | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189866",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189866",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189875",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189875",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Miami | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189870",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189870",
+        "location": "Miami, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Calgary | FICC and Equities, Sales and Trading | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189868",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189868",
+        "location": "Calgary, AB, Canada"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Houston | FICC and Equities, Sales and Trading | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189872",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189872",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Los Angeles | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189869",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189869",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Albany | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189867",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189867",
+        "location": "Albany, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189871",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189871",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Washington D.C. | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189886",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189886",
+        "location": "Washington, DC"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Atlanta | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189879",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189879",
+        "location": "Atlanta, GA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Philadelphia | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189877",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189877",
+        "location": "Philadelphia, PA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | San Francisco | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189880",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189880",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Houston | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189873",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189873",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Morristown | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189881",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189881",
+        "location": "Morristown, NJ"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Seattle | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189883",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189883",
+        "location": "Seattle, WA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Newport Beach | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189876",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189876",
+        "location": "Newport Beach, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Toronto | Investment Banking, Classic | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189882",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189882",
+        "location": "Toronto, ON, Canada"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas | Investment Banking, Classic | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189888",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189888",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | San Francisco | Investment Banking | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189885",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189885",
+        "location": "San Francisco, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Quantitative Investing & Solutions | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189893",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189893",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Pittsburgh | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189884",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189884",
+        "location": "Pittsburgh, PA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | West Palm Beach | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189889",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189889",
+        "location": "West Palm Beach, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Detroit | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189887",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189887",
+        "location": "Detroit, MI"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | FICC and Equities, Sales and Trading | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189896",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189896",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Chicago | Investment Banking, Classic | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189891",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189891",
+        "location": "Chicago, IL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Atlanta | Asset & Wealth Management, Private Wealth Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189895",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189895",
+        "location": "Atlanta, GA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189892",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189892",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Los Angeles | Investment Banking | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189894",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189894",
+        "location": "Los Angeles, CA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Client Solutions (Sales) | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189902",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189902",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189899",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189899",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Investment Banking, Capital Solutions Group | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189897",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189897",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Portfolio Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189905",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189905",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Investment Banking, Capital Solutions Group, Emerging Markets LatAm | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189900",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189900",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Investment Banking, Classic | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189903",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189903",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Portfolio Management | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189907",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189907",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Dallas Metro Area | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189909",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189909",
+        "location": "Dallas, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | West Palm Beach | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189911",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189911",
+        "location": "West Palm Beach, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Salt Lake City | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189913",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189913",
+        "location": "Salt Lake City, UT"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Norwalk, United States | Asset & Wealth Management, Public Markets & Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189915",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189915",
+        "location": "Norwalk, CT"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Global Investment Research Division, Macro Research | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189920",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189920",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | West Palm Beach | Asset & Wealth Management, Alternatives Investing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189917",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189917",
+        "location": "West Palm Beach, FL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Global Investment Research Division, Equity Research | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189919",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189919",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Deerfield | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189924",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189924",
+        "location": "Deerfield, IL"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Marketing | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:189925",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189925",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:190518",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/190518",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Boston | Asset & Wealth Management, Financial Planning | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:190517",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/190517",
+        "location": "Boston, MA"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | Salt Lake City | Asset & Wealth Management, Alternatives Client Strategies | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:190520",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/190520",
+        "location": "Salt Lake City, UT"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York City Area | Executive Office, Firmwide Strategy | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:191647",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/191647",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York City Area | Executive Office, Investor Relations | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:191646",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/191646",
+        "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 | Americas | New York City Area | Executive Office, Goldman Sachs Global Institute | Summer Analyst",
+        "date": "2027-01-01",
+        "id": "oraclehcm:191648",
+        "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/191648",
+        "location": "New York, NY"
       }
     ],
     "Beli": [
@@ -159019,6 +159670,10 @@
       {
         "title": "\u2b50\ufe0f Quality Assurance Inspector Intern (Skillbridge)",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Spaceflight Hardware Project Engineer - Power and Propulsion Division",
+        "date": "2027-01-01"
       }
     ],
     "Mercedes Benz": [],
@@ -161001,21 +161656,24 @@
         "date": "2026-11-30",
         "id": "jpmc:210811859",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210811859",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 Market Sales Analyst Internship \u2013 Emerging Talent Summer Experience Program",
         "date": "2026-11-30",
         "id": "jpmc:210811687",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210811687",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 Latin American Debt Capital Markets Analyst Internship \u2013 Emerging Talent Summer Experience Program",
         "date": "2026-11-30",
         "id": "jpmc:210811409",
         "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/210811409",
-        "location": "New York, NY"
+        "location": "New York, NY",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f 2027 \u2013 Firmwide \u2013 Switzerland Working Student \u2013 Asset Management Sales Support - Geneva",
@@ -165846,7 +166504,8 @@
         "date": "2026-11-27",
         "id": "successfactors:1441842300",
         "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28January-August-2027%29-Group-02-24-MA-02420/1441842300/",
-        "location": "Lexington, MA"
+        "location": "Lexington, MA",
+        "closed": "2027-01-01"
       },
       {
         "title": "Associate Staff 3/4 - Radar Engineer (Space Surveillance Systems)",
@@ -178080,8 +178739,8 @@
       "message_id": "<179870162155.2935.4440215284142385697@phlux>"
     },
     "internship_all": {
-      "date": "2026-12-31",
-      "message_id": "<179870162257.2935.249259054498104577@phlux>"
+      "date": "2027-01-01",
+      "message_id": "<179880367322.2735.15019385922078182174@phlux>"
     }
   },
   "pending_closures": {
@@ -178102,358 +178761,378 @@
         "title:\u2b50\ufe0f Supply Chain Engineering Intern \u2013 Robotics (2026 Fall)"
       ],
       "backlog": true
+    },
+    "Robinhood": {
+      "since": "2027-01-01T06:22-05:00",
+      "keys": [
+        "greenhouse:8207970",
+        "greenhouse:8383312",
+        "greenhouse:8383411",
+        "greenhouse:8406644",
+        "greenhouse:8412429",
+        "greenhouse:8412547",
+        "greenhouse:8415762",
+        "greenhouse:8415840",
+        "greenhouse:8417735",
+        "greenhouse:8417792",
+        "greenhouse:8417835",
+        "greenhouse:8417892",
+        "greenhouse:8421058",
+        "greenhouse:8430220",
+        "greenhouse:8475675"
+      ]
     }
   },
   "checked": {
-    "Google": "2026-12-31",
-    "Meta": "2026-12-31",
-    "Nvidia": "2026-12-31",
+    "Google": "2027-01-01",
+    "Meta": "2027-01-01",
+    "Nvidia": "2027-01-01",
     "AWS": "2026-12-02",
-    "Amazon": "2026-12-31",
-    "Netflix": "2026-12-31",
-    "Autodesk": "2026-12-31",
-    "Apple": "2026-12-31",
-    "Optiver": "2026-12-31",
+    "Amazon": "2027-01-01",
+    "Netflix": "2027-01-01",
+    "Autodesk": "2027-01-01",
+    "Apple": "2027-01-01",
+    "Optiver": "2027-01-01",
     "Citadel": "2026-11-12",
-    "Blue Origin": "2026-12-31",
-    "Hudson River Trading": "2026-12-31",
-    "Riot Games": "2026-12-31",
-    "DE Shaws": "2026-12-31",
-    "Doordash": "2026-12-31",
+    "Blue Origin": "2027-01-01",
+    "Hudson River Trading": "2027-01-01",
+    "Riot Games": "2027-01-01",
+    "DE Shaws": "2027-01-01",
+    "Doordash": "2027-01-01",
     "Amazon Robotics": "2026-12-02",
     "Rivian": "2026-12-17",
-    "Roblox": "2026-12-31",
-    "Jane Street": "2026-12-31",
-    "SpaceX": "2026-12-31",
-    "Neuralink": "2026-12-31",
-    "Zipline": "2026-12-31",
-    "Boston Dynamics": "2026-12-31",
-    "Scale AI": "2026-12-31",
-    "Relativity": "2026-12-31",
-    "Palantir": "2026-12-31",
-    "Skydio": "2026-12-31",
-    "Kodiak Robotics": "2026-12-31",
-    "XPENG": "2026-12-31",
-    "C3": "2026-12-31",
-    "Toyota Research Insitute": "2026-12-31",
-    "Qualcomm": "2026-12-31",
-    "Mitsubishi Electric Research Laboratories": "2026-12-31",
-    "Mujin": "2026-12-31",
-    "Microsoft": "2026-12-31",
-    "Intuitive Surgical": "2026-12-31",
-    "Onward Robotics": "2026-12-31",
-    "Agility Robotics": "2026-12-31",
-    "iRobot": "2026-12-31",
-    "Honda Research Insitute": "2026-12-31",
-    "Brightpick": "2026-12-31",
-    "Locus Robotics": "2026-12-31",
-    "Path Robotics": "2026-12-31",
-    "GrayMatter Robotics": "2026-12-31",
-    "Chef Robotics": "2026-12-31",
-    "Cobot": "2026-12-31",
-    "Ambi Robotics": "2026-12-31",
-    "Apptronik": "2026-12-31",
-    "Figure AI": "2026-12-31",
-    "1x": "2026-12-31",
-    "Sanctuary AI": "2026-12-31",
-    "Motional": "2026-12-31",
-    "Lucid Motors": "2026-12-31",
-    "Titan Robotics": "2026-12-31",
-    "Near Earth Autonomy": "2026-12-31",
-    "Skild AI": "2026-12-31",
-    "Aurora Innovation": "2026-12-31",
-    "Tensor Auto": "2026-12-31",
-    "Avride": "2026-12-31",
-    "May Mobility": "2026-12-31",
-    "Beep": "2026-12-31",
-    "Zoox": "2026-12-31",
-    "Pony.ai": "2026-12-31",
-    "Nuro": "2026-12-31",
-    "Lila Sciences": "2026-12-31",
-    "Serve Robotics": "2026-12-31",
-    "Bosch": "2026-12-31",
-    "Anduril": "2026-12-31",
-    "Aeva": "2026-12-31",
+    "Roblox": "2027-01-01",
+    "Jane Street": "2027-01-01",
+    "SpaceX": "2027-01-01",
+    "Neuralink": "2027-01-01",
+    "Zipline": "2027-01-01",
+    "Boston Dynamics": "2027-01-01",
+    "Scale AI": "2027-01-01",
+    "Relativity": "2027-01-01",
+    "Palantir": "2027-01-01",
+    "Skydio": "2027-01-01",
+    "Kodiak Robotics": "2027-01-01",
+    "XPENG": "2027-01-01",
+    "C3": "2027-01-01",
+    "Toyota Research Insitute": "2027-01-01",
+    "Qualcomm": "2027-01-01",
+    "Mitsubishi Electric Research Laboratories": "2027-01-01",
+    "Mujin": "2027-01-01",
+    "Microsoft": "2027-01-01",
+    "Intuitive Surgical": "2027-01-01",
+    "Onward Robotics": "2027-01-01",
+    "Agility Robotics": "2027-01-01",
+    "iRobot": "2027-01-01",
+    "Honda Research Insitute": "2027-01-01",
+    "Brightpick": "2027-01-01",
+    "Locus Robotics": "2027-01-01",
+    "Path Robotics": "2027-01-01",
+    "GrayMatter Robotics": "2027-01-01",
+    "Chef Robotics": "2027-01-01",
+    "Cobot": "2027-01-01",
+    "Ambi Robotics": "2027-01-01",
+    "Apptronik": "2027-01-01",
+    "Figure AI": "2027-01-01",
+    "1x": "2027-01-01",
+    "Sanctuary AI": "2027-01-01",
+    "Motional": "2027-01-01",
+    "Lucid Motors": "2027-01-01",
+    "Titan Robotics": "2027-01-01",
+    "Near Earth Autonomy": "2027-01-01",
+    "Skild AI": "2027-01-01",
+    "Aurora Innovation": "2027-01-01",
+    "Tensor Auto": "2027-01-01",
+    "Avride": "2027-01-01",
+    "May Mobility": "2027-01-01",
+    "Beep": "2027-01-01",
+    "Zoox": "2027-01-01",
+    "Pony.ai": "2027-01-01",
+    "Nuro": "2027-01-01",
+    "Lila Sciences": "2027-01-01",
+    "Serve Robotics": "2027-01-01",
+    "Bosch": "2027-01-01",
+    "Anduril": "2027-01-01",
+    "Aeva": "2027-01-01",
     "Forterra": "2026-12-17",
-    "Intrinsic": "2026-12-31",
-    "Gecko Robotics": "2026-12-31",
-    "Robotics and AI Insitute": "2026-12-31",
-    "Sunday": "2026-12-31",
-    "Machina Labs": "2026-12-31",
-    "Matic Robots": "2026-12-31",
-    "GreyOrange": "2026-12-31",
-    "ScoutAI": "2026-12-31",
-    "AeroVect": "2026-12-31",
-    "Gather AI": "2026-12-31",
-    "Carbon Robotics": "2026-12-31",
-    "Pickle Robot": "2026-12-31",
-    "Scythe Robotics": "2026-12-31",
-    "Futurewei Technologies": "2026-12-31",
-    "Diligent Robotics": "2026-12-31",
-    "Phantom AI": "2026-12-31",
-    "Neros Technologies": "2026-12-31",
-    "Swarm Aero": "2026-12-31",
-    "Wayve": "2026-12-31",
-    "Shield AI": "2026-12-31",
-    "DeepMind": "2026-12-31",
-    "Waymo": "2026-12-31",
-    "Bedrock Robotics": "2026-12-31",
-    "Applied Intuition": "2026-12-31",
-    "FieldAI": "2026-12-31",
-    "Humanoid": "2026-12-31",
-    "World Labs": "2026-12-31",
-    "General Motors": "2026-12-31",
-    "Niantic Spatial": "2026-12-31",
-    "Wing": "2026-12-31",
-    "Physical Intelligence": "2026-12-31",
-    "The Bot Company": "2026-12-31",
-    "Dyna Robotics": "2026-12-31",
-    "Nimble Robotics": "2026-12-31",
-    "Standard Bots": "2026-12-31",
-    "Dexterity": "2026-12-31",
-    "Formic": "2026-12-31",
-    "Bright Machines": "2026-12-31",
-    "Stack AV": "2026-12-31",
-    "Torc Robotics": "2026-12-31",
-    "Saronic": "2026-12-31",
-    "Reliable Robotics": "2026-12-31",
-    "Built Robotics": "2026-12-31",
-    "Coco Robotics": "2026-12-31",
+    "Intrinsic": "2027-01-01",
+    "Gecko Robotics": "2027-01-01",
+    "Robotics and AI Insitute": "2027-01-01",
+    "Sunday": "2027-01-01",
+    "Machina Labs": "2027-01-01",
+    "Matic Robots": "2027-01-01",
+    "GreyOrange": "2027-01-01",
+    "ScoutAI": "2027-01-01",
+    "AeroVect": "2027-01-01",
+    "Gather AI": "2027-01-01",
+    "Carbon Robotics": "2027-01-01",
+    "Pickle Robot": "2027-01-01",
+    "Scythe Robotics": "2027-01-01",
+    "Futurewei Technologies": "2027-01-01",
+    "Diligent Robotics": "2027-01-01",
+    "Phantom AI": "2027-01-01",
+    "Neros Technologies": "2027-01-01",
+    "Swarm Aero": "2027-01-01",
+    "Wayve": "2027-01-01",
+    "Shield AI": "2027-01-01",
+    "DeepMind": "2027-01-01",
+    "Waymo": "2027-01-01",
+    "Bedrock Robotics": "2027-01-01",
+    "Applied Intuition": "2027-01-01",
+    "FieldAI": "2027-01-01",
+    "Humanoid": "2027-01-01",
+    "World Labs": "2027-01-01",
+    "General Motors": "2027-01-01",
+    "Niantic Spatial": "2027-01-01",
+    "Wing": "2027-01-01",
+    "Physical Intelligence": "2027-01-01",
+    "The Bot Company": "2027-01-01",
+    "Dyna Robotics": "2027-01-01",
+    "Nimble Robotics": "2027-01-01",
+    "Standard Bots": "2027-01-01",
+    "Dexterity": "2027-01-01",
+    "Formic": "2027-01-01",
+    "Bright Machines": "2027-01-01",
+    "Stack AV": "2027-01-01",
+    "Torc Robotics": "2027-01-01",
+    "Saronic": "2027-01-01",
+    "Reliable Robotics": "2027-01-01",
+    "Built Robotics": "2027-01-01",
+    "Coco Robotics": "2027-01-01",
     "Mytra": "2026-12-17",
-    "Waabi": "2026-12-31",
+    "Waabi": "2027-01-01",
     "Overland AI": "2026-12-17",
-    "Plus One Robotics": "2026-12-31",
-    "Persona AI": "2026-12-31",
-    "Ghost Robotics": "2026-12-31",
-    "PlusAI": "2026-12-31",
-    "Miso Robotics": "2026-12-31",
-    "Gatik": "2026-12-31",
-    "Humble Robotics": "2026-12-31",
-    "Rhoda AI": "2026-12-31",
+    "Plus One Robotics": "2027-01-01",
+    "Persona AI": "2027-01-01",
+    "Ghost Robotics": "2027-01-01",
+    "PlusAI": "2027-01-01",
+    "Miso Robotics": "2027-01-01",
+    "Gatik": "2027-01-01",
+    "Humble Robotics": "2027-01-01",
+    "Rhoda AI": "2027-01-01",
     "Walden Robotics": "2026-12-17",
-    "Symbotic": "2026-12-31",
-    "Generalist AI": "2026-12-31",
-    "Genesis AI": "2026-12-31",
-    "Mind Robotics": "2026-12-31",
-    "Woven by Toyota": "2026-12-31",
-    "OpenAI": "2026-12-31",
-    "Ocado": "2026-12-31",
-    "Caterpillar": "2026-12-31",
+    "Symbotic": "2027-01-01",
+    "Generalist AI": "2027-01-01",
+    "Genesis AI": "2027-01-01",
+    "Mind Robotics": "2027-01-01",
+    "Woven by Toyota": "2027-01-01",
+    "OpenAI": "2027-01-01",
+    "Ocado": "2027-01-01",
+    "Caterpillar": "2027-01-01",
     "Joby Aviation": "2026-12-17",
-    "Mobileye": "2026-12-31",
-    "Neura Robotics": "2026-12-31",
+    "Mobileye": "2027-01-01",
+    "Neura Robotics": "2027-01-01",
     "Dusty Robotics": "2026-12-17",
-    "Vecna Robotics": "2026-12-31",
-    "Realtime Robotics": "2026-12-31",
-    "John Deere": "2026-12-31",
-    "Anthropic": "2026-12-31",
-    "Thinking Machines Lab": "2026-12-31",
-    "Bot Auto": "2026-12-31",
-    "Slate Auto": "2026-12-31",
-    "Ford": "2026-12-31",
-    "Mundane": "2026-12-31",
-    "Uber": "2026-12-31",
+    "Vecna Robotics": "2027-01-01",
+    "Realtime Robotics": "2027-01-01",
+    "John Deere": "2027-01-01",
+    "Anthropic": "2027-01-01",
+    "Thinking Machines Lab": "2027-01-01",
+    "Bot Auto": "2027-01-01",
+    "Slate Auto": "2027-01-01",
+    "Ford": "2027-01-01",
+    "Mundane": "2027-01-01",
+    "Uber": "2027-01-01",
     "Anywhere Robotics": "2026-11-01",
-    "Tesla": "2026-12-31",
-    "Beyond Reach Labs": "2026-12-31",
-    "Relling": "2026-12-31",
-    "Icarus": "2026-12-31",
-    "Pyka": "2026-12-31",
-    "Tuesday Labs": "2026-12-31",
-    "Weave Robotics": "2026-12-31",
-    "Boost Robotics": "2026-12-31",
-    "Oshkosh": "2026-12-31",
-    "General Robotics": "2026-12-31",
-    "Eka Robotics": "2026-12-31",
+    "Tesla": "2027-01-01",
+    "Beyond Reach Labs": "2027-01-01",
+    "Relling": "2027-01-01",
+    "Icarus": "2027-01-01",
+    "Pyka": "2027-01-01",
+    "Tuesday Labs": "2027-01-01",
+    "Weave Robotics": "2027-01-01",
+    "Boost Robotics": "2027-01-01",
+    "Oshkosh": "2027-01-01",
+    "General Robotics": "2027-01-01",
+    "Eka Robotics": "2027-01-01",
     "Bonsai Robotics": "2026-12-17",
-    "Welch's": "2026-12-31",
-    "ispace": "2026-12-31",
-    "Pinterest": "2026-12-31",
-    "Intel": "2026-12-31",
+    "Welch's": "2027-01-01",
+    "ispace": "2027-01-01",
+    "Pinterest": "2027-01-01",
+    "Intel": "2027-01-01",
     "LinkedIn": "2026-12-31",
-    "Liberty Mutual": "2026-12-31",
-    "Salesforce": "2026-12-31",
-    "PayPal": "2026-12-31",
-    "IBM": "2026-12-31",
-    "Bank of America": "2026-12-31",
-    "Airbnb": "2026-12-31",
-    "Spotify": "2026-12-31",
-    "Morgan Stanley": "2026-12-31",
-    "Cisco": "2026-12-31",
-    "TwoSigma": "2026-12-31",
-    "Snap": "2026-12-31",
-    "Workday": "2026-12-31",
-    "Stripe": "2026-12-31",
-    "Cohere": "2026-12-31",
-    "Ramp": "2026-12-31",
-    "Slack": "2026-12-31",
-    "Datadog": "2026-12-31",
-    "Atlassian": "2026-12-31",
-    "Splunk": "2026-12-31",
-    "TikTok": "2026-12-31",
-    "MongoDB": "2026-12-31",
-    "Robinhood": "2026-12-31",
-    "Intuit": "2026-12-31",
-    "Nokia": "2026-12-31",
-    "Expedia": "2026-12-31",
-    "EA": "2026-12-31",
-    "Dassault Systems": "2026-12-31",
-    "Asana": "2026-12-31",
-    "Grammarly": "2026-12-31",
-    "ByteDance": "2026-12-31",
-    "Oracle": "2026-12-31",
+    "Liberty Mutual": "2027-01-01",
+    "Salesforce": "2027-01-01",
+    "PayPal": "2027-01-01",
+    "IBM": "2027-01-01",
+    "Bank of America": "2027-01-01",
+    "Airbnb": "2027-01-01",
+    "Spotify": "2027-01-01",
+    "Morgan Stanley": "2027-01-01",
+    "Cisco": "2027-01-01",
+    "TwoSigma": "2027-01-01",
+    "Snap": "2027-01-01",
+    "Workday": "2027-01-01",
+    "Stripe": "2027-01-01",
+    "Cohere": "2027-01-01",
+    "Ramp": "2027-01-01",
+    "Slack": "2027-01-01",
+    "Datadog": "2027-01-01",
+    "Atlassian": "2027-01-01",
+    "Splunk": "2027-01-01",
+    "TikTok": "2027-01-01",
+    "MongoDB": "2027-01-01",
+    "Robinhood": "2027-01-01",
+    "Intuit": "2027-01-01",
+    "Nokia": "2027-01-01",
+    "Expedia": "2027-01-01",
+    "EA": "2027-01-01",
+    "Dassault Systems": "2027-01-01",
+    "Asana": "2027-01-01",
+    "Grammarly": "2027-01-01",
+    "ByteDance": "2027-01-01",
+    "Oracle": "2027-01-01",
     "Susquehanna": "2026-12-17",
-    "Adobe": "2026-12-31",
-    "Databricks": "2026-12-31",
-    "Rockwell Automation": "2026-12-31",
-    "Siemens": "2026-12-31",
-    "TSMC": "2026-12-31",
-    "Boston Scientific": "2026-12-31",
-    "Cloudflare": "2026-12-31",
+    "Adobe": "2027-01-01",
+    "Databricks": "2027-01-01",
+    "Rockwell Automation": "2027-01-01",
+    "Siemens": "2027-01-01",
+    "TSMC": "2027-01-01",
+    "Boston Scientific": "2027-01-01",
+    "Cloudflare": "2027-01-01",
     "Scheider Electric": "2026-12-17",
-    "Roku": "2026-12-31",
-    "Deloitte": "2026-12-31",
-    "Verkada": "2026-12-31",
-    "RedHat": "2026-12-31",
-    "Capital One": "2026-12-31",
-    "Twitch": "2026-12-31",
-    "Visa": "2026-12-31",
-    "Replit": "2026-12-31",
+    "Roku": "2027-01-01",
+    "Deloitte": "2027-01-01",
+    "Verkada": "2027-01-01",
+    "RedHat": "2027-01-01",
+    "Capital One": "2027-01-01",
+    "Twitch": "2027-01-01",
+    "Visa": "2027-01-01",
+    "Replit": "2027-01-01",
     "Github": "2026-12-17",
-    "Epic Games": "2026-12-31",
-    "Vercel": "2026-12-31",
-    "Notion": "2026-12-31",
-    "Hugging Face": "2026-12-31",
-    "Genesis Therapeutics": "2026-12-31",
-    "Verizon": "2026-12-31",
-    "Coinbase": "2026-12-31",
-    "Disney": "2026-12-31",
-    "Goldman Sachs": "2026-12-31",
-    "Beli": "2026-12-31",
-    "Duolingo": "2026-12-31",
-    "Leidos": "2026-12-31",
-    "Radix Trading": "2026-12-31",
-    "Razer": "2026-12-31",
+    "Epic Games": "2027-01-01",
+    "Vercel": "2027-01-01",
+    "Notion": "2027-01-01",
+    "Hugging Face": "2027-01-01",
+    "Genesis Therapeutics": "2027-01-01",
+    "Verizon": "2027-01-01",
+    "Coinbase": "2027-01-01",
+    "Disney": "2027-01-01",
+    "Goldman Sachs": "2027-01-01",
+    "Beli": "2027-01-01",
+    "Duolingo": "2027-01-01",
+    "Leidos": "2027-01-01",
+    "Radix Trading": "2027-01-01",
+    "Razer": "2027-01-01",
     "Docusign": "2026-12-17",
-    "Sentry": "2026-12-31",
-    "Tencent": "2026-12-31",
-    "Point72": "2026-12-31",
-    "Sony": "2026-12-31",
-    "Comcast": "2026-12-31",
-    "HP": "2026-12-31",
-    "UKG": "2026-12-31",
-    "Target": "2026-12-31",
-    "DRW": "2026-12-31",
-    "Amentum": "2026-12-31",
-    "Mercedes Benz": "2026-12-31",
-    "Boeing": "2026-12-31",
-    "Mosaic": "2026-12-31",
+    "Sentry": "2027-01-01",
+    "Tencent": "2027-01-01",
+    "Point72": "2027-01-01",
+    "Sony": "2027-01-01",
+    "Comcast": "2027-01-01",
+    "HP": "2027-01-01",
+    "UKG": "2027-01-01",
+    "Target": "2027-01-01",
+    "DRW": "2027-01-01",
+    "Amentum": "2027-01-01",
+    "Mercedes Benz": "2027-01-01",
+    "Boeing": "2027-01-01",
+    "Mosaic": "2027-01-01",
     "Samsung": "2026-12-31",
-    "Medtronic": "2026-12-31",
-    "T-Mobile": "2026-12-31",
-    "Akuna Capital": "2026-12-31",
-    "Bose": "2026-12-31",
-    "Stoke Space": "2026-12-31",
-    "RocketLab": "2026-12-31",
-    "Northwood Space": "2026-12-31",
-    "Zillow": "2026-12-31",
-    "Mitre": "2026-12-31",
-    "Draper": "2026-12-31",
-    "Lyft": "2026-12-31",
-    "Glydways": "2026-12-31",
-    "JP Morgan Chase": "2026-12-31",
-    "Blue River Technology": "2026-12-31",
-    "Lodestar": "2026-12-31",
-    "Morsecorp": "2026-12-31",
-    "Outrider": "2026-12-31",
-    "Viam": "2026-12-31",
-    "ANYbotics": "2026-12-31",
-    "Foxglove": "2026-12-31",
-    "Impulse Space": "2026-12-31",
-    "Hadrian": "2026-12-31",
-    "Saildrone": "2026-12-31",
-    "Johnson & Johnson": "2026-12-31",
-    "Stryker": "2026-12-31",
-    "PROCEPT BioRobotics": "2026-12-31",
-    "Berkshire Grey": "2026-12-31",
-    "Teradyne": "2026-12-31",
-    "KUKA": "2026-12-31",
-    "Zimmer Biomet": "2026-12-31",
-    "Intuitive Machines": "2026-12-31",
-    "Voyager Technologies": "2026-12-31",
-    "FANUC America": "2026-12-31",
-    "Starship Technologies": "2026-12-31",
+    "Medtronic": "2027-01-01",
+    "T-Mobile": "2027-01-01",
+    "Akuna Capital": "2027-01-01",
+    "Bose": "2027-01-01",
+    "Stoke Space": "2027-01-01",
+    "RocketLab": "2027-01-01",
+    "Northwood Space": "2027-01-01",
+    "Zillow": "2027-01-01",
+    "Mitre": "2027-01-01",
+    "Draper": "2027-01-01",
+    "Lyft": "2027-01-01",
+    "Glydways": "2027-01-01",
+    "JP Morgan Chase": "2027-01-01",
+    "Blue River Technology": "2027-01-01",
+    "Lodestar": "2027-01-01",
+    "Morsecorp": "2027-01-01",
+    "Outrider": "2027-01-01",
+    "Viam": "2027-01-01",
+    "ANYbotics": "2027-01-01",
+    "Foxglove": "2027-01-01",
+    "Impulse Space": "2027-01-01",
+    "Hadrian": "2027-01-01",
+    "Saildrone": "2027-01-01",
+    "Johnson & Johnson": "2027-01-01",
+    "Stryker": "2027-01-01",
+    "PROCEPT BioRobotics": "2027-01-01",
+    "Berkshire Grey": "2027-01-01",
+    "Teradyne": "2027-01-01",
+    "KUKA": "2027-01-01",
+    "Zimmer Biomet": "2027-01-01",
+    "Intuitive Machines": "2027-01-01",
+    "Voyager Technologies": "2027-01-01",
+    "FANUC America": "2027-01-01",
+    "Starship Technologies": "2027-01-01",
     "Shure": "2026-12-17",
-    "Northrop Grumman": "2026-12-31",
+    "Northrop Grumman": "2027-01-01",
     "ABB": "2026-12-28",
     "Exotec": "2026-12-21",
-    "Lockheed Martin": "2026-12-31",
-    "Simbe Robotics": "2026-12-31",
-    "Medra": "2026-12-31",
-    "RoboForce": "2026-12-31",
-    "OpenMind": "2026-12-31",
-    "Lightwheel": "2026-12-31",
-    "Tutor Intelligence": "2026-12-31",
+    "Lockheed Martin": "2027-01-01",
+    "Simbe Robotics": "2027-01-01",
+    "Medra": "2027-01-01",
+    "RoboForce": "2027-01-01",
+    "OpenMind": "2027-01-01",
+    "Lightwheel": "2027-01-01",
+    "Tutor Intelligence": "2027-01-01",
     "AMD": "2026-12-17",
-    "Unity": "2026-12-31",
-    "Konrad": "2026-12-31",
-    "MIT Lincoln Laboratory": "2026-12-31",
-    "General Intuition": "2026-12-31",
-    "AMI Labs": "2026-12-31",
-    "Odyssey": "2026-12-31",
-    "Zeromatter": "2026-12-31",
-    "Veeda": "2026-12-31",
-    "Antioch": "2026-12-31",
-    "MicroAGI": "2026-12-31",
-    "SE3": "2026-12-31",
-    "Moonlake": "2026-12-31",
-    "XDOF": "2026-12-31",
-    "Atoms": "2026-12-31",
-    "Embo": "2026-12-31",
-    "Pronto": "2026-12-31",
-    "Ixian Robotics": "2026-12-31",
-    "Mecka": "2026-12-31",
-    "Maven Robotics": "2026-12-31",
-    "Sunrise Robotics": "2026-12-31",
-    "Perplexity": "2026-12-31",
-    "Ultra": "2026-12-31",
-    "HubSpot": "2026-12-31",
-    "Origin": "2026-12-31",
-    "Gritt": "2026-12-31",
-    "Teleo": "2026-12-31",
-    "Anvil Robotics": "2026-12-31",
-    "Voxel": "2026-12-31",
-    "Orchard Robotics": "2026-12-31",
-    "Cosmic Robotics": "2026-12-31",
-    "Flow Engineering": "2026-12-31",
-    "JITX": "2026-12-31",
-    "Maxinsights": "2026-12-31",
+    "Unity": "2027-01-01",
+    "Konrad": "2027-01-01",
+    "MIT Lincoln Laboratory": "2027-01-01",
+    "General Intuition": "2027-01-01",
+    "AMI Labs": "2027-01-01",
+    "Odyssey": "2027-01-01",
+    "Zeromatter": "2027-01-01",
+    "Veeda": "2027-01-01",
+    "Antioch": "2027-01-01",
+    "MicroAGI": "2027-01-01",
+    "SE3": "2027-01-01",
+    "Moonlake": "2027-01-01",
+    "XDOF": "2027-01-01",
+    "Atoms": "2027-01-01",
+    "Embo": "2027-01-01",
+    "Pronto": "2027-01-01",
+    "Ixian Robotics": "2027-01-01",
+    "Mecka": "2027-01-01",
+    "Maven Robotics": "2027-01-01",
+    "Sunrise Robotics": "2027-01-01",
+    "Perplexity": "2027-01-01",
+    "Ultra": "2027-01-01",
+    "HubSpot": "2027-01-01",
+    "Origin": "2027-01-01",
+    "Gritt": "2027-01-01",
+    "Teleo": "2027-01-01",
+    "Anvil Robotics": "2027-01-01",
+    "Voxel": "2027-01-01",
+    "Orchard Robotics": "2027-01-01",
+    "Cosmic Robotics": "2027-01-01",
+    "Flow Engineering": "2027-01-01",
+    "JITX": "2027-01-01",
+    "Maxinsights": "2027-01-01",
     "Lyte": "2026-12-17",
-    "Corvus Robotics": "2026-12-31",
-    "Terranova": "2026-12-31",
+    "Corvus Robotics": "2027-01-01",
+    "Terranova": "2027-01-01",
     "Luminary Cloud": "2026-12-17",
-    "Dexmate": "2026-12-31",
-    "Multiply Labs": "2026-12-31",
-    "Agtonomy": "2026-12-31",
-    "Archetype AI": "2026-12-31",
-    "Civ Robotics": "2026-12-31",
-    "Instrumental": "2026-12-31",
-    "LightSource": "2026-12-31",
-    "Vizcom": "2026-12-31",
-    "Encord": "2026-12-31",
-    "Robust.AI": "2026-12-31",
-    "Squint": "2026-12-31",
-    "UnitX": "2026-12-31",
-    "Osaro": "2026-12-31",
+    "Dexmate": "2027-01-01",
+    "Multiply Labs": "2027-01-01",
+    "Agtonomy": "2027-01-01",
+    "Archetype AI": "2027-01-01",
+    "Civ Robotics": "2027-01-01",
+    "Instrumental": "2027-01-01",
+    "LightSource": "2027-01-01",
+    "Vizcom": "2027-01-01",
+    "Encord": "2027-01-01",
+    "Robust.AI": "2027-01-01",
+    "Squint": "2027-01-01",
+    "UnitX": "2027-01-01",
+    "Osaro": "2027-01-01",
     "Formant": "2026-12-17",
     "Sight Machine": "2026-12-17",
-    "Trener Robotics": "2026-12-31",
-    "Third Wave Automation": "2026-12-31",
-    "Backflip": "2026-12-31",
-    "Glacier": "2026-12-31",
-    "Watney Robotics": "2026-12-31",
-    "Rescale": "2026-12-31",
-    "Terabase Energy": "2026-12-31"
+    "Trener Robotics": "2027-01-01",
+    "Third Wave Automation": "2027-01-01",
+    "Backflip": "2027-01-01",
+    "Glacier": "2027-01-01",
+    "Watney Robotics": "2027-01-01",
+    "Rescale": "2027-01-01",
+    "Terabase Energy": "2027-01-01"
   },
   "failing": {
     "Anywhere Robotics": {
@@ -178559,34 +179238,6 @@
     "ABB": {
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
-    },
-    "Target": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
-    },
-    "General Motors": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-    },
-    "Johnson & Johnson": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
-    },
-    "Tesla": {
-      "since": "2026-12-31",
-      "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
-    },
-    "Nvidia": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    "Snap": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
-    "Mosaic": {
-      "since": "2026-12-31",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
     },
     "Samsung": {
       "since": "2026-12-31",
