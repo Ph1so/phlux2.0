@@ -1262,8 +1262,7 @@
         "date": "2026-10-12",
         "id": "eightfold:1970393557039243",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Agentic Data Memory",
@@ -2014,8 +2013,7 @@
         "date": "2026-12-21",
         "id": "eightfold:1970393557141678",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-        "location": "United States, California, Mountain View",
-        "closed": "2027-01-01"
+        "location": "United States, California, Mountain View"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - AI Frameworks",
@@ -4511,8 +4509,7 @@
         "date": "2026-10-22",
         "id": "meta:1633096478817942",
         "url": "https://www.metacareers.com/profile/job_details/1633096478817942/",
-        "location": "Menlo Park, CA +1",
-        "closed": "2027-01-01"
+        "location": "Menlo Park, CA +1"
       },
       {
         "title": "\u2b50\ufe0f Production Engineer Intern",
@@ -5557,8 +5554,7 @@
         "date": "2026-12-15",
         "id": "meta:1198735375923955",
         "url": "https://www.metacareers.com/profile/job_details/1198735375923955/",
-        "location": "Redmond, WA",
-        "closed": "2027-01-01"
+        "location": "Redmond, WA"
       },
       {
         "title": "\u2b50\ufe0f Research Intern, On-Chip Laser Beam Scanning for Display and Sensing (PhD)",
@@ -179264,21 +179260,17 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Snap": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
-    },
     "General Motors": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Samsung": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
-    },
     "Tesla": {
       "since": "2027-01-01",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Unity": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
     }
   },
   "closures_untracked": {
