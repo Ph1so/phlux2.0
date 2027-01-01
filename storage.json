@@ -1438,8 +1438,7 @@
         "date": "2026-10-15",
         "id": "eightfold:1970393557041731",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Gray Systems Lab (GSL)",
@@ -1977,8 +1976,7 @@
         "date": "2026-12-15",
         "id": "eightfold:1970393557138831",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Efficient AI",
@@ -137947,6 +137945,20 @@
         "id": "morganstanley:22686",
         "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22686",
         "location": "New York, NY"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Fixed Income Summer Analyst Program (Houston)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22685",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22685",
+        "location": "Houston, TX"
+      },
+      {
+        "title": "\u2b50\ufe0f 2028 Public Finance Summer Analyst Program (United States)",
+        "date": "2027-01-01",
+        "id": "morganstanley:22704",
+        "url": "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/22704",
+        "location": "New York, NY"
       }
     ],
     "Cisco": [
@@ -179286,9 +179298,25 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     },
-    "Nvidia": {
+    "Unity": {
       "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "Razer": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://razer.wd3.myworkdayjobs.com/wday/cxs/razer/Careers/jobs"
+    },
+    "Zillow": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Stryker": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
     }
   },
   "closures_untracked": {
