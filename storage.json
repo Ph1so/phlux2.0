@@ -1250,8 +1250,7 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -1296,8 +1295,7 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027326",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Brain-Computer Interfaces",
@@ -1912,8 +1910,7 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114605",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
@@ -11047,14 +11044,16 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741668",
         "url": "https://careers.qualcomm.com/careers/job/446720741668",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Mechanical Engineering Internship \u2013 Summer 2027",
         "date": "2026-10-09",
         "id": "eightfold:446720741704",
         "url": "https://careers.qualcomm.com/careers/job/446720741704",
-        "location": "San Diego, CA +2"
+        "location": "San Diego, CA +2",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Product Management Internship - Summer 2027",
@@ -11069,7 +11068,8 @@
         "date": "2026-10-09",
         "id": "eightfold:446720741716",
         "url": "https://careers.qualcomm.com/careers/job/446720741716",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Finance & Accounting Internship - Summer 2027",
@@ -11090,7 +11090,8 @@
         "date": "2026-10-10",
         "id": "eightfold:446721346084",
         "url": "https://careers.qualcomm.com/careers/job/446721346084",
-        "location": "San Diego, CA"
+        "location": "San Diego, CA",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
@@ -175321,7 +175322,8 @@
         "date": "2026-12-14",
         "id": "ashby:ef752bfc-a1e3-4d93-91fc-30e0e6852680",
         "url": "https://jobs.ashbyhq.com/orchard/ef752bfc-a1e3-4d93-91fc-30e0e6852680",
-        "location": "South Africa"
+        "location": "South Africa",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Enterprise Account Executive [Spain]",
@@ -179302,6 +179304,82 @@
     "Samsung": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Siemens": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://prod-search-api.jobsyn.org/api/v1/solr/search?q=intern&location=usa&page=1"
+    },
+    "Nvidia": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    "Snap": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+    },
+    "Unity": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
+    },
+    "RedHat": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs"
+    },
+    "Boston Dynamics": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+    },
+    "Visa": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    },
+    "Leidos": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs"
+    },
+    "Target": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs"
+    },
+    "Mosaic": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mosaic.wd5.myworkdayjobs.com/wday/cxs/mosaic/mosaic/jobs"
+    },
+    "T-Mobile": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
+    },
+    "Medtronic": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Zillow": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs"
+    },
+    "Draper": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://draper.wd5.myworkdayjobs.com/wday/cxs/draper/Draper_Careers/jobs"
+    },
+    "Stryker": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Johnson & Johnson": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    "Caterpillar": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+    },
+    "Northrop Grumman": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
+    },
+    "Oshkosh": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
     }
   },
   "closures_untracked": {
