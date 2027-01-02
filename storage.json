@@ -1250,7 +1250,8 @@
         "date": "2026-10-09",
         "id": "eightfold:1970393557037649",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Cloud Network Engineering Internship Oportunities",
@@ -1295,7 +1296,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557027326",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Brain-Computer Interfaces",
@@ -1910,7 +1912,8 @@
         "date": "2026-12-03",
         "id": "eightfold:1970393557114605",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
@@ -125107,8 +125110,7 @@
         "date": "2026-12-08",
         "id": "greenhouse:5505693008",
         "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008",
-        "location": "San Francisco, CA",
-        "closed": "2026-12-17"
+        "location": "San Francisco, CA"
       },
       {
         "title": "Treasury, Commodities Risk Management",
@@ -175326,7 +175328,8 @@
         "date": "2026-12-14",
         "id": "ashby:cf732f45-7db7-4ad9-95b1-6ad59ca55535",
         "url": "https://jobs.ashbyhq.com/orchard/cf732f45-7db7-4ad9-95b1-6ad59ca55535",
-        "location": "Spain"
+        "location": "Spain",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Enterprise Account Executive [Italy]",
@@ -175340,7 +175343,8 @@
         "date": "2026-12-14",
         "id": "ashby:ec24f612-7b0e-4951-a675-096f8756532f",
         "url": "https://jobs.ashbyhq.com/orchard/ec24f612-7b0e-4951-a675-096f8756532f",
-        "location": "San Francisco"
+        "location": "San Francisco",
+        "closed": "2027-01-01"
       },
       {
         "title": "Senior Enterprise Account Executive [Brazil]",
@@ -175396,7 +175400,8 @@
         "date": "2026-12-16",
         "id": "ashby:f592c84f-1f22-406b-be34-de5a7932de8a",
         "url": "https://jobs.ashbyhq.com/orchard/f592c84f-1f22-406b-be34-de5a7932de8a",
-        "location": "Portugal"
+        "location": "Portugal",
+        "closed": "2027-01-01"
       },
       {
         "title": "Field Operations Technician (Yakima, WA)",
@@ -179290,17 +179295,13 @@
       "since": "2026-12-28",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs"
     },
-    "Unity": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/Unity/jobs"
-    },
     "General Motors": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
     },
-    "Johnson & Johnson": {
+    "Samsung": {
       "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
     }
   },
   "closures_untracked": {
