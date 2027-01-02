@@ -1269,7 +1269,8 @@
         "date": "2026-10-13",
         "id": "eightfold:1970393557040344",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Machine Learning for Biology and Healthcare",
@@ -1452,7 +1453,8 @@
         "date": "2026-10-16",
         "id": "eightfold:1970393557042145",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557042145",
-        "location": "United States, NY +1"
+        "location": "United States, NY +1",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - MSR AI Interaction and Learning",
@@ -1752,8 +1754,7 @@
         "date": "2026-11-18",
         "id": "eightfold:1970393557075136",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
-        "location": "United States, Washington, Redmond",
-        "closed": "2027-01-01"
+        "location": "United States, Washington, Redmond"
       },
       {
         "title": "\u2b50\ufe0f Research Intern - Data Center and AI Networking",
@@ -1853,7 +1854,8 @@
         "date": "2026-12-01",
         "id": "eightfold:1970393557078228",
         "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-        "location": "United States, Washington, Redmond"
+        "location": "United States, Washington, Redmond",
+        "closed": "2027-01-01"
       },
       {
         "title": "\u2b50\ufe0f Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
@@ -93687,7 +93689,8 @@
         "date": "2026-10-14",
         "id": "adp:5001237812206",
         "url": "https://myjobs.adp.com/fanuc/cx/job-details?reqId=5001237812206",
-        "location": "Rochester Hills, MI"
+        "location": "Rochester Hills, MI",
+        "closed": "2027-01-01"
       },
       {
         "title": "Technical Sales Engineer",
@@ -179319,10 +179322,6 @@
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
     },
-    "Northrop Grumman": {
-      "since": "2027-01-01",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs"
-    },
     "Oshkosh": {
       "since": "2027-01-01",
       "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
@@ -179330,6 +179329,38 @@
     "Tesla": {
       "since": "2027-01-01",
       "error": "RuntimeError: Tesla refused every browser (undetected-chromedriver: Refused: page denied; nodriver: Refused: page denied; undetected-chromedriver: Refused: page denied)"
+    },
+    "Hugging Face": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    "Samsung": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs"
+    },
+    "Medtronic": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs"
+    },
+    "Pony.ai": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs"
+    },
+    "Stryker": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+    },
+    "Realtime Robotics": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/realtime-robotics/jobs"
+    },
+    "Origin": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/origin-10x/jobs"
+    },
+    "Terabase Energy": {
+      "since": "2027-01-01",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/terabase-energy/jobs"
     }
   },
   "closures_untracked": {
